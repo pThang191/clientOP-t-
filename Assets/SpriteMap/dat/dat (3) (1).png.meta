@@ -1,13 +1,13 @@
 fileFormatVersion: 2
-guid: 215b8b5f4acee0f4089b5b4bf8ca679c
+guid: cafedf67fc58b5f4ab315fa977d3cd57
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4674664583945727727
-    second: dat_0
+      213: 6391291298026796764
+    second: dat (3) (1)_0
   - first:
-      213: -8772462230466032852
-    second: dat_1
+      213: 2547659656989186360
+    second: dat (3) (1)_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,7 +49,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -88,14 +88,14 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 12
     textureCompression: 1
-    compressionQuality: 50
+    compressionQuality: 100
     crunchedCompression: 0
     allowsAlphaSplitting: 0
-    overridden: 0
+    overridden: 1
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
@@ -103,12 +103,12 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: dat_0
+      name: dat (3) (1)_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 6343
+        width: 6340
         height: 4040
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -118,14 +118,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fee2f22fbaebfd040800000000000000
-      internalID: 4674664583945727727
+      spriteID: cd6bee2b29d62b850800000000000000
+      internalID: 6391291298026796764
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: dat_1
+      name: dat (3) (1)_1
       rect:
         serializedVersion: 2
         x: 5657
@@ -140,8 +140,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c2b8a837414f14680800000000000000
-      internalID: -8772462230466032852
+      spriteID: 8391f6fb5fa1b5320800000000000000
+      internalID: 2547659656989186360
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -160,8 +160,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      dat_0: 4674664583945727727
-      dat_1: -8772462230466032852
+      dat (3) (1)_0: 6391291298026796764
+      dat (3) (1)_1: 2547659656989186360
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

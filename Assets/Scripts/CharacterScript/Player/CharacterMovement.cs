@@ -18,6 +18,7 @@ namespace CharacterScript.Player
         private InputController _inputController => InputController.Instance;
         public bool isJumping;
         public Vector3 jumpPosition = Vector2.zero;
+
         [Header("Burrow")]
         public float burrowDuration = 0.5f;
         public float burrowCooldown = 3.0f;
@@ -55,17 +56,18 @@ namespace CharacterScript.Player
 
         public void Update()
         {
-            GroundCheck();
+          
             if (_characterPlayer._isMain)
             {
                 Sendata();
-                if (_characterPlayer._CharData._isDie /*|| UIManager.Instance.IsOpenUI*/) return;
+                if (_characterPlayer._CharData._isDie) return;
                 MainMove();
             }
             else
             {
                 OtherMove();
             }
+            GroundCheck();
         }
 
         private void MainMove()
@@ -83,98 +85,78 @@ namespace CharacterScript.Player
 
             switch (_inputController.GetMove())
             {
-                case 1: moveX = -1; break; // left
-                case 2: moveX = 1; break;  // right
-                case 4: moveY = -1; break; // down
-                case 3: moveY = 1; break;  // up
-                case 5: moveY = 1; ; break;
-                case 6: moveY = 0; break;    
-                case 7: moveX = 1; moveY = 1; break;   // up-right
-                case 8: moveX = -1; moveY = 1; break;  // up-left
-                case 9: moveX = 1; moveY = -1; break;  // down-right
-                case 10: moveX = -1; moveY = -1; break; // down-left
+                case 1: moveX = -1; break;
+                case 2: moveX = 1; break;
+                case 4: moveY = -1; break;
+                case 3: moveY = 1; break;
+                case 5: moveY = 1; break;
+                case 6: moveY = 0; break;
+                case 7: moveX = 1; moveY = 1; break;
+                case 8: moveX = -1; moveY = 1; break;
+                case 9: moveX = 1; moveY = -1; break;
+                case 10: moveX = -1; moveY = -1; break;
                 default: break;
             }
 
             Vector2 direction = new Vector2(moveX, moveY).normalized;
+
             if (isJumping)
             {
                 var x = RoundToStep(transform.position.y, 0.3f);
                 var y = RoundToStep(jumpPosition.y, 0.3f);
                 if (x == y)
                 {
-                    rb.bodyType = RigidbodyType2D.Kinematic;
+                    rb.gravityScale = 0;
                     isJumping = false;
                     Vector3 pos = transform.position;
                     pos.y = jumpPosition.y;
                     transform.position = pos;
                 }
-               // direction = new Vector2(moveX, 0).normalized;
+                // direction = new Vector2(moveX, 0).normalized;
+            }
+
+            if (_inputController.GetMove() == 5 && !isJumping )
+            {
+                jumpPosition = transform.position;
+                _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerJump, true);
+                if (moveX != 0) HandleDirection(moveX);
+                rb.bodyType = RigidbodyType2D.Dynamic;
+                rb.gravityScale = 3;
+                rb.linearVelocity = new Vector2(0, 0f);
+                rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+                isJumping = true;
+                return;
+            }
+
+            if (!isJumping)
+            {
+                Vector2 movement = direction * moveSpeed;
+                rb.MovePosition(rb.position + movement * Time.fixedDeltaTime);
+
+                if (direction != Vector2.zero)
+                {
+                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
+                    if (moveX != 0) HandleDirection(moveX);
+                }
+                else if (_inputController.GetMove() == 6)
+                {
+                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle, true);
+                }
             }
             else
             {
-                direction = new Vector2(moveX, moveY).normalized;
-            }
-            if (_inputController.GetMove() is 5)
-            {
-                if (!isJumping)
+                if (_inputController.GetMove() == 1 || _inputController.GetMove() == 2)
                 {
-                    jumpPosition = transform.position;
-                   
-                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerJump, true);
-                    if (moveX != 0) HandleDirection(moveX);
-                    rb.bodyType = RigidbodyType2D.Dynamic;
-                    rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
-                    rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
-                    isJumping = true;
-                    return;
-                }
-                else
-                {
-                    return;
-                }
-               
-               
-            }
-
-            if (direction != Vector2.zero)
-            {
-                if (isJumping)
-                {
-                    if (_inputController.GetMove() is 2)
-                    {
-                        moveX = 1;
-                        MoveHo(moveX);
-                    }
-                    if (_inputController.GetMove() is 1)
-                    {
-                        moveX = -1;
-                        MoveHo(moveX);
-                    }
-                }
-                else
-                {
-                    rb.linearVelocity = direction * moveSpeed;
-
-                    
-                }
-                _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
-                if (moveX != 0) HandleDirection(moveX);
-            }
-            else if (_inputController.GetMove() is 6)
-            {
-                if (!isJumping)
-                {
-                    rb.linearVelocity = Vector2.zero;
-                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle, true);
+                    MoveHo(moveX);
+                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
                 }
                 else
                 {
                     _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerFall, true);
                 }
-
             }
         }
+
         public void MoveHo(float moveX)
         {
             HandleDirection(moveX);
@@ -182,6 +164,7 @@ namespace CharacterScript.Player
             velocity.x = moveX * moveSpeed;
             rb.linearVelocity = velocity;
         }
+
         public void Sendata()
         {
             if (_characterPlayer._Animation._currentStatus == "base/" + PlayerAnimationState.PlayerIdle.ToString())
@@ -210,22 +193,7 @@ namespace CharacterScript.Player
             }
         }
 
-        private void HandleJumpInput()
-        {
-            if (jumpCount == maxJumpCount && Input.GetKeyDown(KeyCode.UpArrow))
-            {
-                _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerDoubleJump, false);
-                Jump();
-            }
-        }
-
-        private void Jump()
-        {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
-            rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
-            jumpCount++;
-            GameServer.gI().OnSendCharMove(1, transform.position, (short)_parentAnimation.transform.localScale.x);
-        }
+        private void HandleJumpInput() { }
 
         private void HandleBurrowInput()
         {
@@ -252,20 +220,20 @@ namespace CharacterScript.Player
             canBurrow = true;
         }
 
-        private Collider2D currentGround; // Mặt đất hiện tại
-        private Collider2D Ground; // Mặt đất hiện tại
+        private Collider2D currentGround;
+        private Collider2D Ground;
 
         private void GroundCheck()
         {
             Ground = Physics2D.OverlapCircle(groundCheckPoint.position, groundCheckRadius, groundLayer);
             if (Ground != currentGround)
             {
-                isJumping = false;
+                //isJumping = false;
                 currentGround = Ground;
             }
             isGrounded = currentGround != null;
 
-            if (isGrounded && _characterPlayer._Animation._currentStatus == $"base/{PlayerAnimationState.PlayerIdle.ToString()}")
+            if (isGrounded && _characterPlayer._Animation._currentStatus == $"base/{PlayerAnimationState.PlayerIdle}")
             {
                 jumpCount = 0;
             }
