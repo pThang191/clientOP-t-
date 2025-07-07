@@ -108,21 +108,14 @@ public partial class GameController : MonoBehaviour
             Physics2D.IgnoreLayerCollision(6, 8);
             Physics2D.IgnoreLayerCollision(6, 9);
             Physics2D.IgnoreLayerCollision(6, 10);
-            Physics2D.IgnoreLayerCollision(8, 10);
-            LoadDaTaMap();
-            Instantiate(_mainUI);
+            Physics2D.IgnoreLayerCollision(8, 10);                     
             _gameEvent.Subscribe<CharData>(ListEventGame.Game_PlayerJoinMap.ToString(), PlayerJoinMap);
             _gameEvent.Subscribe<int>(ListEventGame.Game_PlayerLeaveMap.ToString(), PlayerLeaveMap);
             _gameEvent.Subscribe<MobData>(ListEventGame.Game_LoadEnemy.ToString(), LoadEnemy);
             _gameEvent.Subscribe<NpcData>(ListEventGame.Game_LoadNPC.ToString(), LoadNpc);
             _gameEvent.Subscribe<Waypoint>(ListEventGame.Game_LoadBox.ToString(), LoadBox);
             _gameEvent.Subscribe(ListEventGame.Game_LoadMap.ToString(), LoadDaTaMap);
-            _gameEvent.Subscribe<Character>(ListEventGame.Game_SelectTarget.ToString(),TargetController.Instance.TarGetNow);
-           foreach(var data in GameData.Instance._CharacterInMap)
-            {
-                PlayerJoinMap(data);
-            }
-            
+            _gameEvent.Subscribe<Character>(ListEventGame.Game_SelectTarget.ToString(),TargetController.Instance.TarGetNow);           
         }
         catch (Exception ex)
         {

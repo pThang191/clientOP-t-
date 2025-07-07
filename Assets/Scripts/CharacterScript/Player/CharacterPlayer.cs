@@ -38,7 +38,7 @@ namespace CharacterScript.Player
         public override void DoUpdate()
         {
             base.DoUpdate();
-            _Movment.DoUpdate();
+            //_Movment.DoUpdate();
         }
         
         public override void Init()
