@@ -119,6 +119,257 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &1334275494
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1334275495}
+  - component: {fileID: 1334275499}
+  - component: {fileID: 1334275498}
+  - component: {fileID: 1334275497}
+  - component: {fileID: 1334275496}
+  m_Layer: 0
+  m_Name: Main
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1334275495
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1334275494}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.432, y: 0.18585, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1334275496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1334275494}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67d9e34f38c80444ebb87b234984d0d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1334275497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1334275494}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7633a9e8507fa9843b400c1ab5dd0c39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _titleMapData:
+    _mapID: 0
+    _planetID: 0
+    _tileID: 0
+    _bgID: 0
+    _typeMap: 0
+    _mapName: 
+    _zoneID: 0
+    _bgType: 0
+    _lstWayPoint: []
+  _DataMain:
+    _potentialPoint: 0
+    _pointPower: 0
+    _pointThanPhap: 0
+    _pointPenetration: 0
+    _pointStamina: 0
+    _pointCharka: 0
+    _skillPoint: 0
+    _isBoss: 0
+    _isDie: 0
+    _gender: 0
+    _hair: 0
+    _bag: 0
+    _element: 0
+    _level: 0
+    _class: 0
+    _pk: 0
+    _playerId: 0
+    _namePlayer: 
+    _status: 0
+    _typePK: 0
+    textPK: 
+    _exp: 0
+    _expCurent: 0
+    _expToUp: 0
+    _hp: 0
+    _mp: 0
+    _hpFull: 0
+    _mpFull: 0
+    _damageFull: 0
+    _defFull: 0
+    _critFull: 0
+    _originHP: 0
+    _originMP: 0
+    _originDamege: 0
+    _originDef: 0
+    _originCrit: 0
+    _InternalForce: 0
+    _dodge: 0
+    _Precision: 0
+    _Speed: 0
+    _KhangHoa: 0
+    _KhangBang: 0
+    _XuyenGiap: 0
+    _KhangGio: 0
+    _mounthid: 0
+    _teleport: 0
+    _luongKhoa: 0
+    _luong: 0
+    _yen: 0
+    _x: 0
+    _y: 0
+    _z: 0
+    _roleInParty: -1
+    _roleInClan: -1
+    _bagLenght: -1
+    _boxLenght: -1
+    _taskMaint:
+      _index: 0
+      _max: 0
+      _counts: 
+      _taskId: 0
+      _names: 
+      _details: 
+      _subNames: []
+      _contentInfo: []
+      _count: 0
+      _idnpc: 
+      _idmap: 
+    _Skills: []
+    _SkillsAll: []
+    _skillbar: 
+    _clan:
+      _ID: 0
+      _imgID: 0
+      _name: 
+      _slogan: 
+      _date: 0
+      _powerPoint: 
+      _currMember: 0
+      _maxMember: 50
+      _leaderID: 0
+      _leaderName: 
+      _level: 0
+      _playerRole: 0
+      _clanPoint: 0
+      _gold: 0
+      _exp: 0
+      _ClanFee: 0
+      _ClanRank: 0
+    _myskill:
+      template:
+        _id: 0
+        _classId: 0
+        _name: 
+        _maxPoint: 0
+        _manaUseType: 0
+        _type: 0
+        _iconId: 0
+        _description: []
+        _skills: []
+        _damInfo: 
+      _Id: -1
+      _SkillId: 0
+      _isActive: 0
+      _isMagicSkill: 0
+      _Point: 0
+      _maxPoint: 0
+      _Type: 0
+      _PowRequire: 0
+      lastTimeUseThisSkill: 0
+      _coolDown: 0
+      _Damage: 0
+      _DamageElement: 0
+      _dx: 0
+      _dy: 0
+      _maxFight: 0
+      _manaUse: 0
+      _options: []
+      _paintCanNotUseSkill: 0
+      _DamageInfo: 
+      _Description: 
+      _Name: 
+      _MoreInfo: 
+      _price: 0
+      _curExp: 0
+      _timeBar: 0
+    _parrty:
+      _partyID: -1
+      _partyLeaderID: 0
+      _partyName: 
+      _partyLeaderName: 
+      _partyLeaderHair: 0
+      _partyMemCount: 0
+      _partyMaxMemCount: 0
+    _listFriend: 
+    _listItemBag: []
+    _listItemBox: []
+    _ListItemBody: []
+    _pointHokageVukhi: 0
+    _pointHokageNon: 0
+    _pointHokageAo: 0
+    _pointHokageQuan: 0
+    _pointHokageGiay: 0
+    _pointHokageGang: 0
+    _pointHokageLien: 0
+    _pointHokageNhan: 0
+    _pointHokageNgocBoi: 0
+    _pointHokagePhu: 0
+  _CharacterInMap: []
+  _mobDatas: []
+  _npcDatas: []
+--- !u!114 &1334275498
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1334275494}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98b5aaeda24437a428dbbb6dda074d72, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1334275499
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1334275494}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dfebebbb5acbf6418a814d16d0bee5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  linkgame: 
+  kwolteam: 
+  iwolteam: 
+  m_textload: {fileID: 0}
+  Bundle: 13145
+  logo: {fileID: 0}
 --- !u!1 &1703022990
 GameObject:
   m_ObjectHideFlags: 0
@@ -216,3 +467,4 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1703022993}
+  - {fileID: 1334275495}

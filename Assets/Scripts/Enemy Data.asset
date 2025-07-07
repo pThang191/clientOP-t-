@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9613411024adc654a9359a68aaa3ac14, type: 3}
+  m_Name: Enemy Data
+  m_EditorClassIdentifier: 
+  spriteDate: {fileID: 0}
+  bulletSpawnPosition: {x: 0, y: 0}
+  bulletId: 0
+  canHit: 0
+  canMove: 0
+  isFly: 0
+  isStatic: 0
+  y: 0
+  AttackOne: 2
+  AttackTwo: 2
+  muzzle: {fileID: 0}
+  muzzlePosition: {x: 1, y: 1}
+  muzzelTime: 0.5
+  rangeClip: {fileID: 0}
+  meeleClip: {fileID: 0}

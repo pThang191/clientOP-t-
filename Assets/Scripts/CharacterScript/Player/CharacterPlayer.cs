@@ -1,0 +1,149 @@
+﻿using CharacterScript.Base;
+using CharacterScript.Interface;
+using Data;
+using Sirenix.OdinInspector;
+using System.Collections.Generic;
+using System.ComponentModel;
+using TMPro;
+using UIScripts.SystemUI;
+using Unity.VisualScripting;
+using UnityEngine;
+namespace CharacterScript.Player
+{
+    public class CharacterPlayer : Character, ISelect, IAttackable
+    {
+        #region Component
+        [Header("Component")]
+        public CharData _CharData=new CharData();
+        [InfoBox("Đây là script DI chuyển Player")] public CharacterMovement _Movment;
+        public CharacterAnimation _Animation;
+        public CharacterSkillSystem _SkillSystem;
+        public CharacterActionSkill _ActionSkill;
+        #endregion 
+        #region BoolValue
+        [Header("BoolValue")]
+        public bool _isMain;
+        #endregion
+        #region Gameobject
+        [SerializeField]private GameObject _arrow;
+        [SerializeField]private TextMeshProUGUI _name;
+        #endregion
+      
+        protected override void Awake()
+        {
+            base.Awake();
+
+        }
+
+        public override void DoUpdate()
+        {
+            base.DoUpdate();
+            _Movment.DoUpdate();
+        }
+        
+        public override void Init()
+        {
+            base.Init();
+            _name.text = _CharData._namePlayer;
+            _name.gameObject.SetActive(!_isMain);
+            GameEvent.Instance.Subscribe<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), _ActionSkill.Attack);
+            GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerDie.ToString(), PlayerDie);
+            GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerLive.ToString(), PlayerLive);
+        }
+        public void Onload()
+        {
+            
+        }
+        public void LeaveMap()
+        {
+            GameData.Instance._CharacterInMap.Remove(_CharData);
+            GameController.Instance._characterPlayers.Remove(this);
+            PoolingContronller.Instance.Despawn(gameObject);
+            GameEvent.Instance.Unsubscribe<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), _ActionSkill.Attack);
+            GameEvent.Instance.Unsubscribe<int>(ListEventGame.Game_PlayerDie.ToString(), PlayerDie);
+            GameEvent.Instance.Unsubscribe<int>(ListEventGame.Game_PlayerLive.ToString(), PlayerLive);
+
+        }
+        protected override void OnDisable()
+        {
+            base.OnDisable();
+        }
+
+        protected override void OnEnable()
+        {
+            base.OnEnable();
+        }
+
+       
+
+        protected override void Start()
+        {
+            base.Start();
+           
+
+        }
+        public void SetNameColor( string color)
+        {
+            _name.color= ReadColor.FromHex(color);   
+        }
+        public void ActiveArow(bool value)
+        {
+            _arrow.SetActive(value);
+        }
+
+        protected override void OnMouseDown()
+        {
+            if (UIManager.Instance.IsOpenUI) return;
+            Selectobject();
+        }
+        public void Attack(Character target)
+        {
+
+        }
+
+        public void Selectobject()
+        {
+            if (!_isMain&& !UIManager.Instance.IsOpenUI)
+            {
+                GameEvent.Instance.Trigger<Character>(ListEventGame.Game_SelectTarget.ToString(), this);
+
+            }
+        }
+        private void PlayerDie(int id)
+        {
+            if (id == _CharData._playerId)
+            {
+                _Animation.PlayAnimation(PlayerAnimationState.PlayerDie);
+            }
+        }
+        private void PlayerLive(int id)
+        {
+            if (id == _CharData._playerId)
+            {
+                _Animation.PlayAnimation(PlayerAnimationState.PlayerIdle);
+            }
+        }
+        public void TakeDamage(float damage, bool isCrit)
+        {
+            if (damage <= 0) return;
+            var pp = PoolingContronller.Instance.Spawn(PrefabManager.Instance.GetPrefab(KeyPrefab.TextPopUp.ToString()), Vector2.zero);
+            var ppx= pp.GetComponent<TextPopup>();
+            ppx.SetPos(transform);
+            if (isCrit)
+            {
+                ppx.Show($"{damage.ToString()}", ReadColor.Yellow);
+            }
+            else
+            {
+                ppx.Show($"{damage.ToString()}", ReadColor.Red);
+            }
+        }
+
+    }
+
+    public class PlayerTakeDame
+    {
+
+    }
+}
+

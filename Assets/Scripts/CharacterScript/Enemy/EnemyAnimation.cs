@@ -1,0 +1,158 @@
+﻿using Cysharp.Threading.Tasks;
+using DG.Tweening;
+using Sirenix.OdinInspector;
+using Spine.Unity;
+using System;
+using UIScripts.SystemUI;
+using UnityEngine;
+using UnityEngine.AddressableAssets;
+namespace CharacterScript.Enemy
+{
+    public class EnemyAnimation : MonoBehaviour
+    {
+        [SerializeField] private EnemyCharacter _enemyCharacter;
+        [ShowInInspector] SkeletonAnimation _skeletonAnimation;
+        [ShowInInspector] SkeletonDataAsset _skeletonDataAsset;
+        [ShowInInspector, ReadOnly] public string _currentStatus;
+        [ShowInInspector, ReadOnly] public string _animationName;
+        public bool _isAttack;
+        public bool _isBlock;
+        private void Start()
+        {
+            _skeletonAnimation = GetComponent<SkeletonAnimation>();
+            _enemyCharacter = GetComponentInParent<EnemyCharacter>();
+        }
+        public async void OnLoad()
+        {
+            if (_skeletonAnimation == null) { _skeletonAnimation = GetComponent<SkeletonAnimation>(); }
+            int idToLoad = _enemyCharacter._enemyData._idEnemy;
+
+
+            if (idToLoad == 15)
+            {
+                idToLoad = 1;
+            }
+
+            var skeletonAsset = await AddressablesManager.Instance.LoadAssetAsync<SkeletonDataAsset>($"E{idToLoad}");
+
+            if (skeletonAsset != null)
+            {
+                if (_skeletonDataAsset != null)
+                {
+                    _skeletonAnimation.AnimationState.Event -= HandleSpineEvent;
+                    _skeletonAnimation.AnimationState.Complete -= HandleSpineComplete;
+                    _skeletonAnimation.AnimationState.Start -= HandleSpineStart;
+                }
+
+                _skeletonAnimation.skeletonDataAsset = skeletonAsset;
+                _skeletonAnimation.Initialize(true);
+                _skeletonAnimation.AnimationState.Event += HandleSpineEvent;
+                _skeletonAnimation.AnimationState.Complete += HandleSpineComplete;
+                _skeletonAnimation.AnimationState.Start += HandleSpineStart;
+            }
+            else
+            {
+                MainLog.LogError($"Load skeleton asset Enemy {_enemyCharacter._enemyData._idEnemy} fail ", $" ", ReadColor.Red);
+            }
+        }
+        #region Event
+        private void HandleSpineStart(Spine.TrackEntry trackEntry)
+        {
+            string animName = trackEntry.Animation.Name;
+            if (animName == EnemyAnimationState.Enemy_attack1.ToString() || animName == EnemyAnimationState.Enemy_attack2.ToString())
+            {
+                _isAttack = true;
+                _enemyCharacter._enemyMove.TargetCharacter();
+            }
+            if (animName == EnemyAnimationState.Enemy_block.ToString())
+            {
+                _isBlock = true;
+            }
+        }
+        private async void HandleSpineComplete(Spine.TrackEntry trackEntry)
+        {
+            string animName = trackEntry.Animation.Name;
+
+            if (animName == EnemyAnimationState.Enemy_attack1.ToString() || animName == EnemyAnimationState.Enemy_attack2.ToString())
+            {
+                _isAttack = false;
+            }
+            if (animName == EnemyAnimationState.Enemy_block.ToString())
+            {
+                _isBlock = false;
+            }
+            if (animName == EnemyAnimationState.Enemy_die.ToString())
+            {
+                var skeleton = _skeletonAnimation.Skeleton;
+                await DOTween
+     .To(() => skeleton.A, x =>
+     {
+         skeleton.A = x;
+         _skeletonAnimation.AnimationState.Apply(skeleton);
+         _skeletonAnimation.Update(Time.deltaTime);
+     }, 0f, 1f)
+     .SetEase(Ease.Linear) // optional
+     .AsyncWaitForCompletion(); // ✅ await được luôn
+
+                _enemyCharacter.gameObject.SetActive(false);
+                skeleton.A = 1f;
+                _skeletonAnimation.AnimationState.Apply(skeleton);
+                _skeletonAnimation.Update(0f);
+
+                _isAttack = false;
+                _isBlock = false;
+            }
+
+
+        }
+        private void HandleSpineEvent(Spine.TrackEntry trackEntry, Spine.Event e)
+        {
+
+            if (e.Data.Name == "EnemyEvent")
+                switch (e.Int)
+                {
+                    case 0:
+
+                        break;
+                    case 1:
+                        break;
+                    case 2:
+                        break;
+                    case 3:
+                        break;
+                    case 4:
+                        break;
+                    case 5:
+                        _enemyCharacter.AttackAni();
+                        break;
+
+
+                }
+        }
+        #endregion
+        #region PlayAnimation
+        public void PlayAnimation(EnemyAnimationState playerAnimationState, bool loop = false, float timescale = 1f, int t = 0)
+        {
+            try
+            {
+                _animationName = playerAnimationState.ToString();
+                if (_currentStatus != _animationName)
+                {
+                    _currentStatus = _animationName;
+                    if (_skeletonAnimation.skeleton.Data.FindAnimation(_animationName) != null)
+                    {
+                        _skeletonAnimation.AnimationState.SetAnimation(t, _animationName, loop);
+                        _skeletonAnimation.timeScale = timescale;
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                string errorDetail = $"Exception: {ex.GetType().Name}\nMessage: {ex.Message}\nStackTrace:\n{ex.StackTrace}";
+                MainLog.LogError($"Play Animation{_animationName} thất bại", errorDetail, ReadColor.PastelGreen);
+            }
+        }
+        #endregion
+    }
+}
+

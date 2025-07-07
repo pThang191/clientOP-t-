@@ -1,0 +1,227 @@
+﻿  using Sirenix.OdinInspector;
+using System;
+using System.Collections.Generic;
+using System.Text;
+using TMPro;
+using UIScripts.Items;
+using UIScripts.SystemUI;
+using UIScripts.UIOverlay;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+
+namespace UIScripts.UIWindow
+{
+    public class UIParty : UIBase
+    {
+        #region Inspector Fields
+
+        [TitleGroup("Prefab Reference")]
+        [SerializeField, Required] private ItemSlotParty _itemSlotParty;
+
+        [TitleGroup("UI Reference")]
+        [SerializeField, Required] private GameObject _content;
+        [SerializeField, Required] private TextMeshProUGUI _TextNoti;
+        [SerializeField, Required] private Button _CreateParty;
+        [SerializeField, Required] private Button _Chat;
+
+        [TitleGroup("Runtime Data")]
+        [ShowInInspector, ReadOnly] private List<Party> parties = new();
+        [ShowInInspector, ReadOnly] private List<PartyMember> _partyMembers = new();
+        [ShowInInspector, ReadOnly] private List<ItemSlotParty> itemSlots = new();
+
+        #endregion
+
+        #region Init
+
+        public override void Init()
+        {
+            try
+            {
+                base.Init();
+
+                _CreateParty.onClick.AddListener(() =>
+                {
+                    GameServer.gI().SendParty(1);
+                    GameServer.gI().GetInfoPartyMe();
+                });
+
+                _Chat.onClick.AddListener(() =>
+                {
+                    var uiMessage = UIManager.Instance.Get<UIMessage>(WindowType.UI_Message);
+                    if (uiMessage != null)
+                    {
+                        uiMessage.OnTabClicked(uiMessage._listTitle[2]); // Tab Party
+                        uiMessage.OpenMe();
+                    }
+                });
+            }
+            catch (Exception ex)
+            {
+                string errorDetail = $"Exception: {ex.GetType().Name}\nMessage: {ex.Message}\nStackTrace:\n{ex.StackTrace}";
+                MainLog.LogError($"Error Init {WindowType}", $"\n{errorDetail}", ReadColor.Silver);
+            }
+        }
+
+        #endregion
+
+        #region Party List
+
+        public void Set(List<Party> partyList)
+        {
+            UIManager.Instance.SelectUI(null);
+            _TextNoti.text = string.Empty;
+            _CreateParty.gameObject.SetActive(false);
+
+            ClearList(itemSlots);
+            parties = partyList;
+
+            if (parties.Count < 1)
+            {
+                _TextNoti.text = "Hiện Không có tổ đội nào";
+            }
+
+            foreach (var party in parties)
+            {
+                var slot = Instantiate(_itemSlotParty, _content.transform);
+                slot._party = party;
+                slot._des.text = $"{party._partyName} - {party._partyLeaderName} ({party._partyMemCount}/{party._partyMaxMemCount})";
+                slot.gameObject.SetActive(true);
+                itemSlots.Add(slot);
+
+                slot.Button.onClick.AddListener(() =>
+                {
+                    var popup = UIManager.Instance.Get<UIShowItem>(WindowType.UI_ShowItem);
+                    if (popup != null)
+                    {
+                        var btnJoin = popup.CreateButtonconfirm();
+                        btnJoin._des.text = "Xin Vào Tổ Đội";
+                        btnJoin.button.onClick.AddListener(() =>
+                        {
+                            popup.CloseMe();
+                            GameServer.gI().JoinParty(slot._party._partyID);
+                        });
+                        popup.OpenMe();
+                    }
+                });
+            }
+
+            _CreateParty.gameObject.SetActive(true);
+            OpenMe();
+        }
+
+        #endregion
+
+        #region Party Members
+
+        public void SetMember(List<PartyMember> partyMembers)
+        {
+            UIManager.Instance.SelectUI(null);
+            ClearList(itemSlots);
+            _partyMembers = partyMembers;
+
+            _TextNoti.text = string.Empty;
+            _CreateParty.gameObject.SetActive(false);
+
+            foreach (var member in _partyMembers)
+            {
+                var slot = Instantiate(_itemSlotParty, _content.transform);
+                slot._partyMember = member;
+                slot._des.text = $"{member._partyMemberName} - Trình Độ Cấp: {member._partyMemberLevel} ({member.GetRole()})";
+                slot.gameObject.SetActive(true);
+                itemSlots.Add(slot);
+
+                slot.Button.onClick.AddListener(() =>
+                {
+                    OnShow(member);
+                });
+            }
+
+            _Chat.gameObject.SetActive(true);
+            OpenMe();
+        }
+
+        private void OnShow(PartyMember member)
+        {
+            var popup = UIManager.Instance.Get<UIShowItem>(WindowType.UI_ShowItem);
+            if (popup == null) return;
+
+            if (GameData.Instance._DataMain._roleInParty == 0) // Leader role
+            {
+                var btnLeave = popup.CreateButtonconfirm();
+                btnLeave._des.text = "Hủy Tổ Đội";
+                btnLeave.button.onClick.AddListener(() =>
+                {
+                    popup.CloseMe();
+                    GameServer.gI().SendParty(5);
+                });
+
+                var btnKick = popup.CreateButtonconfirm();
+                btnKick._des.text = "Kích Thành Viên";
+                btnKick.button.onClick.AddListener(() =>
+                {
+                    popup.CloseMe();
+                    GameServer.gI().RemoveMemberParty(member._partyMemberId, 0);
+                });
+
+                var btnTransfer = popup.CreateButtonconfirm();
+                btnTransfer._des.text = "Chuyển Đội Trưởng";
+                btnTransfer.button.onClick.AddListener(() =>
+                {
+                    popup.CloseMe();
+                    GameServer.gI().RemoveMemberParty(member._partyMemberId, 1);
+                });
+            }
+
+            var btnInfo = popup.CreateButtonconfirm();
+            btnInfo._des.text = "Xem Thông Tin";
+            btnInfo.button.onClick.AddListener(() =>
+            {
+                popup.CloseMe();
+                GameServer.gI().GetInfoPlayerOther(member._partyMemberId);
+            });
+
+            popup.OpenMe();
+        }
+
+        #endregion
+
+        #region Helper
+
+        private void ClearList<T>(List<T> list) where T : Component
+        {
+            foreach (var obj in list)
+                Destroy(obj.gameObject);
+            list.Clear();
+        }
+
+        #endregion
+
+        #region UIBase Overrides
+
+        public override void OnPointerClick(PointerEventData pointerEventData) => base.OnPointerClick(pointerEventData);
+        public override void Open() => base.Open();
+        public override void OpenMe() => base.OpenMe();
+
+        public override void Close()
+        {
+            base.Close();
+            UIManager.Instance.SelectUI(null);
+            ClearList(itemSlots);
+            gameObject.SetActive(false);
+            _Chat.gameObject.SetActive(false);
+        }
+
+        public override void CloseMe() => base.CloseMe();
+        public override void SetUITarget() => base.SetUITarget();
+
+        public override void ShowInfoItem(StringBuilder sb, Item item, Skill skill = null, ItemSlot itemSlot = null) =>
+            base.ShowInfoItem(sb, item, skill, itemSlot);
+
+        protected override void OnDestroy() => base.OnDestroy();
+        protected override void OnDisable() => base.OnDisable();
+        protected override void OnEnable() => base.OnEnable();
+
+        #endregion
+    }
+}

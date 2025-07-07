@@ -1,0 +1,2468 @@
+﻿using System;
+using System.Collections.Concurrent;
+using System.Collections.Generic;
+using System.Threading;
+using UIScripts.SystemUI;
+using UIScripts.UIHUD;
+using UIScripts.UIOverlay;
+using UnityEngine;
+
+using Sirenix.OdinInspector;
+using UIScripts.UIWindow;
+
+using System.Linq;
+using Cysharp.Threading.Tasks;
+using Data;
+using CharacterScript.Player;
+using TMPro;
+
+
+
+public partial class GameServer
+{
+    UIManager _Uimanager => UIManager.Instance;
+    GameEvent _gameEvent => GameEvent.Instance;
+    GameData _gameData => GameData.Instance;
+    private GameObject _player;
+    private CharData _charData;
+    private MobData _mobData;
+    #region HandleMes
+    private void HandleMessage(Message message)
+    {
+        /* if (message.Command != 9)*/
+        MainLog.Log("Mess Nhận", message.Command.ToString(), ReadColor.Gold);
+        switch (message.Command)
+        {
+            case 0://login
+                {
+                    if (!LoginSceneManager.HasInstance) return;
+                    LoginSceneManager.Instance.LoginSuccess();
+                }
+                break;
+            case 1://Create char
+                {
+                    if (!LoginSceneManager.HasInstance) return;
+                    LoginSceneManager.Instance.ActiveCreateCharacter();
+                }
+                break;
+            case 2://Charinfo
+                {
+                    LoadCharInfo(message);
+                }
+                break;
+            case 3://infoBody
+                {
+                    LoadInfoBody(message);
+                }
+                break;
+            case 4://infoBag
+                {
+                    if (!GameController.HasInstance)
+                    {
+                        LoadInfoBag(message);
+                    }
+
+                }
+                break;
+            case 5://LoadMiss
+                {
+                    LoadMission(message);
+                }
+                break;
+            case 6://UpdateMissison
+                {
+                    try
+                    {
+                        _gameData._DataMain._taskMaint._count = message.readShort();
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError("Xảy ra lỗi", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+                break;
+            case 7://updatemap
+                {
+
+                    UpdateMap(message);
+                    if (UIManager.HasInstance)
+                    {
+                        _Uimanager.CloseAllWindow();
+                        _Uimanager.CloseAllOverlay();
+                        _Uimanager.Get<UILoading>(WindowType.UI_Loading).OpenMe();
+                        GameEvent.Instance.Trigger(ListEventGame.Game_LoadMap.ToString());
+                    }
+                }
+                break;
+            case 8://MessSUb
+                {
+                    MessageSubCommand(message);
+                }
+                break;
+            case 9://CharMove
+                {
+                    MoveChar(message);
+                }
+                break;
+            case 10://playerdie
+                {
+                    PlayerDie(message);
+                }
+                break;
+            case 11://playerLive
+                {
+                    PlayerLive(message);
+                }
+                break;
+            case 12://Add PlayerInmap
+                {
+                    PlayerJoinMap(message);
+                }
+                break;
+            case 13://setpos
+                {
+                    SetPos(message.readInt(), message.readFloat(), message.readFloat());
+                }
+                break;
+            case 14://updatehpcharinmap
+                {
+                    UpdateHPCharInMap(message);
+                }
+                break;
+            case 15://activenpc
+                {
+                    ActiveNPC(message);
+                }
+                break;
+            case 16://congyen
+                {
+                    try
+                    {
+                        long yen = message.readInt();//yen
+
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError("Xảy ra lỗi", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+                break;
+            case 17:
+                //int iditemdelete= message.readShort();//index
+                break;
+            case 18://updatehpQuaiMain
+                {
+                    UpdateHpQuai(message);
+                }
+                break;
+            case 19://quai hoi sinh
+                {
+                    MonsterRespawn(message);
+                }
+                break;
+            case 20://quaidie
+                {
+                    MonsterDie(message);
+                }
+                break;
+            case 21://thachdau
+                {
+                    try
+                    {
+                        message.readInt();//id thachdau
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError("Xảy ra lỗi", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+                break;
+            case 22://tudongluyentap
+                bool value = message.readBool();
+                break;
+            case 23://quaidanh
+                {
+                    EnemyAttack(message);
+                }
+                break;
+            case 24://updatekinhnghiem
+                {
+                    try
+                    {
+                        long exp = message.readInt();//exp                      
+                        _gameData._DataMain._expCurent += exp;
+                        _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
+                        _gameEvent.Trigger(ListEvent.UpdateInfoPlayer.ToString());
+                        if (!GameController.HasInstance) return;
+
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError("Xảy ra lỗi", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+                break;
+            case 25://Quaihoimau
+                EnemyHealth(message);
+                break;
+            case 26://itemmap
+                {
+                    AddItemMap(message);
+                }
+                break;
+            case 27://cleanmap
+                try
+                {
+                    GameController.Instance.CleanMap();
+                }
+                catch (Exception ex)
+                {
+                    MainLog.LogError("Xảy ra lỗi", ex.ToString(), ReadColor.Yellow);
+                }
+                break;
+            case 28://Chatzone
+                {
+                    ChatZone(message);
+
+                }
+                break;
+            case 29://CharleaveMap
+                CharLeaveMap(message);
+                break;
+            case 30://Chattodung
+                {
+                    ServerNoti(message);
+                }
+                break;
+            case 31://Chatkhi lam gi do
+                {
+                    ChatNoting(message);
+                }
+                break;
+            case 32://thanh chat chay duoi
+                {
+                    ServerChat(message);
+                }
+                break;
+            case 33://npc chat
+                {
+                    NPCChat(message);
+                }
+                break;
+            case 34://world
+                {
+                    WorldChat(message);
+                }
+                break;
+            case 35://privateChat
+                {
+                    PrivateChat(message);
+                }
+                break;
+            case 36://itemtime
+                {
+                    ItemTime(message);
+                }
+                break;
+            case 37:
+                {
+                    BuyItem(message);
+                }
+
+                break;
+            case 38://sellitem
+                {
+                    SellItem(message);
+                }
+                break;
+            case 39://moshop
+                {
+                    OpenShop(message);
+                }
+                break;
+            case 40:
+                {
+                    DeleteItemItemInventory(message);
+                }
+                break;
+            case 41:
+                break;
+            case 42://deleteItem
+                {
+                    DeleteItem(message);
+                }
+                break;
+            case 43:
+                break;
+            case 44://openUIZone
+                {
+                    OpenUIZone(message);
+                }
+                break;
+            case 45:
+                break;
+            case 46://ConfirmMenu
+                {
+                    ConfirmMenu(message);
+                }
+                break;
+            case 47://npcchat pop
+                {
+                    try
+                    {
+                        short npcid = message.readShort();
+                        message.readUTF();
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError("Xảy ra lỗi", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+                break;
+            case 48://closeUI
+                {
+                    try
+                    {
+                        sbyte close = message.readSByte();
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError("Xảy ra lỗi", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+                break;
+            case 49://Showinput;
+                {
+                    ShowInput(message);
+                }
+                break;
+            case 50:
+                break;
+            case 51:
+                break;
+            case 52://OpenChest
+                {
+                    OpenChest(message);
+                }
+                break;
+            case 53:
+                break;
+            case 54://die mainpk
+                {
+                    MainDie(message);
+                }
+                break;
+            case 55:
+                {
+                    TradeItem(message);
+                }
+                break;
+            case 56:
+                {
+                    AttackEnemy(message);
+
+                }
+
+                break;
+            case 57:
+                {
+                    GetEffectMe(message);
+                }
+                break;
+            case 58:
+                {
+                    GetEffect(message);
+                }
+                break;
+            case 60://uplevel
+                {
+                    try
+                    {
+                        int level = message.readByte();//idplayer
+                        long expcurrent = message.readInt();//expCurrent
+                        long expToUP = message.readInt();//expToUp
+                        int Potential = message.readShort();//expToUp
+                        _gameData._DataMain._expCurent = expcurrent;
+                        _gameData._DataMain._expToUp = expToUP;
+                        _gameData._DataMain._level = level;
+                        _gameData._DataMain._potentialPoint = Potential;
+                        _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
+                        _gameEvent.Trigger(ListEvent.UpdateInfoPlayer.ToString());
+                        _gameEvent.Trigger(ListEvent.UpdatePotential.ToString());
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError("Xảy ra lỗi", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+                break;
+            case 61:
+                {
+                    Party(message);
+                }
+                break;
+            case 62:
+                {
+
+                    Combine(message);
+                }
+                break;
+            case 65://UPDATEiTEMbAG
+                {
+                    if (GameController.HasInstance)
+                    {
+                        AddItemInventory(message);
+
+                    }
+                }
+                break;
+            case 66://UpdateItemBody
+                {
+                    UpdateItemBody(message);
+                }
+                break;
+            case 67://skillbar
+                {
+                    SetSkillbar(message);
+                }
+                break;
+            case 68://cooldowskill
+                {
+                    SetcoolDownSkill(message);
+                }
+                break;
+            case 70://CheckItemUpgrade
+                {
+                    CheckItemUpgrade(message);
+                }
+                break;
+            case 71:
+                {
+                    NotiUpgrade(message);
+                }
+                break;
+            case 72:
+                {
+                    GetInfoOther(message);
+                }
+                break;
+            case 73:
+                {
+                    PartyInfo(message);
+                }
+                break;
+
+            case -19:
+                {
+                    int index = message.readSByte();//index                     
+                }
+                break;
+                ;
+            case 74:
+                {
+                    GetInfoFriend(message);
+                }
+                break;
+            case 75:
+                {
+                    GetPointHokage(message);
+                }
+                break;
+            case 78:
+                {
+                    GetEffectSkill(message);
+                }
+                break;
+            case 81:
+                {
+                    ChangeTypePK(message);
+                }
+                break;
+
+        }
+    }
+    #endregion
+    private void ChangeTypePK(Message message)
+    {
+        try
+        {
+            _charData = null;
+            byte action = message.readByte();
+            int idplayer = message.readInt();
+            byte typePK = message.readByte();
+            string texttype = message.readUTF();
+            _charData = _gameData.FindPlayerInMap(idplayer);
+            if (_charData != null)
+            {
+                _charData._typePK = typePK;
+                if (idplayer == GameData.Instance._DataMain._playerId)
+                {
+                    if (GameController.HasInstance)
+                    {
+                        UIManager.Instance._UIPlayerHUD._buttonPK.GetComponentInChildren<TextMeshProUGUI>().text = texttype;
+                    }
+                    else
+                    {
+                        _charData.textPK = texttype;
+                    }
+                }
+                else
+                {
+                    CharacterPlayer characterPlayer = GameController.Instance.FindPlayerInMap(idplayer);
+                    if (characterPlayer != null)
+                    {
+                        if (typePK is 0)
+                        {
+                            characterPlayer.SetNameColor(ReadColor.Black);
+
+
+                        }
+                        else
+                        {
+                            characterPlayer.SetNameColor(ReadColor.Red);
+                        }
+                    }
+                   
+                }
+            }
+
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command}", ex.ToString(), ReadColor.Yellow);
+
+        }
+    }
+    #region PointHokage
+    public void GetPointHokage(Message message)
+    {
+        try
+        {
+            _gameData._DataMain._pointHokageVukhi = message.readInt();//vukhi
+            _gameData._DataMain._pointHokageNon = message.readInt();//non
+            _gameData._DataMain._pointHokageAo = message.readInt();//ao
+            _gameData._DataMain._pointHokageQuan = message.readInt();//quan
+            _gameData._DataMain._pointHokageGiay = message.readInt();//giay
+            _gameData._DataMain._pointHokageGang = message.readInt();//gang
+            _gameData._DataMain._pointHokageLien = message.readInt();//gang
+            _gameData._DataMain._pointHokageNhan = message.readInt();//nhan
+            _gameData._DataMain._pointHokageNgocBoi = message.readInt();//ngocboi
+            _gameData._DataMain._pointHokagePhu = message.readInt();//phu
+            if (!GameController.HasInstance) return;
+            _gameEvent.Trigger(ListEvent.UpdateInfoPlayer.ToString());
+
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command}", ex.ToString(), ReadColor.Yellow);
+
+        }
+        
+    }
+    #endregion
+    #region GetFriend
+    public void GetInfoFriend(Message message)
+    {
+        try
+        {
+            int type = message.readSByte();//type
+
+            switch (type)
+            {
+                case 0:
+                    _gameData._DataMain._listFriend.Clear();
+                    int count = message.readSByte();//count               
+                    List<Friend> friends = new List<Friend>();
+                    for (int i = 0; i < count; i++)
+                    {
+                        Friend friend = new Friend();
+                        friend._id = message.readInt();
+                        friend._head = message.readByte();
+                        friend._name = message.readUTF();
+                        friend._isOnline = message.readBool();
+                        friend._gender = message.readByte();
+                        friend._level = message.readByte();
+                        friends.Add(friend);
+                        _gameData._DataMain._listFriend.Add(friend._id);
+                    }
+                    _gameEvent.Trigger<List<Friend>>(ListEvent.GetFriend.ToString(), friends);
+                    break;
+                case 3:
+                    int chaid = message.readInt();//chaid
+                    bool isonline = message.readBool();//isonline
+                    UIMessage uIMessage = _Uimanager.Get<UIMessage>(WindowType.UI_Message);
+                    UIChatHUD uIChatHUD = _Uimanager.Get<UIChatHUD>(WindowType.UI_ChatHUD);
+                    if (chaid == uIMessage._idPlayerSend || uIChatHUD.idfriend == chaid)
+                    {
+                        if (isonline)
+                        {
+                            uIChatHUD.SetChatFriend(uIMessage._messcurrent);
+                            var data = uIMessage.dataMessages.FirstOrDefault(x => x.id == uIMessage._idPlayerSend);
+                            if (data != null)
+                            {
+                                data._message.Add(uIMessage._messcurrent);
+                                uIMessage.CreatePanelChat(uIMessage._messcurrent);
+
+                            }
+                        }
+                    }
+                    break;
+            }
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command}", ex.ToString(), ReadColor.Yellow);
+
+        }
+    }
+    #endregion
+    #region Party
+    public void PartyInfo(Message message)
+    {
+        List<PartyMember> partyMembers = new List<PartyMember>();
+        int partyid = message.readInt();
+        Debug.Log("idparty" + partyid);
+        if (partyid == -1)
+        {
+            _Uimanager.Get<UIParty>(WindowType.UI_Party).CloseMe();
+            _gameData._DataMain._roleInParty = -1;
+            _Uimanager.Get<UIMessage>(WindowType.UI_Party)._ListMessPartyChat.Clear();
+            return;
+        }
+        int partyMemberCount = message.readInt();
+        for (int i = 0; i < partyMemberCount; i++)
+        {
+            PartyMember partyMember = new PartyMember();
+            partyMember._partyMemberId = message.readInt();//memberid
+            partyMember._partyMemberName = message.readUTF();//memberName
+            partyMember._partyMemberRole = message.readSByte();//chucvu
+            partyMember._partyMemberGender = message.readByte();//Gender
+            partyMember._partyMemberLevel = message.readByte();//level
+            partyMember._partyMemberHair = message.readByte();//hair
+            if (partyMember._partyMemberId == _gameData._DataMain._playerId)
+            {
+                _gameData._DataMain._roleInParty = partyMember._partyMemberRole;
+                _gameData._DataMain._parrty._partyID = partyid;
+            }
+            partyMembers.Add(partyMember);
+        }
+        _Uimanager.Get<UIParty>(WindowType.UI_Party).SetMember(partyMembers);
+    }
+    public void Party(Message message)
+    {
+        int type = message.readSByte();
+        Debug.Log("61" + type);
+        switch (type)
+        {
+            case 0:
+                {
+                    List<Party> players = new List<Party>();
+                    int countParty = message.readSByte();
+                    Debug.Log("61___" + countParty);
+                    for (int i = 0; i < countParty; i++)
+                    {
+                        Party p = new Party();
+                        p._partyID = message.readInt();//idparty
+                        p._partyName = message.readUTF();//namepaty
+                        p._partyLeaderName = message.readUTF();//namedoitruong
+                        p._partyMemCount = message.readByte();//số thành viên
+                        p._partyMaxMemCount = message.readByte();//maxthanhvien
+                        p._partyLeaderID = message.readInt();//iddoitruong                                           
+                        p._partyLeaderHair = message.readByte();//hair
+                        players.Add(p);
+                    }
+                    _Uimanager.Get<UIParty>(WindowType.UI_Party).Set(players);
+                }
+                break;
+
+            case 7 or 2:
+                {
+                    MessageChat messageChat = new MessageChat();
+                    message.readInt();//id
+                    messageChat.id = message.readInt();//idplayer
+                    messageChat.name = message.readUTF();//name
+                    messageChat.role = message.readSByte();//role
+                    messageChat.time = message.readLong();//time
+                    messageChat.text = message.readUTF();//text                  
+                    if (type == 7)
+                    {
+                        messageChat.IsInviteParty = false;
+                        _Uimanager.Get<UIMessage>(WindowType.UI_Message).SetMessagePartyChat(messageChat);
+                        _Uimanager.Get<UIChatHUD>(WindowType.UI_ChatHUD).SetChatParty(messageChat);
+                    }
+                    if (type == 2 && _gameData._DataMain._roleInParty == 0)
+                    {
+                        messageChat.IsInviteParty = true;
+                        _Uimanager.Get<UIMessage>(WindowType.UI_Message).SetMessagePartyChat(messageChat);
+                        _Uimanager.Get<UIConfirm>(WindowType.UI_Confirm).SetConfirm2(messageChat.text, 0, messageChat.id);
+                        _Uimanager.Get<UIChatHUD>(WindowType.UI_ChatHUD).SetChatParty(messageChat);
+                    }
+                }
+
+                break;
+            case 8:
+                {
+                    int idparty = message.readInt();//idparty
+                    string text = message.readUTF();//text
+                    int code = message.readInt();//code
+                    Debug.Log("618" + idparty + "___" + code);
+                    _Uimanager.Get<UIConfirm>(WindowType.UI_Confirm).SetConfirm2(text, 1, idparty, code);
+                }
+
+                break;
+
+        }
+    }
+    #endregion
+    #region  InfoOther
+    public void GetInfoOther(Message message)
+    {
+        CharData charData = new CharData();
+        charData._namePlayer = message.readUTF();
+        charData._originHP = message.readInt();//OriginalHp
+        charData._originMP = message.readInt();//OriginalMp
+        charData._originDamege = message.readInt();//OriginalDamage
+        charData._hpFull = message.readInt();//HpFull
+        charData._mpFull = message.readInt(); // MpFull               
+        charData._hp = message.readInt();//Hp
+        charData._mp = message.readInt();//Mp
+        charData._damageFull = message.readInt();//DamageFull
+        charData._defFull = message.readShort();//DefenceFull                 
+        charData._dodge = message.readShort();//DefenceFull                 
+        charData._KhangGio = message.readShort();//KhangGio
+        charData._KhangHoa = message.readShort();//KhangHoa
+        charData._KhangBang = message.readShort();//KhangBang
+        charData._XuyenGiap = message.readShort();//KhangBang
+        charData._Precision = message.readShort();//Precision
+        charData._InternalForce = message.readShort();//InternalForce                 
+        charData._critFull = message.readShort();//CritFull
+        charData._level = message.readByte();
+        charData._exp = message.readInt();//Exp
+        charData._expCurent = message.readInt();
+        charData._expToUp = message.readInt();
+        charData._originDef = message.readShort();//OriginalDefence
+        charData._originCrit = message.readShort();//OriginalCrit
+        charData._mounthid = message.readShort();//MountId 
+        charData._Speed = message.readByte();
+        charData._element = message.readSByte();//0 phong, 1 hoa, 2 thuy      
+        charData._hair = message.readByte();//hair
+        sbyte countAll = message.readSByte();//so do          
+        for (int i = 0; i < countAll; i++)
+        {
+            int x = message.readByte();
+            if (x == -1)
+            {
+                continue;
+            }
+            else
+            {
+                Item items = new Item();
+                items._itemId = x;//id
+                items._quantity = message.readInt();//qualiti
+                items._template._name = message.readUTF();//name
+                items._template._description = message.readUTF();//des
+                items._template._type = message.readByte();//type
+                items._template.ConvertTypeBody(items._template._type);
+                items._element = message.readByte(); //0 là không có hệ, 1 là Phong, 2 là hỏa, 3 là thủy              
+                sbyte count1 = message.readSByte();//count
+                items._itemOption = new ItemOption[count1];
+                for (int j = 0; j < count1; j++)
+                {
+                    ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readShort(), message.readShort(), message.readSByte(), message.readSByte(), message.readSByte());
+                    items._itemOption[j] = itemOption;
+                }
+                items._template._level = message.readByte();//level              
+                charData._ListItemBody.Add(items);
+
+            }
+
+
+        }
+        //_Uimanager.Get<UIInfoOther>(WindowType.InforOther).LoadInfoPlayer(charData);
+        try
+        {
+
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command}", ex.ToString(), ReadColor.Yellow);
+        }
+
+    }
+    #endregion
+    #region NotiUpgrage
+    public void NotiUpgrade(Message message)
+    {
+        int type = message.readSByte();//0 thatbai 1 thanhcong
+        string info = message.readUTF();
+        MainLog.Log($"case 71 nhận: {type}", info, ReadColor.Blue);
+        switch (type)
+        {
+            case 0:
+                if (GameController.HasInstance)
+                {
+                    _gameEvent.Trigger(ListEvent.Noti.ToString(), info);
+                    UIUpgarde uIUpgarde = _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade);
+                    if (uIUpgarde != null)
+                    {
+                        uIUpgarde.RemoveAllItem();
+                    }
+                }
+                break;
+            case 1:
+                if (GameController.HasInstance)
+                {
+
+                    _gameEvent.Trigger(ListEvent.Noti.ToString(), info);
+                    UIUpgarde uIUpgarde = _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade);
+                    if (uIUpgarde != null)
+                    {
+                        uIUpgarde.RemoveAllItem();
+                    }
+                }
+                break;
+            case 2:
+                if (GameController.HasInstance)
+                {
+
+                    _gameEvent.Trigger(ListEvent.Noti.ToString(), info);
+                }
+                break;
+        }
+
+    }
+    #endregion
+    #region CombineUpgrage
+    public void Combine(Message message)
+    {
+        int type = message.readSByte(); //0 nâng cấp đá khảm//1 ép da kham//2 Rèn đá Khảm
+        string title = message.readUTF();
+        string info = message.readUTF();
+        MainLog.Log("62 nang cap", type.ToString(), ReadColor.Gold);
+        UIUpgarde uIUpgarde = _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade);
+        if (uIUpgarde == null) return;
+        switch (type)
+        {
+            case 0 or 1 or 2 or 3 or 4 or 5 or 6 or 7:
+                uIUpgarde.Set(TypeUpgarade.UpLevel, title, info, type);
+                break;
+
+        }
+        uIUpgarde.OpenMe();
+    }
+    #endregion
+    public void CheckItemUpgrade(Message message)
+    {
+        try
+        {
+            int type1 = message.readSByte();
+            Debug.Log("dddd" + type1);
+            switch (type1)
+            {
+                case 0 or 1:
+                    {
+                        Item item = new Item();
+                        item._itemId = message.readShort();//id item
+                        item._indexUI = message.readInt();//index UI
+                        item._quantity = message.readInt();//qulity                     
+                        item._template._name = message.readUTF();//name
+                        item._template._description = message.readUTF();//des
+                        byte type = message.readByte();//type
+                        item._template._type = type;
+                        item._template.ConvertTypeBody(item._template._type);
+                        item._template._strRequire = message.readLong();//require
+                        item._element = message.readShort();//element
+                        sbyte count2 = message.readSByte();//countop
+                        item._itemOption = new ItemOption[count2];
+                        for (int k = 0; k < count2; k++)
+                        {
+                            ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readInt(), message.readInt(), message.readInt(), message.readSByte(), message.readSByte(), message.readSByte());
+                            item._itemOption[k] = option;
+                        }
+                        item._template._level = message.readByte();//level
+                        _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade).SetItemNewUp(item);
+                    }
+                    break;
+            }
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command}", ex.ToString(), ReadColor.Yellow);
+        }
+    }
+    #region Skill + CooldownSkill
+    public void GetEffectSkill(Message message)
+    {
+        try
+        {
+            short idskill = message.readShort();
+            short skillid = message.readShort();
+            int charidDung = message.readInt();//id sử dụng
+            byte countMob = message.readByte();
+            Debug.Log("78:mob" + idskill + "___" + skillid + "___" + charidDung);
+            Debug.Log("78:mob" + countMob);
+            if (countMob > 0)
+            {
+                List<byte> bytes = new List<byte>();
+                for (int i = 0; i < countMob; i++)
+                {
+                    byte indexMob = message.readByte();
+                    bytes.Add(indexMob);
+                }
+                AttackEnemy(idskill, bytes);
+            }
+            byte countPlayer = message.readByte();
+            Debug.Log("78:player" + countPlayer);
+            if (countPlayer > 0)
+            {
+                for (int i = 0; i < countPlayer; i++)
+                {
+                    int idchartrung = message.readInt();
+                }
+            }
+            byte countBoss = message.readByte();
+            Debug.Log("78:Boss" + countBoss);
+            if (countBoss > 0)
+            {
+                for (int i = 0; i < countBoss; i++)
+                {
+                    int idchartrung = message.readInt();
+                }
+            }
+
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command}", ex.ToString(), ReadColor.Yellow);
+        }
+        finally
+        {
+            message.cleanup();
+        }
+
+    }
+    public void GetEffectMe(Message message)
+    {
+        sbyte type = (sbyte)message.readByte();
+        int charidDung = message.readInt();//id sử dụng
+        short b8 = (sbyte)message.readShort();
+        MainLog.Log($"Nhan Eff {b8}", $"   {type}   {charidDung}", ReadColor.Yellow);
+
+    }
+    public void GetEffect(Message message)
+    {
+        sbyte type = (sbyte)message.readByte();
+        sbyte b8 = (sbyte)message.readByte();
+        if (b8 == 0)
+        {
+            int ideff = message.readShort();
+            int charidTrung = message.readInt();//id trung
+            int charidDung = message.readInt();//id sử dụng
+        }
+        else
+        {
+
+        }
+
+    }
+
+    public void SetcoolDownSkill(Message message)
+    {
+        try
+        {
+            byte countskill = message.readByte();
+            Debug.Log("timebar" + countskill);
+            for (int i = 0; i < countskill; i++)
+            {
+                int num45 = message.readShort();
+                int num46 = message.readInt();
+
+                foreach (Skill skill in _gameData._DataMain._Skills)
+                {
+                    if (skill._SkillId == num45)
+                    {
+                        if (num46 < skill._coolDown)
+                        {
+                            skill.lastTimeUseThisSkill = Main.Instance.currentTimeMillis() + num46;
+                            skill._timeBar = num46;
+
+                        }
+                    }
+                }
+            }
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command}", ex.ToString(), ReadColor.Yellow);
+        }
+
+    }
+    public void SetSkillbar(Message message)
+    {
+        try
+        {
+            int Count = message.readByte();
+            Debug.Log("SKillBar:" + Count);
+            _gameData._DataMain._skillbar.Clear();
+            for (int l = 0; l < Count; l++)
+            {
+                _gameData._DataMain._skillbar.Add(message.readSByte());
+            }
+
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command}", ex.ToString(), ReadColor.Yellow);
+        }
+
+    }
+    private void useSkill(Skill skill)
+    {
+        try
+        {
+            if (skill == null) return;
+            if (_gameData._DataMain._myskill == null)
+            {
+                _gameData._DataMain._myskill = skill;
+            }
+            _gameData._DataMain._Skills.Add(skill);
+            _gameEvent.Trigger(ListEvent.UpdateSkill.ToString());
+        }
+        catch (Exception e) { }
+
+    }
+    #endregion
+    #region  MessSub
+    public void MessageSubCommand(Message message)
+    {
+        sbyte b = message.readSByte();
+        MainLog.Log($"Mess Nhận {message.Command} SubCommand:", b.ToString(), ReadColor.LightGray);
+        switch (b)
+        {
+            case 0:
+                {
+                    try
+                    {
+                        Debug.Log("Skill");
+                        _gameData._DataMain._playerId = message.readInt();//character.Id                      
+                        _gameData._DataMain._taskMaint._taskId = message.readSByte();//character.InfoTask.Id
+                        _gameData._DataMain._gender = message.readSByte();//character.InfoChar.Gender
+                        _gameData._DataMain._hair = message.readSByte();//character.InfoChar.Hair
+                        _gameData._DataMain._level = message.readSByte();//character.InfoChar.Level
+                        _gameData._DataMain._class = message.readSByte();
+                        _gameData._DataMain._namePlayer = message.readUTF();//character.Name
+                        _gameData._DataMain._pk = message.readSByte();//character.InfoChar.Pk
+                        _gameData._DataMain._typePK = message.readSByte();//character.InfoChar.TypePk
+                        _gameData._DataMain._yen = message.readInt();//yen
+                        _gameData._DataMain._luongKhoa = message.readInt();//xu
+                        _gameData._DataMain._luong = message.readInt(); //lượng
+                        int count0s = message.readSByte();//countSkill
+                        for (int i = 0; i < count0s; i++)
+                        {
+                            Skill skillchar = new Skill();
+                            skillchar._Id = message.readShort();
+                            skillchar._SkillId = message.readShort();
+                            skillchar._Point = message.readByte();
+                            skillchar._Type = message.readSByte();
+                            skillchar._DamageInfo = message.readUTF();
+                            skillchar._Description = message.readUTF();
+                            skillchar._Name = message.readUTF();
+                            skillchar._manaUse = message.readShort();
+                            skillchar._coolDown = message.readInt();
+                            skillchar._Damage = message.readInt();
+                            skillchar._DamageElement = message.readInt();
+                            skillchar._MoreInfo = message.readUTF();
+                            skillchar._dx = message.readFloat();
+                            skillchar._dy = message.readFloat();
+                            skillchar._maxPoint = message.readByte();
+                            skillchar._isActive = true;
+                            _gameData._DataMain._Skills.Add(skillchar);
+                        }
+
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError($"Xuất Hiện lỗi {message.Command}{b}", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+
+
+                break;
+            case 1:
+                {
+                    try
+                    {
+                        _gameData._DataMain._yen = message.readInt();//yen
+                        _gameData._DataMain._luongKhoa = message.readInt();//xu
+                        _gameData._DataMain._luong = message.readInt();//luong
+                        _gameEvent.Trigger(ListEvent.Currency.ToString());
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError($"Xuất Hiện lỗi {message.Command}{b}", ex.ToString(), ReadColor.Yellow);
+                    }
+
+                }
+                break;
+            case 2:
+                {
+                    try
+                    {
+                        int idplayer = message.readInt();
+                        int chp = message.readInt();
+                        if (idplayer == _gameData._DataMain._playerId)
+                        {
+                            _gameData._DataMain._hp = chp;
+                            _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
+                        }
+
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError($"Xuất Hiện lỗi {message.Command}{b}", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+                break;
+            case 3:
+                {
+                    try
+                    {
+                        int idplayer = message.readInt();
+                        long cmp = message.readInt();
+                        Debug.Log("mp:" + cmp);
+                        if (idplayer == _gameData._DataMain._playerId)
+                        {
+                            _gameData._DataMain._mp = cmp;
+                            _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
+                        }
+
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError($"Xuất Hiện lỗi {message.Command}{b}", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+                break;
+            case 4:
+                {
+                    try
+                    {
+                        int speed = message.readInt();
+
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError($"Xuất Hiện lỗi {message.Command}{b}", ex.ToString(), ReadColor.Yellow);
+
+                    }
+                }
+                break;
+            case 5:
+                {
+                    try
+                    {
+                        int idplayer = message.readInt();
+                        long hp = message.readInt();
+                        long cHPFull = message.readInt();
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError($"Xuất Hiện lỗi {message.Command}{b}", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+                break;
+            case 6:
+                {
+                    try
+                    {
+                        int id = message.readInt();
+                        int typePk = message.readSByte();
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError($"Xuất Hiện lỗi {message.Command}{b}", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+
+                break;
+            case 8:
+                {
+                    try
+                    {
+                        Skill skillAdd = new Skill();
+                        skillAdd._Id = message.readShort();
+                        skillAdd._SkillId = message.readShort();
+                        skillAdd._Point = message.readByte();
+                        skillAdd._Type = message.readSByte();
+                        skillAdd._DamageInfo = message.readUTF();
+                        skillAdd._Description = message.readUTF();
+                        skillAdd._Name = message.readUTF();
+                        skillAdd._manaUse = message.readShort();
+                        skillAdd._coolDown = message.readInt();
+                        skillAdd._Damage = message.readInt();
+                        skillAdd._DamageElement = message.readInt();
+                        skillAdd._MoreInfo = message.readUTF();
+                        skillAdd._dx = message.readFloat();
+                        skillAdd._dy = message.readFloat();
+                        skillAdd._isActive = true;
+                        useSkill(skillAdd);
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError($"Xuất Hiện lỗi {message.Command}{b}", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+
+                break;
+            case 7:
+                {
+                    try
+                    {
+                        short id8 = message.readShort();
+                        short SkillId = message.readShort();
+                        short point = message.readByte();
+                        int type = message.readSByte();
+                        string damageInfo = message.readUTF();
+                        string description = message.readUTF();
+                        string name = message.readUTF();
+                        int manaUse = message.readShort();
+                        int coolDown = message.readInt();
+                        float damage = message.readInt();
+                        float damageElement = message.readInt();
+                        string moreInfo = message.readUTF();
+                        float dx = message.readFloat();
+                        float dy = message.readFloat();
+
+                        for (int i = 0; i < _gameData._DataMain._Skills.Count; i++)
+                        {
+                            Skill skill = _gameData._DataMain._Skills[i];
+                            if (skill._Id == id8)
+                            {
+                                skill._SkillId = SkillId;
+                                skill._Point = point;
+                                skill._Type = type;
+                                skill._DamageInfo = damageInfo;
+                                skill._Description = description;
+                                skill._Name = name;
+                                skill._manaUse = manaUse;
+                                skill._coolDown = coolDown;
+                                skill._Damage = damage;
+                                skill._DamageElement = damageElement;
+                                skill._MoreInfo = moreInfo;
+                                skill._dx = dx;
+                                skill._dy = dy;
+                                skill._isActive = true;
+                                break;
+
+                            }
+                        }
+                        _gameEvent.Trigger(ListEvent.UpdateSkill.ToString());
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError($"Xuất Hiện lỗi {message.Command}{b}", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+
+                break;
+            case 13:
+                {
+                    try
+                    {
+                        message.readInt();
+                        message.readLong();
+                        message.readLong();
+                    }
+
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError($"Xuất Hiện lỗi {message.Command}{b}", ex.ToString(), ReadColor.Yellow);
+                    }
+                }
+
+                break;
+            case 15:
+                {
+                    try
+                    {
+                        byte count = message.readByte();
+                        Debug.Log("cccccc" + count);
+                        _gameData._DataMain._SkillsAll.Clear();
+                        for (int i = 0; i < count; i++)
+                        {
+                            Skill skillAdd = new Skill();
+                            skillAdd._Id = message.readShort();
+                            skillAdd._isMagicSkill = message.readBool();
+                            skillAdd._Type = message.readByte();
+                            skillAdd._DamageInfo = message.readUTF();
+                            skillAdd._Description = message.readUTF();
+                            skillAdd._Name = message.readUTF();
+                            skillAdd._SkillId = message.readShort();
+                            skillAdd._Point = message.readByte();
+                            skillAdd._manaUse = message.readShort();
+                            skillAdd._coolDown = message.readInt();
+                            skillAdd._MoreInfo = message.readUTF();
+                            skillAdd._Damage = message.readInt();
+                            skillAdd._DamageElement = message.readInt();
+                            skillAdd._dx = message.readFloat();
+                            skillAdd._dy = message.readFloat();
+                            skillAdd._maxPoint = message.readByte();
+                            skillAdd._isActive = false;
+                            _gameData._DataMain._SkillsAll.Add(skillAdd);
+                        }
+                        if (GameController.HasInstance)
+                            GameEvent.Instance.Trigger<List<Skill>>(ListEvent.GetallSkill.ToString(), _gameData._DataMain._SkillsAll);
+                    }
+                    catch (Exception ex)
+                    {
+                        MainLog.LogError($"Xuất Hiện lỗi {message.Command}{b}", ex.ToString(), ReadColor.Yellow);
+                    }
+
+                }
+                break;
+        }
+    }
+    #endregion
+
+    #region LoadInfoCharMain
+    private void LoadCharInfo(Message message)//2
+    {
+        try
+        {
+            _gameData._DataMain._originHP = message.readInt();//OriginalHp    
+            _gameData._DataMain._originMP = message.readInt();//OriginalMp    
+            _gameData._DataMain._originDamege = message.readInt();//OriginalDamage  
+            _gameData._DataMain._hpFull = message.readInt();//HpFull  
+            _gameData._DataMain._mpFull = message.readInt(); // MpFull            
+            _gameData._DataMain._hp = message.readInt();//Hp  
+            _gameData._DataMain._mp = message.readInt();//Mp  
+            _gameData._DataMain._damageFull = message.readInt();//DamageFull 
+            _gameData._DataMain._defFull = message.readShort();//DefenceFull            
+            _gameData._DataMain._dodge = message.readShort();//DefenceFull        
+            _gameData._DataMain._KhangGio = message.readShort();//KhangGio      
+            _gameData._DataMain._KhangHoa = message.readShort();//KhangHoa
+            _gameData._DataMain._KhangBang = message.readShort();//KhangBang    
+            _gameData._DataMain._XuyenGiap= message.readShort(); // xuyen giap
+            _gameData._DataMain._Precision = message.readShort();//Precision    
+            _gameData._DataMain._InternalForce = message.readShort();//InternalForce                
+            _gameData._DataMain._critFull = message.readShort();//CritFull    
+            _gameData._DataMain._level = message.readByte();
+            _gameData._DataMain._exp = message.readInt();//Exp               
+            _gameData._DataMain._expCurent = message.readInt();
+            _gameData._DataMain._expToUp = message.readInt();
+            _gameData._DataMain._originDef = message.readShort();//OriginalDefence 
+            _gameData._DataMain._originCrit = message.readShort();//OriginalCrit  
+            _gameData._DataMain._mounthid = message.readShort();//MountId         
+            _gameData._DataMain._Speed = message.readByte();
+            _gameData._DataMain._element = message.readByte();//3 phong, 1 hoa, 2 thuy
+            _gameData._DataMain._potentialPoint = message.readShort();
+            _gameData._DataMain._skillPoint = message.readShort();
+            _gameData._DataMain._pointPower = message.readShort();//Sucmanh         
+            _gameData._DataMain._pointStamina = message.readShort();//TheLuc        
+            _gameData._DataMain._pointCharka = message.readShort();//Charka        
+            _gameData._DataMain._pointThanPhap = message.readShort();//ThanPhap    
+            _gameData._DataMain._pointPenetration = message.readShort();//XuyenGiap   
+            _gameData._DataMain._parrty._partyID = message.readInt();//ThanPhap        
+            if (GameController.HasInstance)
+            {
+                _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
+                _gameEvent.Trigger(ListEvent.UpdateInfoPlayer.ToString());
+                _gameEvent.Trigger(ListEvent.UpdatePotential.ToString());
+                _gameEvent.Trigger(ListEvent.UpdatePointSkill.ToString());
+            }
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow);
+        }
+
+    }
+    #endregion
+    #region LoadInfoBody
+    private void LoadInfoBody(Message message)
+    {
+        try
+        {
+            _gameData._DataMain._hair = message.readByte();//hair
+            byte countAll = message.readByte();//so do          
+            for (int i = 0; i < countAll; i++)
+            {
+                int x = message.readShort();   //byte
+                if (x == -1)
+                {
+                    continue;
+                }
+                else
+                {
+                    Item items = new Item();
+                    items._itemId = x;//id
+                    items._quantity = message.readInt();//qualiti   byte
+                    items._template._name = message.readUTF();//name
+                    items._template._description = message.readUTF();//des
+                    items._template._type = message.readByte();//type
+                    items._template.ConvertTypeBody(items._template._type);
+                    items._element = message.readByte(); //0 là không có hệ, 1 là Phong, 2 là hỏa, 3 là thủy   byte        
+                    sbyte count1 = message.readSByte();//count
+                    items._itemOption = new ItemOption[count1];
+                    for (int j = 0; j < count1; j++)
+                    {//                                         byte                                       byte                   byte            byte
+                        ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readShort(), message.readShort(), message.readSByte(), message.readSByte(), message.readSByte());
+                        items._itemOption[j] = itemOption;
+                    }
+                    items._template._level = message.readSByte();//level    byte          
+                    _gameData._DataMain._ListItemBody.Add(items);
+                }
+
+
+            }
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow);
+
+        }
+
+    }
+    #endregion
+    void AttackEnemy(Message message)
+    {
+        try
+        {
+            int charid = message.readInt();   //int
+            short id = message.readShort();   //byte
+            short skillid = message.readShort();  //byte
+            short mobCount = message.readShort(); //byte
+
+            if (charid == _gameData._DataMain._playerId)
+            {
+
+                _Uimanager._UIPlayerHUD.SetCoolDownSkill(id);
+                return;
+            }
+            List<MobData> mobData = new List<MobData>();
+            for (int i = 0; i < mobCount; i++)
+            {
+                int mobindex = message.readByte();
+                MobData mobData1 = GameData.Instance.FindMobInMap(mobindex);
+                if (mobData1 != null)
+                {
+                    mobData.Add(mobData1);
+                }
+            }
+            CharacterTarger characterTarger = new CharacterTarger()
+            {
+                _idSkill = id,
+                _charid = charid,
+                _skillid = skillid,
+                _mobDatas = mobData,
+                _charDatas = null,
+
+            };
+            _gameEvent.Trigger<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), characterTarger);
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow);
+        }
+
+
+    }
+    #region LoadInfoBag
+    private void LoadInfoBag(Message message)
+    {
+        try
+        {
+            _gameData._DataMain._bagLenght = message.readShort();//độ dài hành trang   byte
+            short count4 = message.readShort();// số đồ trong hành trang   byte
+            for (short i = 0; i < count4; i++)
+            {
+                Item item = new Item();
+                item._itemId = message.readShort();//id item  byte
+                item._indexUI = message.readShort();//index UI  byte
+                item._quantity = message.readInt();//qulity   byte
+                item._template._name = message.readUTF();//name
+                item._template._description = message.readUTF();//des
+                byte type = message.readByte();//type  
+                item._template._type = type;
+                item._template.ConvertTypeBody(item._template._type);
+                item._element = message.readByte();//element   byte
+                byte count2 = message.readByte();//countop
+                item._itemOption = new ItemOption[count2];
+                for (int k = 0; k < count2; k++)
+                {//                                       byte                                     byte              byte                    byte
+                    ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readShort(), message.readShort(), message.readSByte(), message.readByte(), message.readByte());
+                    item._itemOption[k] = option;
+                }
+                item._template._level = message.readByte();//level   byte
+                if (type <= 10)
+                {
+
+                    /*sbyte count41 = message.readSByte();// count..
+                    for (int j = 0; j < count41; j++)
+                    {
+                        message.readUTF();//
+                    }*/
+
+                }
+                _gameData._DataMain._listItemBag.Add(item);
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    #endregion
+    #region LoadMission
+    private void LoadMission(Message message)//5
+    {
+        try
+        {
+            short taskId = message.readByte(); //byte
+            byte index3 = message.readByte();
+            string str3 = message.readUTF();
+            string str4 = message.readUTF();
+            string[] array12 = new string[message.readByte()];
+            string[] array13 = new string[array12.Length];
+            short[] array14 = new short[array12.Length];
+            int[] array15 = new int[array12.Length];
+            int[] array16 = new int[array12.Length];
+            short count = -1;
+            for (int num159 = 0; num159 < array12.Length; num159++)
+            {
+                string str5 = message.readUTF();
+                int idnpc = message.readByte();
+                int idmap = message.readByte();//byte
+                string str6 = message.readUTF();
+                array14[num159] = -1;
+                array12[num159] = str5;
+                array15[num159] = idnpc;
+                array16[num159] = idmap;
+                if (!str6.Equals(string.Empty))
+                {
+                    array13[num159] = str6;
+                }
+            }
+            try
+            {
+                count = message.readShort();//byte
+                for (int num160 = 0; num160 < array12.Length; num160++)
+                {
+                    array14[num160] = message.readShort();
+                }
+            }
+
+            catch (Exception)
+            {
+
+            }
+            _gameData._DataMain._taskMaint = new Task((sbyte)taskId, (sbyte)index3, str3, str4, array12, array14, count, array13, array15, array16);
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+
+    #endregion
+    #region UpdateMap
+    private void UpdateMap(Message message)//7
+    {
+        try
+        {
+            _gameData._titleMapData._mapID = message.readSByte();//mapid                                   
+            _gameData._titleMapData._mapName = message.readUTF();//namemap
+            _gameData._titleMapData._zoneID = message.readSByte();//zone
+            _gameData._DataMain._x = message.readFloat();//x
+            _gameData._DataMain._y = message.readFloat();//y         
+
+            int count1 = message.readSByte();//số cổng
+            for (int i = 0; i < count1; i++)
+            {
+                Waypoint waypoint = new Waypoint(message.readFloat(), message.readFloat(), message.readByte(), message.readBool(), message.readUTF());
+                _gameData._titleMapData._lstWayPoint.Add(waypoint);
+                CreateBox(waypoint).Forget();
+            }
+            int count2 = message.readSByte();// so quai
+            for (int j = 0; j < count2; j++)
+            {
+                MobData mobData = new MobData();
+                mobData._idEnemy = message.readSByte();//idquai
+                mobData._indexEnemy = message.readSByte();
+                mobData._isDie = message.readBool();//die
+                mobData._isDontMove = message.readBool();//dontmove
+                mobData._chakra = message.readByte();//typehe
+                message.readShort();//ne  byte
+                message.readShort();//chinhxac  //byte
+                message.readShort();//giap     byte
+                mobData._hpEnemy = message.readInt();//hp     int
+                mobData._maxHp = message.readInt();//maxhp    int
+                mobData._level = message.readSByte();//level   
+                mobData._maxExp = message.readInt();//maxexp   
+                mobData._xEnemy = message.readFloat();//x
+                mobData._yEnemy = message.readFloat();//y
+                mobData._status = message.readSByte();//status
+                mobData._levelBoss = message.readSByte();//levelboss
+                mobData._nameEnemy = message.readUTF();//name
+                mobData._isBoss = message.readBool();////boss
+                mobData._speed = message.readByte();//speed      byte
+                mobData._distanceMove = message.readByte();//dítancemove   byte
+                mobData._type = message.readByte();//type              byte
+                mobData._KhangBang = message.readShort();               //byte
+                mobData._KhangGio = message.readShort();                //byte
+                mobData._KhangLua = message.readShort();                //byte
+                _gameData._mobDatas.Add(mobData);
+                CreateEnemy(mobData).Forget();
+            }
+            Debug.Log("Data Enemy :" + count2);
+            int count3 = message.readSByte();// so npc
+            for (int k = 0; k < count3; k++)
+            {
+                NpcData nPCData = new NpcData();
+                nPCData._status = k;
+                nPCData._npcId = message.readSByte();
+                nPCData._x = message.readFloat();
+                nPCData._y = message.readFloat();
+                nPCData._nameNpc = message.readUTF();
+                _gameData._npcDatas.Add(nPCData);
+                CreateNPC(nPCData).Forget();
+            }
+            Debug.Log("Data Npc :" + count3);
+            int count4 = message.readSByte();
+            for (int l = 0; l < count4; l++)
+            {
+                ItemMapData itemMapData = new ItemMapData();
+                itemMapData._playerId = message.readShort();
+                itemMapData._itemMapID = l;
+                itemMapData._idTemplateID = message.readShort();
+                itemMapData._x = message.readFloat();
+                itemMapData._y = message.readFloat();
+                _gameData._itemMapDatas.Add(itemMapData);
+
+            }
+            message.readSByte();
+
+
+        }
+
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow);
+        }
+    }
+    private async UniTaskVoid CreateBox(Waypoint waypoint)
+    {
+        while (GameController.Instance == null)
+        {
+            await UniTask.Yield();
+        }
+        _gameEvent.Trigger<Waypoint>(ListEventGame.Game_LoadBox.ToString(), waypoint);
+    }
+    private async UniTaskVoid CreateEnemy(MobData mobData)
+    {
+        while (GameController.Instance == null)
+        {
+            await UniTask.Yield();
+        }
+        _gameEvent.Trigger<MobData>(ListEventGame.Game_LoadEnemy.ToString(), mobData);
+    }
+    private async UniTaskVoid CreateNPC(NpcData mobData)
+    {
+        while (GameController.Instance == null)
+        {
+            await UniTask.Yield();
+        }
+        _gameEvent.Trigger<NpcData>(ListEventGame.Game_LoadNPC.ToString(), mobData);
+
+    }
+    #endregion
+    #region MoveChar
+    private void MoveChar(Message message)
+    {
+        try
+        {
+            int anotherCharID = message.readInt();
+            sbyte key = message.readSByte();
+            float xPos = message.readFloat();
+            float yPos = message.readFloat();
+            short direction = message.readSByte();
+            _charData = null;
+            _charData = GameData.Instance.FindPlayerInMap(anotherCharID);
+            if (_charData != null)
+            {
+                _charData._x = xPos;
+                _charData._y = yPos;
+                _charData._z = direction;
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    #endregion
+    #region PlayerDie
+    private void PlayerDie(Message message)
+    {
+        try
+        {
+
+            int idplayerdie = message.readInt();
+            int typk = message.readSByte();//typk
+            float x = message.readFloat();//x
+            float y = message.readFloat();//y
+            if (!GameController.HasInstance || !UIManager.HasInstance) { return; }
+            _charData = _gameData.FindPlayerInMap(idplayerdie);
+            if (idplayerdie == _gameData._DataMain._playerId)
+            {
+                _charData._x = x;
+                _charData._y = y;
+                _charData._isDie = true;
+                _gameEvent.Trigger(ListEvent.PlayerDie.ToString());
+                _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
+
+            }
+            UIPlayerDie uIPlayerDie = _Uimanager.Get<UIPlayerDie>(WindowType.UI_PlayerDie);
+            _gameEvent.Trigger<int>(ListEventGame.Game_PlayerDie.ToString(), idplayerdie);
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    #endregion
+    #region PlayerLive
+    private void PlayerLive(Message message)//11
+    {
+        try
+        {
+
+            int idplayeLive = message.readInt();
+            long hp = message.readInt();//hp   int
+            long hpfull = message.readInt();//hpfull   int
+            long mp = message.readInt();//mp     int
+            long mpfull = message.readInt();//mpfull  int
+            float x = message.readFloat();//x
+            float y = message.readFloat();//y
+            _charData = _gameData.FindPlayerInMap(idplayeLive);
+            if (!GameController.HasInstance || !UIManager.HasInstance) return;
+            if (idplayeLive == _gameData._DataMain._playerId)
+            {
+                _charData._hp = hp;
+                _charData._hpFull = hpfull;
+                _charData._mp = mp;
+                _charData._mpFull = mpfull;
+                _charData._isDie = false;
+                _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
+                _gameEvent.Trigger(ListEvent.PlayerLive.ToString());
+            }
+            UIPlayerDie uIPlayerDie = _Uimanager.Get<UIPlayerDie>(WindowType.UI_PlayerDie);
+            _gameEvent.Trigger<int>(ListEventGame.Game_PlayerLive.ToString(), idplayeLive);
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    #endregion
+    #region PlayerJoinMap
+    private async void PlayerJoinMap(Message message)//12
+    {
+        CharData charData = new CharData();
+        message.readByte();
+        charData._playerId = message.readInt();//idplayere
+        charData._clan = new Clan();
+        charData._clan._ID = message.readShort();//clanid   short
+        charData._level = message.readByte();
+        charData._class = message.readByte();     //byte
+        charData._typePK = message.readByte();    //type pk
+        charData._gender = message.readByte();    //gender
+        charData._clan._playerRole = message.readSByte();//role clan   byte
+        charData._namePlayer = message.readUTF();//name
+        charData._clan._name = message.readUTF();//nameclan
+        charData._hp = message.readInt();    //hp    int
+        charData._hpFull = message.readInt();//hp full  int
+        charData._mp = message.readInt();    //mp     int
+        charData._mpFull = message.readInt();//mpfull   int
+        charData._damageFull = message.readInt();//damefull  int
+        charData._KhangGio = message.readShort();//khanggio    short
+        charData._KhangHoa = message.readShort();//khanghoa    short
+        charData._KhangBang = message.readShort();//khangbang  short
+        charData._XuyenGiap = message.readShort();//xuyen giap
+        charData._Precision = message.readShort();//chinhxac   short
+        charData._InternalForce = message.readShort();//noiluc  short
+        charData._x = message.readFloat();        //x
+        charData._y = message.readFloat();        //y
+        charData._mounthid = message.readShort();  //mount   byte
+        charData._Speed = message.readByte();                 //byte
+        _gameData._CharacterInMap.Add(charData);
+        if (GameController.HasInstance)
+            _gameEvent.Trigger<CharData>(ListEventGame.Game_PlayerJoinMap.ToString(), charData);
+    }
+    private async UniTaskVoid WaitForGameControllerThenDoAsync(Message message)
+    {
+        while (GameController.Instance == null)
+        {
+            await UniTask.Yield();
+        }
+       
+
+    }
+    #endregion
+    private void SetPos(int playerid, float x, float y)
+    {
+        try
+        {
+            _charData = _gameData.FindPlayerInMap(playerid);
+            if (!GameController.HasInstance)
+                return;
+
+        }
+        catch (Exception ex) { MainLog.LogError("Xuất Hiện lỗi", ex.ToString(), ReadColor.Yellow); }
+    }
+
+    private void UpdateHPCharInMap(Message message)//14
+    {
+
+        try
+        {
+            int idnhanvat56 = message.readInt();
+            long hp1 = message.readInt();    //int
+            long hpMinus = message.readInt();  //int
+            long hpMinusElemnt = message.readInt();  //int
+            bool flag4 = message.readBool();
+            Debug.Log("bnm:" + hpMinus + "___" + hpMinusElemnt);
+            _charData = _gameData.FindPlayerInMap(idnhanvat56);
+            if (!GameController.HasInstance) return;
+            if (idnhanvat56 == _gameData._DataMain._playerId)
+            {
+                _gameData._DataMain._hp = hp1;
+                _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
+                 
+            }
+            else
+            {
+                _charData._hp = hp1;
+            }
+            CharacterPlayer player = GameController.Instance.FindPlayerInMap(idnhanvat56);
+            if (player != null)
+            {
+                player.TakeDamage(hpMinus, flag4);
+                player.TakeDamage(hpMinusElemnt, flag4);
+            }
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow);
+        }
+
+    }
+
+    private void ActiveNPC(Message message)
+    {
+        try
+        {
+            int idnpc15 = message.readSByte();//id npc
+            bool active = message.readBool();
+
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    #region HandleEnemy
+    private void UpdateHpQuai(Message message)//18
+    {
+        try
+        {
+            int indexquai = message.readSByte();//indexquai
+            long hp = message.readInt();//hpcon  int
+            long damage = message.readInt();// damage   int
+            long elementDamage = message.readInt();// damage hệ   int
+            bool iscrit = message.readBool();//chimang
+            int effectStatus = message.readByte();  //byte
+            MainLog.LogError($"Nhận quái Index: ", $"{indexquai}", ReadColor.Yellow);
+            EnemyTakeDamage enemyTakeDamage = new EnemyTakeDamage()
+            {
+                _index = indexquai,
+                _hp = hp,
+                _damage = damage,
+                _damagehe = elementDamage,
+                _iscrit = iscrit,
+                _eff = effectStatus,
+            };
+
+            _gameEvent.Trigger<EnemyTakeDamage>(EnemyEvent.EnemyTakeDamage.ToString(), enemyTakeDamage);
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    private void MonsterDie(Message message)//20
+    {
+        try
+        {
+            int index = message.readSByte();//index quai
+            _gameEvent.Trigger<int>(EnemyEvent.EnemyDead.ToString(), index);
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+    }
+    private void MonsterRespawn(Message message)//19
+    {
+        try
+        {
+            int index = message.readSByte();//index quai
+            bool isboss = message.readBool();//isboss
+            int level = message.readSByte();//level
+            long hp = message.readInt();//hp  int
+            EnemyRevive enemyRevive = new EnemyRevive()
+            {
+                _hp = hp,
+                _level = level,
+                _isboss = isboss,
+                _index = index
+            };
+            _gameEvent.Trigger<EnemyRevive>(EnemyEvent.EnemyLive.ToString(), enemyRevive);
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+
+    private void EnemyAttack(Message message)//23
+    {
+        try
+        {
+            int index = message.readSByte();//indexquai
+            int player = message.readInt();//idnguoichoi
+            int dame = message.readInt();//dame    //int
+            int hp = message.readInt();//hp        int
+            if (player == _gameData._DataMain._playerId)
+            {
+                _gameData._DataMain._hp -= dame;
+                _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
+            }
+            EnemyAttack enemyAttack = new EnemyAttack()
+            {
+                _dame = dame,
+                _index = index,
+                _idplayer = player,
+                _hpPlayer = hp
+            };
+            _gameEvent.Trigger<EnemyAttack>(EnemyEvent.EnemyAttack.ToString(), enemyAttack);
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+
+    private void EnemyHealth(Message message)//25
+    {
+        try
+        {
+            int index = message.readSByte();//index
+            long hp = message.readInt();//hp   int
+            _gameEvent.Trigger<int, long>(EnemyEvent.EnemyHealth.ToString(), index, hp);
+            //_gameEvent.Trigger(ListEvent.UPdateOther.ToString());
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+    }
+    #endregion
+    private void AddItemMap(Message message)
+    {
+        try
+        {
+            ItemMapData data = new ItemMapData();
+            data._itemMapID = message.readShort();
+            data._idTemplateID = message.readShort();
+            data._x = message.readFloat();
+            data._y = message.readFloat();
+            data._playerId = message.readInt();
+
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    private void CharLeaveMap(Message message)
+    {
+        try
+        {
+            int id = message.readInt();//idplayer
+            _gameEvent.Trigger<int>(ListEventGame.Game_PlayerLeaveMap.ToString(), id);
+
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    #region Chat
+    private void ChatZone(Message message)
+    {
+        try
+        {
+            int playerid = message.readInt();//idplayer
+            string textchat = message.readUTF();//         
+            _charData = _gameData.FindPlayerInMap(playerid);
+            if (!GameController.HasInstance) return;
+            MessageChat messageChat = new MessageChat();
+            messageChat.name = _charData._namePlayer;
+            messageChat.text = textchat;
+            messageChat.id = playerid;
+            messageChat.gender = _charData._gender;//gender
+            messageChat.level = _charData._level;//level
+            messageChat.role = -1;
+            messageChat.IsInviteParty = false;
+            _Uimanager.Get<UIChatHUD>(WindowType.UI_ChatHUD).SetChatArea(messageChat);
+
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+
+
+
+    private void ServerNoti(Message message)
+    {
+        try
+        {
+            string ui = message.readUTF();
+            if (GameController.HasInstance)
+            {
+                _Uimanager._UIPlayerHUD.listTextWorld.Add(ui);
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+    }
+
+    private void ChatNoting(Message message)
+    {
+        try
+        {
+            string ui = message.readUTF();
+            MainLog.Log("Key 31 trả thông báo:", ui, ReadColor.Green);
+            if (GameController.HasInstance)
+            {
+                _gameEvent.Trigger(ListEvent.Noti.ToString(), ui);
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+    }
+
+    private void ServerChat(Message message)
+    {
+        try
+        {
+            string ui = message.readUTF();
+            if (GameController.HasInstance)
+            {
+                _Uimanager._UIPlayerHUD.listTextWorld.Add(ui);
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+    }
+    private void NPCChat(Message message)
+    {
+        try
+        {
+            message.readShort();//idnpc
+            message.readUTF();//
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    private void WorldChat(Message message)//34
+    {
+        try
+        {
+            MessageChat messageChat = new MessageChat();
+            messageChat.name = message.readUTF();//name
+            messageChat.text = message.readUTF();//mess
+            messageChat.id = message.readInt();//id
+            messageChat.gender = message.readByte();//gender  byte
+            messageChat.level = message.readByte();//level    byte
+            messageChat.role = -1;
+            messageChat.IsInviteParty = false;
+            if (!GameController.HasInstance) return;
+            _Uimanager.Get<UIMessage>(WindowType.UI_Message).SetMessageWorldChat(messageChat);
+            _Uimanager.Get<UIChatHUD>(WindowType.UI_ChatHUD).SetChatWorld(messageChat);
+            //_Uimanager.Get<UIWorldChat>(WindowType.WorldChat)._listMess.Add(messageChat);
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    private void PrivateChat(Message message)//35
+    {
+        try
+        {
+            MessageChat messageChat = new MessageChat();
+            messageChat.id = message.readInt();//idbanbe          
+            messageChat.name = message.readUTF();//name
+            messageChat.text = message.readUTF();//chat
+            message.readByte();//gender     byte
+            messageChat.level = message.readByte();//level  byte
+            messageChat.role = -1;
+            messageChat.IsInviteParty = false;
+            _Uimanager.Get<UIMessage>(WindowType.UI_Message).SetMessage(messageChat);
+            _Uimanager.Get<UIChatHUD>(WindowType.UI_ChatHUD).SetChatFriend(messageChat);
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    #endregion
+
+    #region HandleItem + ShopNpc
+    private void AddItemInventory(Message message)
+    {
+        Item item = new Item();
+        item._itemId = message.readShort();//id item
+        item._indexUI = message.readByte();//index UI
+        item._quantity = message.readInt();//qulity
+        Debug.Log("65:" + item._quantity + "___" + item._itemId);
+        item._template._name = message.readUTF();//name
+        item._template._description = message.readUTF();//des
+        byte type = message.readByte();//type
+        item._template._type = type;
+        item._template.ConvertTypeBody(item._template._type);
+        item._element = message.readByte();//element
+        sbyte count2 = message.readSByte();//countop
+        item._itemOption = new ItemOption[count2];
+        for (int k = 0; k < count2; k++)
+        {
+            ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readShort(), message.readShort(), message.readSByte(), message.readSByte(), message.readSByte());
+            item._itemOption[k] = option;
+        }
+        item._template._level = message.readByte();//level
+        if (!GameController.HasInstance) return;
+        if (item._quantity > 0)
+        {
+            _gameEvent.Trigger<Item>(ListEvent.AddItemInventory.ToString(), item);
+
+        }
+        else
+        {
+            _gameEvent.Trigger<Item>(ListEvent.RemoveItemInventory.ToString(), item);
+
+        }
+
+    }
+
+    private void UpdateItemBody(Message message)
+    {
+        Item items = new Item();
+        int type = message.readByte();
+        items._template._typeBody = (sbyte)type;
+        int x = message.readShort();
+        Debug.Log("mess66:" + x + "___" + type);
+        if (x != -1)
+        {
+
+            items._itemId = x;//id
+            items._quantity = message.readInt();//qualiti
+            items._template._name = message.readUTF();//name
+            items._template._description = message.readUTF();//des                        
+            items._element = message.readByte(); //0 là không có hệ, 1 là Phong, 2 là hỏa, 3 là thủy              
+            sbyte count1 = message.readSByte();//count
+            items._itemOption = new ItemOption[count1];
+            for (int j = 0; j < count1; j++)
+            {
+                ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readShort(), message.readShort(), message.readSByte(), message.readSByte());
+                items._itemOption[j] = itemOption;
+            }
+            items._template._level = message.readByte();//level \
+        }
+
+
+        _gameEvent.Trigger<Item>(ListEvent.UpdateItemBody.ToString(), items);
+    }
+    private void ItemTime(Message message)
+    {
+        try
+        {
+            short num32 = message.readShort();//id
+            int num33 = message.readInt();//time
+            Debug.Log("hp" + num32 + "____" + num33);
+            _gameEvent.Trigger<int, int>(ListEvent.SetItemTIme.ToString(), num32, num33);
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+
+    private void SellItem(Message message)
+    {
+        try
+        {
+            int itemSaleIndex = message.readShort();
+            string itemSaleInfo = message.readUTF();
+            UIConfirm uIConfirm = _Uimanager.Get<UIConfirm>(WindowType.UI_Confirm);
+            if (uIConfirm != null)
+            {
+                uIConfirm.SetConfirm(itemSaleInfo, TypeConfirm.SellItem, itemSaleIndex);
+                uIConfirm.OpenMe();
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    private void BuyItem(Message message)
+    {
+        try
+        {
+            int itemSaleIndex = message.readShort();
+            string itemSaleInfo = message.readUTF();
+            UIConfirm uIConfirm = _Uimanager.Get<UIConfirm>(WindowType.UI_Confirm);
+            if (uIConfirm != null)
+            {
+                uIConfirm.SetConfirm(itemSaleInfo, TypeConfirm.BuyItem, itemSaleIndex);
+                uIConfirm.OpenMe();
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+    }
+    private void DeleteItemItemInventory(Message message)
+    {
+        try
+        {
+            int type2 = message.readSByte();
+            int type1 = message.readSByte();
+            int itemSaleIndex = message.readShort();
+            Debug.Log("vvvvv" + itemSaleIndex + "____" + type1 + "___" + type2);
+            string itemSaleInfo = message.readUTF();
+            UIConfirm uIConfirm = _Uimanager.Get<UIConfirm>(WindowType.UI_Confirm);
+            if (uIConfirm != null)
+            {
+                uIConfirm.SetConfirm(itemSaleInfo, TypeConfirm.DeleteItem, itemSaleIndex);
+                uIConfirm.OpenMe();
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+    }
+    private void OpenShop(Message message)//39
+    {
+        try
+        {
+            List<Shop> shops = new List<Shop>();
+            int type = message.readByte();//type shop
+            int cout39 = message.readByte();// số shop con
+            Debug.Log("id" + cout39);
+            for (int i = 0; i < cout39; i++)
+            {
+
+                string nameshop = message.readUTF();
+                int countItemInShop = message.readByte();
+
+                Shop shop = new Shop
+                {
+                    Type = type,
+                    Name = nameshop,
+                    Items = new List<Item>()
+                };
+                for (int j = 0; j < countItemInShop; j++)
+                {
+                    Item item = new Item();
+                    item._itemId = message.readShort();//iditem
+                    item._template._type = message.readByte();//idtemplate
+                    item._template._name = message.readUTF();//name
+                    item._template._description = message.readUTF();//des                  
+                    item._template._level = message.readByte();//level    byte
+                    item._element = message.readByte();//Element          byte
+                    item._buyYen = message.readInt();//yen             
+                    item._buyLuongKhoa = message.readInt();//Luongkhoa
+                    item._buyLuong = message.readInt();//luong
+                    item._isMuaNhieu = message.readBool();//muanhieu
+                    int countItemOp = message.readByte();//countitemop
+
+                    item._itemOption = new ItemOption[countItemOp];
+                    for (int k = 0; k < countItemOp; k++)
+                    {//                                                                             
+                        ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readShort(), message.readShort(), message.readByte(), message.readByte(), message.readByte());
+                        item._itemOption[k] = option;
+                    }
+                    shop.Items.Add(item);
+                }
+                shops.Add(shop);
+
+            }
+            if (GameController.HasInstance)
+            {
+                UiShop uiShop = _Uimanager.Get<UiShop>(WindowType.UI_Shop);
+                _gameEvent.Trigger(ListEvent.CreateShop.ToString(), shops);
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+
+    private void DeleteItem(Message message)
+    {
+        try
+        {
+
+            int index = message.readShort();//indexitem
+
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+
+    private void OpenUIZone(Message message)
+    {
+        try
+        {
+            List<ZoneArea> zoneAreas = new List<ZoneArea>();
+            int countZone = message.readSByte();//zonecount        
+            for (int i = 0; i < countZone; i++)
+            {
+                ZoneArea area = new ZoneArea();
+                area._numberCha = message.readSByte();//numCharZOne
+                area._charmax = message.readSByte();//Charmax
+                zoneAreas.Add(area);
+            }
+            if (GameController.HasInstance)
+            {
+                UIArea uIArea = _Uimanager.Get<UIArea>(WindowType.UI_Area);
+                if (uIArea != null)
+                {
+                    uIArea.Set(zoneAreas);
+                }
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+
+    private async void ConfirmMenu(Message message)
+    {
+        try
+        {
+            short npcIDDialog = message.readShort();
+            string mainDescription = message.readUTF();
+            string[] subDialogOption = new string[message.readSByte()];
+            Dictionary<int, string> keyValuePairs = new Dictionary<int, string>();
+            for (int j = 0; j < subDialogOption.Length; j++)
+            {
+                subDialogOption[j] = message.readUTF();
+                keyValuePairs.Add(j, subDialogOption[j]);
+            }
+            if (!GameController.HasInstance || !UIManager.HasInstance) return;
+            var popUpDialogNPC = _Uimanager.Get<PopUpDialogNPC>(WindowType.UI_PopupNPC);
+
+            if (popUpDialogNPC == null)
+            {
+                await UIDelaySystem.Delay(2, this); 
+                popUpDialogNPC = _Uimanager.Get<PopUpDialogNPC>(WindowType.UI_PopupNPC);
+            }
+            if (popUpDialogNPC != null)
+            {
+                popUpDialogNPC?.Set(keyValuePairs, npcIDDialog, _Uimanager.SplitByNewline(mainDescription));
+                popUpDialogNPC?.OpenMe();
+            }
+               
+
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    #endregion
+    private void ShowInput(Message message)
+    {
+        try
+        {
+            string textTitle = message.readUTF();
+            var textIpCount = message.readSByte();
+            for (int i = 0; i < textIpCount; i++)
+            {
+                var ipPlaceHolder = message.readUTF();
+                var contentType = message.readSByte();
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    #region Chest
+    private void OpenChest(Message message)
+    {
+        try
+        {
+            message.readByte();//boxLenght
+            int countBox = message.readByte();//So itembox
+            for (int i = 0; i < countBox; i++)
+            {
+                message.readShort();//idtem
+                message.readByte();//indexUI  
+                message.readShort();//quaility 
+                message.readUTF();//name
+                message.readUTF();//des
+                int type52 = message.readSByte();//type              
+                int countop52 = message.readSByte();//countop
+                for (int ie = 0; ie < countop52; ie++)
+                {
+                    message.readShort();//idop
+                    message.readUTF();//nameop
+                    message.readShort();//paramop
+                    message.readSByte();//colorOP
+                }
+                int level52 = message.readByte();//level
+                if (type52 <= 10)
+                {
+
+                    int countlevel = message.readSByte();//count
+                    for (int ia = 0; ia < countlevel; i++)
+                    {
+                        message.readUTF();//info
+                    }
+
+                }
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    #endregion
+    private void MainDie(Message message)
+    {
+        try
+        {
+            message.readSByte();
+            message.readFloat();
+            message.readFloat();
+            message.readInt();
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    #region TradeItem
+    private void TradeItem(Message message)
+    {
+        try
+        {
+            int action = message.readSByte();
+            switch (action)
+            {
+                case 0:// loi moi
+
+                    int charid = message.readInt();
+                    break;
+                case 1:// hien UI giao dich 2 nguoi
+                    int charid1 = message.readInt();
+                    break;
+                case 2://vatj pham ko giao dich
+                    message.readShort();// index ui
+                    message.readShort();// Quantity
+                    break;
+                case 3://hien all vat pham
+                    message.readInt();//gold
+                    int count55 = message.readSByte();//so vat pham
+                    for (int i = 0; i < count55; i++)
+                    {
+                        message.readShort();//id
+                        message.readUTF();//name
+                        message.readUTF();//des
+                        message.readInt();//quantity
+                        int countop = message.readSByte();//countOP
+                        for (int j = 0; j < countop; j++)
+                        {
+                            message.readShort();//idop
+                            message.readUTF();//nameop
+                            message.readInt();//param
+                            message.readSByte();//color
+                        }
+
+                    }
+                    break;
+                default:
+                    break;
+
+
+            }
+        }
+        catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
+
+    }
+    #endregion
+
+}
