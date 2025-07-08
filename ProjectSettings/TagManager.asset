@@ -2,8 +2,11 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
-  tags: []
+  serializedVersion: 3
+  tags:
+  - GroundA
+  - GroundB
+  - GroundC
   layers:
   - Default
   - TransparentFX
@@ -11,9 +14,9 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
+  - Ground
+  - Player
+  - GroundA
   - 
   - 
   - 
@@ -38,6 +41,71 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: BackGround1
+    uniqueID: 4048125121
+    locked: 0
+  - name: BackGround2
+    uniqueID: 2553454093
+    locked: 0
+  - name: BackGround3
+    uniqueID: 3859089859
+    locked: 0
+  - name: BackGround4
+    uniqueID: 1550380981
+    locked: 0
+  - name: BackGround5
+    uniqueID: 2332170123
+    locked: 0
+  - name: BackGround6
+    uniqueID: 510188265
+    locked: 0
+  - name: BackGround7
+    uniqueID: 536211013
+    locked: 0
+  - name: BackGround8
+    uniqueID: 4282370535
+    locked: 0
+  - name: BackGround9
+    uniqueID: 4037483009
+    locked: 0
+  - name: BackGround10
+    uniqueID: 1911509649
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Enemy
+    uniqueID: 4125233397
+    locked: 0
+  - name: NPC
+    uniqueID: 1842056431
+    locked: 0
+  - name: Player3
+    uniqueID: 2462347509
+    locked: 0
+  - name: Player2
+    uniqueID: 366117561
+    locked: 0
+  - name: Player1
+    uniqueID: 541581907
+    locked: 0
+  - name: Player
+    uniqueID: 3622706393
+    locked: 0
+  - name: Skill
+    uniqueID: 2614325169
+    locked: 0
+  - name: Front1
+    uniqueID: 539145791
+    locked: 0
+  - name: Front2
+    uniqueID: 2511265199
+    locked: 0
+  - name: Front3
+    uniqueID: 3161574441
+    locked: 0
+  - name: Front4
+    uniqueID: 3081311827
+    locked: 0
+  m_RenderingLayers:
+  - Default

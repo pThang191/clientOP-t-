@@ -17,6 +17,7 @@ namespace CharacterScript.Player
 
         private InputController _inputController => InputController.Instance;
         public bool isJumping;
+        public bool isFall;
         public Vector3 jumpPosition = Vector2.zero;
 
         [Header("Burrow")]
@@ -27,7 +28,7 @@ namespace CharacterScript.Player
         public GameObject _parentAnimation;
 
         public Rigidbody2D rb;
-        private Collider2D col;
+        [SerializeField] private BoxCollider2D col;
         [SerializeField] private CharacterPlayer _characterPlayer;
 
         [SerializeField] private int jumpCount;
@@ -37,6 +38,7 @@ namespace CharacterScript.Player
 
         [Header("Ground Check")]
         public Transform groundCheckPoint;
+        public Transform groundCheckPoint1;
         public float groundCheckRadius = 0.2f;
         public LayerMask groundLayer;
 
@@ -50,13 +52,12 @@ namespace CharacterScript.Player
         private void Awake()
         {
             rb = GetComponent<Rigidbody2D>();
-            col = GetComponent<Collider2D>();
+            col = GetComponent<BoxCollider2D>();
             hasTargetPosition = true;
         }
-
-        public void Update()
+        private void FixedUpdate()
         {
-          
+           
             if (_characterPlayer._isMain)
             {
                 Sendata();
@@ -67,16 +68,165 @@ namespace CharacterScript.Player
             {
                 OtherMove();
             }
+        }
+        public void Update()
+        {
             GroundCheck();
+            if (isJumping)
+            {
+                if (jumpPosition != Vector3.positiveInfinity)
+                {
+                    var x = RoundToStep(transform.position.y, 0.2f);
+                    var y = RoundToStep(jumpPosition.y, 0.2f);
+                    if (x == y)
+                    {
+                        rb.gravityScale = 0;
+                        isJumping = false;
+                        rb.linearVelocity = new Vector2(0, 0f);
+                        Vector3 pos = transform.position;
+                        pos.y = jumpPosition.y;
+                        transform.position = pos;
+
+                    }
+                }
+                else
+                {
+                    rb.bodyType = RigidbodyType2D.Dynamic;
+                    rb.gravityScale = 3;
+                }
+
+                // direction = new Vector2(moveX, 0).normalized;
+            }
+
         }
 
         private void MainMove()
         {
             if (isBurrowing) return;
+            if (!isJumping && currentGround != null && (currentGround.CompareTag("GroundA")|| currentGround.CompareTag("GroundC")))
+            {
+                switch (_inputController.GetMove())
+                {
+                    case 3:
+                        Debug.Log("biens:" + IsGroundedUp());
+                        if (!IsGroundedUp()) return;
+                        break;
+                    case 4:
+                        if (currentGround.CompareTag("GroundB"))return;
+                            if (currentGround.CompareTag("GroundC"))
+                        {
+                            if (!IsGroundedDown())
+                            {
+                              
+                                isJumping = false;
+                                rb.linearVelocity = new Vector2(0, 0f);
+                                rb.gravityScale = 3;
+                                if (currentGround.CompareTag("GroundC"))
+                                    isFall = true;
+                            }
+                        }
+                        if (!IsGroundedDown())  return;
+                        break;
+                    case 1 or 7 or 9:
+                        if (!IsGroundedLeft()) return;
+                        break;
+                    case 2 or 8 or 10:
+                        if (!IsGroundedRight()) return;
+                        break;
+                }
+            }
+
             HandleMovementInput();
-            HandleJumpInput();
-            HandleBurrowInput();
+           // HandleJumpInput();
+            //HandleBurrowInput();
         }
+        private void OnCollisionExit2D(Collision2D collision)
+        {
+            if (collision.gameObject.tag == "GroundB")
+            {
+                isJumping = false;
+                rb.linearVelocity = new Vector2(0, 0f);
+                rb.gravityScale = 3;
+                if(currentGround.CompareTag("GroundB"))
+                isFall=true;
+            }
+        }
+        private void OnCollisionEnter2D(Collision2D collision)
+        {
+            if (collision.gameObject.CompareTag("GroundB"))
+            {
+                foreach (ContactPoint2D contact in collision.contacts)
+                {
+                    // Kiểm tra va chạm từ trên xuống (normal hướng lên)
+                    if (contact.normal.y > 0.5f)
+                    {
+                        isFall = false;
+                        isJumping = false;
+                        rb.linearVelocity = Vector2.zero; // hoặc rb.linearVelocity nếu bạn dùng đó
+                        break; // chỉ cần xử lý 1 điểm đúng là đủ
+                    }
+                }
+            }
+        }
+
+        private void OnTriggerEnter2D(Collider2D collision)
+        {
+            if (collision.gameObject.CompareTag("GroundA"))
+            {
+                Debug.Log("vaoaa");
+                if (currentGround.CompareTag("GroundB") || currentGround.CompareTag("GroundC"))
+                {
+
+                    isJumping = false;
+                    isFall=false;
+                    rb.gravityScale = 0;
+                    rb.linearVelocity = new Vector2(0, 0f);
+                }
+               
+            }
+
+            if (collision.gameObject.CompareTag("GroundC"))
+            {
+                if (currentGround.CompareTag("GroundA") || currentGround.CompareTag("GroundB"))
+                {
+                    Vector3 vector3 = transform.position;
+                    vector3.y = transform.transform.position.y + 0.2f;
+                    transform.position = vector3;
+                    isJumping = false;
+                    isFall = false;
+                    rb.gravityScale = 0;
+                    rb.linearVelocity = new Vector2(0, 0f);
+                }
+            }
+        }
+       /* private Vector3 lastPositionInsideGroundC;
+
+        private void OnTriggerStay2D(Collider2D collision)
+        {
+            if (collision.CompareTag("GroundC"))
+            {
+                lastPositionInsideGroundC = transform.position;
+            }
+        }
+
+        private void OnTriggerExit2D(Collider2D collision)
+        {
+            if (collision.CompareTag("GroundC"))
+            {
+                Vector3 groundPos = collision.bounds.center;
+
+                // So sánh: nếu trước khi rời, player ở dưới object → thoát ra từ dưới
+                if (lastPositionInsideGroundC.y < groundPos.y)
+                {
+                    isJumping = false;
+                    rb.linearVelocity = Vector2.zero;
+                    rb.gravityScale = 3;
+                    isFall = true;
+
+                    Debug.Log("Thoát ra từ cạnh dưới của GroundC");
+                }
+            }
+        }*/
 
         private void HandleMovementInput()
         {
@@ -97,27 +247,56 @@ namespace CharacterScript.Player
                 case 10: moveX = -1; moveY = -1; break;
                 default: break;
             }
-
             Vector2 direction = new Vector2(moveX, moveY).normalized;
-
+            if (isFall)
+            {
+                switch (_inputController.GetMove())
+                {
+                    case 6:
+                        return;
+                   
+                }
+            }
+           
             if (isJumping)
             {
-                var x = RoundToStep(transform.position.y, 0.3f);
-                var y = RoundToStep(jumpPosition.y, 0.3f);
-                if (x == y)
+                if (jumpPosition != Vector3.positiveInfinity)
                 {
-                    rb.gravityScale = 0;
-                    isJumping = false;
-                    Vector3 pos = transform.position;
-                    pos.y = jumpPosition.y;
-                    transform.position = pos;
+                    var x = RoundToStep(transform.position.y, 0.3f);
+                    var y = RoundToStep(jumpPosition.y, 0.3f);
+                    if (x == y)
+                    {
+                        rb.gravityScale = 0;
+                        isJumping = false;
+                        rb.linearVelocity = new Vector2(0, 0f);
+                        Vector3 pos = transform.position;
+                        pos.y = jumpPosition.y;
+                        transform.position = pos;
+
+                    }
                 }
+                else
+                {
+                    rb.bodyType = RigidbodyType2D.Dynamic;
+                    rb.gravityScale = 3;
+                }
+
                 // direction = new Vector2(moveX, 0).normalized;
             }
 
-            if (_inputController.GetMove() == 5 && !isJumping )
+            if (_inputController.GetMove() == 5 && !isJumping)
             {
-                jumpPosition = transform.position;
+                if (currentGround.CompareTag("GroundB"))
+                {
+                    jumpPosition = Vector3.positiveInfinity;
+
+                }
+                else
+                {
+
+                    jumpPosition = transform.position;
+                }
+
                 _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerJump, true);
                 if (moveX != 0) HandleDirection(moveX);
                 rb.bodyType = RigidbodyType2D.Dynamic;
@@ -140,6 +319,7 @@ namespace CharacterScript.Player
                 }
                 else if (_inputController.GetMove() == 6)
                 {
+                    rb.linearVelocity = new Vector2(0, 0f);
                     _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle, true);
                 }
             }
@@ -155,6 +335,7 @@ namespace CharacterScript.Player
                     _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerFall, true);
                 }
             }
+            
         }
 
         public void MoveHo(float moveX)
@@ -220,24 +401,73 @@ namespace CharacterScript.Player
             canBurrow = true;
         }
 
-        private Collider2D currentGround;
-        private Collider2D Ground;
+        [ShowInInspector] private Collider2D currentGround;
+        [ShowInInspector] private Collider2D Ground;
+        public bool IsGroundedRight()
+        {
+            Vector2 checkPos = (Vector2)col.bounds.center + Vector2.right * 0.5f;
+            Collider2D hit = Physics2D.OverlapPoint(checkPos, groundLayer);
+            return hit != null && (hit.CompareTag("GroundA") || hit.CompareTag("GroundC"));
+        }
+
+        public bool IsGroundedLeft()
+        {
+            Vector2 checkPos = (Vector2)col.bounds.center + Vector2.left * 0.5f;
+            Collider2D hit = Physics2D.OverlapPoint(checkPos, groundLayer);
+            return hit != null && (hit.CompareTag("GroundA") || hit.CompareTag("GroundC"));
+        }
+
+        public bool IsGroundedDown()
+        {
+            Vector2 checkPos = (Vector2)col.bounds.center + Vector2.down * 0.1f;
+            Collider2D hit = Physics2D.OverlapPoint(checkPos, groundLayer);
+            return hit != null && (hit.CompareTag("GroundA") || hit.CompareTag("GroundC"));
+        }
+
+        public bool IsGroundedUp()
+        {
+          
+            Vector2 checkPos = (Vector2)col.bounds.center + Vector2.up * 0.1f;
+            Collider2D hit = Physics2D.OverlapPoint(checkPos, groundLayer);
+            return hit != null && (hit.CompareTag("GroundA")|| hit.CompareTag("GroundC"));
+        }
+
+
 
         private void GroundCheck()
         {
-            Ground = Physics2D.OverlapCircle(groundCheckPoint.position, groundCheckRadius, groundLayer);
-            if (Ground != currentGround)
+            RaycastHit2D[] hits = Physics2D.RaycastAll(groundCheckPoint.position, Vector2.down, 0.1f, groundLayer);
+
+            Collider2D newGround = null;
+
+            foreach (var hit in hits)
             {
-                //isJumping = false;
-                currentGround = Ground;
+                if (hit.collider != null && !hit.collider.CompareTag("Player"))
+                {
+                    newGround = hit.collider;
+                    break; // lấy cái đầu tiên khác Player
+                }
             }
+
+            if (newGround != null && newGround != currentGround)
+            {
+                currentGround = newGround;
+                Ground = newGround;
+            }
+            if (newGround is null)
+            {
+                Ground = null;
+            }
+            // Kiểm tra grounded
             isGrounded = currentGround != null;
 
+            // Reset jump nếu đang đứng yên
             if (isGrounded && _characterPlayer._Animation._currentStatus == $"base/{PlayerAnimationState.PlayerIdle}")
             {
                 jumpCount = 0;
             }
         }
+
 
         public void OnReceiveMoveData(Vector2 playerPosition, short dir)
         {
