@@ -104,11 +104,11 @@ public partial class GameController : MonoBehaviour
             Application.targetFrameRate = 60;
             Screen.sleepTimeout = SleepTimeout.NeverSleep;
             Screen.SetResolution(1280, 720, fullscreenMode: FullScreenMode.Windowed);
-            Physics2D.IgnoreLayerCollision(6, 6);
+           /* Physics2D.IgnoreLayerCollision(6, 6);
             Physics2D.IgnoreLayerCollision(6, 8);
             Physics2D.IgnoreLayerCollision(6, 9);
             Physics2D.IgnoreLayerCollision(6, 10);
-            Physics2D.IgnoreLayerCollision(8, 10);                     
+            Physics2D.IgnoreLayerCollision(8, 10);      */               
             _gameEvent.Subscribe<CharData>(ListEventGame.Game_PlayerJoinMap.ToString(), PlayerJoinMap);
             _gameEvent.Subscribe<int>(ListEventGame.Game_PlayerLeaveMap.ToString(), PlayerLeaveMap);
             _gameEvent.Subscribe<MobData>(ListEventGame.Game_LoadEnemy.ToString(), LoadEnemy);

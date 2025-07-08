@@ -97,10 +97,11 @@ public class InputController : Singleton<InputController>
             SetMove(2);
         else if (Input.GetKey(KeyCode.LeftArrow) || (angle > 135 && angle <= 180) || (angle > -179 && angle < -130))
             SetMove(1);
-        else if (Input.GetKey(KeyCode.K))
-            SetMove(5);
+       
         else if (!Input.anyKey && Joystick.Horizontal == 0 && Joystick.Vertical == 0 && !isAuto)
             SetMove(6);
+        else if (Input.GetKey(KeyCode.K))
+            SetMove(5);
     }
 
     private bool CheckDirection(KeyCode key1, KeyCode key2, float angle, float minAngle, float maxAngle)
