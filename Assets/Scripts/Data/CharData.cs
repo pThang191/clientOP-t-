@@ -16,8 +16,8 @@ namespace Data
         public bool _isDie;
         public int _gender;//nam nu
         public int _hair;//1-6
-        public int _bag;
-        public int _element;
+        public int _face;//1-6
+        public int _bag;        
         public int _level;
         public int _class;
         public int _pk;
@@ -38,17 +38,19 @@ namespace Data
         public int _critFull;
         public long _originHP;
         public long _originMP;
-        public long _originDamege;
+        public long _hpPerS;
+        public long _mpPerS;
+        public int _penetration;
+        public int _CounterRate;
+        public int _CritDamageReduction;
+        public int _SkillDamageReduction;
+        public int _DamageToMonsters;
+        public long _originDamage;
         public int _originDef;
         public int _originCrit;
-        public long _InternalForce;
         public long _dodge;
         public long _Precision;
-        public float _Speed;
-        public int _KhangHoa;
-        public int _KhangBang;
-        public int _XuyenGiap;
-        public int _KhangGio;
+        public float _Speed;       
         public int _mounthid;
         public int _teleport;
         public long _luongKhoa;

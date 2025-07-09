@@ -8,7 +8,7 @@ using UnityEngine;
 [System.Serializable]
 public class TitleMapData {
     public int _mapID;
-    public sbyte _planetID;
+    public byte _planetID;
     public int _tileID;
     public int _bgID;
     public int _typeMap;
@@ -31,7 +31,7 @@ public class Waypoint   {
 
     public event Action OnClean;
 
-    public Waypoint(float minX, float minY, int isEnter, bool isOffline, string name) {
+    public Waypoint(float minX, float minY, byte isEnter, bool isOffline, string name) {
         this._x = minX;
         this._y = minY;
         this._type = isEnter;

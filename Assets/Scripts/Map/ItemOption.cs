@@ -12,7 +12,7 @@ public class ItemOption
     public int _type;
     public ItemOptionTemplate _optionTemplate;
     public ItemOption(){}
-    public ItemOption(int optionTemplateId, string name, int param,long min=0, long max = 0, int color=0, int type=0, int active=0)
+    public ItemOption(int optionTemplateId, string name, int param, int color=0, int type=0, int active=0)
     {
         _optionTemplate = new ItemOptionTemplate();
         if (optionTemplateId == 22)
@@ -29,8 +29,6 @@ public class ItemOption
         _optionTemplate.name = name;
         this._param = param;
         this._optionColor = color;
-        this._min = min;
-        this._max = max;
         this._type = type;
         this._active = (sbyte)active;
         //optionTemplate = GameScr.gI().iOptionTemplates[optionTemplateId];

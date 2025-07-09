@@ -81,7 +81,9 @@ public class InputController : Singleton<InputController>
         float angle = Mathf.Atan2(joyDir.y, joyDir.x) * Mathf.Rad2Deg;
 
         // Ưu tiên các hướng chéo
-        if (CheckDirection(KeyCode.UpArrow, KeyCode.RightArrow, angle, 30, 70))
+        if (Input.GetKey(KeyCode.K))
+            SetMove(5);
+        else if (CheckDirection(KeyCode.UpArrow, KeyCode.RightArrow, angle, 30, 70))
             SetMove(7);
         else if (CheckDirection(KeyCode.UpArrow, KeyCode.LeftArrow, angle, 110, 150))
             SetMove(8);
@@ -97,11 +99,10 @@ public class InputController : Singleton<InputController>
             SetMove(2);
         else if (Input.GetKey(KeyCode.LeftArrow) || (angle > 135 && angle <= 180) || (angle > -179 && angle < -130))
             SetMove(1);
-       
+
         else if (!Input.anyKey && Joystick.Horizontal == 0 && Joystick.Vertical == 0 && !isAuto)
             SetMove(6);
-        else if (Input.GetKey(KeyCode.K))
-            SetMove(5);
+      
     }
 
     private bool CheckDirection(KeyCode key1, KeyCode key2, float angle, float minAngle, float maxAngle)

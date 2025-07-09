@@ -110,7 +110,7 @@ public class LoginSceneManager : MonoBehaviour
                 return;
             }
 
-            GameServer.gI().CreateChar(name, int.Parse(inputla[1].text), int.Parse(inputla[2].text), int.Parse(inputla[3].text));
+            GameServer.gI().CreateChar(name, byte.Parse(inputla[1].text), byte.Parse(inputla[2].text), byte.Parse(inputla[3].text));
         });
     }
 

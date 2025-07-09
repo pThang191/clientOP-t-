@@ -30,7 +30,7 @@ namespace CharacterScript.Enemy
             _pointMove[1] = transform.position - new Vector3(2, 0, 0);
             _pointMove[2] = transform.position + new Vector3(0, 2, 0);
             _EnemyRotate.transform.localScale = Vector3.one;
-            _isRight = !(_Enemy._enemyData._idEnemy is 15 or 17 or 18 or 19);
+            _isRight = !(_Enemy._enemyData._idEnemy is 15 or 17 or 18 or 19 or 13);
 
             switch (_Enemy._enemyData._type)
             {

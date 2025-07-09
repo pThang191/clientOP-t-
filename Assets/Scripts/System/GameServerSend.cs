@@ -46,10 +46,12 @@ public partial class GameServer
         Message message = new Message((short)(1));
         try
         {
-            message.writeShort((sbyte)2);
+           
+            message.writeShort(2);
             message.writeUTF(name);
             message.writeByte((byte)gender);
             message.writeByte((byte)hair);
+            message.writeByte((byte)weapon);
             message.writeByte((byte)weapon);
             session.SendMessage(message);
         }

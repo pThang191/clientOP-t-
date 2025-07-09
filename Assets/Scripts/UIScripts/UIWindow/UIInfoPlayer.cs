@@ -117,8 +117,7 @@ namespace UIScripts.UIWindow
             void Line(string label, object value) => sb.AppendLine($"    • {label}: {value}");
 
             Line("Tên", charData._namePlayer);
-            Line("Trình Độ", charData._level);
-            Line("Hệ", GetElementNameColored(charData._element));
+            Line("Trình Độ", charData._level);           
             Line("HP", $"{charData._hp:N0} / {charData._hpFull:N0}");
             Line("MP", $"{charData._mp:N0} / {charData._mpFull:N0}");
             Line("EXP", $"{charData._expCurent:N0} / {charData._expToUp:N0}");
@@ -135,25 +134,10 @@ namespace UIScripts.UIWindow
             Line("MP gốc", charData._originMP.ToString("N0", _vi));
             Line("Thủ gốc", charData._originDef.ToString("N0", _vi));
             Line("Chí mạng gốc", $"{charData._originCrit} %");
-            Line("Sức Đánh Gốc", charData._originDamege.ToString("N0", _vi));
-            Line("Nội công", charData._InternalForce.ToString("N0", _vi));
+            Line("Sức Đánh Gốc", charData._originDamage.ToString("N0", _vi));
             Line("Chính xác", charData._Precision.ToString("N0", _vi));
-            Line("Xuyên Giáp", charData._XuyenGiap.ToString("N0", _vi));
-            Line("Kháng Hỏa", charData._KhangHoa);
-            Line("Kháng Băng", charData._KhangBang);
-            Line("Kháng Gió", charData._KhangGio);
+           
 
-            sb.AppendLine("• • • Điểm Hokage:");
-            Line("Vũ Khí", charData._pointHokageVukhi);
-            Line("Nón", charData._pointHokageNon);
-            Line("Áo", charData._pointHokageAo);
-            Line("Quần", charData._pointHokageQuan);
-            Line("Giày", charData._pointHokageGiay);
-            Line("Găng", charData._pointHokageGang);
-            Line("Liên", charData._pointHokageLien);
-            Line("Nhẫn", charData._pointHokageNhan);
-            Line("Ngọc Bội", charData._pointHokageNgocBoi);
-            Line("Phù", charData._pointHokagePhu);
 
             return sb;
         }

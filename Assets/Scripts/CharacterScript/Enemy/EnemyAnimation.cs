@@ -12,6 +12,7 @@ namespace CharacterScript.Enemy
     {
         [SerializeField] private EnemyCharacter _enemyCharacter;
         [ShowInInspector] SkeletonAnimation _skeletonAnimation;
+        [ShowInInspector] MeshRenderer _meshRenderer;
         [ShowInInspector] SkeletonDataAsset _skeletonDataAsset;
         [ShowInInspector, ReadOnly] public string _currentStatus;
         [ShowInInspector, ReadOnly] public string _animationName;
@@ -21,6 +22,7 @@ namespace CharacterScript.Enemy
         {
             _skeletonAnimation = GetComponent<SkeletonAnimation>();
             _enemyCharacter = GetComponentInParent<EnemyCharacter>();
+            _meshRenderer = GetComponent<MeshRenderer>();
         }
         public async void OnLoad()
         {
@@ -28,7 +30,7 @@ namespace CharacterScript.Enemy
             int idToLoad = _enemyCharacter._enemyData._idEnemy;
 
 
-            if (idToLoad == 15)
+            if (idToLoad == 13)
             {
                 idToLoad = 1;
             }
@@ -43,8 +45,8 @@ namespace CharacterScript.Enemy
                     _skeletonAnimation.AnimationState.Complete -= HandleSpineComplete;
                     _skeletonAnimation.AnimationState.Start -= HandleSpineStart;
                 }
-
                 _skeletonAnimation.skeletonDataAsset = skeletonAsset;
+                _meshRenderer.sortingLayerName = "Enemy";
                 _skeletonAnimation.Initialize(true);
                 _skeletonAnimation.AnimationState.Event += HandleSpineEvent;
                 _skeletonAnimation.AnimationState.Complete += HandleSpineComplete;

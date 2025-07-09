@@ -106,9 +106,9 @@ namespace UIScripts.UIWindow
 
                 if (GameData.HasInstance)
                 {
-                    _luongKhoa.text = $"Lượng Khóa: {GameData.Instance._DataMain._luongKhoa.ToString("N0", vi)}";
-                    _luong.text = $"Lượng: {GameData.Instance._DataMain._luong.ToString("N0", vi)}";
-                    _yen.text = $"Yên: {GameData.Instance._DataMain._yen.ToString("N0", vi)}";                
+                    _luongKhoa.text = $"Locked Berry: {GameData.Instance._DataMain._luongKhoa.ToString("N0", vi)}";
+                    _luong.text = $"Berry: {GameData.Instance._DataMain._luong.ToString("N0", vi)}";
+                    _yen.text = $"Gold: {GameData.Instance._DataMain._yen.ToString("N0", vi)}";                
                     UIManager.Instance.CreateItemInventory(_conten, _itemSlotList);
                 }
             }
