@@ -63,7 +63,7 @@ public class Session : ISession {
     private void DoConnect(string host, int port) {
         try {
             client = new TcpClient();
-            client.Connect("192.168.1.15", 14446);
+            client.Connect("192.168.1.16", 14446);
 
             if (client.Connected) {
                 networkStream = client.GetStream();
@@ -306,7 +306,7 @@ public class Session : ISession {
             }
             catch (Exception ex)
             {
-                MainLog.LogError($"[Sender] Error:"," {ex}",ReadColor.Red);
+                MainLog.LogError($"[Sender] Error:",$" {ex.ToString()}",ReadColor.Red);
             }
             finally
             {
@@ -397,7 +397,7 @@ public class Session : ISession {
 
                 return new Message(cmd, payload);
             } catch (Exception ex) {
-                MainLog.LogError("ReadMessage", ex.ToString(), Color.red.ToString());
+                MainLog.LogError("ReadMessage", ex.ToString(), ReadColor.Red);
                 return null;
             }
         }

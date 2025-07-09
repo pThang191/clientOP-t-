@@ -104,6 +104,11 @@ public partial class GameController : MonoBehaviour
             Application.targetFrameRate = 60;
             Screen.sleepTimeout = SleepTimeout.NeverSleep;
             Screen.SetResolution(1280, 720, fullscreenMode: FullScreenMode.Windowed);
+            if (GameData.HasInstance)
+            {
+                Instantiate(_mainUI);
+            }
+           
            /* Physics2D.IgnoreLayerCollision(6, 6);
             Physics2D.IgnoreLayerCollision(6, 8);
             Physics2D.IgnoreLayerCollision(6, 9);

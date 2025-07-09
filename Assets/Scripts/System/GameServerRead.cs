@@ -73,7 +73,9 @@ public partial class GameServer
                 {
                     try
                     {
-                        _gameData._DataMain._taskMaint._count = message.readShort();
+                        _gameData._DataMain._yen = message.readInt();
+                        _gameData._DataMain._luong = message.readInt();
+                        _gameData._DataMain._luongKhoa = message.readInt();
                     }
                     catch (Exception ex)
                     {
@@ -282,7 +284,7 @@ public partial class GameServer
                 break;
             case 40:
                 {
-                    DeleteItemItemInventory(message);
+                    DeleteItemInventory(message);
                 }
                 break;
             case 41:
@@ -721,7 +723,7 @@ public partial class GameServer
         charData._namePlayer = message.readUTF();
         charData._originHP = message.readInt();//OriginalHp
         charData._originMP = message.readInt();//OriginalMp
-        charData._originDamege = message.readInt();//OriginalDamage
+        charData._originDamage = message.readInt();//OriginalDamage
         charData._hpFull = message.readInt();//HpFull
         charData._mpFull = message.readInt(); // MpFull               
         charData._hp = message.readInt();//Hp
@@ -729,12 +731,7 @@ public partial class GameServer
         charData._damageFull = message.readInt();//DamageFull
         charData._defFull = message.readShort();//DefenceFull                 
         charData._dodge = message.readShort();//DefenceFull                 
-        charData._KhangGio = message.readShort();//KhangGio
-        charData._KhangHoa = message.readShort();//KhangHoa
-        charData._KhangBang = message.readShort();//KhangBang
-        charData._XuyenGiap = message.readShort();//KhangBang
-        charData._Precision = message.readShort();//Precision
-        charData._InternalForce = message.readShort();//InternalForce                 
+        charData._Precision = message.readShort();//Precision                
         charData._critFull = message.readShort();//CritFull
         charData._level = message.readByte();
         charData._exp = message.readInt();//Exp
@@ -743,8 +740,7 @@ public partial class GameServer
         charData._originDef = message.readShort();//OriginalDefence
         charData._originCrit = message.readShort();//OriginalCrit
         charData._mounthid = message.readShort();//MountId 
-        charData._Speed = message.readByte();
-        charData._element = message.readSByte();//0 phong, 1 hoa, 2 thuy      
+        charData._Speed = message.readByte();         
         charData._hair = message.readByte();//hair
         sbyte countAll = message.readSByte();//so do          
         for (int i = 0; i < countAll; i++)
@@ -768,7 +764,7 @@ public partial class GameServer
                 items._itemOption = new ItemOption[count1];
                 for (int j = 0; j < count1; j++)
                 {
-                    ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readShort(), message.readShort(), message.readSByte(), message.readSByte(), message.readSByte());
+                    ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(),  message.readSByte(), message.readSByte(), message.readSByte());
                     items._itemOption[j] = itemOption;
                 }
                 items._template._level = message.readByte();//level              
@@ -876,7 +872,7 @@ public partial class GameServer
                         item._itemOption = new ItemOption[count2];
                         for (int k = 0; k < count2; k++)
                         {
-                            ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readInt(), message.readInt(), message.readInt(), message.readSByte(), message.readSByte(), message.readSByte());
+                            ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readInt(), message.readSByte(), message.readSByte(), message.readSByte());
                             item._itemOption[k] = option;
                         }
                         item._template._level = message.readByte();//level
@@ -1047,16 +1043,13 @@ public partial class GameServer
                         _gameData._DataMain._playerId = message.readInt();//character.Id                      
                         _gameData._DataMain._taskMaint._taskId = message.readSByte();//character.InfoTask.Id
                         _gameData._DataMain._gender = message.readSByte();//character.InfoChar.Gender
-                        _gameData._DataMain._hair = message.readSByte();//character.InfoChar.Hair
-                        _gameData._DataMain._level = message.readSByte();//character.InfoChar.Level
-                        _gameData._DataMain._class = message.readSByte();
+                        _gameData._DataMain._hair = message.readByte();//character.InfoChar.Hair
+                        _gameData._DataMain._face = message.readByte();//character.InfoChar.Hair
+                        _gameData._DataMain._level = message.readByte();//character.InfoChar.Level
+                        _gameData._DataMain._class = message.readByte();
                         _gameData._DataMain._namePlayer = message.readUTF();//character.Name
-                        _gameData._DataMain._pk = message.readSByte();//character.InfoChar.Pk
-                        _gameData._DataMain._typePK = message.readSByte();//character.InfoChar.TypePk
-                        _gameData._DataMain._yen = message.readInt();//yen
-                        _gameData._DataMain._luongKhoa = message.readInt();//xu
-                        _gameData._DataMain._luong = message.readInt(); //lượng
-                        int count0s = message.readSByte();//countSkill
+                        _gameData._DataMain._typePK = message.readByte();//character.InfoChar.TypePk                    
+                        int count0s = message.readByte();//countSkill
                         for (int i = 0; i < count0s; i++)
                         {
                             Skill skillchar = new Skill();
@@ -1067,10 +1060,9 @@ public partial class GameServer
                             skillchar._DamageInfo = message.readUTF();
                             skillchar._Description = message.readUTF();
                             skillchar._Name = message.readUTF();
-                            skillchar._manaUse = message.readShort();
+                            skillchar._manaUse = message.readInt();
                             skillchar._coolDown = message.readInt();
                             skillchar._Damage = message.readInt();
-                            skillchar._DamageElement = message.readInt();
                             skillchar._MoreInfo = message.readUTF();
                             skillchar._dx = message.readFloat();
                             skillchar._dy = message.readFloat();
@@ -1330,39 +1322,27 @@ public partial class GameServer
         try
         {
             _gameData._DataMain._originHP = message.readInt();//OriginalHp    
-            _gameData._DataMain._originMP = message.readInt();//OriginalMp    
-            _gameData._DataMain._originDamege = message.readInt();//OriginalDamage  
+            _gameData._DataMain._originMP = message.readInt();//OriginalMp               
             _gameData._DataMain._hpFull = message.readInt();//HpFull  
             _gameData._DataMain._mpFull = message.readInt(); // MpFull            
-            _gameData._DataMain._hp = message.readInt();//Hp  
-            _gameData._DataMain._mp = message.readInt();//Mp  
             _gameData._DataMain._damageFull = message.readInt();//DamageFull 
             _gameData._DataMain._defFull = message.readShort();//DefenceFull            
-            _gameData._DataMain._dodge = message.readShort();//DefenceFull        
-            _gameData._DataMain._KhangGio = message.readShort();//KhangGio      
-            _gameData._DataMain._KhangHoa = message.readShort();//KhangHoa
-            _gameData._DataMain._KhangBang = message.readShort();//KhangBang    
-            _gameData._DataMain._XuyenGiap= message.readShort(); // xuyen giap
-            _gameData._DataMain._Precision = message.readShort();//Precision    
-            _gameData._DataMain._InternalForce = message.readShort();//InternalForce                
             _gameData._DataMain._critFull = message.readShort();//CritFull    
+            _gameData._DataMain._dodge = message.readShort();//DefenceFull        
+            _gameData._DataMain._Precision = message.readShort();//Precision    
+            _gameData._DataMain._hpPerS= message.readInt();
+            _gameData._DataMain._mpPerS= message.readInt();
+            _gameData._DataMain._penetration = message.readShort();
+            _gameData._DataMain._CounterRate = message.readShort();
+            _gameData._DataMain._CritDamageReduction = message.readShort();
+            _gameData._DataMain._SkillDamageReduction = message.readShort();
+            _gameData._DataMain._DamageToMonsters = message.readShort();
+            _gameData._DataMain._hp = message.readInt();//Hp  
+            _gameData._DataMain._mp = message.readInt();//Mp
             _gameData._DataMain._level = message.readByte();
-            _gameData._DataMain._exp = message.readInt();//Exp               
-            _gameData._DataMain._expCurent = message.readInt();
-            _gameData._DataMain._expToUp = message.readInt();
-            _gameData._DataMain._originDef = message.readShort();//OriginalDefence 
-            _gameData._DataMain._originCrit = message.readShort();//OriginalCrit  
-            _gameData._DataMain._mounthid = message.readShort();//MountId         
-            _gameData._DataMain._Speed = message.readByte();
-            _gameData._DataMain._element = message.readByte();//3 phong, 1 hoa, 2 thuy
-            _gameData._DataMain._potentialPoint = message.readShort();
-            _gameData._DataMain._skillPoint = message.readShort();
-            _gameData._DataMain._pointPower = message.readShort();//Sucmanh         
-            _gameData._DataMain._pointStamina = message.readShort();//TheLuc        
-            _gameData._DataMain._pointCharka = message.readShort();//Charka        
-            _gameData._DataMain._pointThanPhap = message.readShort();//ThanPhap    
-            _gameData._DataMain._pointPenetration = message.readShort();//XuyenGiap   
-            _gameData._DataMain._parrty._partyID = message.readInt();//ThanPhap        
+            _gameData._DataMain._exp = message.readInt();
+            _gameData._DataMain._mounthid = message.readShort();
+            _gameData._DataMain._parrty._partyID = message.readInt();
             if (GameController.HasInstance)
             {
                 _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
@@ -1382,8 +1362,7 @@ public partial class GameServer
     private void LoadInfoBody(Message message)
     {
         try
-        {
-            _gameData._DataMain._hair = message.readByte();//hair
+        {           
             byte countAll = message.readByte();//so do          
             for (int i = 0; i < countAll; i++)
             {
@@ -1400,13 +1379,12 @@ public partial class GameServer
                     items._template._name = message.readUTF();//name
                     items._template._description = message.readUTF();//des
                     items._template._type = message.readByte();//type
-                    items._template.ConvertTypeBody(items._template._type);
-                    items._element = message.readByte(); //0 là không có hệ, 1 là Phong, 2 là hỏa, 3 là thủy   byte        
+                    items._template.ConvertTypeBody(items._template._type);                      
                     sbyte count1 = message.readSByte();//count
                     items._itemOption = new ItemOption[count1];
                     for (int j = 0; j < count1; j++)
                     {//                                         byte                                       byte                   byte            byte
-                        ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readShort(), message.readShort(), message.readSByte(), message.readSByte(), message.readSByte());
+                        ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readSByte(), message.readSByte());
                         items._itemOption[j] = itemOption;
                     }
                     items._template._level = message.readSByte();//level    byte          
@@ -1485,12 +1463,12 @@ public partial class GameServer
                 byte type = message.readByte();//type  
                 item._template._type = type;
                 item._template.ConvertTypeBody(item._template._type);
-                item._element = message.readByte();//element   byte
+              
                 byte count2 = message.readByte();//countop
                 item._itemOption = new ItemOption[count2];
                 for (int k = 0; k < count2; k++)
                 {//                                       byte                                     byte              byte                    byte
-                    ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readShort(), message.readShort(), message.readSByte(), message.readByte(), message.readByte());
+                    ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readByte(), message.readByte());
                     item._itemOption[k] = option;
                 }
                 item._template._level = message.readByte();//level   byte
@@ -1566,13 +1544,13 @@ public partial class GameServer
     {
         try
         {
-            _gameData._titleMapData._mapID = message.readSByte();//mapid                                   
+            _gameData._titleMapData._mapID = message.readByte();//mapid
             _gameData._titleMapData._mapName = message.readUTF();//namemap
-            _gameData._titleMapData._zoneID = message.readSByte();//zone
+            _gameData._titleMapData._zoneID = message.readByte();//zone
             _gameData._DataMain._x = message.readFloat();//x
             _gameData._DataMain._y = message.readFloat();//y         
 
-            int count1 = message.readSByte();//số cổng
+            int count1 = message.readByte();//số cổng
             for (int i = 0; i < count1; i++)
             {
                 Waypoint waypoint = new Waypoint(message.readFloat(), message.readFloat(), message.readByte(), message.readBool(), message.readUTF());
@@ -1583,30 +1561,21 @@ public partial class GameServer
             for (int j = 0; j < count2; j++)
             {
                 MobData mobData = new MobData();
-                mobData._idEnemy = message.readSByte();//idquai
-                mobData._indexEnemy = message.readSByte();
+                mobData._idEnemy = message.readShort();
+                mobData._indexEnemy = message.readByte();//idquai
                 mobData._isDie = message.readBool();//die
-                mobData._isDontMove = message.readBool();//dontmove
-                mobData._chakra = message.readByte();//typehe
-                message.readShort();//ne  byte
-                message.readShort();//chinhxac  //byte
-                message.readShort();//giap     byte
+                mobData._isDontMove = message.readBool();//dontmove             
+                mobData._level = message.readByte();//level   
+                mobData._maxHp = message.readInt();//maxhp    int  
                 mobData._hpEnemy = message.readInt();//hp     int
-                mobData._maxHp = message.readInt();//maxhp    int
-                mobData._level = message.readSByte();//level   
-                mobData._maxExp = message.readInt();//maxexp   
                 mobData._xEnemy = message.readFloat();//x
-                mobData._yEnemy = message.readFloat();//y
-                mobData._status = message.readSByte();//status
-                mobData._levelBoss = message.readSByte();//levelboss
+                mobData._yEnemy = message.readFloat();//y             
                 mobData._nameEnemy = message.readUTF();//name
                 mobData._isBoss = message.readBool();////boss
+                mobData._levelBoss = message.readByte();
+                mobData._type = message.readByte();//type              byte                             //byte
                 mobData._speed = message.readByte();//speed      byte
                 mobData._distanceMove = message.readByte();//dítancemove   byte
-                mobData._type = message.readByte();//type              byte
-                mobData._KhangBang = message.readShort();               //byte
-                mobData._KhangGio = message.readShort();                //byte
-                mobData._KhangLua = message.readShort();                //byte
                 _gameData._mobDatas.Add(mobData);
                 CreateEnemy(mobData).Forget();
             }
@@ -1615,8 +1584,8 @@ public partial class GameServer
             for (int k = 0; k < count3; k++)
             {
                 NpcData nPCData = new NpcData();
-                nPCData._status = k;
-                nPCData._npcId = message.readSByte();
+                nPCData._status = message.readByte();
+                nPCData._npcId = message.readByte();
                 nPCData._x = message.readFloat();
                 nPCData._y = message.readFloat();
                 nPCData._nameNpc = message.readUTF();
@@ -1628,11 +1597,11 @@ public partial class GameServer
             for (int l = 0; l < count4; l++)
             {
                 ItemMapData itemMapData = new ItemMapData();
-                itemMapData._playerId = message.readShort();
-                itemMapData._itemMapID = l;
+                itemMapData._itemMapID = message.readShort();
                 itemMapData._idTemplateID = message.readShort();
                 itemMapData._x = message.readFloat();
                 itemMapData._y = message.readFloat();
+                itemMapData._playerId = message.readInt();
                 _gameData._itemMapDatas.Add(itemMapData);
 
             }
@@ -1775,12 +1744,7 @@ public partial class GameServer
         charData._mp = message.readInt();    //mp     int
         charData._mpFull = message.readInt();//mpfull   int
         charData._damageFull = message.readInt();//damefull  int
-        charData._KhangGio = message.readShort();//khanggio    short
-        charData._KhangHoa = message.readShort();//khanghoa    short
-        charData._KhangBang = message.readShort();//khangbang  short
-        charData._XuyenGiap = message.readShort();//xuyen giap
         charData._Precision = message.readShort();//chinhxac   short
-        charData._InternalForce = message.readShort();//noiluc  short
         charData._x = message.readFloat();        //x
         charData._y = message.readFloat();        //y
         charData._mounthid = message.readShort();  //mount   byte
@@ -2113,7 +2077,7 @@ public partial class GameServer
         item._itemOption = new ItemOption[count2];
         for (int k = 0; k < count2; k++)
         {
-            ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readShort(), message.readShort(), message.readSByte(), message.readSByte(), message.readSByte());
+            ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readSByte(), message.readSByte());
             item._itemOption[k] = option;
         }
         item._template._level = message.readByte();//level
@@ -2150,7 +2114,7 @@ public partial class GameServer
             items._itemOption = new ItemOption[count1];
             for (int j = 0; j < count1; j++)
             {
-                ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readShort(), message.readShort(), message.readSByte(), message.readSByte());
+                ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readSByte(), message.readSByte());
                 items._itemOption[j] = itemOption;
             }
             items._template._level = message.readByte();//level \
@@ -2203,7 +2167,7 @@ public partial class GameServer
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
     }
-    private void DeleteItemItemInventory(Message message)
+    private void DeleteItemInventory(Message message)
     {
         try
         {
@@ -2259,7 +2223,7 @@ public partial class GameServer
                     item._itemOption = new ItemOption[countItemOp];
                     for (int k = 0; k < countItemOp; k++)
                     {//                                                                             
-                        ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readShort(), message.readShort(), message.readByte(), message.readByte(), message.readByte());
+                        ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readByte(), message.readByte(), message.readByte());
                         item._itemOption[k] = option;
                     }
                     shop.Items.Add(item);

@@ -183,9 +183,9 @@ namespace UIScripts.SystemUI
         [Button("Update Currency (Dev)")]
         public void UpdateCurrency(TextMeshProUGUI _xu, TextMeshProUGUI _yen, TextMeshProUGUI _luong)
         {
-            AnimateTextNumber(_xu, gameData._DataMain._luongKhoa, "Lượng Khóa");
-            AnimateTextNumber(_yen, gameData._DataMain._yen, "Yên");
-            AnimateTextNumber(_luong, gameData._DataMain._luong, "Lượng");         
+            AnimateTextNumber(_xu, gameData._DataMain._luongKhoa, "Locked Berry");
+            AnimateTextNumber(_yen, gameData._DataMain._yen, "Gold");
+            AnimateTextNumber(_luong, gameData._DataMain._luong, "Berry");         
         }
 
         #endregion
