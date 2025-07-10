@@ -49,6 +49,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _currentStatus: 
   _animationName: 
+  _renderer: {fileID: 2817479106770766737}
+  _canvas: {fileID: 6035230412431261162}
 --- !u!23 &2817479106770766737
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -90,7 +92,7 @@ MeshRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -324483207
-  m_SortingLayer: 1
+  m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &195118243326259987
@@ -370,6 +372,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 717e9e23ecd238342baf7866f0465d68, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _npcData:
+    _status: 0
+    _npcId: 0
+    _x: 0
+    _y: 0
+    _nameNpc: 
   _npcAnimation: {fileID: 0}
   _namePlayer: {fileID: 6068884394638192386}
   _arrow: {fileID: 3774167251083568823}
@@ -486,8 +494,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: d475597438dec364d94f96ed0f7d7e95, type: 2}
-  m_sharedMaterial: {fileID: 1490623254698135966, guid: d475597438dec364d94f96ed0f7d7e95, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -656,4 +664,4 @@ MonoBehaviour:
   m_BlockingObjects: 0
   m_BlockingMask:
     serializedVersion: 2
-    m_Bits: 16375
+    m_Bits: 503

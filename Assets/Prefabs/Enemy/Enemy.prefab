@@ -238,7 +238,7 @@ Canvas:
   m_VertexColorAlwaysGammaSpace: 0
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
-  m_SortingLayerID: -169733899
+  m_SortingLayerID: -672260903
   m_SortingOrder: 1
   m_TargetDisplay: 0
 --- !u!114 &3373647725601261617
@@ -679,6 +679,7 @@ MonoBehaviour:
   _enemyCharacter: {fileID: 5498785783066592905}
   _currentStatus: 
   _animationName: 
+  _canvas: {fileID: 7581217057629550996}
   _isAttack: 0
   _isBlock: 0
 --- !u!23 &7167037672109863597

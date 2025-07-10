@@ -43,7 +43,7 @@ namespace CharacterScript.Player
             if(TargetController.Instance._targetNow is EnemyCharacter)
             {
                 bytes.Add((byte)TargetController.Instance._targetNow.GetComponent<EnemyCharacter>()._enemyData._indexEnemy);
-                if (skillToUse._Id is 11 or 14)
+                if (skillToUse._Id is 4 or 5 or 6)
                 {
                     GameServer.gI().SendEffOther(skillToUse._Id, 0, (byte)TargetController.Instance._targetNow.GetComponent<EnemyCharacter>()._enemyData._indexEnemy);
                 }

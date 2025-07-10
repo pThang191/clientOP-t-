@@ -229,7 +229,10 @@ public partial class GameServer
                 }
                 break;
             case 29://CharleaveMap
-                CharLeaveMap(message);
+                {
+                    CharLeaveMap(message);
+
+                }
                 break;
             case 30://Chattodung
                 {
@@ -891,8 +894,8 @@ public partial class GameServer
     {
         try
         {
-            short idskill = message.readShort();
-            short skillid = message.readShort();
+            short idskill = (short)message.readInt();
+            short skillid = (short)message.readInt();
             int charidDung = message.readInt();//id sử dụng
             byte countMob = message.readByte();
             Debug.Log("78:mob" + idskill + "___" + skillid + "___" + charidDung);
@@ -1039,7 +1042,7 @@ public partial class GameServer
                 {
                     try
                     {
-                        Debug.Log("Skill");
+                       
                         _gameData._DataMain._playerId = message.readInt();//character.Id                      
                         _gameData._DataMain._taskMaint._taskId = message.readSByte();//character.InfoTask.Id
                         _gameData._DataMain._gender = message.readSByte();//character.InfoChar.Gender
@@ -1050,15 +1053,17 @@ public partial class GameServer
                         _gameData._DataMain._namePlayer = message.readUTF();//character.Name
                         _gameData._DataMain._typePK = message.readByte();//character.InfoChar.TypePk                    
                         int count0s = message.readByte();//countSkill
+                        Debug.Log("Skill"+ count0s);
                         for (int i = 0; i < count0s; i++)
                         {
                             Skill skillchar = new Skill();
-                            skillchar._Id = message.readShort();
-                            skillchar._SkillId = message.readShort();
+                            skillchar._Id = (short)message.readInt();                         
+                            skillchar._SkillId = (short)message.readInt();
                             skillchar._Point = message.readByte();
                             skillchar._Type = message.readSByte();
                             skillchar._DamageInfo = message.readUTF();
                             skillchar._Description = message.readUTF();
+                            Debug.Log("Skill" + skillchar._Id);
                             skillchar._Name = message.readUTF();
                             skillchar._manaUse = message.readInt();
                             skillchar._coolDown = message.readInt();
@@ -1658,6 +1663,7 @@ public partial class GameServer
                 _charData._x = xPos;
                 _charData._y = yPos;
                 _charData._z = direction;
+                _charData._key = key;
             }
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
@@ -1728,27 +1734,47 @@ public partial class GameServer
     private async void PlayerJoinMap(Message message)//12
     {
         CharData charData = new CharData();
-        message.readByte();
-        charData._playerId = message.readInt();//idplayere
+        message.readByte(); // Bỏ qua byte đầu
+
+        charData._playerId = message.readInt();        // id player
+        charData._hair= message.readByte(); // face 
+        charData._face= message.readByte(); // hair 
+
         charData._clan = new Clan();
-        charData._clan._ID = message.readShort();//clanid   short
+        charData._clan._ID = message.readShort();      // clanId
+
         charData._level = message.readByte();
-        charData._class = message.readByte();     //byte
-        charData._typePK = message.readByte();    //type pk
-        charData._gender = message.readByte();    //gender
-        charData._clan._playerRole = message.readSByte();//role clan   byte
-        charData._namePlayer = message.readUTF();//name
-        charData._clan._name = message.readUTF();//nameclan
-        charData._hp = message.readInt();    //hp    int
-        charData._hpFull = message.readInt();//hp full  int
-        charData._mp = message.readInt();    //mp     int
-        charData._mpFull = message.readInt();//mpfull   int
-        charData._damageFull = message.readInt();//damefull  int
-        charData._Precision = message.readShort();//chinhxac   short
-        charData._x = message.readFloat();        //x
-        charData._y = message.readFloat();        //y
-        charData._mounthid = message.readShort();  //mount   byte
-        charData._Speed = message.readByte();                 //byte
+        charData._class = message.readByte();
+        charData._typePK = message.readByte();
+        charData._gender = message.readByte();
+
+        if (charData._clan._ID != -1 && charData._clan._ID != -100)
+        {
+            charData._namePlayer = message.readUTF();  // name
+            charData._clan._name = message.readUTF();  // clan name
+        }
+        else
+        {
+            charData._clan._playerRole = message.readSByte(); // role clan (-1)
+            charData._namePlayer = message.readUTF();         // name
+            charData._clan._name = message.readUTF();         // clan name or text
+        }
+
+        charData._hp = message.readInt();
+        charData._hpFull = message.readInt();
+        charData._mp = message.readInt();
+        charData._mpFull = message.readInt();
+
+        // Nếu có thêm damage hoặc precision, thêm vào đây
+        // charData._damageFull = message.readInt();
+        // charData._Precision = message.readShort();
+
+        charData._x = message.readFloat();
+        charData._y = message.readFloat();
+        charData._mounthid = message.readShort(); // Mount id
+                                                  // Nếu có thêm speed thì đọc tiếp:
+                                                  // charData._Speed = message.readByte();
+                                                  //byte
         _gameData._CharacterInMap.Add(charData);
         if (GameController.HasInstance)
             _gameEvent.Trigger<CharData>(ListEventGame.Game_PlayerJoinMap.ToString(), charData);

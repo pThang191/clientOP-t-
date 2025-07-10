@@ -5,19 +5,21 @@ using UnityEngine;
 using UIScripts.SystemUI;
 using System;
 using Unity.VisualScripting;
+using UnityEngine.UIElements;
 namespace CharacterScript.Player
 {
     public class CharacterAnimation : MonoBehaviour
     {
         #region  Spine Components
         [Header("Spine Components")]
-        [ShowInInspector]
-        private SkeletonAnimation _skeletonAnimation;
+      
+        [SerializeField]private SkeletonAnimation _skeletonAnimation;
+        public Renderer _renderer;
         #endregion
         #region Components
         [Header("Components")]
-        [ShowInInspector]
-        private CharacterPlayer _characterPlayer;
+        
+        [SerializeField]private CharacterPlayer _characterPlayer;
         #endregion
         #region  Spine Configuration
         [Header("Spine Configuration")]
@@ -45,7 +47,12 @@ namespace CharacterScript.Player
         }
         private void Start()
         {
-            _skeletonAnimation=GetComponent<SkeletonAnimation>();
+           
+        }
+        public void Init()
+        {
+            _skeletonAnimation = GetComponent<SkeletonAnimation>();
+            _renderer = GetComponent<Renderer>();
             ChangeSkinFull(3, 2, 1);
         }
         #region Event
@@ -114,6 +121,14 @@ namespace CharacterScript.Player
         public void LoadSkin()
         {
 
+        }
+        public int GetSorting()
+        {
+            return _renderer.sortingOrder;
+        }
+        public void ChangeSorting(int x)
+        {
+            _renderer.sortingOrder = x;
         }
         public string LoadBase()
         {

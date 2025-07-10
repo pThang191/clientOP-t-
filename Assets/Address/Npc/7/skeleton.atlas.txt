@@ -1,0 +1,17 @@
+skeleton.png
+size:76,244
+filter:Linear,Linear
+pma:true
+scale:0.57
+7
+bounds:2,110,52,129
+mu
+bounds:2,44,64,69
+rotate:90
+sau
+bounds:2,2,40,59
+rotate:90
+tay-L
+bounds:56,154,11,40
+tay-R
+bounds:56,196,17,43

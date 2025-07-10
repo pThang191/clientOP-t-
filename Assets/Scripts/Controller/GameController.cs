@@ -20,7 +20,7 @@ public partial class GameController : MonoBehaviour
     public static GameController Instance;
     #region
     [Header("Controller")]
-    public CharacterPlayer _mainCharacter;
+    public CharacterPlayer _mainCharacter;  
     [SerializeField] GameObject _MainDataGame;
     public Canvas _CanvasTextPopUp;
     public RectTransform _rectTransformcanvas;
@@ -108,19 +108,23 @@ public partial class GameController : MonoBehaviour
             {
                 Instantiate(_mainUI);
             }
-           
-           /* Physics2D.IgnoreLayerCollision(6, 6);
-            Physics2D.IgnoreLayerCollision(6, 8);
-            Physics2D.IgnoreLayerCollision(6, 9);
-            Physics2D.IgnoreLayerCollision(6, 10);
-            Physics2D.IgnoreLayerCollision(8, 10);      */               
+            LoadDaTaMap();
+            /* Physics2D.IgnoreLayerCollision(6, 6);
+             Physics2D.IgnoreLayerCollision(6, 8);
+             Physics2D.IgnoreLayerCollision(6, 9);
+             Physics2D.IgnoreLayerCollision(6, 10);
+             Physics2D.IgnoreLayerCollision(8, 10);      */
             _gameEvent.Subscribe<CharData>(ListEventGame.Game_PlayerJoinMap.ToString(), PlayerJoinMap);
             _gameEvent.Subscribe<int>(ListEventGame.Game_PlayerLeaveMap.ToString(), PlayerLeaveMap);
             _gameEvent.Subscribe<MobData>(ListEventGame.Game_LoadEnemy.ToString(), LoadEnemy);
             _gameEvent.Subscribe<NpcData>(ListEventGame.Game_LoadNPC.ToString(), LoadNpc);
             _gameEvent.Subscribe<Waypoint>(ListEventGame.Game_LoadBox.ToString(), LoadBox);
             _gameEvent.Subscribe(ListEventGame.Game_LoadMap.ToString(), LoadDaTaMap);
-            _gameEvent.Subscribe<Character>(ListEventGame.Game_SelectTarget.ToString(),TargetController.Instance.TarGetNow);           
+            _gameEvent.Subscribe<Character>(ListEventGame.Game_SelectTarget.ToString(),TargetController.Instance.TarGetNow);
+            foreach (var data in GameData.Instance._CharacterInMap)
+            {
+                PlayerJoinMap(data);
+            }
         }
         catch (Exception ex)
         {
@@ -150,6 +154,8 @@ public partial class GameController : MonoBehaviour
     #region LoadMap
     private async void LoadDaTaMap()
     {
+        LoadMainPlayer();
+        return;
         try
         {
             if (_mapCurrent != null)
@@ -169,7 +175,7 @@ public partial class GameController : MonoBehaviour
             {
                 _dataBox.ReadDataBoxHere();
                 _boxMap2.LoadData();
-                LoadMainPlayer();
+               
             }          
         }
         catch (Exception ex)
@@ -186,13 +192,14 @@ public partial class GameController : MonoBehaviour
         {
             if (_mainCharacter == null)
             {
-                GameObject newo = Instantiate(_prefabManager.GetPrefab(KeyPrefab.Player.ToString()));
-                _mainCharacter = newo.GetComponent<CharacterPlayer>();
+                GameObject newo = Instantiate(_prefabManager.GetPrefab(KeyPrefab.Player.ToString()));              
+                _mainCharacter = newo.GetComponentInChildren<CharacterPlayer>();
                
             }
             _mainCharacter.transform.SetParent(_MainDataGame.transform, false);
             _mainCharacter._CharData = GameData.Instance._DataMain;
             _mainCharacter._isMain = true;
+            _mainCharacter._Movment.rb.gravityScale = 0;
             _mainCharacter.Init();
             _mainCharacter.gameObject.SetActive(true);
             _mainCharacter.transform.position = new Vector2(GameData.Instance._DataMain._x, GameData.Instance._DataMain._x);
@@ -267,6 +274,7 @@ public partial class GameController : MonoBehaviour
             player._CharData = charData;
             player.Init();
             player._Movment.rb.bodyType = RigidbodyType2D.Static;
+            player._Animation.ChangeSorting(-1);
             newo.transform.position = new Vector2(charData._x, charData._y);
             _characterPlayers.Add(player);
         }
