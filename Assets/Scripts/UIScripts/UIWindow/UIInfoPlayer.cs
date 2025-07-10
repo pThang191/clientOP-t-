@@ -136,6 +136,9 @@ namespace UIScripts.UIWindow
             Line("Chí mạng gốc", $"{charData._originCrit} %");
             Line("Sức Đánh Gốc", charData._originDamage.ToString("N0", _vi));
             Line("Chính xác", charData._Precision.ToString("N0", _vi));
+            Line("Sát Thương Chí Mạng", charData._CritDamageReduction.ToString("N0", _vi));
+            Line("Sát Thương Lên Quái", charData._DamageToMonsters.ToString("N0", _vi));
+            Line("Sát Thương Kỹ Năng", charData._SkillDamageReduction.ToString("N0", _vi));
            
 
 

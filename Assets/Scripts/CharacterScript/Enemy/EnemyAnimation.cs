@@ -16,6 +16,7 @@ namespace CharacterScript.Enemy
         [ShowInInspector] SkeletonDataAsset _skeletonDataAsset;
         [ShowInInspector, ReadOnly] public string _currentStatus;
         [ShowInInspector, ReadOnly] public string _animationName;
+        public Canvas _canvas;
         public bool _isAttack;
         public bool _isBlock;
         private void Start()
@@ -46,7 +47,10 @@ namespace CharacterScript.Enemy
                     _skeletonAnimation.AnimationState.Start -= HandleSpineStart;
                 }
                 _skeletonAnimation.skeletonDataAsset = skeletonAsset;
-                _meshRenderer.sortingLayerName = "Enemy";
+                _meshRenderer.sortingLayerName = "Player";
+                int sorting = Mathf.RoundToInt(-_enemyCharacter.transform.position.y * 100);
+                _meshRenderer.sortingOrder= sorting;
+                _canvas.sortingOrder = sorting;
                 _skeletonAnimation.Initialize(true);
                 _skeletonAnimation.AnimationState.Event += HandleSpineEvent;
                 _skeletonAnimation.AnimationState.Complete += HandleSpineComplete;

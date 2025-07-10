@@ -1,0 +1,13 @@
+skeleton.png
+size:168,176
+filter:Linear,Linear
+pma:true
+scale:0.57
+19
+bounds:2,2,68,162
+rotate:90
+cuon-giay
+bounds:2,72,92,99
+cuon-giay-2
+bounds:96,85,86,37
+rotate:90

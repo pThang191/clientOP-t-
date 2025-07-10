@@ -59,6 +59,7 @@ namespace Data
         public float _x;
         public float _y;
         public float _z;
+        public float _key;
         public int _roleInParty = -1;
         public int _roleInClan = -1;
         public int _bagLenght = -1;

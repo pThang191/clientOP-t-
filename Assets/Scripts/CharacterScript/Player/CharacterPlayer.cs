@@ -8,6 +8,7 @@ using TMPro;
 using UIScripts.SystemUI;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UIElements;
 namespace CharacterScript.Player
 {
     public class CharacterPlayer : Character, ISelect, IAttackable
@@ -39,8 +40,15 @@ namespace CharacterScript.Player
         {
             base.DoUpdate();
             //_Movment.DoUpdate();
+           
+            int sorting = Mathf.RoundToInt(-transform.position.y * 100);
+            if (_Animation.GetSorting() != sorting)
+            {
+                _Animation.ChangeSorting(sorting);
+            }
+
         }
-        
+
         public override void Init()
         {
             base.Init();
@@ -49,6 +57,7 @@ namespace CharacterScript.Player
             GameEvent.Instance.Subscribe<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), _ActionSkill.Attack);
             GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerDie.ToString(), PlayerDie);
             GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerLive.ToString(), PlayerLive);
+            _Animation.Init();
         }
         public void Onload()
         {

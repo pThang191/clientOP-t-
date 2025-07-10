@@ -12,9 +12,12 @@ namespace CharacterScript.NPC
         [ShowInInspector] SkeletonDataAsset _skeletonDataAsset;
         [ShowInInspector, ReadOnly] public string _currentStatus;
         [ShowInInspector, ReadOnly] public string _animationName;
+        public Renderer _renderer;
+        public Canvas _canvas;
         private void Awake()
         {
             _skeletonAnimation = GetComponent<SkeletonAnimation>();
+            _renderer = GetComponent<Renderer>();
         }
        
         private void Start()
@@ -42,6 +45,11 @@ namespace CharacterScript.NPC
                 }
                 _skeletonAnimation.skeletonDataAsset = skeletonAsset;
                 _skeletonAnimation.Initialize(true);
+                int sorting = Mathf.RoundToInt(-_npcCharacter.transform.position.y * 100);
+                _renderer.sortingLayerName = "Player";
+                _renderer.sortingOrder = sorting;
+                _canvas.sortingLayerName = "Player";
+                _canvas.sortingOrder = sorting;
                 _skeletonAnimation.AnimationState.Event += HandleSpineEvent;
                 _skeletonAnimation.AnimationState.Complete += HandleSpineComplete;
                 _skeletonAnimation.AnimationState.Start += HandleSpineStart;

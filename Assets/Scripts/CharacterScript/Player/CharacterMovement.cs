@@ -2,6 +2,7 @@
 using System.Collections;
 using Sirenix.OdinInspector;
 using UIScripts.SystemUI;
+using DG.Tweening;
 
 namespace CharacterScript.Player
 {
@@ -60,7 +61,7 @@ namespace CharacterScript.Player
 
             if (_characterPlayer._isMain)
             {
-                Sendata();
+
                 if (_characterPlayer._CharData._isDie) return;
                 MainMove();
             }
@@ -71,7 +72,10 @@ namespace CharacterScript.Player
         }
         public void Update()
         {
-
+            if (_characterPlayer._isMain)
+            {
+                Sendata();
+            }
             GroundCheck();
 
 
@@ -80,7 +84,7 @@ namespace CharacterScript.Player
         private void MainMove()
         {
             if (isBurrowing) return;
-            if (currentGround.CompareTag("GroundB"))
+            if (currentGround !=null && currentGround.CompareTag("GroundB"))
             {
                 if (!isGrounded)
                 {
@@ -178,7 +182,7 @@ namespace CharacterScript.Player
             if (collision.gameObject.CompareTag("GroundA"))
             {
                 if(jumpPosition==Vector3.positiveInfinity)return;
-                if (currentGround.CompareTag("GroundB") || currentGround.CompareTag("GroundC"))
+                if (currentGround!=null &&( currentGround.CompareTag("GroundB") || currentGround.CompareTag("GroundC")))
                 {
                     Debug.Log("vaoaa");
                     isJumping = false;
@@ -186,7 +190,6 @@ namespace CharacterScript.Player
                     rb.gravityScale = 0;
                     rb.linearVelocity = new Vector2(0, 0f);
                 }
-
             }
 
             if (collision.gameObject.CompareTag("GroundC"))
@@ -215,34 +218,7 @@ namespace CharacterScript.Player
                 }
             }
         }
-        /* private Vector3 lastPositionInsideGroundC;
-
-         private void OnTriggerStay2D(Collider2D collision)
-         {
-             if (collision.CompareTag("GroundC"))
-             {
-                 lastPositionInsideGroundC = transform.position;
-             }
-         }
-
-         private void OnTriggerExit2D(Collider2D collision)
-         {
-             if (collision.CompareTag("GroundC"))
-             {
-                 Vector3 groundPos = collision.bounds.center;
-
-                 // So sánh: nếu trước khi rời, player ở dưới object → thoát ra từ dưới
-                 if (lastPositionInsideGroundC.y < groundPos.y)
-                 {
-                     isJumping = false;
-                     rb.linearVelocity = Vector2.zero;
-                     rb.gravityScale = 3;
-                     isFall = true;
-
-                     Debug.Log("Thoát ra từ cạnh dưới của GroundC");
-                 }
-             }
-         }*/
+        
 
         private void HandleMovementInput()
         {
@@ -259,7 +235,7 @@ namespace CharacterScript.Player
         }
         private void HandleJumpInput()
         {
-            if (_inputController.GetMove() == 5 && !isJumping)
+            if (currentGround!=null && _inputController.GetMove() == 5 && !isJumping )
             {
                 jumpPosition = currentGround.CompareTag("GroundB")
                     ? Vector3.positiveInfinity
@@ -274,6 +250,8 @@ namespace CharacterScript.Player
                 isJumping = true;
                 rb.bodyType = RigidbodyType2D.Dynamic;
                 rb.gravityScale = 3;
+                float x = _parentAnimation.transform.localScale.x >= 0 ? 1f : -1f;
+                GameServer.gI().OnSendCharMove(5, transform.position, (short)x);
                 return;
             }
             if (isJumping)
@@ -287,14 +265,14 @@ namespace CharacterScript.Player
                     {
                         rb.gravityScale = 0;
                         isJumping = false;
-                        //rb.linearVelocity = Vector2.zero;
+                        rb.linearVelocity = Vector2.zero;
                         transform.position = new Vector3(transform.position.x, jumpPosition.y, transform.position.z);
                         jumpPosition = new Vector3(-1000, -1000, -1000);
                     }
                 }
                 else
                 {
-                    //rb.linearVelocity = Vector2.zero;
+                   // rb.linearVelocity = Vector2.zero;
                     rb.bodyType = RigidbodyType2D.Dynamic;
                     rb.gravityScale = 3;
                 }
@@ -323,7 +301,11 @@ namespace CharacterScript.Player
             Vector2 direction = new Vector2(moveX, moveY).normalized;
 
             if ((isFall || isJumping) && _inputController.GetMove() == 6)
+            {
+                _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerFall, true);
                 return;
+            }
+               
 
             if (!isJumping)
             {
@@ -346,7 +328,7 @@ namespace CharacterScript.Player
                 if (_inputController.GetMove() == 1 || _inputController.GetMove() == 2)
                 {
                     MoveHo(moveX);
-                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
+                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerFall, true);
                 }
                 else
                 {
@@ -382,7 +364,8 @@ namespace CharacterScript.Player
             if (time >= 0.2f)
             {
                 float x = _parentAnimation.transform.localScale.x >= 0 ? 1f : -1f;
-                GameServer.gI().OnSendCharMove(1, transform.position, (short)x);
+                byte dx = isJumping ? (byte)5 : (byte)1;
+                GameServer.gI().OnSendCharMove(dx, transform.position, (short)x);
                 time = 0;
             }
             else
@@ -459,10 +442,10 @@ namespace CharacterScript.Player
 
             foreach (var hit in hits)
             {
-                if (hit.collider != null && !hit.collider.CompareTag("Player"))
+                if (hit.collider != null && !hit.collider.CompareTag("Player") && hit.collider.gameObject.layer != LayerMask.NameToLayer("Target"))
                 {
                     newGround = hit.collider;
-                    break; // lấy cái đầu tiên khác Player
+                    break; 
                 }
             }
 
@@ -475,10 +458,7 @@ namespace CharacterScript.Player
             {
                 Ground = null;
             }
-            // Kiểm tra grounded
             isGrounded = currentGround != null;
-
-            // Reset jump nếu đang đứng yên
             if (isGrounded && _characterPlayer._Animation._currentStatus == $"base/{PlayerAnimationState.PlayerIdle}")
             {
                 jumpCount = 0;
@@ -501,6 +481,63 @@ namespace CharacterScript.Player
             _parentAnimation.transform.localScale = scale;
         }
 
+        /*private void OtherMove()
+        {
+            if (_characterPlayer._CharData._playerId > 0)
+            {
+                targetPosition = new Vector2(_characterPlayer._CharData._x, _characterPlayer._CharData._y);
+                currentDir = (short)_characterPlayer._CharData._z;
+            }
+
+            if (hasTargetPosition)
+            {
+                var x = RoundToStep(targetPosition.x, 0.2f);
+                var y = RoundToStep(targetPosition.y, 0.2f);
+                var x1 = RoundToStep(transform.position.x, 0.2f);
+                var y1 = RoundToStep(transform.position.y, 0.2f);
+
+                HandleDirection(currentDir);
+
+                if (y > y1)
+                {
+                    if(_characterPlayer._CharData._key is 5)
+                    {
+                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerJump, true);
+
+                    }
+                    else
+                    {
+                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
+                    }
+                }
+                else if (y < y1)
+                {
+                    if (_characterPlayer._CharData._key is 5)
+                    {
+                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerFall, true);
+
+                    }
+                    else
+                    {
+                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
+                    }
+                    
+                }
+                else if (x != x1)
+                {
+                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
+                }
+                else
+                {
+                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle, true);
+                }
+
+                Vector2 newPos = Vector2.Lerp(transform.position, targetPosition, moveSmoothSpeed * Time.unscaledDeltaTime);
+                rb.MovePosition(newPos);
+            }
+        }*/
+        private Tween moveTween;
+
         private void OtherMove()
         {
             if (_characterPlayer._CharData._playerId > 0)
@@ -520,11 +557,17 @@ namespace CharacterScript.Player
 
                 if (y > y1)
                 {
-                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerJump, true);
+                    if (_characterPlayer._CharData._key is 5)
+                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerJump, true);
+                    else
+                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
                 }
                 else if (y < y1)
                 {
-                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerFall, true);
+                    if (_characterPlayer._CharData._key is 5)
+                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerFall, true);
+                    else
+                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
                 }
                 else if (x != x1)
                 {
@@ -532,11 +575,18 @@ namespace CharacterScript.Player
                 }
                 else
                 {
-                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle, true);
+                    if (_characterPlayer._CharData._key is 5)
+                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerFall, true);
+                    else
+                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle, true);
+
                 }
 
-                Vector2 newPos = Vector2.Lerp(transform.position, targetPosition, moveSmoothSpeed * Time.unscaledDeltaTime);
-                rb.MovePosition(newPos);
+               
+                if (moveTween != null && moveTween.IsActive()) moveTween.Kill();
+                float distance = Vector2.Distance(transform.position, targetPosition);
+                float duration = distance / moveSmoothSpeed+0.01f; 
+                moveTween = rb.DOMove(targetPosition, duration).SetEase(Ease.Linear);
             }
         }
 
