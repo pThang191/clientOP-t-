@@ -29,9 +29,18 @@ public class ReadBoxMap2 : MonoBehaviour
     public int idMap;
     public List<MapData> mapData;
     public BoxCollider2D boxcollider;
+    public bool iscomplete;
+    private void Awake()
+    {
+        iscomplete = false;
+    }
     private async void Start()
     {
 
+       
+    }
+    public async void Init()
+    {
         var sprite = await AddressablesManager.Instance.LoadAssetAsync<TextAsset>($"ColliderData");
         if (sprite == null)
         {
@@ -43,6 +52,7 @@ public class ReadBoxMap2 : MonoBehaviour
         {
             mapData.Add(data);
         }
+        iscomplete=true;
         MainLog.Log($"✅ Đã load collider của {mapData.Count} map thành công :", $"từ ColliderData.json", ReadColor.Pink);
     }
     [ContextMenu("Save Collider Info to JSON")]
@@ -106,10 +116,12 @@ public class ReadBoxMap2 : MonoBehaviour
     public void LoadData()
     {
         MapData mapData1 = mapData.Find(map => map.idMap == GameController.Instance._idMap);
+      
         if (mapData1 != null)
         {
             boxcollider.offset = mapData1.colliders.offset;
             boxcollider.size = mapData1.colliders.size;
+            Debug.Log("da chay vao day");
         }
     }
 }

@@ -435,24 +435,16 @@ public partial class GameServer
             message.cleanup();
         }
     }
-    public void AttackPlayer(short idskill, List<byte> index)
+    public void AttackPlayer(short idskill, int index)
     {
         Message message = null;
         try
         {
             message = new Message((short)59);
             message.writeShort(idskill);
-            message.writeByte((byte)index.Count);
-            if (index.Count > 0)
-            {
-                for (int i = 0; i < index.Count; i++)
-                {
-                    message.writeInt(index[i]);
-                }
-
-            }
+            message.writeInt(index);
+            MainLog.LogError($"danhPlayer:", index.ToString(), ReadColor.Coral);
             session.SendMessage(message);
-            MainLog.LogError($"danhquai:", index.Count.ToString(), ReadColor.Coral);
         }
         catch (Exception ex)
         {
@@ -472,7 +464,7 @@ public partial class GameServer
         {
             message = new Message((short)81);
             message.writeByte((byte)0);
-            message.writeByte((byte)type);
+            message.writeSByte((sbyte)type);
             session.SendMessage(message);
         }
         catch (Exception ex)
@@ -965,9 +957,11 @@ public partial class GameServer
         {
             message = new Message(67);
             message.writeInt(data.Count);
+            Debug.Log("Skillbaccc:" + data.Count);
             for (int i = 0; i < data.Count; i++)
             {
                 message.writeSByte(data[i]);
+              
             }
             session.SendMessage(message);
 

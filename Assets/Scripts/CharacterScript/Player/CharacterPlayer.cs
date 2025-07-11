@@ -58,7 +58,26 @@ namespace CharacterScript.Player
             GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerDie.ToString(), PlayerDie);
             GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerLive.ToString(), PlayerLive);
             _Animation.Init();
+            _SkillSystem.Init();
         }
+        public void SetBoxActive(bool value)
+        {
+           
+            BoxCollider[] colliders = GetComponents<BoxCollider>();
+
+            foreach (BoxCollider col in colliders)
+            {
+                col.enabled = value;
+            }
+        }
+
+        public void SetBoxMain(bool value)
+        {
+            BoxCollider2D[] colliders = GetComponents<BoxCollider2D>();
+
+            colliders[1].enabled = value;
+        }
+
         public void Onload()
         {
             

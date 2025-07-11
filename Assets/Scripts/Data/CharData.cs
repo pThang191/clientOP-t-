@@ -24,7 +24,7 @@ namespace Data
         public int _playerId;
         public string _namePlayer;
         public int _status;
-        public int _typePK;
+        public int _typePK=-1;
         public string textPK=string.Empty;
         public long _exp;
         public long _expCurent;
@@ -36,6 +36,7 @@ namespace Data
         public long _damageFull;
         public long _defFull;
         public int _critFull;
+        public int _DamagecritFull;
         public long _originHP;
         public long _originMP;
         public long _hpPerS;

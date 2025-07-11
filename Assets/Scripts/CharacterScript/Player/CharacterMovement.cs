@@ -52,8 +52,7 @@ namespace CharacterScript.Player
 
         private void Awake()
         {
-            rb = GetComponent<Rigidbody2D>();
-            col = GetComponent<BoxCollider2D>();
+          
             hasTargetPosition = true;
         }
         private void FixedUpdate()
@@ -148,7 +147,7 @@ namespace CharacterScript.Player
         {
             if (collision.gameObject.tag == "GroundB")
             {
-                isJumping = false;
+                if(isJumping)return;
                 // rb.linearVelocity = new Vector2(0, 0f);
                 rb.gravityScale = 3;
                 MainLog.Log("Rời khỏi:", collision.gameObject.tag, ReadColor.BrownDark);
@@ -261,7 +260,7 @@ namespace CharacterScript.Player
                     float currentY = RoundToStep(transform.position.y, 0.3f);
                     float targetY = RoundToStep(jumpPosition.y, 0.3f);
 
-                    if (currentY <= targetY)
+                    if (currentY == targetY)
                     {
                         rb.gravityScale = 0;
                         isJumping = false;
