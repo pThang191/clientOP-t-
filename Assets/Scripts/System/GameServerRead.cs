@@ -494,7 +494,7 @@ public partial class GameServer
             _charData = null;
             byte action = message.readByte();
             int idplayer = message.readInt();
-            byte typePK = message.readByte();
+            sbyte typePK = message.readSByte();
             string texttype = message.readUTF();
             _charData = _gameData.FindPlayerInMap(idplayer);
             if (_charData != null)
@@ -906,6 +906,7 @@ public partial class GameServer
                 for (int i = 0; i < countMob; i++)
                 {
                     byte indexMob = message.readByte();
+                    MainLog.Log("Indexquai:", $"{indexMob}", ReadColor.Blue);
                     bytes.Add(indexMob);
                 }
                 AttackEnemy(idskill, bytes);
@@ -914,10 +915,13 @@ public partial class GameServer
             Debug.Log("78:player" + countPlayer);
             if (countPlayer > 0)
             {
+                List<int> ints = new List<int>();
                 for (int i = 0; i < countPlayer; i++)
                 {
                     int idchartrung = message.readInt();
+                    AttackPlayer(idskill, idchartrung);
                 }
+               
             }
             byte countBoss = message.readByte();
             Debug.Log("78:Boss" + countBoss);
@@ -1325,14 +1329,13 @@ public partial class GameServer
     private void LoadCharInfo(Message message)//2
     {
         try
-        {
-            _gameData._DataMain._originHP = message.readInt();//OriginalHp    
-            _gameData._DataMain._originMP = message.readInt();//OriginalMp               
+        {                      
             _gameData._DataMain._hpFull = message.readInt();//HpFull  
             _gameData._DataMain._mpFull = message.readInt(); // MpFull            
             _gameData._DataMain._damageFull = message.readInt();//DamageFull 
             _gameData._DataMain._defFull = message.readShort();//DefenceFull            
             _gameData._DataMain._critFull = message.readShort();//CritFull    
+            _gameData._DataMain._DamagecritFull = message.readInt();//CritFull    
             _gameData._DataMain._dodge = message.readShort();//DefenceFull        
             _gameData._DataMain._Precision = message.readShort();//Precision    
             _gameData._DataMain._hpPerS= message.readInt();
@@ -1808,10 +1811,8 @@ public partial class GameServer
         {
             int idnhanvat56 = message.readInt();
             long hp1 = message.readInt();    //int
-            long hpMinus = message.readInt();  //int
-            long hpMinusElemnt = message.readInt();  //int
-            bool flag4 = message.readBool();
-            Debug.Log("bnm:" + hpMinus + "___" + hpMinusElemnt);
+            long hpMinus = message.readInt();  //int           
+            bool flag4 = message.readBool();        
             _charData = _gameData.FindPlayerInMap(idnhanvat56);
             if (!GameController.HasInstance) return;
             if (idnhanvat56 == _gameData._DataMain._playerId)
@@ -1828,7 +1829,6 @@ public partial class GameServer
             if (player != null)
             {
                 player.TakeDamage(hpMinus, flag4);
-                player.TakeDamage(hpMinusElemnt, flag4);
             }
         }
         catch (Exception ex)
@@ -1856,21 +1856,16 @@ public partial class GameServer
         {
             int indexquai = message.readSByte();//indexquai
             long hp = message.readInt();//hpcon  int
-            long damage = message.readInt();// damage   int
-            long elementDamage = message.readInt();// damage hệ   int
-            bool iscrit = message.readBool();//chimang
-            int effectStatus = message.readByte();  //byte
+            long damage = message.readInt();// damage   int            
+            bool iscrit = message.readBool();//chimang          
             MainLog.LogError($"Nhận quái Index: ", $"{indexquai}", ReadColor.Yellow);
             EnemyTakeDamage enemyTakeDamage = new EnemyTakeDamage()
             {
                 _index = indexquai,
                 _hp = hp,
-                _damage = damage,
-                _damagehe = elementDamage,
-                _iscrit = iscrit,
-                _eff = effectStatus,
+                _damage = damage,             
+                _iscrit = iscrit,             
             };
-
             _gameEvent.Trigger<EnemyTakeDamage>(EnemyEvent.EnemyTakeDamage.ToString(), enemyTakeDamage);
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
@@ -2001,6 +1996,7 @@ public partial class GameServer
         try
         {
             string ui = message.readUTF();
+            MainLog.Log("Key 31 trả thông báo:", ui, ReadColor.Green);
             if (GameController.HasInstance)
             {
                 _Uimanager._UIPlayerHUD.listTextWorld.Add(ui);

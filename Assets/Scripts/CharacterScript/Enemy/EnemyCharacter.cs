@@ -71,7 +71,7 @@ namespace CharacterScript.Enemy
             {              
                 _enemyData._hpEnemy = enemyTakeDamage._hp;
                 _enemyAnimation.PlayAnimation(EnemyAnimationState.Enemy_block);
-                //GameEvent.Instance.Trigger(ListEvent.UPdateOther.ToString());
+                GameEvent.Instance.Trigger(ListEvent.UPdateOther.ToString());
                 SetHealth();
                 var pp = PoolingContronller.Instance.Spawn(PrefabManager.Instance.GetPrefab(KeyPrefab.TextPopUp.ToString()), Vector2.zero);
                 var ppx = pp.GetComponent<TextPopup>();
@@ -225,9 +225,7 @@ public class EnemyTakeDamage
     public int _index;
     public long _hp;
     public float _damage;
-    public float _damagehe;
-    public bool _iscrit;
-    public int _eff;
+    public bool _iscrit;   
 }
 
 public class EnemyRevive

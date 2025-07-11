@@ -89,10 +89,9 @@ namespace UIScripts.UIWindow
         /// </summary>
         private string GetWeaponName(int classId) => classId switch
         {
-            0 => "Kiếm",
-            1 => "Phi Tiêu",
-            2 => "Kunai",
-            3 => "Quạt",
+            0 => "Hải Tặc - Kiếm Sĩ",
+            1 => "Hải Quân - Xạ Thủ",
+            2 => "Quân Cách Mạng - Đấu Sĩ",          
             _ => "Không rõ"
         };
 
@@ -126,17 +125,11 @@ namespace UIScripts.UIWindow
             Line("Né Đòn", charData._dodge.ToString("N0", _vi));
             Line("Chí mạng", $"{charData._critFull} %");
             Line("Tốc độ", charData._Speed);
-            Line("Vũ khí", GetWeaponName(charData._class));
-            Line("Giới tính", charData._gender == 0 ? "Nam" : "Nữ");
-            Line("PK", charData._pk);
-            Line("Type PK", charData._typePK);
-            Line("HP gốc", charData._originHP.ToString("N0", _vi));
-            Line("MP gốc", charData._originMP.ToString("N0", _vi));
-            Line("Thủ gốc", charData._originDef.ToString("N0", _vi));
-            Line("Chí mạng gốc", $"{charData._originCrit} %");
-            Line("Sức Đánh Gốc", charData._originDamage.ToString("N0", _vi));
+            Line("Chức Vụ", GetWeaponName(charData._class));
+            Line("Giới tính", charData._gender == 0 ? "Nam" : "Nữ");                    
             Line("Chính xác", charData._Precision.ToString("N0", _vi));
-            Line("Sát Thương Chí Mạng", charData._CritDamageReduction.ToString("N0", _vi));
+            Line("Sát Thương Chí Mạng", charData._DamagecritFull.ToString("N0", _vi));
+            Line("Giảm Sát Thương Chí Mạng", charData._CritDamageReduction.ToString("N0", _vi));
             Line("Sát Thương Lên Quái", charData._DamageToMonsters.ToString("N0", _vi));
             Line("Sát Thương Kỹ Năng", charData._SkillDamageReduction.ToString("N0", _vi));
            

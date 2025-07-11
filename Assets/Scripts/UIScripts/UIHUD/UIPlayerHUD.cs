@@ -156,7 +156,7 @@ namespace UIScripts.UIHUD
                 });
                 _buttonPK.onClick.AddListener(() =>
                 {
-                    GameServer.gI().ChangeTypePK(GameData.Instance._DataMain._typePK == 0 ? 1 : 0);
+                    GameServer.gI().ChangeTypePK(GameData.Instance._DataMain._typePK == -1 ? 1 : -1);
 
                 });
                 _buttonPK.GetComponentInChildren<TextMeshProUGUI>().text=GameData.Instance._DataMain.textPK;

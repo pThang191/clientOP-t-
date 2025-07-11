@@ -95,7 +95,7 @@ public partial class GameController : MonoBehaviour
 
     }
     #region Start
-    private void Start()
+    private async void Start()
     {
         try
         {
@@ -108,12 +108,15 @@ public partial class GameController : MonoBehaviour
             {
                 Instantiate(_mainUI);
             }
+            _boxMap2.Init();
+            await UIDelaySystem.WaitUntil(() => _boxMap2.iscomplete, this);
+
             LoadDaTaMap();
-            /* Physics2D.IgnoreLayerCollision(6, 6);
-             Physics2D.IgnoreLayerCollision(6, 8);
-             Physics2D.IgnoreLayerCollision(6, 9);
-             Physics2D.IgnoreLayerCollision(6, 10);
-             Physics2D.IgnoreLayerCollision(8, 10);      */
+            Physics2D.IgnoreLayerCollision(7, 7);
+           // Physics2D.IgnoreLayerCollision(6, 8);
+            //Physics2D.IgnoreLayerCollision(6, 9);
+            //Physics2D.IgnoreLayerCollision(6, 10);
+            //Physics2D.IgnoreLayerCollision(8, 10);
             _gameEvent.Subscribe<CharData>(ListEventGame.Game_PlayerJoinMap.ToString(), PlayerJoinMap);
             _gameEvent.Subscribe<int>(ListEventGame.Game_PlayerLeaveMap.ToString(), PlayerLeaveMap);
             _gameEvent.Subscribe<MobData>(ListEventGame.Game_LoadEnemy.ToString(), LoadEnemy);
@@ -154,8 +157,8 @@ public partial class GameController : MonoBehaviour
     #region LoadMap
     private async void LoadDaTaMap()
     {
-        LoadMainPlayer();
-        return;
+       
+       
         try
         {
             if (_mapCurrent != null)
@@ -173,7 +176,8 @@ public partial class GameController : MonoBehaviour
             _mapCurrent = map;
             if (_mapCurrent != null)
             {
-                _dataBox.ReadDataBoxHere();
+                LoadMainPlayer();
+               //_dataBox.ReadDataBoxHere();
                 _boxMap2.LoadData();
                
             }          
@@ -201,6 +205,7 @@ public partial class GameController : MonoBehaviour
             _mainCharacter._isMain = true;
             _mainCharacter._Movment.rb.gravityScale = 0;
             _mainCharacter.Init();
+            _mainCharacter.SetBoxMain(false);
             _mainCharacter.gameObject.SetActive(true);
             _mainCharacter.transform.position = new Vector2(GameData.Instance._DataMain._x, GameData.Instance._DataMain._x);
         }
@@ -274,6 +279,7 @@ public partial class GameController : MonoBehaviour
             player._CharData = charData;
             player.Init();
             player._Movment.rb.bodyType = RigidbodyType2D.Static;
+            player.SetBoxActive(true);
             player._Animation.ChangeSorting(-1);
             newo.transform.position = new Vector2(charData._x, charData._y);
             _characterPlayers.Add(player);
