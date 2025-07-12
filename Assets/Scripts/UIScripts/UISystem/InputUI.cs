@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UIScripts.UIOverlay;
 using UIScripts.UIWindow;
 
@@ -45,15 +45,13 @@ namespace UIScripts.SystemUI
                 }
             }
 
-           /* if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
+            if (Input.GetKeyDown(KeyCode.T) )
             {
-                if (UIManager.Instance._popUpCurrent == null)
-                {
-                   
-                    GameEvent.Instance.Trigger(ListEvent.UseItem.ToString());
-                }
-                   
-            }*/
+                var gh = UIManager.Instance.Get<UIUpgarde>(WindowType.UI_Upgrade);
+                gh.Set(TypeUpgarade.FramePunchingEquipment, "Đục Lỗ");
+                gh.OpenMe();
+
+            }
             if (Input.GetKeyDown(KeyCode.X))
             {
                 UIManager.Instance._UIPlayerHUD.OpenMenuOther(GameData.Instance._CharacterInMap[1]._playerId, GameData.Instance._CharacterInMap[1]);

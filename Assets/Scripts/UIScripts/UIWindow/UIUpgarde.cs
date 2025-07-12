@@ -244,14 +244,9 @@ namespace UIScripts.UIWindow
 
             foreach (var item in updateTypes)
             {
-                if (item.TypeUpgarade == _TypeUpgarade)
-                {
-                    item.gameObject.SetActive(true);
-                }
-                else
-                {
-                    item.gameObject.SetActive(false);
-                }
+                bool shouldShow = item.TypeUpgarade == _TypeUpgarade;
+                if (item.gameObject.activeSelf != shouldShow)
+                    item.gameObject.SetActive(shouldShow);
             }
         }
         public string AddLineBreakAfterPeriod(string input)

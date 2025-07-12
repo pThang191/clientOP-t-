@@ -112,7 +112,7 @@ namespace UIScripts.Items
             switch (typeItemSlot)
             {
                 case TypeItemSlot.Inventory:
-                    if (Item._itemId >= 0)
+                    if (Item._quantity > 0)
                     {                       
                         if (uIManager._UiWindowCurrent.WindowType == WindowType.UI_MenuMe)
                         {
@@ -176,7 +176,7 @@ namespace UIScripts.Items
                     }
                     break;
                 case TypeItemSlot.Equiment:
-                    if (Item._itemId >= 0)
+                    if (Item._quantity > 0)
                     {
                         ButtonItem item = uIShowItem.CreateButtonItem();
                         item.text.text = "Tháo Xuống";
@@ -191,7 +191,7 @@ namespace UIScripts.Items
                     }
                     break;
                 case TypeItemSlot.Upgrade:
-                    if (Item._itemId > 0)
+                    if (Item._quantity > 0)
                     {
                         ButtonItem item = uIShowItem.CreateButtonItem();
                         item.text.text = "Bỏ ra";
@@ -238,7 +238,7 @@ namespace UIScripts.Items
                     }
                     break;
                 case TypeItemSlot.Shop:
-                    if (Item._itemId > 0)
+                    if (Item._quantity > 0)
                     {
                         ButtonItem item = uIShowItem.CreateButtonItem();
                         item.text.text = "Mua";
