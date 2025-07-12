@@ -15,7 +15,7 @@ MonoBehaviour:
   m_DefaultGroup: 577bfeef37df5df4dab42d7f0520696a
   m_currentHash:
     serializedVersion: 2
-    Hash: f1bbf0ea519817330c6d08acdc9f0837
+    Hash: 00000000000000000000000000000000
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 0
   m_CatalogRequestsTimeout: 0
@@ -53,7 +53,7 @@ MonoBehaviour:
     m_Id: 4d64ce8dbc7a5f64094acd6537a22418
   m_RemoteCatalogLoadPath:
     m_Id: 
-  m_ContentStateBuildPathProfileVariableName: 
+  m_ContentStateBuildPathProfileVariableName: <default settings path>
   m_CustomContentStateBuildPath: 
   m_ContentStateBuildPath: 
   m_BuildAddressablesWithPlayerBuild: 0

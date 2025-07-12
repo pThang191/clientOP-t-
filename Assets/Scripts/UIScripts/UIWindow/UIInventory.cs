@@ -94,6 +94,8 @@ namespace UIScripts.UIWindow
         /// <summary>Shortcut truy cập dữ liệu GameData.</summary>
         public GameData gameData => GameData.Instance;
 
+        public List<Item> _ListItemSpawn;
+
         /// <summary>Khởi tạo Inventory (đăng ký sự kiện, load dữ liệu ban đầu).</summary>
         [Button("Khởi tạo Inventory")]
         public void Init()
@@ -109,7 +111,7 @@ namespace UIScripts.UIWindow
                     _luongKhoa.text = $"Locked Berry: {GameData.Instance._DataMain._luongKhoa.ToString("N0", vi)}";
                     _luong.text = $"Berry: {GameData.Instance._DataMain._luong.ToString("N0", vi)}";
                     _yen.text = $"Gold: {GameData.Instance._DataMain._yen.ToString("N0", vi)}";                
-                    UIManager.Instance.CreateItemInventory(_conten, _itemSlotList);
+                    UIManager.Instance.CreateItemInventory(_conten, _itemSlotList,_ListItemSpawn);
                 }
             }
             catch (Exception ex)
@@ -132,7 +134,10 @@ namespace UIScripts.UIWindow
             LayoutRebuilder.ForceRebuildLayoutImmediate(_panelLuongKhoa);
             LayoutRebuilder.ForceRebuildLayoutImmediate(_panelLuong);
         }
+        public void UpdateInventory()
+        {
 
+        }
         /// <summary>Thêm vật phẩm vào inventory.</summary>
         /// <param name="item">Item cần thêm.</param>
         public void AddItem(Item item)
@@ -161,12 +166,7 @@ namespace UIScripts.UIWindow
             _currentItemSelect = null;
             UIManager.Instance.SelectUI(null);
 
-            var uIUpgarde = UIManager.Instance.Get<UIUpgarde>(WindowType.UI_Upgrade);
-            if (uIUpgarde != null && uIUpgarde.gameObject.activeInHierarchy)
-            {
-                if (uIUpgarde.ItemSlotOldLevel.Item._indexUI == item._indexUI)
-                    uIUpgarde.ItemSlotOldLevel.Item = item;
-            }
+            
 
             GameEvent.Instance.Trigger(ListEvent.UpdatePoint.ToString());
         }

@@ -263,7 +263,7 @@ namespace UIScripts.UIOverlay
         public StringBuilder GetPlayerInfoStringBuilder(Item item)
         {
             _sb.Clear();
-            if (item == null || item._itemId <= 0) return null;
+            if (item == null || item._itemId < 0) return null;
 
             var sb = _sb;
             int level = item.FindLevelItem();

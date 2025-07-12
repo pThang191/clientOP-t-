@@ -34,42 +34,25 @@ public class ItemTemplate
     {
         switch (i)
         {
-            case <= 4:
+            case 3:
                 _typeBody = 0;
                 break;
-            case 5:
+            case 1:
                 _typeBody = 1;
                 break;
-            case 6:
+            case 2:
                 _typeBody = 2;
             break;
-                case 7:
+                case 4:
                 _typeBody = 3;
                 break;
-            case 8:
+            case 5:
                 _typeBody = 4;
                 break;
-            case 9:
+            case 6:
                 _typeBody = 5;
             break;
-                case 10:
-                _typeBody = 6;
-                break;
-            case 11:
-                _typeBody = 7;
-            break;
-                case 12:
-                _typeBody = 8;
-                break;
-            case 13:
-                _typeBody = 9;
-                break;
-            case 14:
-                _typeBody = 10;
-                break;
-            case 15:
-                _typeBody = 11;
-                break;
+                
             default:
                 _typeBody = -1;
                 break;

@@ -68,7 +68,6 @@ namespace UIScripts.Items
                     case TypeItemSlot.Inventory:
                         if (uIManager._UiWindowCurrent.WindowType == WindowType.UI_MenuMe)
                         {
-
                             GameServer.gI().UseItem((short)Item._indexUI);
                         }
                         if (uIManager._UiWindowCurrent.WindowType == WindowType.UI_Upgrade)
@@ -113,7 +112,7 @@ namespace UIScripts.Items
             switch (typeItemSlot)
             {
                 case TypeItemSlot.Inventory:
-                    if (Item._itemId > 0)
+                    if (Item._itemId >= 0)
                     {                       
                         if (uIManager._UiWindowCurrent.WindowType == WindowType.UI_MenuMe)
                         {
@@ -145,7 +144,7 @@ namespace UIScripts.Items
                                     item1.text.text = "Thêm Vào Chuyển Hóa";
                                     item1.button.onClick.AddListener(() =>
                                     {
-                                        uIUpgarde.AddItemToOtherSlot(Item);
+                                        
                                         uIShowItem.CloseMe();
                                     });
                                    
@@ -177,7 +176,7 @@ namespace UIScripts.Items
                     }
                     break;
                 case TypeItemSlot.Equiment:
-                    if (Item._itemId > 0)
+                    if (Item._itemId >= 0)
                     {
                         ButtonItem item = uIShowItem.CreateButtonItem();
                         item.text.text = "Tháo Xuống";
@@ -198,7 +197,7 @@ namespace UIScripts.Items
                         item.text.text = "Bỏ ra";
                         item.button.onClick.AddListener(() =>
                         {
-                            uIManager.Get<UIUpgarde>(WindowType.UI_Upgrade).RemoveItemToUpgrade(Item);
+                           
                             uIShowItem.CloseMe();
                         });
                         uIShowItem.ShowItem(uIShowItem.GetPlayerInfoStringBuilder(Item));

@@ -32,7 +32,7 @@ namespace UIScripts.UIWindow
         [Title("Danh sách slot trang bị")]
         [ListDrawerSettings(Expanded = true)]
         public List<ItemSlot> _listItemEquipment;
-
+        public List<Item> _listItemSpaw;
         #endregion
 
         #region Runtime Data
@@ -53,7 +53,7 @@ namespace UIScripts.UIWindow
         {
             try
             {
-                GameEvent.Instance.Subscribe<Item>(ListEvent.UpdateItemBody.ToString(), AddItem);
+                GameEvent.Instance.Subscribe(ListEvent.UpdateItemBody.ToString(),UpdateItem);
                 GameEvent.Instance.Subscribe(ListEvent.UseItem.ToString(), ShowUseItem);
 
                 if (GameData.HasInstance)
@@ -68,7 +68,7 @@ namespace UIScripts.UIWindow
 
         protected void OnDestroy()
         {
-            GameEvent.Instance.Unsubscribe<Item>(ListEvent.UpdateItemBody.ToString(), AddItem);
+            GameEvent.Instance.Unsubscribe(ListEvent.UpdateItemBody.ToString(), UpdateItem);
         }
 
         protected void OnEnable() { }
@@ -100,7 +100,21 @@ namespace UIScripts.UIWindow
 
             uIShowItem.OpenMe();
         }
+        /// <summary>
+        /// Update lại Inventory
+        /// </summary>
+        public void UpdateItem()
+        {
+            foreach (var item in _listItemEquipment)
+            {
+                if(item.ItemBase!=null)
+                Destroy(item.ItemBase.gameObject);
+                item.Item = new Item();
+            }
+            LoadItemBody(GameData.Instance._DataMain, _listItemEquipment);
 
+
+        }
         /// <summary>
         /// Thêm item vào slot tương ứng khi nhận sự kiện thay đổi.
         /// </summary>
@@ -115,11 +129,11 @@ namespace UIScripts.UIWindow
                 GameData.Instance._DataMain._ListItemBody.Remove(_listItemEquipment[index].Item);
                 _listItemEquipment[index].Item = new Item();
                 //_DesItem.text = null;
-               // _NameItem.text = null;
+                // _NameItem.text = null;
             }
 
             // Gán item mới
-            if (item._itemId > 0)
+            if (item._itemId >= 0)
             {
                 var newItem = Instantiate(_ItemEquipment, _listItemEquipment[index].transform);
                 newItem._rectTransform.localPosition = Vector3.zero;
@@ -141,15 +155,14 @@ namespace UIScripts.UIWindow
             foreach (var item in charData._ListItemBody)
             {
                 int index = item._template._typeBody;
-
                 var newItem = Instantiate(_ItemEquipment, _listItemEquipment[index].transform);
                 newItem._rectTransform.localPosition = Vector3.zero;
                 newItem.gameObject.SetActive(true);
                 newItem._item = item;
                 newItem.OnInit();
-
                 _listItemEquipment[index].Item = item;
                 _listItemEquipment[index].ItemBase = newItem;
+                _listItemSpaw.Add(item);
             }
         }
 
