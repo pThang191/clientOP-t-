@@ -5,9 +5,9 @@ public class Item
     public ItemOption[] _itemOption;
     public string[] _itemFixedStats;
     public ItemTemplate _template=new ItemTemplate();
-    public int _itemId;
+    public int _itemId=int.MinValue;
     public int _playerId;
-    public int _indexUI=-1;
+    public int _indexUI= int.MinValue;
     public int _quantity;
     public string _info;  
     public int _quantilyToBuy;

@@ -40,11 +40,11 @@ namespace UIScripts.Items
        
         public virtual void OnInit()
         {         
-            _icon.sprite = Resources.Load<Sprite>("Item/" + _item._itemId);
+           /* _icon.sprite = Resources.Load<Sprite>("Item/" + _item._itemId);
             if (_icon.sprite == null)
             {
                 _icon.sprite = Resources.Load<Sprite>("Item/" + 7);
-            }
+            }*/
         }
         public virtual void OnBeginDrag(PointerEventData eventData)
         {

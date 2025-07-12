@@ -57,10 +57,7 @@ public partial class GameServer
                 break;
             case 4://infoBag
                 {
-                    if (!GameController.HasInstance)
-                    {
-                        LoadInfoBag(message);
-                    }
+                    LoadInfoBag(message);
 
                 }
                 break;
@@ -416,14 +413,14 @@ public partial class GameServer
                 {
                     if (GameController.HasInstance)
                     {
-                        AddItemInventory(message);
+                        //AddItemInventory(message);
 
                     }
                 }
                 break;
             case 66://UpdateItemBody
                 {
-                    UpdateItemBody(message);
+                    //UpdateItemBody(message);
                 }
                 break;
             case 67://skillbar
@@ -802,10 +799,7 @@ public partial class GameServer
                 {
                     _gameEvent.Trigger(ListEvent.Noti.ToString(), info);
                     UIUpgarde uIUpgarde = _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade);
-                    if (uIUpgarde != null)
-                    {
-                        uIUpgarde.RemoveAllItem();
-                    }
+                    
                 }
                 break;
             case 1:
@@ -814,10 +808,7 @@ public partial class GameServer
 
                     _gameEvent.Trigger(ListEvent.Noti.ToString(), info);
                     UIUpgarde uIUpgarde = _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade);
-                    if (uIUpgarde != null)
-                    {
-                        uIUpgarde.RemoveAllItem();
-                    }
+                    
                 }
                 break;
             case 2:
@@ -843,7 +834,7 @@ public partial class GameServer
         switch (type)
         {
             case 0 or 1 or 2 or 3 or 4 or 5 or 6 or 7:
-                uIUpgarde.Set(TypeUpgarade.UpLevel, title, info, type);
+                uIUpgarde.Set(TypeUpgarade.FramePunchingEquipment, title, info, type);
                 break;
 
         }
@@ -879,7 +870,7 @@ public partial class GameServer
                             item._itemOption[k] = option;
                         }
                         item._template._level = message.readByte();//level
-                        _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade).SetItemNewUp(item);
+                        
                     }
                     break;
             }
@@ -1372,8 +1363,11 @@ public partial class GameServer
         try
         {           
             byte countAll = message.readByte();//so do          
+            Debug.Log("Sodo:" + countAll);
+            _gameData._DataMain._ListItemBody.Clear();
             for (int i = 0; i < countAll; i++)
             {
+                Debug.Log("dothu:" + i);
                 int x = message.readShort();   //byte
                 if (x == -1)
                 {
@@ -1392,14 +1386,19 @@ public partial class GameServer
                     items._itemOption = new ItemOption[count1];
                     for (int j = 0; j < count1; j++)
                     {//                                         byte                                       byte                   byte            byte
-                        ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readSByte(), message.readSByte());
+                        ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readSByte());
                         items._itemOption[j] = itemOption;
                     }
                     items._template._level = message.readSByte();//level    byte          
                     _gameData._DataMain._ListItemBody.Add(items);
+                   
                 }
+                
 
-
+            }
+            if (UIManager.HasInstance)
+            {
+                _gameEvent.Trigger(ListEvent.UpdateItemBody.ToString());
             }
         }
         catch (Exception ex)
@@ -1458,7 +1457,9 @@ public partial class GameServer
     {
         try
         {
+            _gameData._DataMain._listItemBag.Clear();
             _gameData._DataMain._bagLenght = message.readShort();//độ dài hành trang   byte
+            Debug.Log("sodohanhtrang:" + _gameData._DataMain._bagLenght);
             short count4 = message.readShort();// số đồ trong hành trang   byte
             for (short i = 0; i < count4; i++)
             {
@@ -1470,13 +1471,12 @@ public partial class GameServer
                 item._template._description = message.readUTF();//des
                 byte type = message.readByte();//type  
                 item._template._type = type;
-                item._template.ConvertTypeBody(item._template._type);
-              
+                item._template.ConvertTypeBody(item._template._type);              
                 byte count2 = message.readByte();//countop
                 item._itemOption = new ItemOption[count2];
                 for (int k = 0; k < count2; k++)
                 {//                                       byte                                     byte              byte                    byte
-                    ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readByte(), message.readByte());
+                    ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readByte());
                     item._itemOption[k] = option;
                 }
                 item._template._level = message.readByte();//level   byte
@@ -2143,7 +2143,7 @@ public partial class GameServer
         }
 
 
-        _gameEvent.Trigger<Item>(ListEvent.UpdateItemBody.ToString(), items);
+       
     }
     private void ItemTime(Message message)
     {

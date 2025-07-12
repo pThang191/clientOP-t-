@@ -131,7 +131,7 @@ namespace UIScripts.SystemUI
         }
 
         [Button("Rebuild Inventory (Dev)")]
-        public void CreateItemInventory(GameObject _conten, List<ItemSlot> _itemSlotList)
+        public void CreateItemInventory(GameObject _conten, List<ItemSlot> _itemSlotList,List<Item> items=null )
         {
             if (gameData._DataMain._bagLenght != -1)
             {
@@ -153,7 +153,7 @@ namespace UIScripts.SystemUI
                     newItem.gameObject.SetActive(true);
                     newItem._item = bagItem;
                     newItem.OnInit();
-
+                    items.Add(bagItem);
                     _itemSlotList[bagItem._indexUI].Item = bagItem;
                     _itemSlotList[bagItem._indexUI].ItemBase = newItem;
                 }
