@@ -827,14 +827,15 @@ public partial class GameServer
     {
         int type = message.readSByte(); //0 nâng cấp đá khảm//1 ép da kham//2 Rèn đá Khảm
         string title = message.readUTF();
-        string info = message.readUTF();
+        //string info = message.readUTF();
         MainLog.Log("62 nang cap", type.ToString(), ReadColor.Gold);
         UIUpgarde uIUpgarde = _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade);
         if (uIUpgarde == null) return;
         switch (type)
         {
-            case 0 or 1 or 2 or 3 or 4 or 5 or 6 or 7:
-                uIUpgarde.Set(TypeUpgarade.FramePunchingEquipment, title, info, type);
+            case 2 :
+                uIUpgarde.Set(TypeUpgarade.FrameUpgrageStone, title, type);
+                uIUpgarde.OpenMe();
                 break;
 
         }
@@ -1459,18 +1460,18 @@ public partial class GameServer
         {
             _gameData._DataMain._listItemBag.Clear();
             _gameData._DataMain._bagLenght = message.readShort();//độ dài hành trang   byte
-            Debug.Log("sodohanhtrang:" + _gameData._DataMain._bagLenght);
+            Debug.Log("soOOhanhtrang:" + _gameData._DataMain._bagLenght);
             short count4 = message.readShort();// số đồ trong hành trang   byte
+            Debug.Log("sodohanhtrang:" + count4);
             for (short i = 0; i < count4; i++)
             {
                 Item item = new Item();
                 item._itemId = message.readShort();//id item  byte
                 item._indexUI = message.readShort();//index UI  byte
-                item._quantity = message.readInt();//qulity   byte
+                item._quantity = message.readInt();//quantity   byte
                 item._template._name = message.readUTF();//name
-                item._template._description = message.readUTF();//des
-                byte type = message.readByte();//type  
-                item._template._type = type;
+                item._template._description = message.readUTF();//des                
+                item._template._type = message.readByte();//type ;
                 item._template.ConvertTypeBody(item._template._type);              
                 byte count2 = message.readByte();//countop
                 item._itemOption = new ItemOption[count2];
@@ -1479,19 +1480,20 @@ public partial class GameServer
                     ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readByte());
                     item._itemOption[k] = option;
                 }
-                item._template._level = message.readByte();//level   byte
-                if (type <= 10)
-                {
-
-                    /*sbyte count41 = message.readSByte();// count..
-                    for (int j = 0; j < count41; j++)
-                    {
-                        message.readUTF();//
-                    }*/
-
-                }
+                item._template._level = message.readShort();//level   byte           
                 _gameData._DataMain._listItemBag.Add(item);
             }
+            if (UIManager.HasInstance)
+            {
+                var data = _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade);
+                if (data.isOpen)
+                {
+                    data.UpdateItem();
+                }
+                GameEvent.Instance.Trigger(ListEvent.UpdateItemBag.ToString());
+            }
+              
+           
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
 

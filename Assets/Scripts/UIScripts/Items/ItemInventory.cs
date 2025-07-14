@@ -36,7 +36,7 @@ namespace UIScripts.Items
         {
             base.OnInit();
             if (_item != null&&_quantity!=null )
-            {
+            {               
                 _quantity.text = _item._quantity.ToString();
             }
         }

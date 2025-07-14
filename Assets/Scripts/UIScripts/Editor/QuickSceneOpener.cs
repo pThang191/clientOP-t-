@@ -28,7 +28,7 @@ public class QuickSceneOpener : EditorWindow
         GUILayout.Space(10);
         GUILayout.Label("Run Game", EditorStyles.boldLabel);
 
-        if (GUILayout.Button("Start Game (Login Scene)"))
+        if (GUILayout.Button("Start Game (Login Scene)",GUILayout.Height(30)))
         {
             RunGameFromScene("Login");
         }
@@ -40,7 +40,7 @@ public class QuickSceneOpener : EditorWindow
         {
             GUILayout.BeginHorizontal();
 
-            if (GUILayout.Button("■ Stop Play Mode", GUILayout.Height(20)))
+            if (GUILayout.Button("■ Stop Play Mode", GUILayout.Height(30)))
             {
                 EditorApplication.isPlaying = false;
             }

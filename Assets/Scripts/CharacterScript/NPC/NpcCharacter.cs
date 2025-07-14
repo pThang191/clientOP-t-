@@ -16,6 +16,7 @@ namespace CharacterScript.NPC
         [SerializeField] private NpcAnimation _npcAnimation;
         [SerializeField] private TextMeshProUGUI _namePlayer;
         [SerializeField] private GameObject _arrow;
+        [SerializeField]private BoxCollider2D _BoxCollider2D;
         #region Character
         public void Attack(Character target)
         {
@@ -50,8 +51,10 @@ namespace CharacterScript.NPC
             base.Init();
             if (_npcAnimation == null) { _npcAnimation = GetComponentInChildren<NpcAnimation>(); }
             _npcAnimation.OnLoad();
+            transform.position = Vector3.zero;
             transform.position = new Vector2(_npcData._x, _npcData._y);
             _namePlayer.text = _npcData._nameNpc;
+           
         }
 
         protected override void OnDisable()
@@ -78,6 +81,7 @@ namespace CharacterScript.NPC
 
         protected override void OnMouseDown()
         {
+            Debug.Log("davaodayyy");
             base.OnMouseDown();
             if (UIManager.Instance.IsOpenUI) return;
             Selectobject();

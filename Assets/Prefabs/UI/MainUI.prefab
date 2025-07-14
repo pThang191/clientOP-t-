@@ -75743,8 +75743,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -352, y: 880}
-  m_SizeDelta: {x: 100, y: 100}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 130, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &140520401723906447
 CanvasRenderer:
@@ -75874,6 +75874,7 @@ MonoBehaviour:
   _mparent: {fileID: 0}
   _canvasGroup: {fileID: 86195217727905570}
   _rectTransform: {fileID: 7353434518865471765}
+  _textInfo: {fileID: 6773864390046975312}
 --- !u!1 &5396077569549792091
 GameObject:
   m_ObjectHideFlags: 0
@@ -83888,7 +83889,7 @@ MonoBehaviour:
   _pre: {fileID: 5475531308845107754}
   _item: {fileID: 1273651633054699768}
   _itemSlotList: []
-  _itemBase: []
+  _itemBaseSpawn: []
   _conten: {fileID: 771932155692757419}
   _panelYen: {fileID: 5463539151433680840}
   _panelLuongKhoa: {fileID: 5870487486263740255}
@@ -83960,7 +83961,6 @@ MonoBehaviour:
     _nameNguoiKyGui: 
   _itemSlotCurrent: {fileID: 0}
   _view: {fileID: 1991166271259756042}
-  _ListItemSpawn: []
 --- !u!1 &5908414530671800983
 GameObject:
   m_ObjectHideFlags: 0
@@ -93961,7 +93961,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &913299448532202584
 RectTransform:
   m_ObjectHideFlags: 0
@@ -93977,9 +93977,9 @@ RectTransform:
   - {fileID: 899753259225673870}
   m_Father: {fileID: 6365051179662834371}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 302.04907, y: -325}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 584.0981, y: 650}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2874305046127839889
@@ -128065,7 +128065,7 @@ MonoBehaviour:
       _strRequire: 0
     _itemId: 0
     _playerId: 0
-    _indexUI: 0
+    _indexUI: -1
     _quantity: 0
     _info: 
     _quantilyToBuy: 0
@@ -128221,11 +128221,11 @@ RectTransform:
   - {fileID: 6132813640501021949}
   m_Father: {fileID: 1383742537084165891}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 136, y: -240.99998}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -156, y: 7}
   m_SizeDelta: {x: 130, y: 130}
-  m_Pivot: {x: 0.5, y: 1}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8338731690317429899
 CanvasRenderer:
   m_ObjectHideFlags: 0

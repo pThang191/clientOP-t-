@@ -40,8 +40,12 @@ public class AddressablesBuildTool : EditorWindow
         {
             BuildUpdate();
         }
+        if (GUILayout.Button("♻️ CleanKey"))
+        {
+            CleanKeys();
+        }
 
-        GUILayout.Space(10);
+        /*GUILayout.Space(10);
         GUILayout.Label("⚙️  Settings & Utilities", EditorStyles.boldLabel);
 
         if (GUILayout.Button("📁 Open Addressables Settings"))
@@ -53,14 +57,14 @@ public class AddressablesBuildTool : EditorWindow
         {
             string logPath = Path.Combine(Addressables.BuildPath, "addressables_content_state.bin");
             EditorUtility.RevealInFinder(logPath);
-        }
-        GUILayout.Space(10);
+        }*/
+       /* GUILayout.Space(10);
         GUILayout.Label("📁 Quick Open Addressable Groups", EditorStyles.boldLabel);
 
         if (GUILayout.Button("📦 Select 'BoxCamera' Group")) SelectGroup("BoxCamera");
         if (GUILayout.Button("🗺 Select 'Map' Group")) SelectGroup("Map");
         if (GUILayout.Button("👤 Select 'NPC' Group")) SelectGroup("NPC");
-        if (GUILayout.Button("👾 Select 'Enemy' Group")) SelectGroup("Enemy");
+        if (GUILayout.Button("👾 Select 'Enemy' Group")) SelectGroup("Enemy");*/
         GUILayout.Space(10);
         GUILayout.Label("🌐 Addressables Group Switch", EditorStyles.boldLabel);
 
@@ -72,9 +76,58 @@ public class AddressablesBuildTool : EditorWindow
         {
             SwitchGroupsTo("Local");
         }
+        GUILayout.Label("▶️ Play Mode Script", EditorStyles.boldLabel);
+
+        // Lấy danh sách builder
+        var settings = AddressableAssetSettingsDefaultObject.Settings;
+        var currentIndex = settings.ActivePlayModeDataBuilderIndex;
+
+        for (int i = 0; i < settings.DataBuilders.Count; i++)
+        {
+            var builder = settings.DataBuilders[i];
+            if (builder == null) continue;
+
+            bool selected = (i == currentIndex);
+            string label = builder.name;
+
+            if (GUILayout.Toggle(selected, label, "Button"))
+            {
+                if (currentIndex != i)
+                {
+                    settings.ActivePlayModeDataBuilderIndex = i;
+                    Debug.Log($"✅ Play Mode Script set to: {label}");
+                }
+            }
+        }
 
     }
+    public  void CleanKeys()
+    {
+        var settings = AddressableAssetSettingsDefaultObject.Settings;
+        if (settings == null)
+        {
+            Debug.LogError("AddressableAssetSettings not found!");
+            return;
+        }
 
+        foreach (var group in settings.groups)
+        {
+            foreach (var entry in group.entries)
+            {
+                string path = AssetDatabase.GUIDToAssetPath(entry.guid);
+                string fileName = Path.GetFileNameWithoutExtension(path);
+
+                if (entry.address != fileName)
+                {
+                    Debug.Log($"Key changed: {entry.address} -> {fileName}");
+                    entry.SetAddress(fileName);
+                }
+            }
+        }
+
+        AssetDatabase.SaveAssets();
+        Debug.Log("✅ Addressable keys cleaned!");
+    }
     private void CleanBuild()
     {
         AddressableAssetSettings.CleanPlayerContent(AddressableAssetSettingsDefaultObject.Settings.ActivePlayerDataBuilder);
