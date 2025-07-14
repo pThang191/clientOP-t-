@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1725626105508861540}
   - component: {fileID: 7383510953754457604}
-  - component: {fileID: 5472828165654976276}
+  - component: {fileID: 4596460363828003979}
   m_Layer: 10
   m_Name: Shadow
   m_TagString: Untagged
@@ -50,6 +50,9 @@ SpriteRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 0
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -85,7 +88,7 @@ SpriteRenderer:
   m_WasSpriteAssigned: 0
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &5472828165654976276
+--- !u!114 &4596460363828003979
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -94,10 +97,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 2009883577203531730}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a8ce00e104ccb14c9c0370ddba7e371, type: 3}
+  m_Script: {fileID: 11500000, guid: 28da41b811ac90e478035c0e9fbe0839, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   character: {fileID: 0}
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 0
+  offsetY: -0.1

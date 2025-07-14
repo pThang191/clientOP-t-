@@ -131,7 +131,7 @@ namespace UIScripts.SystemUI
         }
 
         [Button("Rebuild Inventory (Dev)")]
-        public void CreateItemInventory(GameObject _conten, List<ItemSlot> _itemSlotList,List<Item> items=null )
+        public void CreateItemInventory(GameObject _conten, List<ItemSlot> _itemSlotList)
         {
             if (gameData._DataMain._bagLenght != -1)
             {
@@ -144,22 +144,41 @@ namespace UIScripts.SystemUI
                 SetNavigation(_itemSlotList);
             }
 
-            if (gameData._DataMain._listItemBag.Count > 0)
+            foreach (var bagItem in _itemSlotList)
             {
-                foreach (var bagItem in gameData._DataMain._listItemBag)
-                {
-                    var newItem = Instantiate(_item, _itemSlotList[bagItem._indexUI].transform);
-                    newItem._rectTransform.localPosition = Vector3.zero;
-                    newItem.gameObject.SetActive(true);
-                    newItem._item = bagItem;
-                    newItem.OnInit();
-                    items.Add(bagItem);
-                    _itemSlotList[bagItem._indexUI].Item = bagItem;
-                    _itemSlotList[bagItem._indexUI].ItemBase = newItem;
-                }
+                var newItem = Instantiate(_item, bagItem.transform);
+                newItem._rectTransform.localPosition = Vector3.zero;
+                bagItem.ItemBase = newItem;
             }
         }
-
+        public void CreateSlotList(GameObject _conten, List<ItemSlot> _itemSlotList)
+        {
+            if (gameData._DataMain._bagLenght != -1)
+            {
+                for (int i = _itemSlotList.Count; i < gameData._DataMain._bagLenght; i++)
+                {
+                    var newItem = Instantiate(_pre, _conten.transform);
+                    newItem.gameObject.SetActive(true);
+                    _itemSlotList.Add(newItem);
+                    var newItem1 = Instantiate(_item, newItem.transform);
+                    newItem1._rectTransform.localPosition = Vector3.zero;
+                    newItem.ItemBase = newItem1;
+                }
+                SetNavigation(_itemSlotList);
+            }
+        }
+        public void CreateItem(Item item,List<ItemSlot> _itemSlotList, List<ItemBase> items = null)
+        {
+            var newItem = Instantiate(_item,  _itemSlotList[item._indexUI].transform);
+            newItem._rectTransform.localPosition = Vector3.zero;
+            newItem.gameObject.SetActive(true);
+            newItem._item = item;
+            newItem.OnInit();
+            items.Add(newItem);
+            _itemSlotList[item._indexUI].Item = item;
+            _itemSlotList[item._indexUI].ItemBase = newItem;
+        }
+       
         #endregion
 
         #region Currency Display Animation

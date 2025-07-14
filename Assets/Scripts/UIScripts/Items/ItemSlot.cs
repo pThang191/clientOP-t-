@@ -197,7 +197,8 @@ namespace UIScripts.Items
                         item.text.text = "Bỏ ra";
                         item.button.onClick.AddListener(() =>
                         {
-                           
+                            uIManager.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.AddItem(Item);
+                            uIManager.Get<UIUpgarde>(WindowType.UI_Upgrade).RemoveItemSlot(this);
                             uIShowItem.CloseMe();
                         });
                         uIShowItem.ShowItem(uIShowItem.GetPlayerInfoStringBuilder(Item));

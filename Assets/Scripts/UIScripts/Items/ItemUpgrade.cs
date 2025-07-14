@@ -1,9 +1,11 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 namespace UIScripts.Items
 {
     public class ItemUpgrade : ItemBase
     {
+        public TextMeshProUGUI _textInfo;
         public override void OnBeginDrag(PointerEventData eventData)
         {
             base.OnBeginDrag(eventData);

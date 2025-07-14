@@ -701,7 +701,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mainCharacter: {fileID: 0}
-  _MainDataGame: {fileID: 685884792}
+  _MainDataGame: {fileID: 1187215498}
   _CanvasTextPopUp: {fileID: 1439130780}
   _rectTransformcanvas: {fileID: 1439130781}
   _idMap: 0
@@ -765,6 +765,37 @@ MonoBehaviour:
     KeyPrefab: 0
   - prefab: {fileID: 5633520213659031357, guid: 9371dc9b04b94634d86cfeb844cbc5c0, type: 3}
     KeyPrefab: 4
+--- !u!1 &1187215498
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1187215499}
+  m_Layer: 0
+  m_Name: MainData
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1187215499
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1187215498}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1388239265
 GameObject:
   m_ObjectHideFlags: 0
@@ -6617,6 +6648,7 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 385563829}
   - {fileID: 685884793}
+  - {fileID: 1187215499}
   - {fileID: 2574992009618357595}
   - {fileID: 7083692090595883727}
   - {fileID: 1439130781}

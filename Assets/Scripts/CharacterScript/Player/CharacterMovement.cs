@@ -73,6 +73,7 @@ namespace CharacterScript.Player
         {
             if (_characterPlayer._isMain)
             {
+                HandleJumpInput();
                 Sendata();
             }
             GroundCheck();
@@ -221,7 +222,7 @@ namespace CharacterScript.Player
 
         private void HandleMovementInput()
         {
-            HandleJumpInput();
+           
             HandleMovement();
 
         }

@@ -30,7 +30,8 @@ namespace UIScripts.SystemUI
         UpdatePotential,
         UpdatePointSkill,
         GetFriend,
-        GetallSkill
+        GetallSkill,
+        UpdateItemBag
     }
     public enum EnemyEvent
     {

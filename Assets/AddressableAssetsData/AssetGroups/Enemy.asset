@@ -102,8 +102,7 @@ MonoBehaviour:
   - m_GUID: 9d261db86c793e14a9f750fcdd9e17c6
     m_Address: E1
     m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
+    m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9d841d46ef3e3e541973d2c7f5fcb62b
     m_Address: E15

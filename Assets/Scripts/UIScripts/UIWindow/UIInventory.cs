@@ -11,6 +11,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using Sirenix.OdinInspector;
+using System.Linq;
 
 namespace UIScripts.UIWindow
 {
@@ -35,7 +36,7 @@ namespace UIScripts.UIWindow
 
         /// <summary>Danh sách các ItemBase hiển thị.</summary>
         [ListDrawerSettings(Expanded = true)]
-        public List<ItemBase> _itemBase;
+        public List<ItemBase> _itemBaseSpawn;
 
         /// <summary>Container nội dung hiển thị các item.</summary>
         [Title("Container & Scroll")]
@@ -93,8 +94,8 @@ namespace UIScripts.UIWindow
 
         /// <summary>Shortcut truy cập dữ liệu GameData.</summary>
         public GameData gameData => GameData.Instance;
-
-        public List<Item> _ListItemSpawn;
+        private UIManager uiManager => UIManager.Instance;
+     
 
         /// <summary>Khởi tạo Inventory (đăng ký sự kiện, load dữ liệu ban đầu).</summary>
         [Button("Khởi tạo Inventory")]
@@ -104,14 +105,15 @@ namespace UIScripts.UIWindow
             {
                 GameEvent.Instance.Subscribe(ListEvent.Currency.ToString(), UpdateCurrency);
                 GameEvent.Instance.Subscribe<Item>(ListEvent.AddItemInventory.ToString(), AddItem);
-                GameEvent.Instance.Subscribe<Item>(ListEvent.RemoveItemInventory.ToString(), RemoveItem);              
-
+                GameEvent.Instance.Subscribe<Item>(ListEvent.RemoveItemInventory.ToString(), RemoveItem);
+                GameEvent.Instance.Subscribe(ListEvent.UpdateItemBag.ToString(), UpdateInventory);
                 if (GameData.HasInstance)
                 {
                     _luongKhoa.text = $"Locked Berry: {GameData.Instance._DataMain._luongKhoa.ToString("N0", vi)}";
                     _luong.text = $"Berry: {GameData.Instance._DataMain._luong.ToString("N0", vi)}";
-                    _yen.text = $"Gold: {GameData.Instance._DataMain._yen.ToString("N0", vi)}";                
-                    UIManager.Instance.CreateItemInventory(_conten, _itemSlotList,_ListItemSpawn);
+                    _yen.text = $"Gold: {GameData.Instance._DataMain._yen.ToString("N0", vi)}";
+                    uiManager.CreateItemInventory(_conten, _itemSlotList);
+                    UpdateInventory();
                 }
             }
             catch (Exception ex)
@@ -124,7 +126,7 @@ namespace UIScripts.UIWindow
         /// <summary>Cập nhật hiển thị số dư tiền tệ trên UI khi có thay đổi.</summary>
         private void UpdateCurrency()
         {
-            UIManager.Instance.UpdateCurrency(_luongKhoa, _yen, _luong);
+            uiManager.UpdateCurrency(_luongKhoa, _yen, _luong);
            
         }
 
@@ -134,9 +136,64 @@ namespace UIScripts.UIWindow
             LayoutRebuilder.ForceRebuildLayoutImmediate(_panelLuongKhoa);
             LayoutRebuilder.ForceRebuildLayoutImmediate(_panelLuong);
         }
+        public void CleanAllData()
+        {
+            foreach (var item in _itemSlotList)
+            {              
+                item.Item=new Item();
+                item.ItemBase.gameObject.SetActive(false);
+            }
+        }
         public void UpdateInventory()
         {
+            uiManager.SelectUI(null);
+            if(_itemSlotList.Count< gameData._DataMain._bagLenght)
+            {
+                uiManager.CreateSlotList(_conten, _itemSlotList);
+            }
+            CleanAllData();
+            for (int i=0;i< gameData._DataMain._listItemBag.Count;i++)
+            {
+                var data = UIManager.Instance.Get<UIUpgarde>(WindowType.UI_Upgrade);
+                if (data != null)
+                {
+                    var it = data._ListItemSend.FirstOrDefault(x => x._indexUI == gameData._DataMain._listItemBag[i]._indexUI && x._itemId== gameData._DataMain._listItemBag[i]._itemId);
+                    if (it != null) continue;
+                    if (_itemSlotList.Count >= i)
+                    {
+                        var xz = gameData._DataMain._listItemBag[i];
+                        var value = _itemSlotList[i].ItemBase;
+                        _itemSlotList[i].Item = xz;
+                        value._item = xz;
+                        value.gameObject.SetActive(true);
+                        if (xz._quantity > 0)
+                        {
+                            value.OnInit();
+                        }
+                    }
+                }
+                else
+                {
+                    if (_itemSlotList.Count >= i)
+                    {
+                        var xz = gameData._DataMain._listItemBag[i];
+                        var value = _itemSlotList[i].ItemBase;
+                        _itemSlotList[i].Item = xz;
+                        value._item = xz;
+                        value.gameObject.SetActive(true);
+                        if (xz._quantity > 0)
+                        {
+                            value.OnInit();
+                        }
+                    }
+                }
+               
+               
+               
 
+
+
+            }        
         }
         /// <summary>Thêm vật phẩm vào inventory.</summary>
         /// <param name="item">Item cần thêm.</param>
@@ -144,31 +201,18 @@ namespace UIScripts.UIWindow
         {
             if (_itemSlotList[item._indexUI].ItemBase != null)
             {
-                int index = GameData.Instance._DataMain._listItemBag.FindIndex(x => x._indexUI == item._indexUI);
-                if (index >= 0)
-                    GameData.Instance._DataMain._listItemBag.RemoveAt(index);
-
-                Destroy(_itemSlotList[item._indexUI].ItemBase.gameObject);
-                _itemSlotList[item._indexUI].Item = new Item();
+                var newItem = _itemSlotList[item._indexUI].ItemBase;
+                newItem.transform.SetAsFirstSibling();
+                newItem._rectTransform.localPosition = Vector3.zero;
+                newItem.gameObject.SetActive(true);
+                newItem._item = item;
+                newItem.OnInit();
+                _itemSlotList[item._indexUI].Item = item;
+                _currentItemSelect = null;
+                UIManager.Instance.SelectUI(null);
             }
 
-            var newItem = Instantiate(_item, _itemSlotList[item._indexUI].transform);
-            newItem.transform.SetAsFirstSibling();
-            newItem._rectTransform.localPosition = Vector3.zero;
-            newItem.gameObject.SetActive(true);
-            newItem._item = item;
-            newItem.OnInit();
-
-            _itemSlotList[item._indexUI].Item = item;
-            _itemSlotList[item._indexUI].ItemBase = newItem;
-            GameData.Instance._DataMain._listItemBag.Add(item);
-
-            _currentItemSelect = null;
-            UIManager.Instance.SelectUI(null);
-
-            
-
-            GameEvent.Instance.Trigger(ListEvent.UpdatePoint.ToString());
+                           
         }
 
         /// <summary>Xóa vật phẩm khỏi inventory.</summary>
@@ -177,14 +221,14 @@ namespace UIScripts.UIWindow
         {
             if (_itemSlotList[item._indexUI].ItemBase != null)
             {
-                Destroy(_itemSlotList[item._indexUI].ItemBase.gameObject);
+                _itemSlotList[item._indexUI].ItemBase.gameObject.SetActive(false);
                 _itemSlotList[item._indexUI].Item = new Item();
                 _currentItemSelect = null;
                 UIManager.Instance.SelectUI(null);
 
-                int index = GameData.Instance._DataMain._listItemBag.FindIndex(x => x._indexUI == item._indexUI);
+              /*  int index = GameData.Instance._DataMain._listItemBag.FindIndex(x => x._indexUI == item._indexUI);
                 if (index >= 0)
-                    GameData.Instance._DataMain._listItemBag.RemoveAt(index);
+                    GameData.Instance._DataMain._listItemBag.RemoveAt(index);*/
             }
             GameEvent.Instance.Trigger(ListEvent.UpdatePoint.ToString());
         }

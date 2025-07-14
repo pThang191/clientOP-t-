@@ -109,11 +109,9 @@ public partial class GameController : MonoBehaviour
                 Instantiate(_mainUI);
             }
             _boxMap2.Init();
-            await UIDelaySystem.WaitUntil(() => _boxMap2.iscomplete, this);
-
-            LoadDaTaMap();
+          
             Physics2D.IgnoreLayerCollision(7, 7);
-           // Physics2D.IgnoreLayerCollision(6, 8);
+            Physics2D.IgnoreLayerCollision(6, 10);
             //Physics2D.IgnoreLayerCollision(6, 9);
             //Physics2D.IgnoreLayerCollision(6, 10);
             //Physics2D.IgnoreLayerCollision(8, 10);
@@ -124,6 +122,9 @@ public partial class GameController : MonoBehaviour
             _gameEvent.Subscribe<Waypoint>(ListEventGame.Game_LoadBox.ToString(), LoadBox);
             _gameEvent.Subscribe(ListEventGame.Game_LoadMap.ToString(), LoadDaTaMap);
             _gameEvent.Subscribe<Character>(ListEventGame.Game_SelectTarget.ToString(),TargetController.Instance.TarGetNow);
+            await UIDelaySystem.WaitUntil(() => _boxMap2.iscomplete, this);
+
+            LoadDaTaMap();
             foreach (var data in GameData.Instance._CharacterInMap)
             {
                 PlayerJoinMap(data);
