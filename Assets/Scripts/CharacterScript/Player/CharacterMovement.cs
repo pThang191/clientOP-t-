@@ -59,9 +59,8 @@ namespace CharacterScript.Player
         {
 
             if (_characterPlayer._isMain)
-            {
-
-                if (_characterPlayer._CharData._isDie) return;
+            {              
+                if (_characterPlayer._CharData._isDie|| UIManager.Instance.IsOpenUI) return;
                 MainMove();
             }
             else
@@ -73,6 +72,7 @@ namespace CharacterScript.Player
         {
             if (_characterPlayer._isMain)
             {
+                if (_characterPlayer._CharData._isDie || UIManager.Instance.IsOpenUI) return;
                 HandleJumpInput();
                 Sendata();
             }
@@ -343,7 +343,7 @@ namespace CharacterScript.Player
 
                 if (direction != Vector2.zero)
                 {
-                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
+                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true,0,0.8f);
                     if (moveX != 0) HandleDirection(moveX);
                 }
                 else if (_inputController.GetMove() == 6)

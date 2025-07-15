@@ -4832,8 +4832,13 @@ MonoBehaviour:
   _SkillSystem: {fileID: 1781589586142156950}
   _ActionSkill: {fileID: 7453409948694942961}
   _isMain: 1
+  _Canvas: {fileID: 0}
   _arrow: {fileID: 4853835432874661186}
   _name: {fileID: 972298550080216645}
+  popupText: {fileID: 0}
+  displayDuration: 3
+  popup: {fileID: 0}
+  backgroundpopup: {fileID: 0}
 --- !u!212 &5888919945117928295
 SpriteRenderer:
   m_ObjectHideFlags: 0

@@ -53,7 +53,7 @@ namespace CharacterScript.Player
         {
             _skeletonAnimation = GetComponent<SkeletonAnimation>();
             _renderer = GetComponent<Renderer>();
-           // ChangeSkinFull(3, 2, 1);
+          // ChangeSkinFull(3, 2, 1);
         }
         #region Event
         private void HandleSpineStart(Spine.TrackEntry trackEntry)
@@ -84,12 +84,15 @@ namespace CharacterScript.Player
                 switch (id)
                 {
                     case 0:
-                        //animationName = "base/" + playerAnimationState.ToString();
-                        animationName =  playerAnimationState.ToString();
+
+                        animationName = "Default/" + playerAnimationState.ToString();
+                        //animationName =  playerAnimationState.ToString();
+                       //animationName = "base/" + playerAnimationState.ToString();
                         break;
                     case 1:
+                        animationName = "Default/" + playerAnimationState.ToString();
                         //animationName = "base/" + playerAnimationState.ToString();
-                        animationName = playerAnimationState.ToString();
+                       // animationName = playerAnimationState.ToString();
                         break;
                 }
 
@@ -100,7 +103,7 @@ namespace CharacterScript.Player
                     {
                         _currentStatus = animationName;
                         var entry = _skeletonAnimation.AnimationState.SetAnimation(t, animationName, loop);
-                        entry.MixDuration = 0f;
+                        //entry.MixDuration = 0f;
                         _skeletonAnimation.timeScale = timescale;
                        
                        
