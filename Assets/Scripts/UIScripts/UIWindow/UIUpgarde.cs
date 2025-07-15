@@ -284,6 +284,39 @@ namespace UIScripts.UIWindow
                     }
                     
                     break;
+                case TypeUpgarade.FrameUpgrageItem:
+                    
+                    foreach (var item in GameData.Instance._DataMain._listItemBag)
+                    {
+                        if (item._indexUI == _ItemUpgrage.Item._indexUI
+                            || item._indexUI == _UpgrageStone.Item._indexUI
+                            || item._indexUI == _luckyStone.Item._indexUI
+                            || item._indexUI == _ProtectionStone.Item._indexUI)
+                        {
+
+                            UpdateItemFrameUpgrageItem(item);
+                           
+                        }
+                    }
+                    if (_UpgrageStone.Item._indexUI > gameData._DataMain._listItemBag.Count)
+                    {
+                        _ListItemSend.Remove(_UpgrageStone.Item);
+                        _listItemBaseUpgrade.Remove(_UpgrageStone.ItemBase);
+                        Destroy(_UpgrageStone.ItemBase.gameObject);
+                    }
+                    if (_luckyStone.Item._indexUI > gameData._DataMain._listItemBag.Count)
+                    {
+                        _ListItemSend.Remove(_luckyStone.Item);
+                        _listItemBaseUpgrade.Remove(_luckyStone.ItemBase);
+                        Destroy(_luckyStone.ItemBase.gameObject);
+                    }
+                    if (_ProtectionStone.Item._indexUI > gameData._DataMain._listItemBag.Count)
+                    {
+                        _ListItemSend.Remove(_ProtectionStone.Item);
+                        _listItemBaseUpgrade.Remove(_ProtectionStone.ItemBase);
+                        Destroy(_ProtectionStone.ItemBase.gameObject);
+                    }
+                    break;
             }
         }
         //ghepda
@@ -411,7 +444,80 @@ namespace UIScripts.UIWindow
 
         public void UpdateItemFrameUpgrageItem(Item item)
         {
-
+            if (item._indexUI == _ItemUpgrage.Item._indexUI)
+            {
+                if (_ItemUpgrage.Item._itemId != item._itemId)
+                {
+                    _ListItemSend.Remove(item);
+                    _listItemBaseUpgrade.Remove(_ItemUpgrage.ItemBase);
+                    Destroy(_ItemUpgrage.ItemBase.gameObject);
+                }
+                else
+                {
+                    _ListItemSend.Remove(_ItemUpgrage.Item);
+                    _ItemUpgrage.Item = item;
+                    _ItemUpgrage.ItemBase._item = item;
+                    _ListItemSend.Add(item);
+                    ItemUpgrade itemUpgrade = _ItemUpgrage.ItemBase.GetComponent<ItemUpgrade>();
+                    itemUpgrade._textInfo.text = $"{item._quantity}";
+                }
+            }
+            if (item._indexUI == _UpgrageStone.Item._indexUI)
+            {
+                if (_UpgrageStone.Item._itemId != item._itemId)
+                {
+                    _ListItemSend.Remove(item);
+                    _listItemBaseUpgrade.Remove(_UpgrageStone.ItemBase);
+                    Destroy(_UpgrageStone.ItemBase.gameObject);
+                }
+                else
+                {
+                    _ListItemSend.Remove(_UpgrageStone.Item);
+                    _UpgrageStone.Item = item;
+                    _UpgrageStone.ItemBase._item = item;
+                    _ListItemSend.Add(item);
+                    ItemUpgrade itemUpgrade = _UpgrageStone.ItemBase.GetComponent<ItemUpgrade>();
+                    itemUpgrade._textInfo.text = $"{item._quantity}";
+                }
+            }
+            if (item._indexUI == _luckyStone.Item._indexUI)
+            {
+                if (_luckyStone.Item._itemId != item._itemId)
+                {
+                    _ListItemSend.Remove(item);
+                    _listItemBaseUpgrade.Remove(_luckyStone.ItemBase);
+                    Destroy(_luckyStone.ItemBase.gameObject);
+                }
+                else
+                {
+                    _ListItemSend.Remove(_luckyStone.Item);
+                    _luckyStone.Item = item;
+                    _luckyStone.ItemBase._item = item;
+                    _ListItemSend.Add(item);
+                    ItemUpgrade itemUpgrade = _luckyStone.ItemBase.GetComponent<ItemUpgrade>();
+                    itemUpgrade._textInfo.text = $"{item._quantity}";
+                }
+            }
+            if (item._indexUI == _ProtectionStone.Item._indexUI)
+            {
+                Debug.Log("Chayvo:da bao ve:");
+                if (_ProtectionStone.Item._itemId != item._itemId)
+                {
+                    _ListItemSend.Remove(item);
+                    _listItemBaseUpgrade.Remove(_ProtectionStone.ItemBase);
+                    Destroy(_ProtectionStone.ItemBase.gameObject);
+                    
+                }
+                else
+                {
+                    _ListItemSend.Remove(_ProtectionStone.Item);
+                    _ProtectionStone.Item = item;
+                    _ProtectionStone.ItemBase._item = item;
+                    _ListItemSend.Add(item);
+                    ItemUpgrade itemUpgrade = _ProtectionStone.ItemBase.GetComponent<ItemUpgrade>();
+                    itemUpgrade._textInfo.text = $"{item._quantity}";
+                }
+            }
         }
         //Đục lỗ trang bị
         //Khảm ngọc trang bị

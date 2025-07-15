@@ -797,6 +797,7 @@ public partial class GameServer
         int type = message.readSByte();//0 thatbai 1 thanhcong
         string info = message.readUTF();
         MainLog.Log($"case 71 nhận: {type}", info, ReadColor.Blue);
+        GameServer.gI().UpdateBag();
         switch (type)
         {
             case 0:
@@ -2001,6 +2002,11 @@ public partial class GameServer
             messageChat.level = _charData._level;//level
             messageChat.role = -1;
             messageChat.IsInviteParty = false;
+            CharacterPlayer player = GameController.Instance.FindPlayerInMap(playerid);
+            if (player != null)
+            {
+                player.ShowText(textchat);
+            }
             _Uimanager.Get<UIChatHUD>(WindowType.UI_ChatHUD).SetChatArea(messageChat);
 
         }
