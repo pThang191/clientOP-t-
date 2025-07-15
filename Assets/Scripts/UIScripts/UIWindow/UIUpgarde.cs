@@ -103,9 +103,10 @@ namespace UIScripts.UIWindow
             switch (_TypeUpgarade)
             {
                 case TypeUpgarade.FrameUpgrageStone:
-                    AddItemMainStone(item);
-                                   
-
+                    AddItemMainStone(item);                                 
+                    break;
+                case TypeUpgarade.FrameUpgrageItem:
+                    AddItemToMainUpgrage(item);
                     break;
             }
             UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.RemoveItem(item);
@@ -142,7 +143,7 @@ namespace UIScripts.UIWindow
             switch (_typeSend)
             {
                 case 0:
-                    return type == 8;
+                    return type is 8 or 10 or 11 || type>=1 && type<=6;
 
                 case 1:
                     return (type == 20 || typeBody != -1) && count < 2;
@@ -152,7 +153,6 @@ namespace UIScripts.UIWindow
 
                 case 3:
                     return typeBody != -1;
-
                 case 4:
                     return type == 18;
 
@@ -189,7 +189,8 @@ namespace UIScripts.UIWindow
             if (slot.ItemBase != null)
             {
                 _ListItemSend.Remove(slot.Item);
-                _listItemBaseUpgrade.Remove(slot.ItemBase);             
+                _listItemBaseUpgrade.Remove(slot.ItemBase); 
+                Debug.Assert(slot.Item != null);
                 Destroy(slot.ItemBase.gameObject);
             }
 
@@ -321,13 +322,99 @@ namespace UIScripts.UIWindow
             }
             else
             {
+                _ListItemSend.Remove(_Stone.Item);
                 _Stone.Item = item;
                 _Stone.ItemBase._item = item;
+                _ListItemSend.Add(item);
                 ItemUpgrade itemUpgrade = _Stone.ItemBase.GetComponent<ItemUpgrade>();
                 itemUpgrade._textInfo.text = $"{item._quantity}/3";
             }
             
         }
+        //Nâng Cấp Trang Bị
+        public void AddItemToMainUpgrage(Item item)
+        {
+            var newItemUI = Instantiate(_itemUpgradePre);
+            switch (item._template._type)
+            {
+                case 8:
+                    if (_UpgrageStone.ItemBase != null)
+                    {
+                        if (_UpgrageStone.Item._indexUI != item._indexUI)
+                        {
+                            _ListItemSend.Remove(_UpgrageStone.Item);
+                            _listItemBaseUpgrade.Remove(_UpgrageStone.ItemBase);
+                            UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.AddItem(_UpgrageStone.Item);
+                            Destroy(_UpgrageStone.ItemBase.gameObject);
+                        }
+                    }
+                    newItemUI.gameObject.transform.SetParent(_UpgrageStone.gameObject.transform, false);
+                    _UpgrageStone.ItemBase = newItemUI;
+                    _UpgrageStone.Item = item;
+
+                    break;
+                case 10:
+                    if (_ProtectionStone.ItemBase != null)
+                    {
+                        if (_ProtectionStone.Item._indexUI != item._indexUI)
+                        {
+                            _ListItemSend.Remove(_ProtectionStone.Item);
+                            _listItemBaseUpgrade.Remove(_ProtectionStone.ItemBase);
+                            UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.AddItem(_ProtectionStone.Item);
+                            Destroy(_ProtectionStone.ItemBase.gameObject);
+                        }
+                    }
+                    newItemUI.gameObject.transform.SetParent(_ProtectionStone.gameObject.transform, false);
+                    _ProtectionStone.ItemBase = newItemUI;
+                    _ProtectionStone.Item = item;
+                    break;
+                case 11:
+                    if (_luckyStone.ItemBase != null)
+                    {
+                        if (_luckyStone.Item._indexUI != item._indexUI)
+                        {
+                            _ListItemSend.Remove(_luckyStone.Item);
+                            _listItemBaseUpgrade.Remove(_luckyStone.ItemBase);
+                            UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.AddItem(_luckyStone.Item);
+                            Destroy(_luckyStone.ItemBase.gameObject);
+                        }
+                    }
+                    newItemUI.gameObject.transform.SetParent(_luckyStone.gameObject.transform, false);
+                    _luckyStone.ItemBase = newItemUI;
+                    _luckyStone.Item = item;
+                    break;
+                case >=1 and <=6:
+                    if (_ItemUpgrage.ItemBase != null)
+                    {
+                        if (_ItemUpgrage.Item._indexUI != item._indexUI)
+                        {
+                            _ListItemSend.Remove(_ItemUpgrage.Item);
+                            _listItemBaseUpgrade.Remove(_ItemUpgrage.ItemBase);
+                            UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.AddItem(_ItemUpgrage.Item);
+                            Destroy(_ItemUpgrage.ItemBase.gameObject);
+                        }
+                    }
+                    newItemUI.gameObject.transform.SetParent(_ItemUpgrage.gameObject.transform, false);
+                    _ItemUpgrage.ItemBase = newItemUI;
+                    _ItemUpgrage.Item = item;
+                    break;
+            }                       
+            newItemUI._item = item;          
+            newItemUI.OnInit();
+            newItemUI._textInfo.text=$"{item._quantity}";
+            newItemUI._textInfo.gameObject.SetActive(true);
+            newItemUI._rectTransform.localPosition = Vector3.zero;
+            newItemUI.gameObject.SetActive(true);           
+            _ListItemSend.Add(item);
+            _listItemBaseUpgrade.Add(newItemUI);
+        }
+
+        public void UpdateItemFrameUpgrageItem(Item item)
+        {
+
+        }
+        //Đục lỗ trang bị
+        //Khảm ngọc trang bị
         public void Hide()
         {
             UIManager.Instance.SelectUI(null);
@@ -339,6 +426,7 @@ namespace UIScripts.UIWindow
             _listItemBaseUpgrade.Clear();
            UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.UpdateInventory();
             if (_Stone.ItemBase != null) { Destroy(_Stone.ItemBase.gameObject); }
+            GameServer.gI().UpdateBag();
         }
         public override void OnPointerClick(PointerEventData pointerEventData)
         {

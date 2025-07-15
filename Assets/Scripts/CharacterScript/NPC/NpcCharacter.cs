@@ -7,6 +7,7 @@ using TMPro;
 using UIScripts.SystemUI;
 using Unity.VisualScripting;
 using UnityEngine;
+
 namespace CharacterScript.NPC
 {
     public class NpcCharacter : Character, IAttackable, ISelect
@@ -22,7 +23,7 @@ namespace CharacterScript.NPC
         {
 
         }
-
+     
         public void Selectobject()
         {
             if (TargetController.Instance._targetNow == this && !UIManager.Instance.IsOpenUI)
@@ -45,7 +46,10 @@ namespace CharacterScript.NPC
         {
             base.DoUpdate();
         }
-
+        private void Update()
+        {
+           
+        }
         public override void Init()
         {
             base.Init();
@@ -53,8 +57,10 @@ namespace CharacterScript.NPC
             _npcAnimation.OnLoad();
             transform.position = Vector3.zero;
             transform.position = new Vector2(_npcData._x, _npcData._y);
-            _namePlayer.text = _npcData._nameNpc;
+            transform.position = new Vector3(transform.position.x + 0.1f, transform.position.y, transform.position.z);
+           _namePlayer.text = _npcData._nameNpc;
            
+
         }
 
         protected override void OnDisable()

@@ -289,7 +289,7 @@ namespace UIScripts.UIOverlay
                 sb.AppendLine("Thuộc Tính:");
                 foreach (var option in item._itemOption)
                 {
-                    if (option?._optionTemplate == null || option._optionTemplate.id == 81) continue;
+                    if (option?._optionTemplate == null || option._optionTemplate.id == 8) continue;
 
                     string name = option._optionTemplate.name.Replace("#", option._param.ToString());
                     string color = option._active == 1 ? ReadColor.Blue : ReadColor.WhiteFade;

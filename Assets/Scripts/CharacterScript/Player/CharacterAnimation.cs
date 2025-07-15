@@ -53,7 +53,7 @@ namespace CharacterScript.Player
         {
             _skeletonAnimation = GetComponent<SkeletonAnimation>();
             _renderer = GetComponent<Renderer>();
-            ChangeSkinFull(3, 2, 1);
+           // ChangeSkinFull(3, 2, 1);
         }
         #region Event
         private void HandleSpineStart(Spine.TrackEntry trackEntry)
@@ -84,10 +84,12 @@ namespace CharacterScript.Player
                 switch (id)
                 {
                     case 0:
-                        animationName = "base/" + playerAnimationState.ToString();
+                        //animationName = "base/" + playerAnimationState.ToString();
+                        animationName =  playerAnimationState.ToString();
                         break;
                     case 1:
-                        animationName = "base/" + playerAnimationState.ToString();
+                        //animationName = "base/" + playerAnimationState.ToString();
+                        animationName = playerAnimationState.ToString();
                         break;
                 }
 
