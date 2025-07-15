@@ -1,13 +1,16 @@
 ﻿using CharacterScript.Base;
 using CharacterScript.Interface;
+using Cysharp.Threading.Tasks;
 using Data;
 using Sirenix.OdinInspector;
 using System.Collections.Generic;
 using System.ComponentModel;
+using System.Threading;
 using TMPro;
 using UIScripts.SystemUI;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UI;
 using UnityEngine.UIElements;
 namespace CharacterScript.Player
 {
@@ -26,16 +29,46 @@ namespace CharacterScript.Player
         public bool _isMain;
         #endregion
         #region Gameobject
+        public Canvas _Canvas;
         [SerializeField]private GameObject _arrow;
         [SerializeField]private TextMeshProUGUI _name;
+        public TextMeshProUGUI popupText;
+        public float displayDuration = 3f;
+        public RectTransform popup;
+        public RectTransform backgroundpopup;
+        private CancellationTokenSource cts;
         #endregion
-      
+
         protected override void Awake()
         {
             base.Awake();
+            popup.gameObject.SetActive(false);
+        }
+        public void ShowText(string text)
+        {
+            popupText.text = text;         
+            popup.gameObject.SetActive(true);
+            LayoutRebuilder.ForceRebuildLayoutImmediate(popupText.rectTransform);
+            LayoutRebuilder.ForceRebuildLayoutImmediate(backgroundpopup);
+            LayoutRebuilder.ForceRebuildLayoutImmediate(popup);
+            cts?.Cancel();
+            cts = new CancellationTokenSource();
 
+            HideLaterAsync(cts.Token).Forget();
         }
 
+        private async UniTaskVoid HideLaterAsync(CancellationToken token)
+        {
+            try
+            {
+                await UniTask.Delay((int)(displayDuration * 1000), cancellationToken: token);
+                popup.gameObject.SetActive(false);
+            }
+            catch
+            {
+                // Bị cancel → không làm gì cả
+            }
+        }
         public override void DoUpdate()
         {
             base.DoUpdate();
@@ -45,6 +78,7 @@ namespace CharacterScript.Player
             if (_Animation.GetSorting() != sorting)
             {
                 _Animation.ChangeSorting(sorting);
+                _Canvas.sortingOrder = sorting;
             }
 
         }
