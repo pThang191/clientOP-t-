@@ -190,6 +190,7 @@ namespace CharacterScript.Player
                     rb.gravityScale = 0;
                     rb.linearVelocity = new Vector2(0, 0f);
                 }
+                jumpCount = 0;
             }
 
             if (collision.gameObject.CompareTag("GroundC"))
@@ -204,6 +205,7 @@ namespace CharacterScript.Player
                     rb.gravityScale = 0;
                     rb.linearVelocity = new Vector2(0, 0f);
                 }
+                jumpCount = 0;
             }
         }
         private void OnTriggerStay2D(Collider2D collision)
@@ -235,24 +237,50 @@ namespace CharacterScript.Player
         }
         private void HandleJumpInput()
         {
-            if (currentGround!=null && _inputController.GetMove() == 5 && !isJumping )
+            if (currentGround!=null && _inputController.GetMove() == 5 )
             {
-                jumpPosition = currentGround.CompareTag("GroundB")
-                    ? Vector3.positiveInfinity
-                    : transform.position;
+                if (!isJumping)
+                {
+                    jumpPosition = currentGround.CompareTag("GroundB")
+                   ? Vector3.positiveInfinity
+                   : transform.position;
 
-                _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerJump, true);
+                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerJump, true);
 
-                if (_inputController.GetMove() == 1 || _inputController.GetMove() == 2)
-                    HandleDirection(_inputController.GetMove() == 1 ? -1 : 1);
-                rb.linearVelocity = Vector2.zero;
-                rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
-                isJumping = true;
-                rb.bodyType = RigidbodyType2D.Dynamic;
-                rb.gravityScale = 3;
-                float x = _parentAnimation.transform.localScale.x >= 0 ? 1f : -1f;
-                GameServer.gI().OnSendCharMove(5, transform.position, (short)x);
-                return;
+                    if (_inputController.GetMove() == 1 || _inputController.GetMove() == 2)
+                        HandleDirection(_inputController.GetMove() == 1 ? -1 : 1);
+                    rb.linearVelocity = Vector2.zero;
+                    rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+                    isJumping = true;
+                    rb.bodyType = RigidbodyType2D.Dynamic;
+                    rb.gravityScale = 3;
+                    float x = _parentAnimation.transform.localScale.x >= 0 ? 1f : -1f;
+                    GameServer.gI().OnSendCharMove(5, transform.position, (short)x);
+                    return;
+                }
+                else
+                {
+                    if (jumpCount < 1)
+                    {
+                        if (Input.GetKeyDown(KeyCode.K))
+                        {
+                            _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerDoubleJump, true);
+                            if (_inputController.GetMove() == 1 || _inputController.GetMove() == 2)
+                                HandleDirection(_inputController.GetMove() == 1 ? -1 : 1);
+                            rb.linearVelocity = Vector2.zero;
+                            rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+                            isJumping = true;
+                            rb.bodyType = RigidbodyType2D.Dynamic;
+                            rb.gravityScale = 3;
+                            float x = _parentAnimation.transform.localScale.x >= 0 ? 1f : -1f;
+                            GameServer.gI().OnSendCharMove(5, transform.position, (short)x);
+                            jumpCount++;
+                        }
+                        
+                    }
+
+                }
+               
             }
             if (isJumping)
             {
@@ -268,6 +296,7 @@ namespace CharacterScript.Player
                         rb.linearVelocity = Vector2.zero;
                         transform.position = new Vector3(transform.position.x, jumpPosition.y, transform.position.z);
                         jumpPosition = new Vector3(-1000, -1000, -1000);
+                        jumpCount = 0;
                     }
                 }
                 else
@@ -347,7 +376,7 @@ namespace CharacterScript.Player
 
         public void Sendata()
         {
-            if (_characterPlayer._Animation._currentStatus == "base/" + PlayerAnimationState.PlayerIdle.ToString())
+            if (_characterPlayer._Animation._currentStatus == /*"base/" +*/ PlayerAnimationState.PlayerIdle.ToString())
             {
                 if (canSendIdle)
                 {

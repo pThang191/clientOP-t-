@@ -89,7 +89,7 @@ namespace UIScripts.UIWindow
         [FoldoutGroup("Runtime Data")]
         [ReadOnly]
         public GameObject _view;
-
+        [SerializeField] private Button _SortInventory;
         private readonly CultureInfo vi = new CultureInfo("vi-VN");
 
         /// <summary>Shortcut truy cập dữ liệu GameData.</summary>
@@ -107,6 +107,7 @@ namespace UIScripts.UIWindow
                 GameEvent.Instance.Subscribe<Item>(ListEvent.AddItemInventory.ToString(), AddItem);
                 GameEvent.Instance.Subscribe<Item>(ListEvent.RemoveItemInventory.ToString(), RemoveItem);
                 GameEvent.Instance.Subscribe(ListEvent.UpdateItemBag.ToString(), UpdateInventory);
+                _SortInventory.onClick.AddListener(() => { GameServer.gI().UpdateBag(); });
                 if (GameData.HasInstance)
                 {
                     _luongKhoa.text = $"Locked Berry: {GameData.Instance._DataMain._luongKhoa.ToString("N0", vi)}";

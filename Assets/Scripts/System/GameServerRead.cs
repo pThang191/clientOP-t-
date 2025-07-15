@@ -480,6 +480,11 @@ public partial class GameServer
                     ChangeTypePK(message);
                 }
                 break;
+            case 82:
+                {
+
+                }
+            break;
 
         }
     }
@@ -833,8 +838,20 @@ public partial class GameServer
         if (uIUpgarde == null) return;
         switch (type)
         {
+            case 0:
+                uIUpgarde.Set(TypeUpgarade.FrameUpgrageItem, title, type);
+                uIUpgarde.OpenMe();
+                break;
+            case 1:
+                uIUpgarde.Set(TypeUpgarade.FramePunchingEquipment, title, type);
+                uIUpgarde.OpenMe();
+                break;
             case 2 :
                 uIUpgarde.Set(TypeUpgarade.FrameUpgrageStone, title, type);
+                uIUpgarde.OpenMe();
+                break;
+            case 3 :
+                uIUpgarde.Set(TypeUpgarade.FrameGemStone, title, type);
                 uIUpgarde.OpenMe();
                 break;
 

@@ -68,11 +68,11 @@ public class AddressablesBuildTool : EditorWindow
         GUILayout.Space(10);
         GUILayout.Label("🌐 Addressables Group Switch", EditorStyles.boldLabel);
 
-        if (GUILayout.Button("🔁 Set All Groups to Remote (Except Default)"))
+        if (GUILayout.Button("🔁 Set All Groups to Remote"))
         {
             SwitchGroupsTo("Remote");
         }
-        if (GUILayout.Button("📦 Set All Groups to Local (Except Default)"))
+        if (GUILayout.Button("📦 Set All Groups to Local"))
         {
             SwitchGroupsTo("Local");
         }

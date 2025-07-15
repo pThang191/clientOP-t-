@@ -68,7 +68,7 @@ public class Item
         {
             foreach (var option in _itemOption)
             {
-                if (option._optionTemplate.id == 81)
+                if (option._optionTemplate.id == 8)
                 {
                     return option._param;
                 }

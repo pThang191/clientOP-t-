@@ -976,6 +976,24 @@ public partial class GameServer
         }
 
     }
+    public void UpdateBag()
+    {
+        Message message = null;
+
+        try
+        {
+            message = new Message(82);           
+            session.SendMessage(message);
+        }
+        catch (Exception ex)
+        {
+            MainLog.LogError($"Lỗi gửi Key 82", ex.ToString(), ReadColor.Coral);
+        }
+        finally
+        {
+            message.cleanup();
+        }
+    }
     /// <summary>Gửi yêu cầu nâng cấp vật phẩm</summary>
     /// <param name="action">0 - nâng cấp, 1 - chuyển hóa</param>
     /// <param name="items">Danh sách vật phẩm sử dụng</param>
