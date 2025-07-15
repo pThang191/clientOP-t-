@@ -796,8 +796,7 @@ public partial class GameServer
     {
         int type = message.readSByte();//0 thatbai 1 thanhcong
         string info = message.readUTF();
-        MainLog.Log($"case 71 nhận: {type}", info, ReadColor.Blue);
-        GameServer.gI().UpdateBag();
+        MainLog.Log($"case 71 nhận: {type}", info, ReadColor.Blue);        
         switch (type)
         {
             case 0:

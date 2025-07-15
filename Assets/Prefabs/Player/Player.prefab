@@ -520,7 +520,7 @@ MonoBehaviour:
   _skeletonAnimation: {fileID: 7558087179300026473}
   _renderer: {fileID: 393415213006654377}
   _characterPlayer: {fileID: 6430782054032887456}
-  _defaultSkeletonDataAsset: {fileID: 11400000, guid: 98b39db87b371664a938e40b1016361e, type: 2}
+  _defaultSkeletonDataAsset: {fileID: 11400000, guid: 65137f7a013e7b944b2e7bbee447431a, type: 2}
   _isSkill: 0
   _currentStatus: 
 --- !u!23 &393415213006654377
@@ -546,7 +546,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: caaebadd5de212942be5f1b924dea114, type: 2}
+  - {fileID: 2100000, guid: 248126f1340d8af499024495fbaccfe0, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -580,7 +580,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skeletonDataAsset: {fileID: 11400000, guid: 98b39db87b371664a938e40b1016361e, type: 2}
+  skeletonDataAsset: {fileID: 11400000, guid: 6d1359a26eec77b49b2a0873507d3f43, type: 2}
   initialSkinName: 
   fixPrefabOverrideViaMeshFilter: 2
   initialFlipX: 0
@@ -608,7 +608,7 @@ MonoBehaviour:
   physicsMovementRelativeTo: {fileID: 0}
   updateTiming: 1
   unscaledTime: 0
-  _animationName: PlayerIdle
+  _animationName: Default/PlayerFall
   loop: 1
   timeScale: 1
 --- !u!33 &1714054303189559389
@@ -1534,6 +1534,10 @@ PrefabInstance:
       propertyPath: spriteRenderer
       value: 
       objectReference: {fileID: 2385570256943869118}
+    - target: {fileID: 4596460363828003979, guid: 99f7a6ff1ceed4f4eb933e8ba1cd2ae6, type: 3}
+      propertyPath: characterPlayer
+      value: 
+      objectReference: {fileID: 6430782054032887456}
     - target: {fileID: 7383510953754457604, guid: 99f7a6ff1ceed4f4eb933e8ba1cd2ae6, type: 3}
       propertyPath: m_Size.x
       value: 0.2
