@@ -88,8 +88,8 @@ public partial class GameServer
                     {
                         _Uimanager.CloseAllWindow();
                         _Uimanager.CloseAllOverlay();
-                        _Uimanager.Get<UILoading>(WindowType.UI_Loading).OpenMe();
-                        GameEvent.Instance.Trigger(ListEventGame.Game_LoadMap.ToString());
+                       // _Uimanager.Get<UILoading>(WindowType.UI_Loading).OpenMe();
+                       // GameEvent.Instance.Trigger(ListEventGame.Game_LoadMap.ToString());
                     }
                 }
                 break;
@@ -1342,7 +1342,7 @@ public partial class GameServer
             _gameData._DataMain._hpFull = message.readInt();//HpFull  
             _gameData._DataMain._mpFull = message.readInt(); // MpFull            
             _gameData._DataMain._damageFull = message.readInt();//DamageFull 
-            _gameData._DataMain._defFull = message.readShort();//DefenceFull            
+            _gameData._DataMain._defFull = message.readInt();//DefenceFull            
             _gameData._DataMain._critFull = message.readShort();//CritFull    
             _gameData._DataMain._DamagecritFull = message.readInt();//CritFull    
             _gameData._DataMain._dodge = message.readShort();//DefenceFull        

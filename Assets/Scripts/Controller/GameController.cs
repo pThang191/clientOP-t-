@@ -199,7 +199,7 @@ public partial class GameController : MonoBehaviour
             {
                 GameObject newo = Instantiate(_prefabManager.GetPrefab(KeyPrefab.Player.ToString()));              
                 _mainCharacter = newo.GetComponentInChildren<CharacterPlayer>();
-               
+                Debug.Log("vi tri:" + _mainCharacter.transform.position);
             }
             _mainCharacter.transform.SetParent(_MainDataGame.transform, false);
             _mainCharacter._CharData = GameData.Instance._DataMain;
@@ -208,7 +208,8 @@ public partial class GameController : MonoBehaviour
             _mainCharacter.Init();
             _mainCharacter.SetBoxMain(false);
             _mainCharacter.gameObject.SetActive(true);
-            _mainCharacter.transform.position = new Vector2(GameData.Instance._DataMain._x, GameData.Instance._DataMain._x);
+            _mainCharacter.transform.position = new Vector2(GameData.Instance._DataMain._x, GameData.Instance._DataMain._y);
+            Debug.Log("vi tri:" + _mainCharacter.transform.position);
         }
         catch (Exception ex)
         {
