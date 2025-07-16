@@ -1,0 +1,549 @@
+fileFormatVersion: 2
+guid: 8ee49cccbb7d1c847a70b1e73b5320c4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8167171433508566601
+    second: nu hai tac_0
+  - first:
+      213: -3608836249929818062
+    second: nu hai tac_1
+  - first:
+      213: -318261807458935422
+    second: nu hai tac_2
+  - first:
+      213: 6207071478307030659
+    second: nu hai tac_3
+  - first:
+      213: -6237185895739149945
+    second: nu hai tac_4
+  - first:
+      213: -44385371144317363
+    second: nu hai tac_5
+  - first:
+      213: 7462419260069342963
+    second: nu hai tac_6
+  - first:
+      213: 4999679772863012728
+    second: nu hai tac_7
+  - first:
+      213: 2515620443565014779
+    second: nu hai tac_8
+  - first:
+      213: 960671200529001145
+    second: nu hai tac_9
+  - first:
+      213: -2090890319969317814
+    second: nu hai tac_10
+  - first:
+      213: 2636690231847044839
+    second: nu hai tac_11
+  - first:
+      213: -2796493934972724787
+    second: nu hai tac_12
+  - first:
+      213: -8448295087477527713
+    second: nu hai tac_13
+  - first:
+      213: 5907750161205023451
+    second: nu hai tac_14
+  - first:
+      213: 8557356278664408415
+    second: nu hai tac_15
+  - first:
+      213: 4939412938023794509
+    second: nu hai tac_16
+  - first:
+      213: 6882435820489987113
+    second: nu hai tac_17
+  - first:
+      213: -4143413170683053740
+    second: nu hai tac_18
+  - first:
+      213: 5258003436285161552
+    second: nu hai tac_19
+  - first:
+      213: 7588718956115626511
+    second: nu hai tac_20
+  - first:
+      213: -3760613056570539875
+    second: nu hai tac_21
+  - first:
+      213: 4630702788965075157
+    second: nu hai tac_22
+  - first:
+      213: -7379281017757877076
+    second: nu hai tac_23
+  - first:
+      213: 8574821298873563949
+    second: nu hai tac_24
+  - first:
+      213: -8222541267229516838
+    second: nu hai tac_25
+  - first:
+      213: -8844706571840754190
+    second: nu hai tac_26
+  - first:
+      213: 681152960463799227
+    second: nu hai tac_27
+  - first:
+      213: 2506628696922788777
+    second: nu hai tac_28
+  - first:
+      213: -4892263465103525872
+    second: nu hai tac_29
+  - first:
+      213: -3631814191810314926
+    second: nu hai tac_30
+  - first:
+      213: 5335741586989452760
+    second: nu hai tac_31
+  - first:
+      213: -6874661379097182805
+    second: nu hai tac_32
+  - first:
+      213: -1415491878376583659
+    second: nu hai tac_33
+  - first:
+      213: 8446553370763068908
+    second: nu hai tac_34
+  - first:
+      213: 2073768881988888884
+    second: nu hai tac_35
+  - first:
+      213: 2977712982056304649
+    second: nu hai tac_36
+  - first:
+      213: -1362079281234454788
+    second: nu hai tac_37
+  - first:
+      213: 3570477952572228593
+    second: nu hai tac_38
+  - first:
+      213: 323512449553030809
+    second: nu hai tac_39
+  - first:
+      213: -8542601674482936889
+    second: nu hai tac_40
+  - first:
+      213: 3572349253948828505
+    second: nu hai tac_41
+  - first:
+      213: 2382727352406540297
+    second: nu hai tac_42
+  - first:
+      213: 72934488696525950
+    second: nu hai tac_43
+  - first:
+      213: 2601616659037417614
+    second: nu hai tac_44
+  - first:
+      213: -329383576271371606
+    second: nu hai tac_45
+  - first:
+      213: -8006589272397989926
+    second: nu hai tac_46
+  - first:
+      213: -236110735505195130
+    second: nu hai tac_47
+  - first:
+      213: -36428591028721364
+    second: nu hai tac_48
+  - first:
+      213: 3478694032180452130
+    second: nu hai tac_49
+  - first:
+      213: 6609558806730989899
+    second: nu hai tac_50
+  - first:
+      213: -3211187674033907980
+    second: nu hai tac_51
+  - first:
+      213: 1419097099276228895
+    second: nu hai tac_52
+  - first:
+      213: -8540517813867249718
+    second: nu hai tac_53
+  - first:
+      213: -712330341475194723
+    second: nu hai tac_54
+  - first:
+      213: -4154425512007030968
+    second: nu hai tac_55
+  - first:
+      213: -1495327888962196625
+    second: nu hai tac_56
+  - first:
+      213: -4148222854361587317
+    second: nu hai tac_57
+  - first:
+      213: 8649067053804349972
+    second: nu hai tac_58
+  - first:
+      213: -3954787477767611406
+    second: nu hai tac_59
+  - first:
+      213: 8136916537751877802
+    second: nu hai tac_60
+  - first:
+      213: 4280003339589519206
+    second: nu hai tac_61
+  - first:
+      213: 5659188713119357593
+    second: nu hai tac_62
+  - first:
+      213: 1674414378284673829
+    second: nu hai tac_63
+  - first:
+      213: 4059551415661479261
+    second: nu hai tac_64
+  - first:
+      213: 3616926246854152849
+    second: nu hai tac_65
+  - first:
+      213: 5840109921114146821
+    second: nu hai tac_66
+  - first:
+      213: 5838550408436993441
+    second: nu hai tac_67
+  - first:
+      213: -3160360135913822145
+    second: nu hai tac_68
+  - first:
+      213: -7354627372344153793
+    second: nu hai tac_69
+  - first:
+      213: 3551211568035870328
+    second: nu hai tac_70
+  - first:
+      213: 7024946988889262653
+    second: nu hai tac_71
+  - first:
+      213: -443781683463408915
+    second: nu hai tac_72
+  - first:
+      213: -6880473659019748560
+    second: nu hai tac_73
+  - first:
+      213: 3282367910050340569
+    second: nu hai tac_74
+  - first:
+      213: -8928535865776589065
+    second: nu hai tac_75
+  - first:
+      213: -4166060161793950206
+    second: nu hai tac_76
+  - first:
+      213: -6065183560819651294
+    second: nu hai tac_77
+  - first:
+      213: -4562701047444439461
+    second: nu hai tac_78
+  - first:
+      213: -6218443371137929629
+    second: nu hai tac_79
+  - first:
+      213: 6151753768114806658
+    second: nu hai tac_80
+  - first:
+      213: -4525471419500843172
+    second: nu hai tac_81
+  - first:
+      213: -1607679055915846723
+    second: nu hai tac_82
+  - first:
+      213: 8077793280071832031
+    second: nu hai tac_83
+  - first:
+      213: -4943728858469089607
+    second: nu hai tac_84
+  - first:
+      213: -6171642764454625911
+    second: nu hai tac_85
+  - first:
+      213: 1163612908547789807
+    second: nu hai tac_86
+  - first:
+      213: -7298307550206786224
+    second: nu hai tac_87
+  - first:
+      213: 5665803712403269465
+    second: nu hai tac_88
+  - first:
+      213: -472916030491846341
+    second: nu hai tac_89
+  - first:
+      213: 3098079025459241736
+    second: nu hai tac_90
+  - first:
+      213: -1246399169507072046
+    second: nu hai tac_91
+  - first:
+      213: 3844491911916738174
+    second: nu hai tac_92
+  - first:
+      213: -904999652554482646
+    second: nu hai tac_93
+  - first:
+      213: 8725420116351720562
+    second: nu hai tac_94
+  - first:
+      213: 6375818730203741452
+    second: nu hai tac_95
+  - first:
+      213: 3301046826379347092
+    second: nu hai tac_96
+  - first:
+      213: 2338573198191077160
+    second: nu hai tac_97
+  - first:
+      213: 1151484584739810779
+    second: nu hai tac_98
+  - first:
+      213: -8720610077182549024
+    second: nu hai tac_99
+  - first:
+      213: 8015176028055536773
+    second: nu hai tac_100
+  - first:
+      213: -3953153617988575204
+    second: nu hai tac_101
+  - first:
+      213: 2744749743185754115
+    second: nu hai tac_102
+  - first:
+      213: 5339036633999953367
+    second: nu hai tac_103
+  - first:
+      213: -5813389544660546405
+    second: nu hai tac_104
+  - first:
+      213: 5574466587598607465
+    second: nu hai tac_105
+  - first:
+      213: -158866216838997699
+    second: nu hai tac_106
+  - first:
+      213: 1090612927537636434
+    second: nu hai tac_107
+  - first:
+      213: -2935169464565196227
+    second: nu hai tac_108
+  - first:
+      213: -5942501021232395247
+    second: nu hai tac_109
+  - first:
+      213: -3247156096983083715
+    second: nu hai tac_110
+  - first:
+      213: 4980720469752312806
+    second: nu hai tac_111
+  - first:
+      213: 3792043878039933757
+    second: nu hai tac_112
+  - first:
+      213: -8041645138574758425
+    second: nu hai tac_113
+  - first:
+      213: 5052398586533333547
+    second: nu hai tac_114
+  - first:
+      213: 5474720653457393690
+    second: nu hai tac_115
+  - first:
+      213: -8553265708853212485
+    second: nu hai tac_116
+  - first:
+      213: -6665828837433642910
+    second: nu hai tac_117
+  - first:
+      213: 5828966846981866926
+    second: nu hai tac_118
+  - first:
+      213: 5256326209823823882
+    second: nu hai tac_119
+  - first:
+      213: -4343095498452748351
+    second: nu hai tac_120
+  - first:
+      213: -3940765069415091671
+    second: nu hai tac_121
+  - first:
+      213: 56325711043056706
+    second: nu hai tac_122
+  - first:
+      213: -1338652403020164878
+    second: nu hai tac_123
+  - first:
+      213: 7852585808069339545
+    second: nu hai tac_124
+  - first:
+      213: -4477171701103944489
+    second: nu hai tac_125
+  - first:
+      213: 3550973564566661209
+    second: nu hai tac_126
+  - first:
+      213: 5223165611057984070
+    second: nu hai tac_127
+  - first:
+      213: -1931607290911110327
+    second: nu hai tac_128
+  - first:
+      213: -7428097601445913860
+    second: nu hai tac_129
+  - first:
+      213: -1346128305859619252
+    second: nu hai tac_130
+  - first:
+      213: 2621906036223109467
+    second: nu hai tac_131
+  - first:
+      213: -5970195358829199
+    second: nu hai tac_132
+  - first:
+      213: -1699807785194332369
+    second: nu hai tac_133
+  - first:
+      213: -5411598192660496406
+    second: nu hai tac_134
+  - first:
+      213: -4480572010075523507
+    second: nu hai tac_135
+  - first:
+      213: -2527526724038263956
+    second: nu hai tac_136
+  - first:
+      213: 4535343284721908991
+    second: nu hai tac_137
+  - first:
+      213: 1142789189969716920
+    second: nu hai tac_138
+  - first:
+      213: 6176031084336919812
+    second: nu hai tac_139
+  - first:
+      213: 3565808994725385773
+    second: nu hai tac_140
+  - first:
+      213: -2653096745227665551
+    second: nu hai tac_141
+  - first:
+      213: -486726071060472434
+    second: nu hai tac_142
+  - first:
+      213: 1486091824308951591
+    second: nu hai tac_143
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

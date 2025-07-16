@@ -676,7 +676,7 @@ Transform:
   m_GameObject: {fileID: 685884792}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.91473, y: 2.36943, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1316,7 +1316,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 0be9499b9290f8d459150cfde86856a0, type: 2}
+  - {fileID: 2100000, guid: caaebadd5de212942be5f1b924dea114, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3795,6 +3795,7 @@ MonoBehaviour:
   jumpForce: 12
   maxJumpCount: 1
   isJumping: 0
+  isDoubleJumping: 0
   isFall: 0
   jumpPosition: {x: 0, y: 0, z: 0}
   burrowDuration: 0.4
@@ -3802,8 +3803,8 @@ MonoBehaviour:
   canBurrow: 1
   canSendIdle: 1
   _parentAnimation: {fileID: 4261057387211997291}
-  rb: {fileID: 0}
-  col: {fileID: 0}
+  rb: {fileID: 909657003027208175}
+  col: {fileID: 4402025397802724357}
   _characterPlayer: {fileID: 5804451038255817400}
   jumpCount: 0
   groundCheckPoint: {fileID: 5413667307760113688}
@@ -5440,9 +5441,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de63750ea23e6b849b4e6b892d652993, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _skeletonAnimation: {fileID: 0}
-  _renderer: {fileID: 0}
-  _characterPlayer: {fileID: 0}
+  _skeletonAnimation: {fileID: 7059017869287879967}
+  _renderer: {fileID: 891891301999068895}
+  _characterPlayer: {fileID: 5804451038255817400}
   _defaultSkeletonDataAsset: {fileID: 11400000, guid: 65137f7a013e7b944b2e7bbee447431a, type: 2}
   _isSkill: 0
   _currentStatus: 
@@ -5458,8 +5459,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skeletonDataAsset: {fileID: 11400000, guid: 65137f7a013e7b944b2e7bbee447431a, type: 2}
-  initialSkinName: base
+  skeletonDataAsset: {fileID: 11400000, guid: 98b39db87b371664a938e40b1016361e, type: 2}
+  initialSkinName: 
   fixPrefabOverrideViaMeshFilter: 2
   initialFlipX: 0
   initialFlipY: 0
@@ -5486,7 +5487,7 @@ MonoBehaviour:
   physicsMovementRelativeTo: {fileID: 0}
   updateTiming: 1
   unscaledTime: 0
-  _animationName: weapon/weapon0/PlayerSkill4
+  _animationName: PlayerIdle
   loop: 1
   timeScale: 1
 --- !u!1 &7081347920061828250

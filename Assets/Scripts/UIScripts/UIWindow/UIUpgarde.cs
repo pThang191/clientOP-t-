@@ -108,6 +108,9 @@ namespace UIScripts.UIWindow
                 case TypeUpgarade.FrameUpgrageItem:
                     AddItemToMainUpgrage(item);
                     break;
+                case TypeUpgarade.FramePunchingEquipment:
+                    AddItemToPunchingEquipment(item);
+                    break;
             }
             UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.RemoveItem(item);
         }
@@ -146,7 +149,7 @@ namespace UIScripts.UIWindow
                     return type is 8 or 10 or 11 || type>=1 && type<=6;
 
                 case 1:
-                    return (type == 20 || typeBody != -1) && count < 2;
+                    return type >= 1 && type <= 6;
 
                 case 2:
                     return type == 8 ;
@@ -520,6 +523,30 @@ namespace UIScripts.UIWindow
             }
         }
         //Đục lỗ trang bị
+        public void AddItemToPunchingEquipment(Item item)
+        {
+            if (_itemPunchingEquipment.ItemBase != null)
+            {
+                if (_itemPunchingEquipment.Item._indexUI != item._indexUI)
+                {
+                    _ListItemSend.Remove(_Stone.Item);
+                    _listItemBaseUpgrade.Remove(_itemPunchingEquipment.ItemBase);
+                    UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.AddItem(_itemPunchingEquipment.Item);
+                    Destroy(_itemPunchingEquipment.ItemBase.gameObject);
+                }
+            }
+            var newItemUI = Instantiate(_itemUpgradePre, _itemPunchingEquipment.transform);
+            newItemUI._item = item;
+           /* newItemUI._textInfo.text = $"{item._quantity}";
+            newItemUI._textInfo.gameObject.SetActive(true);*/
+            newItemUI.OnInit();
+            newItemUI._rectTransform.localPosition = Vector3.zero;
+            newItemUI.gameObject.SetActive(true);
+            _itemPunchingEquipment.ItemBase = newItemUI;
+            _itemPunchingEquipment.Item = item;
+            _ListItemSend.Add(item);
+            _listItemBaseUpgrade.Add(newItemUI);
+        }
         //Khảm ngọc trang bị
         public void Hide()
         {
@@ -529,9 +556,17 @@ namespace UIScripts.UIWindow
             {
                 Destroy(item.gameObject);
             }
-            _listItemBaseUpgrade.Clear();
+            _Stone.Item = new Item();
+            _ItemUpgrage.Item = new Item();
+            _UpgrageStone.Item = new Item();
+            _luckyStone.Item = new Item();
+            _ProtectionStone.Item = new Item();
+            _itemPunchingEquipment.Item=new Item();
+            _itemGemStone.Item=new Item();
+            _GemStone.Item=new Item();
+
            UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.UpdateInventory();
-            if (_Stone.ItemBase != null) { Destroy(_Stone.ItemBase.gameObject); }
+            
             GameServer.gI().UpdateBag();
         }
         public override void OnPointerClick(PointerEventData pointerEventData)

@@ -35,7 +35,9 @@ namespace UIScripts.UIOverlay
         public List<ButtonItem> buttonItems;
         public ButtonItem _buttonItemPre;
         public Image _icon;
-
+        [Header("Puching")]
+        public GameObject puchingEff;
+        public List<Image> puchingImage;
         #endregion
 
         #region Settings
@@ -235,6 +237,11 @@ namespace UIScripts.UIOverlay
         public void HideItem()
         {
             _panelShow.gameObject.SetActive(false);
+            puchingEff.SetActive(false);
+            foreach(var data in puchingImage)
+            {
+                data.gameObject.SetActive(false);
+            }
         }
 
         #endregion
@@ -290,7 +297,15 @@ namespace UIScripts.UIOverlay
                 foreach (var option in item._itemOption)
                 {
                     if (option?._optionTemplate == null || option._optionTemplate.id == 8) continue;
-
+                    if (option._optionTemplate.id == 9)
+                    {
+                        puchingEff.SetActive(true);
+                        for(int i = 0; i < option._param; i++)
+                        {
+                            puchingImage[i].gameObject.SetActive(true);
+                        }
+                        continue;
+                    }
                     string name = option._optionTemplate.name.Replace("#", option._param.ToString());
                     string color = option._active == 1 ? ReadColor.Blue : ReadColor.WhiteFade;
 

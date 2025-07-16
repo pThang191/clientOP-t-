@@ -84,15 +84,27 @@ namespace CharacterScript.Player
                 switch (id)
                 {
                     case 0:
-
-                        animationName = "Default/" + playerAnimationState.ToString();
-                        //animationName =  playerAnimationState.ToString();
-                       //animationName = "base/" + playerAnimationState.ToString();
+                        if (playerAnimationState == PlayerAnimationState.PlayerDoubleJump)
+                        {
+                            animationName = "Default/" + playerAnimationState.ToString()+"1";
+                        }
+                        else
+                        {
+                            //animationName = "Default/" + playerAnimationState.ToString();
+                            animationName = "Default/" + playerAnimationState.ToString();
+                            //animationName =  playerAnimationState.ToString();
+                            //animationName = "base/" + playerAnimationState.ToString();
+                        }
+                        if (playerAnimationState == PlayerAnimationState.PlayerRun)
+                        {
+                            animationName = "Default/" + playerAnimationState.ToString();
+                        }
                         break;
                     case 1:
+                       // animationName = "Default/" + playerAnimationState.ToString();
                         animationName = "Default/" + playerAnimationState.ToString();
                         //animationName = "base/" + playerAnimationState.ToString();
-                       // animationName = playerAnimationState.ToString();
+                        //animationName = playerAnimationState.ToString();
                         break;
                 }
 
