@@ -229,6 +229,7 @@ namespace CharacterScript.Player
                     rb.linearVelocity = new Vector2(0, 0f);
                 }
             }
+           
         }
 
 
@@ -248,7 +249,6 @@ namespace CharacterScript.Player
                 {
                     float currentY = RoundToStep(transform.position.y, 0.3f);
                     float targetY = RoundToStep(jumpPosition.y, 0.3f);
-
                     if (currentY == targetY)
                     {
                         rb.gravityScale = 0;

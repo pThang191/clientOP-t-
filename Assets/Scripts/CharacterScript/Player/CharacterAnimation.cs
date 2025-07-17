@@ -12,14 +12,14 @@ namespace CharacterScript.Player
     {
         #region  Spine Components
         [Header("Spine Components")]
-      
-        [SerializeField]private SkeletonAnimation _skeletonAnimation;
+
+        [SerializeField] private SkeletonAnimation _skeletonAnimation;
         public Renderer _renderer;
         #endregion
         #region Components
         [Header("Components")]
-        
-        [SerializeField]private CharacterPlayer _characterPlayer;
+
+        [SerializeField] private CharacterPlayer _characterPlayer;
         #endregion
         #region  Spine Configuration
         [Header("Spine Configuration")]
@@ -36,8 +36,8 @@ namespace CharacterScript.Player
         public string _currentStatus;
         private string animationName = string.Empty;
         #endregion
-       
-        
+
+
         void OnDestroy()
         {
             if (_skeletonAnimation != null && _skeletonAnimation.AnimationState != null)
@@ -47,13 +47,13 @@ namespace CharacterScript.Player
         }
         private void Start()
         {
-           
+
         }
         public void Init()
         {
             _skeletonAnimation = GetComponent<SkeletonAnimation>();
             _renderer = GetComponent<Renderer>();
-          // ChangeSkinFull(3, 2, 1);
+            // ChangeSkinFull(3, 2, 1);
         }
         #region Event
         private void HandleSpineStart(Spine.TrackEntry trackEntry)
@@ -63,7 +63,7 @@ namespace CharacterScript.Player
         private void HandleSpineComplete(Spine.TrackEntry trackEntry)
         {
 
-           
+
         }
         private void HandleSpineEvent(Spine.TrackEntry trackEntry, Spine.Event e)
         {
@@ -77,31 +77,33 @@ namespace CharacterScript.Player
         }
         #endregion
         #region PlayAnimation
-        public void PlayAnimation(PlayerAnimationState playerAnimationState, bool loop = false, int id=0,  float timescale = 1f, int t = 0)
+        public void PlayAnimation(PlayerAnimationState playerAnimationState, bool loop = false, int id = 0, float timescale = 1f, int t = 0)
         {
             try
             {
                 switch (id)
                 {
                     case 0:
-                        if (playerAnimationState == PlayerAnimationState.PlayerDoubleJump)
+                        if (playerAnimationState == PlayerAnimationState.PlayerJump)
                         {
-                            animationName = "Default/" + playerAnimationState.ToString()+"1";
+                            animationName = "Default/" + playerAnimationState.ToString()+"2";
+                        }
+                        else
+                        if (playerAnimationState == PlayerAnimationState.PlayerIdle)
+                        {
+                            animationName = "Default/" + playerAnimationState.ToString();
                         }
                         else
                         {
                             //animationName = "Default/" + playerAnimationState.ToString();
-                            animationName = "Default/" + playerAnimationState.ToString();
+                            animationName = "Default/" + playerAnimationState.ToString() + "2";
                             //animationName =  playerAnimationState.ToString();
                             //animationName = "base/" + playerAnimationState.ToString();
                         }
-                        if (playerAnimationState == PlayerAnimationState.PlayerRun)
-                        {
-                            animationName = "Default/" + playerAnimationState.ToString();
-                        }
+
                         break;
                     case 1:
-                       // animationName = "Default/" + playerAnimationState.ToString();
+                        // animationName = "Default/" + playerAnimationState.ToString();
                         animationName = "Default/" + playerAnimationState.ToString();
                         //animationName = "base/" + playerAnimationState.ToString();
                         //animationName = playerAnimationState.ToString();
@@ -115,10 +117,10 @@ namespace CharacterScript.Player
                     {
                         _currentStatus = animationName;
                         var entry = _skeletonAnimation.AnimationState.SetAnimation(t, animationName, loop);
-                        //entry.MixDuration = 0f;
+                        entry.MixDuration = 0f;
                         _skeletonAnimation.timeScale = timescale;
-                       
-                       
+
+
                     }
                 }
                 else
@@ -131,7 +133,7 @@ namespace CharacterScript.Player
                 string errorDetail = $"Exception: {ex.GetType().Name}\nMessage: {ex.Message}\nStackTrace:\n{ex.StackTrace}";
                 MainLog.LogError($"Play Animation{animationName} thất bại", errorDetail, ReadColor.PastelGreen);
             }
-           
+
 
         }
         #endregion
@@ -151,7 +153,7 @@ namespace CharacterScript.Player
         {
             return "base";
         }
-       
+
         public string GetSkinName()
         {
             string skinName = _characterPlayer._CharData._class.ToString() + "/" + _characterPlayer._CharData.Findweapon().ToString();
@@ -184,7 +186,7 @@ namespace CharacterScript.Player
                 _skeletonAnimation.AnimationState.Complete -= HandleSpineComplete;
                 _skeletonAnimation.AnimationState.Start -= HandleSpineStart;
             }
-           
+
             _skeletonAnimation.skeletonDataAsset = skeletonDataAsset;
             _skeletonAnimation.Initialize(true);
             _skeletonAnimation.AnimationState.Event += HandleSpineEvent;
@@ -220,11 +222,11 @@ namespace CharacterScript.Player
                     }
                     else
                     {
-                        MainLog.LogError("Attachment không tồn tại: ", attachmentName.ToString(),ReadColor.Red);
+                        MainLog.LogError("Attachment không tồn tại: ", attachmentName.ToString(), ReadColor.Red);
                     }
                 }
                 else
-                {                  
+                {
                     MainLog.LogError("Slot không tồn tại: ", slotName.ToString(), ReadColor.Red);
                 }
             }
@@ -235,29 +237,29 @@ namespace CharacterScript.Player
         public void ChangeSkinFull(int formIndex, int weaponIndex, int weaponLevel, int packbackIndex = -1, List<string> extraAccessories = null, bool includeDefault = true)
         {
             List<string> skinList = new List<string>();
-            skinList.Add($"form/Form{formIndex}");           
+            skinList.Add($"form/Form{formIndex}");
             skinList.Add($"base");
-            skinList.Add($"weapon/weapon{weaponIndex}/Skin{weaponLevel}");           
+            skinList.Add($"weapon/weapon{weaponIndex}/Skin{weaponLevel}");
             if (packbackIndex >= 0)
             {
                 skinList.Add($"packback_{packbackIndex}");
-            }           
+            }
             if (extraAccessories != null)
             {
                 skinList.AddRange(extraAccessories);
-            }         
+            }
             ChangeMultipleSkins(skinList, includeDefault);
         }
         public void ChangeMultipleSkins(List<string> skinNames, bool includeDefault = false)
         {
-           
+
             if (_skeletonAnimation == null || _skeletonAnimation.skeleton == null)
-            {              
+            {
                 return;
             }
 
             Spine.Skeleton skeleton = _skeletonAnimation.skeleton;
-            Spine.Skin combinedSkin = new Spine.Skin("CombinedSkin");           
+            Spine.Skin combinedSkin = new Spine.Skin("CombinedSkin");
             if (includeDefault)
             {
                 Spine.Skin defaultSkin = skeleton.Data.FindSkin(LoadBase());
@@ -265,7 +267,7 @@ namespace CharacterScript.Player
                 {
                     combinedSkin.AddSkin(defaultSkin);
                 }
-            }         
+            }
             foreach (string skinName in skinNames)
             {
                 Spine.Skin partSkin = skeleton.Data.FindSkin(skinName);
@@ -275,13 +277,13 @@ namespace CharacterScript.Player
                 }
                 else
                 {
-                    MainLog.LogError("Không tìm thấy skin: ", skinName.ToString(), ReadColor.Red);                  
+                    MainLog.LogError("Không tìm thấy skin: ", skinName.ToString(), ReadColor.Red);
                 }
             }
-         
+
             skeleton.SetSkin(combinedSkin);
             skeleton.SetSlotsToSetupPose();
-            _skeletonAnimation.AnimationState.Apply(skeleton); 
+            _skeletonAnimation.AnimationState.Apply(skeleton);
         }
         #endregion
 
