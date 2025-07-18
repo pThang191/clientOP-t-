@@ -1,0 +1,73 @@
+cua da.png
+size:126,473
+filter:Linear,Linear
+pma:true
+Layer 3
+bounds:68,104,50,37
+Layer 5
+bounds:79,227,43,43
+atk fx/1
+bounds:2,263,75,29
+offsets:0,0,76,29
+atk fx/10
+bounds:2,81,60,28
+offsets:1,1,61,29
+atk fx/2
+bounds:2,232,72,29
+atk fx/3
+bounds:2,201,72,29
+atk fx/4
+bounds:2,170,65,29
+offsets:0,0,72,29
+atk fx/5
+bounds:2,294,79,29
+offsets:0,0,80,29
+atk fx/6
+bounds:2,138,64,30
+offsets:0,0,67,30
+atk fx/7
+bounds:2,50,57,29
+offsets:0,0,61,29
+atk fx/8
+bounds:64,73,59,29
+offsets:0,0,61,29
+atk fx/9
+bounds:2,111,61,25
+offsets:0,1,61,29
+atk fx/atk1
+bounds:2,356,101,43
+atk fx/atk2
+bounds:90,272,59,31
+rotate:90
+atk fx/atk3
+bounds:53,2,38,26
+offsets:0,0,38,27
+body
+bounds:2,325,86,29
+cang_R
+bounds:2,11,37,49
+rotate:90
+chan_L_1
+bounds:105,336,14,22
+offsets:0,0,15,22
+chan_L_2
+bounds:90,333,13,21
+chan_L_3
+bounds:105,387,12,19
+rotate:90
+chan_R_1
+bounds:112,47,11,24
+chan_R_2
+bounds:112,23,11,22
+chan_R_3
+bounds:105,360,15,25
+head/close_eyes
+bounds:76,185,48,40
+offsets:1,0,49,40
+head/dead
+bounds:69,143,52,40
+head/fatk
+bounds:61,30,49,41
+offsets:0,1,50,42
+stone
+bounds:2,401,112,70

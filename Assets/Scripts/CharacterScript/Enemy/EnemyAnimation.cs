@@ -33,7 +33,7 @@ namespace CharacterScript.Enemy
 
             if (idToLoad == 13)
             {
-                idToLoad = 1;
+                idToLoad = 3;
             }
 
             var skeletonAsset = await AddressablesManager.Instance.LoadAssetAsync<SkeletonDataAsset>($"E{idToLoad}");
@@ -147,7 +147,8 @@ namespace CharacterScript.Enemy
                     _currentStatus = _animationName;
                     if (_skeletonAnimation.skeleton.Data.FindAnimation(_animationName) != null)
                     {
-                        _skeletonAnimation.AnimationState.SetAnimation(t, _animationName, loop);
+                        var entry = _skeletonAnimation.AnimationState.SetAnimation(t, _animationName, loop);
+                        entry.MixDuration = 0f;
                         _skeletonAnimation.timeScale = timescale;
                     }
                 }

@@ -1584,7 +1584,7 @@ public partial class GameServer
                 _gameData._titleMapData._lstWayPoint.Add(waypoint);
                 CreateBox(waypoint).Forget();
             }
-            int count2 = message.readSByte();// so quai
+            int count2 = message.readByte();// so quai
             for (int j = 0; j < count2; j++)
             {
                 MobData mobData = new MobData();
@@ -1607,12 +1607,13 @@ public partial class GameServer
                 CreateEnemy(mobData).Forget();
             }
             Debug.Log("Data Enemy :" + count2);
-            int count3 = message.readSByte();// so npc
+            int count3 = message.readByte();// so npc
             for (int k = 0; k < count3; k++)
             {
                 NpcData nPCData = new NpcData();
-                nPCData._status = message.readByte();
+                //nPCData._status = message.readByte();
                 nPCData._npcId = message.readByte();
+                Debug.Log("NPCID:" + nPCData._npcId);
                 nPCData._x = message.readFloat();
                 nPCData._y = message.readFloat();
                 nPCData._nameNpc = message.readUTF();
@@ -1620,7 +1621,7 @@ public partial class GameServer
                 CreateNPC(nPCData).Forget();
             }
             Debug.Log("Data Npc :" + count3);
-            int count4 = message.readSByte();
+            int count4 = message.readByte();
             for (int l = 0; l < count4; l++)
             {
                 ItemMapData itemMapData = new ItemMapData();
@@ -2236,15 +2237,18 @@ public partial class GameServer
         try
         {
             List<Shop> shops = new List<Shop>();
+            int idnpc=message.readByte();
             int type = message.readByte();//type shop
             int cout39 = message.readByte();// số shop con
             Debug.Log("id" + cout39);
+            Debug.Log("typeShop" + type);
             for (int i = 0; i < cout39; i++)
             {
 
                 string nameshop = message.readUTF();
                 int countItemInShop = message.readByte();
-
+                Debug.Log("nameShop" + nameshop);
+                Debug.Log("countItemInShop" + countItemInShop);
                 Shop shop = new Shop
                 {
                     Type = type,
@@ -2255,21 +2259,32 @@ public partial class GameServer
                 {
                     Item item = new Item();
                     item._itemId = message.readShort();//iditem
+                    Debug.Log("id" + item._itemId);
                     item._template._type = message.readByte();//idtemplate
                     item._template._name = message.readUTF();//name
                     item._template._description = message.readUTF();//des                  
                     item._template._level = message.readByte();//level    byte
-                    item._element = message.readByte();//Element          byte
-                    item._buyYen = message.readInt();//yen             
-                    item._buyLuongKhoa = message.readInt();//Luongkhoa
-                    item._buyLuong = message.readInt();//luong
-                    item._isMuaNhieu = message.readBool();//muanhieu
+                    switch (type)
+                    {
+                        case 0:
+                            item._buyYen = message.readInt();//yen             
+                            //item._buyLuongKhoa = message.readInt();//Luongkhoa
+                            item._buyLuong = message.readInt();//luong
+                            break;
+                        case 1:
+                            item._idItemTrade = message.readInt();
+                            item._nameItemTrade = message.readUTF();
+                            item._quantityItemTrade = message.readInt();
+                            break;
+                    }
+                   
+                    item._isMuaNhieu = message.readBool();//muanhieu                 
                     int countItemOp = message.readByte();//countitemop
 
                     item._itemOption = new ItemOption[countItemOp];
                     for (int k = 0; k < countItemOp; k++)
                     {//                                                                             
-                        ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readByte(), message.readByte(), message.readByte());
+                        ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readByte(), message.readByte()/*, message.readByte()*/);
                         item._itemOption[k] = option;
                     }
                     shop.Items.Add(item);
@@ -2279,7 +2294,7 @@ public partial class GameServer
             }
             if (GameController.HasInstance)
             {
-                UiShop uiShop = _Uimanager.Get<UiShop>(WindowType.UI_Shop);
+                
                 _gameEvent.Trigger(ListEvent.CreateShop.ToString(), shops);
             }
         }

@@ -55,6 +55,7 @@ namespace CharacterScript.Player
         {
 
             hasTargetPosition = true;
+            rb.linearVelocity = Vector2.zero;
         }
         private void FixedUpdate()
         {
@@ -114,8 +115,8 @@ namespace CharacterScript.Player
                         if (!IsGroundedUp()) return;
                         break;
                     case 4:
-                        if (currentGround.CompareTag("GroundB")) return;
-                        if (currentGround.CompareTag("GroundC"))
+                        if (Ground is not null && Ground.CompareTag("GroundB")) return;
+                        if (Ground is not null && Ground.CompareTag("GroundC"))
                         {
                             if (!IsGroundedDown())
                             {
@@ -123,8 +124,8 @@ namespace CharacterScript.Player
                                 isJumping = false;
                                 rb.linearVelocity = new Vector2(0, 0f);
                                 rb.gravityScale = 3;
-                               /* if (currentGround.CompareTag("GroundC"))
-                                    isFall = true;*/
+                                if (currentGround.CompareTag("GroundC"))
+                                    isFall = true;
                             }
                         }
                         if (!IsGroundedDown()) return;
@@ -145,7 +146,6 @@ namespace CharacterScript.Player
                         {
                             if (!IsGroundedRight()) return;
                         }
-
                         break;
                     case 7 or 9:
                         if (currentGround.CompareTag("GroundB")) return;
@@ -177,20 +177,7 @@ namespace CharacterScript.Player
                 isFall = false;
                 isJumping = false;
                 isDoubleJumping = false;
-                jumpCount = 0;
-                /*foreach (ContactPoint2D contact in collision.contacts)
-                {
-                    // rb.linearVelocity = Vector2.zero;
-                    Debug.Log($"Va chạm tại: {contact.point}, normal: {contact.normal}");
-                    if (contact.normal.y > 0.2f)
-                    {
-                        isFall = false;
-                        isJumping = false;
-                        isDoubleJumping = false;
-                        jumpCount = 0;
-                        break;
-                    }
-                }*/
+                jumpCount = 0;               
             }
             if (collision.gameObject.CompareTag("GroundE"))
             {

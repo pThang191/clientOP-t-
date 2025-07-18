@@ -21,6 +21,11 @@ MonoBehaviour:
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b44cd238e70ca247bf4fb565bc08905
+    m_Address: E3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 16fc7c74cd3ee4d41b0ef5943df1d9b8
     m_Address: E22
     m_ReadOnly: 0

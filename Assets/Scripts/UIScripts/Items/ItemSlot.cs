@@ -104,7 +104,11 @@ namespace UIScripts.Items
         }
         public async void SeletecMe()
         {
-            uIManager.SelectUI(rectTransform);
+            if(typeItemSlot != TypeItemSlot.Shop)
+            {
+                uIManager.SelectUI(rectTransform);
+
+            }
             uIManager.ItemSlottarget = this;
             //UIManager.Instance.ShowItem(Item, this, _Skill);
             UIShowItem uIShowItem = uIManager.Get<UIShowItem>(WindowType.UI_ShowItem);
@@ -239,18 +243,18 @@ namespace UIScripts.Items
                     }
                     break;
                 case TypeItemSlot.Shop:
-                    if (Item._quantity > 0)
+                    
                     {
-                        ButtonItem item = uIShowItem.CreateButtonItem();
+                       /* ButtonItem item = uIShowItem.CreateButtonItem();
                         item.text.text = "Mua";
                         item.button.onClick.AddListener(() =>
                         {
                             GameServer.gI().BuyItem(0, (short)Item._itemId, 1);
                             uIShowItem.CloseMe();
-                        });
+                        });*/
                         uIShowItem.ShowItem(uIShowItem.GetPlayerInfoStringBuilder(Item));
                         uIShowItem.LoadItem(Item);
-                        return;
+                      
                     }
                     break;
             }

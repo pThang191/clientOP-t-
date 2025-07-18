@@ -146,10 +146,12 @@ public partial class GameServer
         Message message = null;
         try
         {
+
             message = new Message((short)(37));
             message.writeByte((byte)buyType);
-            message.writeShort((byte)itemID);
-            message.writeShort((byte)quantity);
+            message.writeShort((short)(itemID));
+            message.writeShort((short)quantity);
+            MainLog.LogError($"Key 37: gửi Item ID:", itemID.ToString(), ReadColor.Coral);
             if (message != null)
             {
                 session.SendMessage(message);
