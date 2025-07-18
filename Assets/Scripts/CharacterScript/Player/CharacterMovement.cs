@@ -75,15 +75,23 @@ namespace CharacterScript.Player
             if (_characterPlayer._isMain)
             {
                 if (_characterPlayer._CharData._isDie || UIManager.Instance.IsOpenUI) return;
+
                 HandleJumpInput();
                 Sendata();
+                if (Ground is null && !isJumping)
+                {
+                    isFall = true;
+                    rb.gravityScale = 3;
+
+                }
+                else
+                {
+                    isFall = false;
+                    
+                }
             }
             GroundCheck();
-            if(Ground is null && !isJumping)
-            {
-                isFall=true;
-                rb.gravityScale = 3;
-            }
+          
 
         }
 
@@ -115,8 +123,8 @@ namespace CharacterScript.Player
                                 isJumping = false;
                                 rb.linearVelocity = new Vector2(0, 0f);
                                 rb.gravityScale = 3;
-                                if (currentGround.CompareTag("GroundC"))
-                                    isFall = true;
+                               /* if (currentGround.CompareTag("GroundC"))
+                                    isFall = true;*/
                             }
                         }
                         if (!IsGroundedDown()) return;
@@ -150,32 +158,53 @@ namespace CharacterScript.Player
         }
         private void OnCollisionExit2D(Collision2D collision)
         {
-           /* if (collision.gameObject.tag == "GroundB")
+            if (collision.gameObject.tag == "GroundB")
             {
                 if (isJumping) return;
                 // rb.linearVelocity = new Vector2(0, 0f);
                 rb.gravityScale = 3;
                 MainLog.Log("Rời khỏi:", collision.gameObject.tag, ReadColor.BrownDark);
-
+/*
                 if (currentGround.CompareTag("GroundB"))
-                    isFall = true;
-            }*/
+                   isFall = true;*/
+            }
         }
         private void OnCollisionEnter2D(Collision2D collision)
         {
+
             if (collision.gameObject.CompareTag("GroundB"))
             {
-
-                foreach (ContactPoint2D contact in collision.contacts)
+                isFall = false;
+                isJumping = false;
+                isDoubleJumping = false;
+                jumpCount = 0;
+                /*foreach (ContactPoint2D contact in collision.contacts)
                 {
                     // rb.linearVelocity = Vector2.zero;
                     Debug.Log($"Va chạm tại: {contact.point}, normal: {contact.normal}");
-                    if (contact.normal.y > 0.5f)
+                    if (contact.normal.y > 0.2f)
                     {
                         isFall = false;
                         isJumping = false;
                         isDoubleJumping = false;
                         jumpCount = 0;
+                        break;
+                    }
+                }*/
+            }
+            if (collision.gameObject.CompareTag("GroundE"))
+            {
+                foreach (ContactPoint2D contact in collision.contacts)
+                {
+                    // rb.linearVelocity = Vector2.zero;
+                    Debug.Log($"Va chạm tại: {contact.point}, normal: {contact.normal}");
+                    if (contact.normal.y > 0.2f)
+                    {
+                        isFall = false;
+                        isJumping = false;
+                        isDoubleJumping = false;
+                        jumpCount = 0;
+                        rb.gravityScale = 0;
                         break;
                     }
                 }
@@ -201,13 +230,25 @@ namespace CharacterScript.Player
                 }
                 jumpCount = 0;
             }
-
+           
             if (collision.gameObject.CompareTag("GroundC")&& !isJumping)
             {
                 if (currentGround.CompareTag("GroundA") || currentGround.CompareTag("GroundB")|| currentGround.CompareTag("GroundC"))
                 {
+                    Vector2 contactPoint = collision.ClosestPoint(transform.position);
+                    Vector2 normal = (transform.position - (Vector3)contactPoint).normalized;
                     Vector3 vector3 = transform.position;
-                    vector3.y = transform.transform.position.y + 0.2f;
+                  
+                    Debug.Log($"Va chạm tại: {contactPoint}, normal ước lượng: {normal}");
+                    if (normal.y > 0.2f)
+                    {
+                        vector3.y = transform.transform.position.y - 0.2f;
+                    }
+                    else
+                    {
+                        vector3.y = transform.transform.position.y + 0.2f;
+                    }
+                   
                     transform.position = vector3;
                     isJumping = false;
                     isDoubleJumping = false;
@@ -365,7 +406,11 @@ namespace CharacterScript.Player
             if (!isJumping)
             {
                 Vector2 movement = direction * moveSpeed;
-                rb.MovePosition(rb.position + movement * Time.fixedDeltaTime);
+                if (!isFall)
+                {
+                    rb.MovePosition(rb.position + movement * Time.fixedDeltaTime);
+
+                }
 
                 if (direction != Vector2.zero)
                 {
@@ -461,14 +506,14 @@ namespace CharacterScript.Player
         {
             Vector2 checkPos = (Vector2)col.bounds.center + Vector2.right * 0.5f;
             Collider2D hit = Physics2D.OverlapPoint(checkPos, groundLayer);
-            return hit != null && (hit.CompareTag("GroundA") );
+            return hit != null && (hit.CompareTag("GroundA") || hit.CompareTag("GroundC"));
         }
 
         public bool IsGroundedLeft()
         {
             Vector2 checkPos = (Vector2)col.bounds.center + Vector2.left * 0.5f;
             Collider2D hit = Physics2D.OverlapPoint(checkPos, groundLayer);
-            return hit != null && (hit.CompareTag("GroundA") );
+            return hit != null && (hit.CompareTag("GroundA") || hit.CompareTag("GroundC"));
         }
 
         public bool IsGroundedDown()

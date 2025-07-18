@@ -26,7 +26,7 @@ namespace UIScripts.UIWindow
     {
 
         [Header("Prefab")]
-        public ItemUpgrade _itemUpgradePre;       
+        public ItemUpgrade _itemUpgradePre;
         public ItemSlot _itemSlot;
         [Header("GameObject")]
         public TitleShop _inventory;
@@ -34,18 +34,18 @@ namespace UIScripts.UIWindow
         public GameObject _contenUpgrage;
         public GameObject _contenTitleShop;
         public List<TitleShop> _listButtonShop;
-        public List<GameObject> _listContent;       
+        public List<GameObject> _listContent;
         [Header("Other")]
         public TextMeshProUGUI _luongkhoa;
-        public TextMeshProUGUI _luong;      
+        public TextMeshProUGUI _luong;
         public TextMeshProUGUI _yen;
         public TextMeshProUGUI _Des;
         public TextMeshProUGUI _NameItem;
-        public TextMeshProUGUI _DesShop;       
+        public TextMeshProUGUI _DesShop;
         public Button _StartUpgrage;
         public GameObject _viewShop;
         public ScrollRect _scrollRect;
-        [Header("Upgrade")]              
+        [Header("Upgrade")]
         public List<ItemBase> _listItemBaseUpgrade;
         [Header("Upgrade")]
         public List<Item> _ListItemSend;
@@ -79,7 +79,7 @@ namespace UIScripts.UIWindow
                     _luong.text = "Lượng: " + GameData.Instance._DataMain._luong.ToString("N0");
                     _yen.text = "Yên: " + GameData.Instance._DataMain._yen.ToString("N0");
 
-                }             
+                }
                 _StartUpgrage.onClick.AddListener(() =>
                 {
                     SendToServer();
@@ -88,12 +88,12 @@ namespace UIScripts.UIWindow
                 GameEvent.Instance.Subscribe<Item>(ListEvent.AddItemToUpgrade.ToString(), AddItemToUpgrade);
                 GameEvent.Instance.Subscribe(ListEvent.UseItem.ToString(), ShowUseItem);
             }
-            catch(Exception ex)
+            catch (Exception ex)
             {
                 string errorDetail = $"Exception: {ex.GetType().Name}\nMessage: {ex.Message}\nStackTrace:\n{ex.StackTrace}";
                 MainLog.LogError($"Xảy ra lỗi khi Khởi Tạo:{WindowType}", $"\n{errorDetail}", ReadColor.Silver);
             }
-           
+
         }
 
         public void AddItemToUpgrade(Item item)
@@ -103,13 +103,16 @@ namespace UIScripts.UIWindow
             switch (_TypeUpgarade)
             {
                 case TypeUpgarade.FrameUpgrageStone:
-                    AddItemMainStone(item);                                 
+                    AddItemMainStone(item);
                     break;
                 case TypeUpgarade.FrameUpgrageItem:
                     AddItemToMainUpgrage(item);
                     break;
                 case TypeUpgarade.FramePunchingEquipment:
                     AddItemToPunchingEquipment(item);
+                    break;
+                case TypeUpgarade.FrameGemStone:
+                    AddItemToGem(item);
                     break;
             }
             UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.RemoveItem(item);
@@ -130,12 +133,12 @@ namespace UIScripts.UIWindow
             GameEvent.Instance.Trigger<Item>(ListEvent.RemoveItemInventory.ToString(), item);
         }
 
-       
+
         //add Item to MainSlot
-       
 
 
-       
+
+
         public bool CheckType(Item item, bool isCH = false)
         {
             var template = item._template;
@@ -146,16 +149,16 @@ namespace UIScripts.UIWindow
             switch (_typeSend)
             {
                 case 0:
-                    return type is 8 or 10 or 11 || type>=1 && type<=6;
+                    return type is 8 or 10 or 11 || type >= 1 && type <= 6;
 
                 case 1:
                     return type >= 1 && type <= 6;
 
                 case 2:
-                    return type == 8 ;
+                    return type == 8;
 
                 case 3:
-                    return typeBody != -1;
+                    return typeBody != -1 || type == 16;
                 case 4:
                     return type == 18;
 
@@ -168,12 +171,12 @@ namespace UIScripts.UIWindow
                         if (typeBody != -1 && count < 3 && item.FindLevelItem() > 0)
                             return true;
 
-                        if (type == 23 && count < 3 )
+                        if (type == 23 && count < 3)
                             return true;
                     }
                     else
                     {
-                        
+
                         return false;
                     }
                     break;
@@ -185,14 +188,14 @@ namespace UIScripts.UIWindow
             return false;
         }
 
-      
-      
+
+
         public void RemoveItemSlot(ItemSlot slot)
         {
             if (slot.ItemBase != null)
             {
                 _ListItemSend.Remove(slot.Item);
-                _listItemBaseUpgrade.Remove(slot.ItemBase); 
+                _listItemBaseUpgrade.Remove(slot.ItemBase);
                 Debug.Assert(slot.Item != null);
                 Destroy(slot.ItemBase.gameObject);
             }
@@ -215,7 +218,7 @@ namespace UIScripts.UIWindow
                     _listContent[i].SetActive(true);
                     _scrollRect.content = _listContent[i].GetComponent<RectTransform>();
                     _Des.text = "Chọn một vật phẩm để xem thông tin!";
-                   
+
                     if (i == 0) { _StartUpgrage.gameObject.SetActive(false); }
                     else
                     {
@@ -229,7 +232,7 @@ namespace UIScripts.UIWindow
                 }
             }
 
-           
+
         }
         public void SendToServer()
         {
@@ -237,7 +240,7 @@ namespace UIScripts.UIWindow
             {
                 case 0 or 1 or 2 or 3 or 4 or 5 or 6 or 7:
                     GameServer.gI().UpGradeItem(0, _ListItemSend);
-                    break;         
+                    break;
             }
         }
         public void Set(TypeUpgarade typeUpgarade, string namedd = "Nâng Cấp", int typeSend = -1, string info = null)
@@ -285,10 +288,10 @@ namespace UIScripts.UIWindow
                             UpdateStone(item);
                         }
                     }
-                    
+
                     break;
                 case TypeUpgarade.FrameUpgrageItem:
-                    
+
                     foreach (var item in GameData.Instance._DataMain._listItemBag)
                     {
                         if (item._indexUI == _ItemUpgrage.Item._indexUI
@@ -298,7 +301,7 @@ namespace UIScripts.UIWindow
                         {
 
                             UpdateItemFrameUpgrageItem(item);
-                           
+
                         }
                     }
                     if (_UpgrageStone.Item._indexUI > gameData._DataMain._listItemBag.Count)
@@ -318,6 +321,29 @@ namespace UIScripts.UIWindow
                         _ListItemSend.Remove(_ProtectionStone.Item);
                         _listItemBaseUpgrade.Remove(_ProtectionStone.ItemBase);
                         Destroy(_ProtectionStone.ItemBase.gameObject);
+                    }
+                    break;
+                case TypeUpgarade.FramePunchingEquipment:
+                    foreach (var item in GameData.Instance._DataMain._listItemBag)
+                    {
+                        if (item._indexUI == _itemPunchingEquipment.Item._indexUI)
+                        {
+                            UpdatePuching(item);
+                        }
+                    }
+
+                    break;
+                case TypeUpgarade.FrameGemStone:
+                    foreach (var item in GameData.Instance._DataMain._listItemBag)
+                    {
+                        if (item._indexUI == _itemGemStone.Item._indexUI
+                            || item._indexUI == _GemStone.Item._indexUI
+                           )
+                        {
+
+                            UpdateGem(item);
+
+                        }
                     }
                     break;
             }
@@ -365,7 +391,7 @@ namespace UIScripts.UIWindow
                 ItemUpgrade itemUpgrade = _Stone.ItemBase.GetComponent<ItemUpgrade>();
                 itemUpgrade._textInfo.text = $"{item._quantity}/3";
             }
-            
+
         }
         //Nâng Cấp Trang Bị
         public void AddItemToMainUpgrage(Item item)
@@ -419,7 +445,7 @@ namespace UIScripts.UIWindow
                     _luckyStone.ItemBase = newItemUI;
                     _luckyStone.Item = item;
                     break;
-                case >=1 and <=6:
+                case >= 1 and <= 6:
                     if (_ItemUpgrage.ItemBase != null)
                     {
                         if (_ItemUpgrage.Item._indexUI != item._indexUI)
@@ -434,13 +460,13 @@ namespace UIScripts.UIWindow
                     _ItemUpgrage.ItemBase = newItemUI;
                     _ItemUpgrage.Item = item;
                     break;
-            }                       
-            newItemUI._item = item;          
+            }
+            newItemUI._item = item;
             newItemUI.OnInit();
-            newItemUI._textInfo.text=$"{item._quantity}";
+            newItemUI._textInfo.text = $"{item._quantity}";
             newItemUI._textInfo.gameObject.SetActive(true);
             newItemUI._rectTransform.localPosition = Vector3.zero;
-            newItemUI.gameObject.SetActive(true);           
+            newItemUI.gameObject.SetActive(true);
             _ListItemSend.Add(item);
             _listItemBaseUpgrade.Add(newItemUI);
         }
@@ -509,7 +535,7 @@ namespace UIScripts.UIWindow
                     _ListItemSend.Remove(item);
                     _listItemBaseUpgrade.Remove(_ProtectionStone.ItemBase);
                     Destroy(_ProtectionStone.ItemBase.gameObject);
-                    
+
                 }
                 else
                 {
@@ -537,8 +563,8 @@ namespace UIScripts.UIWindow
             }
             var newItemUI = Instantiate(_itemUpgradePre, _itemPunchingEquipment.transform);
             newItemUI._item = item;
-           /* newItemUI._textInfo.text = $"{item._quantity}";
-            newItemUI._textInfo.gameObject.SetActive(true);*/
+            /* newItemUI._textInfo.text = $"{item._quantity}";
+             newItemUI._textInfo.gameObject.SetActive(true);*/
             newItemUI.OnInit();
             newItemUI._rectTransform.localPosition = Vector3.zero;
             newItemUI.gameObject.SetActive(true);
@@ -547,11 +573,115 @@ namespace UIScripts.UIWindow
             _ListItemSend.Add(item);
             _listItemBaseUpgrade.Add(newItemUI);
         }
+        public void UpdatePuching(Item item)
+        {
+            if (_itemPunchingEquipment.Item._itemId != item._itemId)
+            {
+                _ListItemSend.Remove(item);
+                _listItemBaseUpgrade.Remove(_itemPunchingEquipment.ItemBase);
+                Destroy(_itemPunchingEquipment.ItemBase.gameObject);
+            }
+            else
+            {
+                _ListItemSend.Remove(_itemPunchingEquipment.Item);
+                _itemPunchingEquipment.Item = item;
+                _itemPunchingEquipment.ItemBase._item = item;
+                _ListItemSend.Add(item);
+
+            }
+        }
         //Khảm ngọc trang bị
+
+        public void AddItemToGem(Item item)
+        {
+            var newItemUI = Instantiate(_itemUpgradePre);
+            switch (item._template._typeBody)
+            {
+                case -1:
+                    if (_GemStone.ItemBase != null)
+                    {
+                        if (_GemStone.Item._indexUI != item._indexUI)
+                        {
+                            _ListItemSend.Remove(_GemStone.Item);
+                            _listItemBaseUpgrade.Remove(_GemStone.ItemBase);
+                            UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.AddItem(_GemStone.Item);
+                            Destroy(_GemStone.ItemBase.gameObject);
+                        }
+                    }
+                    newItemUI.gameObject.transform.SetParent(_GemStone.gameObject.transform, false);
+                    _GemStone.ItemBase = newItemUI;
+                    _GemStone.Item = item;
+
+                    break;
+                default:
+                    if (_itemGemStone.ItemBase != null)
+                    {
+                        if (_itemGemStone.Item._indexUI != item._indexUI)
+                        {
+                            _ListItemSend.Remove(_itemGemStone.Item);
+                            _listItemBaseUpgrade.Remove(_itemGemStone.ItemBase);
+                            UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.AddItem(_itemGemStone.Item);
+                            Destroy(_itemGemStone.ItemBase.gameObject);
+                        }
+                    }
+                    newItemUI.gameObject.transform.SetParent(_itemGemStone.gameObject.transform, false);
+                    _itemGemStone.ItemBase = newItemUI;
+                    _itemGemStone.Item = item;
+                    break;
+            }
+            newItemUI._item = item;
+            newItemUI.OnInit();
+            newItemUI._textInfo.text = $"{item._quantity}";
+            newItemUI._textInfo.gameObject.SetActive(true);
+            newItemUI._rectTransform.localPosition = Vector3.zero;
+            newItemUI.gameObject.SetActive(true);
+            _ListItemSend.Add(item);
+            _listItemBaseUpgrade.Add(newItemUI);
+        }
+
+        public void UpdateGem(Item item)
+        {
+            if (item._indexUI == _itemGemStone.Item._indexUI)
+            {
+                if (_itemGemStone.Item._itemId != item._itemId)
+                {
+                    _ListItemSend.Remove(item);
+                    _listItemBaseUpgrade.Remove(_itemGemStone.ItemBase);
+                    Destroy(_itemGemStone.ItemBase.gameObject);
+                }
+                else
+                {
+                    _ListItemSend.Remove(_itemGemStone.Item);
+                    _itemGemStone.Item = item;
+                    _itemGemStone.ItemBase._item = item;
+                    _ListItemSend.Add(item);
+                    ItemUpgrade itemUpgrade = _itemGemStone.ItemBase.GetComponent<ItemUpgrade>();
+                    itemUpgrade._textInfo.text = $"{item._quantity}";
+                }
+            }
+            if (item._indexUI == _GemStone.Item._indexUI)
+            {
+                if (_GemStone.Item._itemId != item._itemId)
+                {
+                    _ListItemSend.Remove(item);
+                    _listItemBaseUpgrade.Remove(_GemStone.ItemBase);
+                    Destroy(_GemStone.ItemBase.gameObject);
+                }
+                else
+                {
+                    _ListItemSend.Remove(_GemStone.Item);
+                    _GemStone.Item = item;
+                    _GemStone.ItemBase._item = item;
+                    _ListItemSend.Add(item);
+                    ItemUpgrade itemUpgrade = _GemStone.ItemBase.GetComponent<ItemUpgrade>();
+                    itemUpgrade._textInfo.text = $"{item._quantity}";
+                }
+            }
+        }
         public void Hide()
         {
             UIManager.Instance.SelectUI(null);
-          
+
             foreach (var item in _listItemBaseUpgrade)
             {
                 Destroy(item.gameObject);
@@ -561,12 +691,12 @@ namespace UIScripts.UIWindow
             _UpgrageStone.Item = new Item();
             _luckyStone.Item = new Item();
             _ProtectionStone.Item = new Item();
-            _itemPunchingEquipment.Item=new Item();
-            _itemGemStone.Item=new Item();
-            _GemStone.Item=new Item();
+            _itemPunchingEquipment.Item = new Item();
+            _itemGemStone.Item = new Item();
+            _GemStone.Item = new Item();
 
-           UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.UpdateInventory();
-            
+            UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.UpdateInventory();
+
             GameServer.gI().UpdateBag();
         }
         public override void OnPointerClick(PointerEventData pointerEventData)
@@ -579,10 +709,10 @@ namespace UIScripts.UIWindow
             base.Open();
             UIManager.Instance.SettranformUIInventory(_viewShop);
             //UIManager.Instance.GetInventory().transform.SetAsFirstSibling();
-           /* foreach (TitleShop btn in _listButtonShop)
-            {
-                btn.button.onClick.AddListener(() => OnTabClicked(btn));
-            }*/
+            /* foreach (TitleShop btn in _listButtonShop)
+             {
+                 btn.button.onClick.AddListener(() => OnTabClicked(btn));
+             }*/
             //OnTabClicked(_listButtonShop[0]);
         }
 
@@ -594,16 +724,16 @@ namespace UIScripts.UIWindow
         public override void ShowInfoItem(StringBuilder sb, Item item, Skill skill = null, ItemSlot itemSlot = null)
         {
             base.ShowInfoItem(sb, item, skill, itemSlot);
-           
+
             if (item != null && item._itemId > 0)
             {
-                
+
                 ShowUseItem();
             }
             else
             {
-               
-            }        
+
+            }
         }
 
         protected override void OnDestroy()
@@ -613,7 +743,7 @@ namespace UIScripts.UIWindow
             GameEvent.Instance.Unsubscribe<Item>(ListEvent.AddItemToUpgrade.ToString(), AddItemToUpgrade);
 
 
-            
+
         }
 
         protected override void OnDisable()
@@ -643,7 +773,7 @@ namespace UIScripts.UIWindow
         }
         public void ShowUseItem()
         {
-           
+
         }
         /*private void CreateActionButton(UIShowItem uIShowItem, string label, UnityAction action)
         {

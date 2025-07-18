@@ -14,17 +14,7 @@ public class ItemOption
     public ItemOption(){}
     public ItemOption(int optionTemplateId, string name, int param, int color=0, int type=0, int active=0)
     {
-        _optionTemplate = new ItemOptionTemplate();
-        if (optionTemplateId == 22)
-        {
-            optionTemplateId = 6;
-            param *= 1000;
-        }
-        if (optionTemplateId == 23)
-        {
-            optionTemplateId = 7;
-            param *= 1000;
-        }
+        _optionTemplate = new ItemOptionTemplate();      
         _optionTemplate.id = optionTemplateId;
         _optionTemplate.name = name;
         this._param = param;
