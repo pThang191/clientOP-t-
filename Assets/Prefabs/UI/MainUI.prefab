@@ -400,239 +400,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!1 &25309173574936903
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6492739229405918108}
-  - component: {fileID: 2239993980409311663}
-  - component: {fileID: 4236010394870103847}
-  - component: {fileID: 7492639531864141086}
-  - component: {fileID: 2734155385888964859}
-  m_Layer: 5
-  m_Name: ItemSlot (1)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!224 &6492739229405918108
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 25309173574936903}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0, y: 0, z: 0}
-  m_ConstrainProportionsScale: 1
-  m_Children: []
-  m_Father: {fileID: 7559236552804538868}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0, y: -1080}
-  m_SizeDelta: {x: 175, y: 175}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &2239993980409311663
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 25309173574936903}
-  m_CullTransparentMesh: 1
---- !u!114 &4236010394870103847
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 25309173574936903}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1d7b41617979b1b499a860241eb5309e, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!114 &7492639531864141086
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 25309173574936903}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa4bdec72f7cd3e4e8abebd8d33ce9ec, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _vfx: {fileID: 0}
-  rectTransform: {fileID: 6492739229405918108}
-  Button: {fileID: 2734155385888964859}
-  Item:
-    _itemOption: []
-    _itemFixedStats: []
-    _template:
-      _id: 0
-      _type: 0
-      _typeBody: 0
-      _gender: 0
-      _name: 
-      _subName: []
-      _description: 
-      _level: 0
-      _iconID: 0
-      _part: 0
-      _isUpToUp: 0
-      _w: 0
-      _h: 0
-      _strRequire: 0
-    _itemId: 0
-    _playerId: 0
-    _indexUI: 0
-    _quantity: 0
-    _info: 
-    _quantilyToBuy: 0
-    _powerRequire: 0
-    _isLock: 0
-    _sys: 0
-    _buyClanContribute: 0
-    _buyClanLevelRequire: 0
-    _upgrade: 0
-    _buyCoinLock: 0
-    _element: 0
-    _buyYen: 0
-    _buyLuong: 0
-    _buyLuongKhoa: 0
-    _saleCoinLock: 0
-    _buySpec: 0
-    _buyRuby: 0
-    _iconSpec: -1
-    _buyType: -1
-    _typeUI: 0
-    _isExpires: 0
-    _isClanBox: 0
-    _isBuySpec: 0
-    _isMuaNhieu: 0
-    _indexEff: 0
-    _content: 
-    _reason: 
-    _compare: 0
-    _isMe: 0
-    _newItem: 0
-    _headTemp: -1
-    _bodyTemp: -1
-    _legTemp: -1
-    _bagTemp: -1
-    _wpTemp: -1
-    _buyFood: 0
-    _nameNguoiKyGui: 
-  ItemBase: {fileID: 0}
-  _Skill:
-    template:
-      _id: 0
-      _classId: 0
-      _name: 
-      _maxPoint: 0
-      _manaUseType: 0
-      _type: 0
-      _iconId: 0
-      _description: []
-      _skills: []
-      _damInfo: 
-    _Id: 0
-    _SkillId: 0
-    _isActive: 0
-    _isMagicSkill: 0
-    _Point: 0
-    _maxPoint: 0
-    _Type: 0
-    _PowRequire: 0
-    lastTimeUseThisSkill: 0
-    _coolDown: 0
-    _Damage: 0
-    _DamageElement: 0
-    _dx: 0
-    _dy: 0
-    _maxFight: 0
-    _manaUse: 0
-    _options: []
-    _paintCanNotUseSkill: 0
-    _DamageInfo: 
-    _Description: 
-    _Name: 
-    _MoreInfo: 
-    _price: 0
-    _curExp: 0
-    _timeBar: 0
-  typeItemSlot: 4
---- !u!114 &2734155385888964859
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 25309173574936903}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Navigation:
-    m_Mode: 3
-    m_WrapAround: 0
-    m_SelectOnUp: {fileID: 0}
-    m_SelectOnDown: {fileID: 0}
-    m_SelectOnLeft: {fileID: 0}
-    m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
-  m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
-    m_ColorMultiplier: 1
-    m_FadeDuration: 0.1
-  m_SpriteState:
-    m_HighlightedSprite: {fileID: 0}
-    m_PressedSprite: {fileID: 0}
-    m_SelectedSprite: {fileID: 0}
-    m_DisabledSprite: {fileID: 0}
-  m_AnimationTriggers:
-    m_NormalTrigger: Normal
-    m_HighlightedTrigger: Highlighted
-    m_PressedTrigger: Pressed
-    m_SelectedTrigger: Selected
-    m_DisabledTrigger: Disabled
-  m_Interactable: 1
-  m_TargetGraphic: {fileID: 4236010394870103847}
-  m_OnClick:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!1 &41686254888180305
 GameObject:
   m_ObjectHideFlags: 0
@@ -760,6 +527,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -1083,6 +853,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -2006,6 +1779,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -2730,6 +2506,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -3708,6 +3487,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -4763,6 +4545,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -5041,6 +4826,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -6775,6 +6563,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -7661,6 +7452,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -7757,8 +7551,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 700, y: -85}
-  m_SizeDelta: {x: 1380, y: 150}
+  m_AnchoredPosition: {x: 800, y: -97.5}
+  m_SizeDelta: {x: 1580, y: 175}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1014460078308867142
 MonoBehaviour:
@@ -7774,7 +7568,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_IgnoreLayout: 0
   m_MinWidth: 1200
-  m_MinHeight: 150
+  m_MinHeight: 120
   m_PreferredWidth: -1
   m_PreferredHeight: -1
   m_FlexibleWidth: -1
@@ -8028,6 +7822,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -8696,6 +8493,142 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &687845758899599060
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3187312802591252405}
+  - component: {fileID: 1053551900140940878}
+  - component: {fileID: 8682148552087397526}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &3187312802591252405
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 687845758899599060}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8355983893835147147}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 97.1103, y: -15.006}
+  m_SizeDelta: {x: 122.6429, y: 27.898}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &1053551900140940878
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 687845758899599060}
+  m_CullTransparentMesh: 1
+--- !u!114 &8682148552087397526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 687845758899599060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: New Text
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: af1db393ce4c5aa43be8135be6349480, type: 2}
+  m_sharedMaterial: {fileID: -6656358413377427263, guid: af1db393ce4c5aa43be8135be6349480, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4278252799
+  m_fontColor: {r: 1, g: 0.95759493, b: 0, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &698056971656481133
 GameObject:
   m_ObjectHideFlags: 0
@@ -9011,7 +8944,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1d7b41617979b1b499a860241eb5309e, type: 3}
+  m_Sprite: {fileID: 2730626295390045199, guid: 5cc1153185e0ba341acd717d6b6d707e, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -9080,6 +9013,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -11153,6 +11089,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -11901,6 +11840,127 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &887491247764118236
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7141755206998821985}
+  - component: {fileID: 3253846855192570491}
+  - component: {fileID: 2502087017365878736}
+  - component: {fileID: 3018345215298691598}
+  m_Layer: 5
+  m_Name: Button
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &7141755206998821985
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 887491247764118236}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8173957894541625300}
+  m_Father: {fileID: 2824544240299896566}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 100, y: -210.006}
+  m_SizeDelta: {x: 102.7949, y: 30}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &3253846855192570491
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 887491247764118236}
+  m_CullTransparentMesh: 1
+--- !u!114 &2502087017365878736
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 887491247764118236}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 2871466832483926876, guid: 3b2f0f9268e26a446ae896f28d4a8f81, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &3018345215298691598
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 887491247764118236}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 2502087017365878736}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &891677481730221748
 GameObject:
   m_ObjectHideFlags: 0
@@ -12129,6 +12189,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -12266,6 +12329,67 @@ MonoBehaviour:
   _Cancel: {fileID: 2996846927544026670}
   _Ok: {fileID: 4205487459556413053}
   typePlus: 0
+  Item:
+    _itemOption: []
+    _itemFixedStats: []
+    _template:
+      _id: 0
+      _type: 0
+      _typeBody: 0
+      _gender: 0
+      _name: 
+      _subName: []
+      _description: 
+      _level: 0
+      _iconID: 0
+      _part: 0
+      _isUpToUp: 0
+      _w: 0
+      _h: 0
+      _strRequire: 0
+    _itemId: -2147483648
+    _playerId: 0
+    _indexUI: -2147483648
+    _quantity: 0
+    _info: 
+    _quantilyToBuy: 0
+    _powerRequire: 0
+    _isLock: 0
+    _sys: 0
+    _buyClanContribute: 0
+    _buyClanLevelRequire: 0
+    _upgrade: 0
+    _buyCoinLock: 0
+    _element: 0
+    _buyYen: 0
+    _buyLuong: 0
+    _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
+    _saleCoinLock: 0
+    _buySpec: 0
+    _buyRuby: 0
+    _iconSpec: -1
+    _buyType: -1
+    _typeUI: 0
+    _isExpires: 0
+    _isClanBox: 0
+    _isBuySpec: 0
+    _isMuaNhieu: 0
+    _indexEff: 0
+    _content: 
+    _reason: 
+    _compare: 0
+    _isMe: 0
+    _newItem: 0
+    _headTemp: -1
+    _bodyTemp: -1
+    _legTemp: -1
+    _bagTemp: -1
+    _wpTemp: -1
+    _buyFood: 0
+    _nameNguoiKyGui: 
 --- !u!223 &174725325891962121
 Canvas:
   m_ObjectHideFlags: 0
@@ -12700,7 +12824,7 @@ MonoBehaviour:
   m_BlockingObjects: 0
   m_BlockingMask:
     serializedVersion: 2
-    m_Bits: 8183
+    m_Bits: 2039
 --- !u!225 &5096117319283122181
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -13155,6 +13279,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -13762,6 +13889,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -14006,6 +14136,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -15012,6 +15145,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -15397,6 +15533,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -15495,9 +15634,9 @@ RectTransform:
   - {fileID: 5817982571325868577}
   m_Father: {fileID: 6365051179662834371}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 690, y: -325}
   m_SizeDelta: {x: 576.11, y: 650}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7340137618922010279
@@ -16173,6 +16312,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -18629,14 +18771,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1d7b41617979b1b499a860241eb5309e, type: 3}
+  m_Sprite: {fileID: 0}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -18705,6 +18847,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -20106,6 +20251,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -20441,6 +20589,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -21024,6 +21175,81 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &1388122930179767979
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4626722373331484626}
+  - component: {fileID: 4600967684624146381}
+  - component: {fileID: 1916057446731542647}
+  m_Layer: 5
+  m_Name: Icon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &4626722373331484626
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388122930179767979}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3794011562353433822}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 80, y: 80}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &4600967684624146381
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388122930179767979}
+  m_CullTransparentMesh: 1
+--- !u!114 &1916057446731542647
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388122930179767979}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 6612041103238939525, guid: 146b930fbf894b0439df0eb9a40ba6b9, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &1390433811941420694
 GameObject:
   m_ObjectHideFlags: 0
@@ -21228,6 +21454,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -21808,6 +22037,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -22267,6 +22499,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -24454,6 +24689,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -25216,6 +25454,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -28231,7 +28472,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _skeletonGraphic: {fileID: 8744786132466472458}
-  _defaultSkeletonDataAsset: {fileID: 11400000, guid: ac6d1454a36bae04eb58f2a8ea756972, type: 2}
+  _defaultSkeletonDataAsset: {fileID: 0}
   _currentStatus: 
   _isSkill: 0
 --- !u!1 &1958419392151852516
@@ -28708,6 +28949,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -28948,10 +29192,10 @@ RectTransform:
   - {fileID: 1388923971996027819}
   m_Father: {fileID: 5767291370660772887}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 700, y: -485}
+  m_SizeDelta: {x: 1380, y: 650}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &6469285254461607608
 MonoBehaviour:
@@ -29162,6 +29406,178 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &2009573278264791712
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3794011562353433822}
+  - component: {fileID: 1670822890230806215}
+  - component: {fileID: 8839683354064852298}
+  - component: {fileID: 7898163732280558379}
+  - component: {fileID: 7218492562904590135}
+  m_Layer: 5
+  m_Name: ItemBaseShop (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &3794011562353433822
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2009573278264791712}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4626722373331484626}
+  - {fileID: 3262805968770478634}
+  m_Father: {fileID: 2824544240299896566}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 100, y: -94.994}
+  m_SizeDelta: {x: 140, y: 140}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &1670822890230806215
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2009573278264791712}
+  m_CullTransparentMesh: 1
+--- !u!114 &8839683354064852298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2009573278264791712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 2730626295390045199, guid: 5cc1153185e0ba341acd717d6b6d707e, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!225 &7898163732280558379
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2009573278264791712}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
+--- !u!114 &7218492562904590135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2009573278264791712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c69ea6cd2e9af0745a5794bba4297668, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _item:
+    _itemOption: []
+    _itemFixedStats: []
+    _template:
+      _id: 0
+      _type: 0
+      _typeBody: 0
+      _gender: 0
+      _name: 
+      _subName: []
+      _description: 
+      _level: 0
+      _iconID: 0
+      _part: 0
+      _isUpToUp: 0
+      _w: 0
+      _h: 0
+      _strRequire: 0
+    _itemId: 0
+    _playerId: 0
+    _indexUI: 0
+    _quantity: 0
+    _info: 
+    _quantilyToBuy: 0
+    _powerRequire: 0
+    _isLock: 0
+    _sys: 0
+    _buyClanContribute: 0
+    _buyClanLevelRequire: 0
+    _upgrade: 0
+    _buyCoinLock: 0
+    _element: 0
+    _buyYen: 0
+    _buyLuong: 0
+    _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
+    _saleCoinLock: 0
+    _buySpec: 0
+    _buyRuby: 0
+    _iconSpec: -1
+    _buyType: -1
+    _typeUI: 0
+    _isExpires: 0
+    _isClanBox: 0
+    _isBuySpec: 0
+    _isMuaNhieu: 0
+    _indexEff: 0
+    _content: 
+    _reason: 
+    _compare: 0
+    _isMe: 0
+    _newItem: 0
+    _headTemp: -1
+    _bodyTemp: -1
+    _legTemp: -1
+    _bagTemp: -1
+    _wpTemp: -1
+    _buyFood: 0
+    _nameNguoiKyGui: 
+  _icon: {fileID: 0}
+  _UiType: 1
+  _itemUsage: 1
+  _Button: {fileID: 0}
+  _isCanDrag: 0
+  _mparent: {fileID: 0}
+  _canvasGroup: {fileID: 7898163732280558379}
+  _rectTransform: {fileID: 3794011562353433822}
 --- !u!1 &2015260424630535168
 GameObject:
   m_ObjectHideFlags: 0
@@ -29197,7 +29613,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: -0.000034681423}
-  m_SizeDelta: {x: 0, y: 25}
+  m_SizeDelta: {x: 0, y: 20}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &4490479462223218874
 MonoBehaviour:
@@ -29212,15 +29628,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Padding:
-    m_Left: 15
-    m_Right: 10
+    m_Left: 20
+    m_Right: 20
     m_Top: 15
     m_Bottom: 10
   m_ChildAlignment: 0
   m_StartCorner: 0
   m_StartAxis: 0
-  m_CellSize: {x: 140, y: 140}
-  m_Spacing: {x: 0, y: 0}
+  m_CellSize: {x: 200, y: 250}
+  m_Spacing: {x: 10, y: 5}
   m_Constraint: 0
   m_ConstraintCount: 2
 --- !u!114 &7757079560019840730
@@ -30951,6 +31367,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -32965,6 +33384,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -33319,6 +33741,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -34168,10 +34593,10 @@ RectTransform:
   - {fileID: 7109212005174704294}
   m_Father: {fileID: 5767291370660772887}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 700, y: -860}
+  m_SizeDelta: {x: 1380, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &4400947874425445815
 MonoBehaviour:
@@ -34758,6 +35183,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -36304,6 +36732,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -37432,6 +37863,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -37820,6 +38254,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -38810,6 +39247,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -39325,6 +39765,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -40725,6 +41168,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -41630,8 +42076,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000061035156, y: 0}
-  m_SizeDelta: {x: 1400, y: 900}
+  m_AnchoredPosition: {x: 7.7567, y: 0}
+  m_SizeDelta: {x: 1600, y: 900}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &393742550647408699
 CanvasRenderer:
@@ -42096,6 +42542,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -46185,6 +46634,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -47410,6 +47862,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -48292,6 +48747,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -48661,6 +49119,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -48925,7 +49386,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &252135910425665903
 RectTransform:
   m_ObjectHideFlags: 0
@@ -49742,6 +50203,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -49902,6 +50366,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -50390,6 +50857,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -50634,6 +51104,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -51403,6 +51876,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -53431,10 +53907,10 @@ RectTransform:
   - {fileID: 1390821422746771166}
   m_Father: {fileID: 5767291370660772887}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 700, y: -85}
+  m_SizeDelta: {x: 1380, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &6904572263300317808
 MonoBehaviour:
@@ -54264,6 +54740,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -56740,6 +57219,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -59862,6 +60344,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -60782,6 +61267,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -61466,6 +61954,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -62059,6 +62550,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -62748,6 +63242,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -63118,6 +63615,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -63540,6 +64040,81 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_ShowMaskGraphic: 0
+--- !u!1 &4437741958156673764
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5159291739758080405}
+  - component: {fileID: 2147906012169925948}
+  - component: {fileID: 6818870443450536786}
+  m_Layer: 5
+  m_Name: Icon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &5159291739758080405
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4437741958156673764}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8355983893835147147}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 15, y: -15.006}
+  m_SizeDelta: {x: 30, y: 30}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &2147906012169925948
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4437741958156673764}
+  m_CullTransparentMesh: 1
+--- !u!114 &6818870443450536786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4437741958156673764}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 4085c41f614a04340a402aa224ccd660, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &4452630715786515943
 GameObject:
   m_ObjectHideFlags: 0
@@ -63978,8 +64553,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 690, y: -325}
-  m_SizeDelta: {x: 650, y: 650}
+  m_AnchoredPosition: {x: 790, y: -352.5}
+  m_SizeDelta: {x: 666.2935, y: 650}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3963913999395122702
 CanvasRenderer:
@@ -64062,7 +64637,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_IgnoreLayout: 0
-  m_MinWidth: 740
+  m_MinWidth: 750
   m_MinHeight: 550
   m_PreferredWidth: -1
   m_PreferredHeight: -1
@@ -64471,6 +65046,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -64890,6 +65468,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -66897,6 +67478,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -67267,6 +67851,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -67501,6 +68088,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -68145,6 +68735,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -68832,6 +69425,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -69360,6 +69956,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -69965,6 +70564,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -72378,6 +72980,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -72819,6 +73424,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -73291,6 +73899,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -73828,6 +74439,110 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+--- !u!1 &5234562760755085513
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8355983893835147147}
+  - component: {fileID: 3683477381975823435}
+  - component: {fileID: 8841875377653991341}
+  - component: {fileID: 3270778057554817496}
+  m_Layer: 5
+  m_Name: Price
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &8355983893835147147
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5234562760755085513}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5159291739758080405}
+  - {fileID: 3187312802591252405}
+  m_Father: {fileID: 2824544240299896566}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 100, y: -180}
+  m_SizeDelta: {x: 159.2206, y: 30.012}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &3683477381975823435
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5234562760755085513}
+  m_CullTransparentMesh: 1
+--- !u!114 &8841875377653991341
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5234562760755085513}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &3270778057554817496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5234562760755085513}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Padding:
+    m_Left: 0
+    m_Right: 0
+    m_Top: 0
+    m_Bottom: 0
+  m_ChildAlignment: 3
+  m_Spacing: 5
+  m_ChildForceExpandWidth: 1
+  m_ChildForceExpandHeight: 1
+  m_ChildControlWidth: 0
+  m_ChildControlHeight: 0
+  m_ChildScaleWidth: 0
+  m_ChildScaleHeight: 0
+  m_ReverseArrangement: 0
 --- !u!1 &5237509758773266959
 GameObject:
   m_ObjectHideFlags: 0
@@ -74845,6 +75560,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -75243,8 +75961,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "H\xE0nh trang Nam Nam"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 0}
-  m_sharedMaterial: {fileID: 2164040, guid: 5302535af1044152a457ed104f1f4b91, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -75661,6 +76379,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -76212,6 +76933,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -79515,6 +80239,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -80273,6 +81000,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -81450,6 +82180,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -82431,6 +83164,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -83082,6 +83818,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -83327,6 +84066,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -84306,6 +85048,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -85453,6 +86198,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -85823,6 +86571,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -86816,6 +87567,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -87050,6 +87804,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -87284,6 +88041,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -87928,6 +88688,142 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_HorizontalFit: 2
   m_VerticalFit: 0
+--- !u!1 &6063508806681780033
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8173957894541625300}
+  - component: {fileID: 3616613887177312379}
+  - component: {fileID: 4524685869388398649}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &8173957894541625300
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6063508806681780033}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7141755206998821985}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 2.9252}
+  m_SizeDelta: {x: 0, y: -5.8505}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &3616613887177312379
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6063508806681780033}
+  m_CullTransparentMesh: 1
+--- !u!114 &4524685869388398649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6063508806681780033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Mua
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4281479730
+  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &6064658201497281161
 GameObject:
   m_ObjectHideFlags: 0
@@ -88618,6 +89514,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -89120,6 +90019,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -90519,6 +91421,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -90892,6 +91797,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -90954,6 +91862,275 @@ MonoBehaviour:
     _curExp: 0
     _timeBar: 0
   typeItemSlot: 3
+--- !u!1 &6361481187476044633
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2824544240299896566}
+  - component: {fileID: 7137360480545262721}
+  - component: {fileID: 2138207040366749284}
+  - component: {fileID: 5903365049947194595}
+  - component: {fileID: 4122590078966063123}
+  - component: {fileID: 946280916922824765}
+  m_Layer: 5
+  m_Name: ItemSlotShop
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &2824544240299896566
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6361481187476044633}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
+  m_Children:
+  - {fileID: 3794011562353433822}
+  - {fileID: 8355983893835147147}
+  - {fileID: 7141755206998821985}
+  m_Father: {fileID: 7559236552804538868}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 707.7568, y: -442.50003}
+  m_SizeDelta: {x: 200, y: 250}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &7137360480545262721
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6361481187476044633}
+  m_CullTransparentMesh: 1
+--- !u!114 &2138207040366749284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6361481187476044633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 2730626295390045199, guid: 5cc1153185e0ba341acd717d6b6d707e, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &5903365049947194595
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6361481187476044633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 2138207040366749284}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &4122590078966063123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6361481187476044633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Padding:
+    m_Left: 0
+    m_Right: 0
+    m_Top: 0
+    m_Bottom: 0
+  m_ChildAlignment: 4
+  m_Spacing: 0
+  m_ChildForceExpandWidth: 1
+  m_ChildForceExpandHeight: 0
+  m_ChildControlWidth: 0
+  m_ChildControlHeight: 0
+  m_ChildScaleWidth: 0
+  m_ChildScaleHeight: 0
+  m_ReverseArrangement: 0
+--- !u!114 &946280916922824765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6361481187476044633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 912148968413cac409ee4100ae48fd55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _vfx: {fileID: 0}
+  rectTransform: {fileID: 2824544240299896566}
+  Button: {fileID: 5903365049947194595}
+  Item:
+    _itemOption: []
+    _itemFixedStats: []
+    _template:
+      _id: 0
+      _type: 0
+      _typeBody: 0
+      _gender: 0
+      _name: 
+      _subName: []
+      _description: 
+      _level: 0
+      _iconID: 0
+      _part: 0
+      _isUpToUp: 0
+      _w: 0
+      _h: 0
+      _strRequire: 0
+    _itemId: -2147483648
+    _playerId: 0
+    _indexUI: -2147483648
+    _quantity: 0
+    _info: 
+    _quantilyToBuy: 0
+    _powerRequire: 0
+    _isLock: 0
+    _sys: 0
+    _buyClanContribute: 0
+    _buyClanLevelRequire: 0
+    _upgrade: 0
+    _buyCoinLock: 0
+    _element: 0
+    _buyYen: 0
+    _buyLuong: 0
+    _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
+    _saleCoinLock: 0
+    _buySpec: 0
+    _buyRuby: 0
+    _iconSpec: -1
+    _buyType: -1
+    _typeUI: 0
+    _isExpires: 0
+    _isClanBox: 0
+    _isBuySpec: 0
+    _isMuaNhieu: 0
+    _indexEff: 0
+    _content: 
+    _reason: 
+    _compare: 0
+    _isMe: 0
+    _newItem: 0
+    _headTemp: -1
+    _bodyTemp: -1
+    _legTemp: -1
+    _bagTemp: -1
+    _wpTemp: -1
+    _buyFood: 0
+    _nameNguoiKyGui: 
+  ItemBase: {fileID: 7218492562904590135}
+  _Skill:
+    template:
+      _id: 0
+      _classId: 0
+      _name: 
+      _maxPoint: 0
+      _manaUseType: 0
+      _type: 0
+      _iconId: 0
+      _description: []
+      _skills: []
+      _damInfo: 
+    _Id: -1
+    _SkillId: 0
+    _isActive: 0
+    _isMagicSkill: 0
+    _Point: 0
+    _maxPoint: 0
+    _Type: 0
+    _PowRequire: 0
+    lastTimeUseThisSkill: 0
+    _coolDown: 0
+    _Damage: 0
+    _DamageElement: 0
+    _dx: 0
+    _dy: 0
+    _maxFight: 0
+    _manaUse: 0
+    _options: []
+    _paintCanNotUseSkill: 0
+    _DamageInfo: 
+    _Description: 
+    _Name: 
+    _MoreInfo: 
+    _price: 0
+    _curExp: 0
+    _timeBar: 0
+  typeItemSlot: 4
+  _imageItemBuy: {fileID: 6818870443450536786}
+  _price: {fileID: 8682148552087397526}
+  _buyButton: {fileID: 3018345215298691598}
 --- !u!1 &6373483110226451878
 GameObject:
   m_ObjectHideFlags: 0
@@ -91458,6 +92635,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -91610,6 +92790,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -92226,6 +93409,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -94854,6 +96040,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -95767,6 +96956,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -99006,6 +100198,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -101130,6 +102325,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -104946,6 +106144,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -106572,6 +107773,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -108234,6 +109438,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -110124,6 +111331,142 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_HorizontalFit: 0
   m_VerticalFit: 2
+--- !u!1 &7590910398733423259
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3262805968770478634}
+  - component: {fileID: 8665860914036228303}
+  - component: {fileID: 9062288670406630904}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &3262805968770478634
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7590910398733423259}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3794011562353433822}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: -67.16255, y: 17.21}
+  m_SizeDelta: {x: 125.4842, y: 25.579}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &8665860914036228303
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7590910398733423259}
+  m_CullTransparentMesh: 1
+--- !u!114 &9062288670406630904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7590910398733423259}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 99
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4278255612
+  m_fontColor: {r: 0.98929596, g: 1, b: 0, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &7602057380195197511
 GameObject:
   m_ObjectHideFlags: 0
@@ -111337,7 +112680,7 @@ MonoBehaviour:
   m_BlockingObjects: 0
   m_BlockingMask:
     serializedVersion: 2
-    m_Bits: 16375
+    m_Bits: 2039
 --- !u!114 &5654802740673604815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -112021,8 +113364,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 700, y: -485}
-  m_SizeDelta: {x: 1380, y: 650}
+  m_AnchoredPosition: {x: 800, y: -537.5}
+  m_SizeDelta: {x: 1580, y: 705}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &8074322642543603779
 MonoBehaviour:
@@ -112251,6 +113594,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -112657,6 +114003,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -113488,6 +114837,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -113750,6 +115102,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -114967,6 +116322,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -116124,6 +117482,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -116589,6 +117950,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -121289,6 +122653,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -123077,6 +124444,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -124190,6 +125560,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -124657,6 +126030,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -125745,6 +127121,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -126003,7 +127382,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2024729241026645708
 RectTransform:
   m_ObjectHideFlags: 0
@@ -126752,6 +128131,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -126986,6 +128368,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -127672,6 +129057,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -128643,7 +130031,7 @@ RectTransform:
   - {fileID: 4870102475113400286}
   - {fileID: 9098440015550325923}
   - {fileID: 6765071039172486391}
-  - {fileID: 6492739229405918108}
+  - {fileID: 2824544240299896566}
   - {fileID: 868654856559569084}
   m_Father: {fileID: 6373455558240809436}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -128709,14 +130097,14 @@ MonoBehaviour:
   isNeverHide: 0
   _canvasGroup: {fileID: 1455054263987707258}
   _ItemShopPre: {fileID: 636611007262291390}
-  _ItemInventoryPre: {fileID: 8410198442390169441}
   _shopTitlePre: {fileID: 3230392148003525399}
   _contenShopPre: {fileID: 2015260424630535168}
-  _itemSlot: {fileID: 7492639531864141086}
-  _inventory: {fileID: 0}
+  _itemSlot: {fileID: 946280916922824765}
+  _inventory: {fileID: 3230392148003525399}
   _contenTitleShop: {fileID: 9155248965256689371}
   _viewShop: {fileID: 7767655486335106774}
   _scrollRect: {fileID: 129951440479202623}
+  _viewPort: {fileID: 6182158675877318511}
   _luongkhoa: {fileID: 622693045661284104}
   _luong: {fileID: 595599806972987572}
   _yen: {fileID: 3059094032760303860}
@@ -128787,7 +130175,7 @@ MonoBehaviour:
   m_BlockingObjects: 0
   m_BlockingMask:
     serializedVersion: 2
-    m_Bits: 16375
+    m_Bits: 2039
 --- !u!225 &1455054263987707258
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -128927,6 +130315,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -129161,6 +130552,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -130365,6 +131759,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -131893,6 +133290,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -132126,6 +133526,9 @@ MonoBehaviour:
     _buyYen: 0
     _buyLuong: 0
     _buyLuongKhoa: 0
+    _idItemTrade: 0
+    _nameItemTrade: 
+    _quantityItemTrade: 0
     _saleCoinLock: 0
     _buySpec: 0
     _buyRuby: 0
@@ -132876,7 +134279,7 @@ MonoBehaviour:
     m_Right: 0
     m_Top: 0
     m_Bottom: 0
-  m_ChildAlignment: 3
+  m_ChildAlignment: 4
   m_Spacing: 0
   m_ChildForceExpandWidth: 1
   m_ChildForceExpandHeight: 0

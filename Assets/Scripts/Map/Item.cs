@@ -22,6 +22,9 @@ public class Item
     public int _buyYen;
     public int _buyLuong;
     public int _buyLuongKhoa;
+    public int _idItemTrade;
+    public string _nameItemTrade;
+    public int _quantityItemTrade;
     public int _saleCoinLock;
     public int _buySpec;
     public int _buyRuby;

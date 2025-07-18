@@ -17,8 +17,7 @@ namespace UIScripts.UIWindow
         #region Prefabs & UI References
 
         [Header("Prefab")]
-        public ItemShop _ItemShopPre;
-        public ItemInventory _ItemInventoryPre;
+        public ItemShop _ItemShopPre;       
         public TitleShop _shopTitlePre;
         public GameObject _contenShopPre;
         public ItemSlot _itemSlot;
@@ -28,6 +27,7 @@ namespace UIScripts.UIWindow
         public GameObject _contenTitleShop;
         public GameObject _viewShop;
         public ScrollRect _scrollRect;
+        public GameObject _viewPort;
 
         [Header("Text & Button")]
         public TextMeshProUGUI _luongkhoa;
@@ -58,7 +58,7 @@ namespace UIScripts.UIWindow
             try
             {
                 base.Init();
-                _listButtonShop.Add(_inventory);
+                //_listButtonShop.Add(_inventory);
 
                 if (GameData.HasInstance)
                     UpdateCurrency();
@@ -97,12 +97,11 @@ namespace UIScripts.UIWindow
                 if (isSelected)
                 {
                     _scrollRect.content = _listContent[i].GetComponent<RectTransform>();
-                    _Des.text = "Chọn một vật phẩm để xem thông tin!";
-                    _useItem.gameObject.SetActive(false);
+                   
                 }
             }
 
-            currentSelected = clicked;
+           // currentSelected = clicked;
         }
 
         #endregion
@@ -119,7 +118,7 @@ namespace UIScripts.UIWindow
                 title.gameObject.SetActive(true);
                 _listButtonShop.Add(title);
 
-                var content = Instantiate(_contenShopPre, _viewShop.transform);
+                var content = Instantiate(_contenShopPre, _viewPort.transform);
                 _listContent.Add(content);
 
                 List<ItemSlot> itemSlots = new();
@@ -134,20 +133,20 @@ namespace UIScripts.UIWindow
             foreach (var btn in _listButtonShop)
                 btn.button.onClick.AddListener(() => OnTabClicked(btn));
 
-            OnTabClicked(_listButtonShop[1]);
+             OnTabClicked(_listButtonShop[0]);
             OpenMe();
         }
 
         private void CreateItemSlot(Item item, Transform parent, List<ItemSlot> slotList)
         {
             var slot = Instantiate(_itemSlot, parent);
-            var shopItem = Instantiate(_ItemShopPre, slot.transform);
+            //var shopItem = Instantiate(_ItemShopPre, slot.transform);
 
-            shopItem._rectTransform.localPosition = Vector3.zero;
-            shopItem._item = item;
-            shopItem.gameObject.SetActive(true);
-
+           // shopItem._rectTransform.localPosition = Vector3.zero;
+            slot.ItemBase._item = item;           
             slot.Item = item;
+            ItemSlotShop itemSlotShop=slot.GetComponent<ItemSlotShop>();
+            itemSlotShop.Oninit();
             slot.gameObject.SetActive(true);
             slotList.Add(slot);
         }
@@ -234,7 +233,7 @@ namespace UIScripts.UIWindow
         {
             base.Open();
             UIManager.Instance.SettranformUIInventory(_viewShop);
-            OnTabClicked(_listButtonShop[0]);
+            //OnTabClicked(_listButtonShop[0]);
         }
 
         public override void OpenMe() => base.OpenMe();
@@ -247,6 +246,16 @@ namespace UIScripts.UIWindow
             UIManager.Instance.ReturnUiInventory();
             DeleteShop();
             gameObject.SetActive(false);
+            foreach (var item in _listContent)
+            {
+                Destroy(item.gameObject);
+            }
+            foreach(var Item in _listButtonShop)
+            {
+                Destroy(Item.gameObject);
+            }
+            _listButtonShop.Clear();
+            _listContent.Clear();
         }
 
         protected override void OnEnable() => base.OnEnable();

@@ -1,9 +1,12 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 namespace UIScripts.Items
 {
     public class ItemShop : ItemBase
     {
+      
         public override void OnBeginDrag(PointerEventData eventData)
         {
             base.OnBeginDrag(eventData);

@@ -15,7 +15,8 @@ namespace UIScripts
         ChatFriend,
         Plus,
         PlusSkill,
-        TradeItem
+        TradeItem,
+        Shop
     }
     public class UIInput : UIBase
     {
@@ -25,6 +26,7 @@ namespace UIScripts
         public Button _Cancel;
         public Button _Ok;
         public int typePlus;
+        public Item Item;
         public override void Init()
         {
             base.Init();
@@ -55,8 +57,9 @@ namespace UIScripts
                 CloseMe();
             }
         }
-        public void SetTypeInput(TypeInput typeInput,int typlus=0, string namewindowChat="Chat Khu Vực")
+        public void SetTypeInput(TypeInput typeInput,int typlus=0, string namewindowChat="Chat Khu Vực",Item item=null)
         {
+            this.Item = item;
             this.typeInput = typeInput;
             this.typePlus = typlus;
             textMeshProUGUI.text = namewindowChat;
@@ -110,6 +113,19 @@ namespace UIScripts
                         if (long.TryParse(field.text, out value))
                         {
                             UIManager.Instance.Get<UITradeIitem>(WindowType.UI_Upgrade).SetYenTrade(value);
+                        }
+                        else
+                        {
+                            UIManager.Instance.Get<UINoti>(WindowType.UI_Noti)._listString.Add("Dữ liệu không hợp lệ");
+                        }
+                    }
+                    break;
+                case TypeInput.Shop:
+                    {
+                        int value;
+                        if (int.TryParse(field.text, out value))
+                        {
+                            GameServer.gI().BuyItem(0, (short)Item._itemId, value);
                         }
                         else
                         {
