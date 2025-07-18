@@ -88,8 +88,8 @@ public partial class GameServer
                     {
                         _Uimanager.CloseAllWindow();
                         _Uimanager.CloseAllOverlay();
-                       // _Uimanager.Get<UILoading>(WindowType.UI_Loading).OpenMe();
-                       // GameEvent.Instance.Trigger(ListEventGame.Game_LoadMap.ToString());
+                        _Uimanager.Get<UILoading>(WindowType.UI_Loading).OpenMe();
+                        GameEvent.Instance.Trigger(ListEventGame.Game_LoadMap.ToString());
                     }
                 }
                 break;

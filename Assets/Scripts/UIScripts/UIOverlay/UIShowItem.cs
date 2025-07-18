@@ -296,7 +296,7 @@ namespace UIScripts.UIOverlay
                 sb.AppendLine("Thuộc Tính:");
                 foreach (var option in item._itemOption)
                 {
-                    if (option?._optionTemplate == null || option._optionTemplate.id == 8) continue;
+                    if (option?._optionTemplate == null || option._optionTemplate.id == 8 || option._optionTemplate.id == 22) continue;
                     if (option._optionTemplate.id == 9)
                     {
                         puchingEff.SetActive(true);
@@ -307,14 +307,15 @@ namespace UIScripts.UIOverlay
                         continue;
                     }
                     string name = option._optionTemplate.name.Replace("#", option._param.ToString());
-                    string color = option._active == 1 ? ReadColor.Blue : ReadColor.WhiteFade;
-
-                    if (option._type is 1 or 2 or 3)
+                    string color = option._active == 1 ? ReadColor.Blue : ReadColor.Blue;
+                    //string color = option._active == 1 ? ReadColor.Blue : ReadColor.WhiteFade;
+                    sb.AppendLine($"- {ColorWrap(name, color)}");
+                   /* if (option._type is 1 or 2 or 3)
                         sb.AppendLine($"{ColorWrap(name, ReadColor.Black)}:");
                     else
                         sb.AppendLine(option._min > 0 && option._max > 0 && UIManager.Instance._UiWindowCurrent.WindowType == WindowType.UI_Shop
                             ? $"- {ColorWrap(name, color)} {ColorWrap($"({option._min} - {option._max})", color)}"
-                            : $"- {ColorWrap(name, color)}");
+                            : $"- {ColorWrap(name, color)}");*/
                 }
             }
 

@@ -198,8 +198,7 @@ public partial class GameController : MonoBehaviour
             if (_mainCharacter == null)
             {
                 GameObject newo = Instantiate(_prefabManager.GetPrefab(KeyPrefab.Player.ToString()));              
-                _mainCharacter = newo.GetComponentInChildren<CharacterPlayer>();
-                Debug.Log("vi tri:" + _mainCharacter.transform.position);
+                _mainCharacter = newo.GetComponentInChildren<CharacterPlayer>();              
             }
             _mainCharacter.transform.SetParent(_MainDataGame.transform, false);
             _mainCharacter._CharData = GameData.Instance._DataMain;
@@ -208,8 +207,7 @@ public partial class GameController : MonoBehaviour
             _mainCharacter.Init();
             _mainCharacter.SetBoxMain(false);
             _mainCharacter.gameObject.SetActive(true);
-            _mainCharacter.transform.position = new Vector2(GameData.Instance._DataMain._x, GameData.Instance._DataMain._y);
-            Debug.Log("vi tri:" + _mainCharacter.transform.position);
+            _mainCharacter.transform.position = new Vector2(GameData.Instance._DataMain._x, GameData.Instance._DataMain._y);         
         }
         catch (Exception ex)
         {
@@ -350,7 +348,7 @@ public partial class GameController : MonoBehaviour
             _listBox.Clear();
         }
         catch { }
-        _dataBox.RemoveBox();
+        //_dataBox.RemoveBox();
     }
     #endregion
     public CharacterPlayer FindPlayerInMap(int playerId)
