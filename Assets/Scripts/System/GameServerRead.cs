@@ -190,10 +190,14 @@ public partial class GameServer
                     {
                         long exp = message.readLong();//exp                      
                         _gameData._DataMain._expCurent += exp;
+                        if (!GameController.HasInstance) return;
                         _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
                         _gameEvent.Trigger(ListEvent.UpdateInfoPlayer.ToString());
-                        if (!GameController.HasInstance) return;
-
+                        CharacterPlayer characterPlayer= GameController.Instance._mainCharacter;
+                        if (characterPlayer != null)
+                        {
+                            characterPlayer.PlusExp(exp);
+                        }
                     }
                     catch (Exception ex)
                     {
