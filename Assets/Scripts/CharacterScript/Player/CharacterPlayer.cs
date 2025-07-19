@@ -209,7 +209,13 @@ namespace CharacterScript.Player
                 ppx.Show($"-{damage.ToString()}", ReadColor.Red);
             }
         }
-
+        public void PlusExp(long exp)
+        {
+            var pp = PoolingContronller.Instance.Spawn(PrefabManager.Instance.GetPrefab(KeyPrefab.TextPopUp.ToString()), Vector2.zero);
+            var ppx = pp.GetComponent<TextPopup>();
+            ppx.SetPos(transform);
+            ppx.Show($"+{exp.ToString()} exp", ReadColor.Green);
+        }
     }
 
     public class PlayerTakeDame

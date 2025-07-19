@@ -97,8 +97,8 @@ namespace CharacterScript.Enemy
          _skeletonAnimation.AnimationState.Apply(skeleton);
          _skeletonAnimation.Update(Time.deltaTime);
      }, 0f, 1f)
-     .SetEase(Ease.Linear) // optional
-     .AsyncWaitForCompletion(); // ✅ await được luôn
+     .SetEase(Ease.Linear) 
+     .AsyncWaitForCompletion(); 
 
                 _enemyCharacter.gameObject.SetActive(false);
                 skeleton.A = 1f;
@@ -128,8 +128,7 @@ namespace CharacterScript.Enemy
                         break;
                     case 4:
                         break;
-                    case 5:
-                        Debug.Log("e.Data.Name" + e.Data.Name);
+                    case 5:                     
                         _enemyCharacter.AttackAni();                       
                         break;
 
