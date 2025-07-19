@@ -76,6 +76,8 @@ public class AddressablesBuildTool : EditorWindow
         {
             SwitchGroupsTo("Local");
         }
+        
+        
         GUILayout.Label("▶️ Play Mode Script", EditorStyles.boldLabel);
 
         // Lấy danh sách builder
@@ -208,6 +210,45 @@ public class AddressablesBuildTool : EditorWindow
 
         AssetDatabase.SaveAssets();
         Debug.Log($"✅ Switched all groups (except default) to: {mode.ToUpper()} mode");
+    }
+    private void AddMissingToGroup(string groupName, string folderPath)
+    {
+        var settings = AddressableAssetSettingsDefaultObject.Settings;
+        var group = settings.FindGroup(groupName);
+        if (group == null)
+        {
+            Debug.LogError($"❌ Group '{groupName}' không tồn tại.");
+            return;
+        }
+
+        // Đảm bảo đường dẫn hợp lệ
+        if (!folderPath.StartsWith("Assets"))
+        {
+            Debug.LogError("❌ Đường dẫn thư mục phải bắt đầu bằng 'Assets/'");
+            return;
+        }
+
+        // Quét tất cả prefab trong thư mục
+        var guids = AssetDatabase.FindAssets("t:Prefab", new[] { folderPath });
+        int added = 0;
+
+        foreach (string guid in guids)
+        {
+            string assetPath = AssetDatabase.GUIDToAssetPath(guid);
+            string assetName = Path.GetFileNameWithoutExtension(assetPath);
+
+            // Kiểm tra xem asset này đã có trong addressable chưa
+            if (settings.FindAssetEntry(guid) != null)
+                continue;
+
+            var entry = settings.CreateOrMoveEntry(guid, group);
+            entry.SetAddress(assetName); // Tự động đặt key theo tên file
+            entry.SetLabel("Preload", true); // Thêm label nếu cần
+            added++;
+        }
+
+        AssetDatabase.SaveAssets();
+        Debug.Log($"✅ Đã thêm {added} asset còn thiếu vào group '{groupName}'.");
     }
 
 

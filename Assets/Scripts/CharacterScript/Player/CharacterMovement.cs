@@ -62,7 +62,12 @@ namespace CharacterScript.Player
 
             if (_characterPlayer._isMain)
             {
-                if (_characterPlayer._CharData._isDie || UIManager.Instance.IsOpenUI) return;
+                if (UIManager.Instance.IsOpenUI) return;
+                if (_characterPlayer._CharData._isDie)
+                {
+                    rb.bodyType = RigidbodyType2D.Static;
+                    return;
+                }
                 MainMove();
             }
             else
@@ -75,8 +80,12 @@ namespace CharacterScript.Player
         {
             if (_characterPlayer._isMain)
             {
-                if (_characterPlayer._CharData._isDie || UIManager.Instance.IsOpenUI) return;
-
+                if ( UIManager.Instance.IsOpenUI) return;
+                if (_characterPlayer._CharData._isDie)
+                {
+                    rb.bodyType=RigidbodyType2D.Static;
+                    return;
+                }
                 HandleJumpInput();
                 Sendata();
                 if (Ground is null && !isJumping)
@@ -139,7 +148,7 @@ namespace CharacterScript.Player
                         break;
                     case 8 or 10:
                         if (currentGround.CompareTag("GroundB")) return;
-                        if (!IsGroundedLeft()) return;
+                        if (!IsGroundedLeft()||!IsGroundedDown()||!IsGroundedUp()) return;
                         break;
                     case 2:
                         if (currentGround.CompareTag("GroundA") || currentGround.CompareTag("GroundC"))
@@ -149,7 +158,7 @@ namespace CharacterScript.Player
                         break;
                     case 7 or 9:
                         if (currentGround.CompareTag("GroundB")) return;
-                        if (!IsGroundedRight()) return;
+                        if (!IsGroundedRight() || !IsGroundedDown()||!IsGroundedUp()) return;
                         break;
                 }
             }
@@ -220,7 +229,7 @@ namespace CharacterScript.Player
            
             if (collision.gameObject.CompareTag("GroundC")&& !isJumping)
             {
-                if (currentGround.CompareTag("GroundA") || currentGround.CompareTag("GroundB")|| currentGround.CompareTag("GroundC"))
+                if (currentGround!=null &&( currentGround.CompareTag("GroundA") || currentGround.CompareTag("GroundB")|| currentGround.CompareTag("GroundC")))
                 {
                     Vector2 contactPoint = collision.ClosestPoint(transform.position);
                     Vector2 normal = (transform.position - (Vector3)contactPoint).normalized;
@@ -253,8 +262,12 @@ namespace CharacterScript.Player
                 if (isFall)
                 {
                     isFall = false;
-                    rb.gravityScale = 0;
+                   
                     rb.linearVelocity = new Vector2(0, 0f);
+                }
+                if (!isJumping)
+                {
+                    rb.gravityScale = 0;
                 }
             }
            
@@ -406,7 +419,7 @@ namespace CharacterScript.Player
                 }
                 else if (_inputController.GetMove() == 6)
                 {
-                    //rb.linearVelocity = Vector2.zero;
+                    rb.linearVelocity = Vector2.zero;
                     _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle, true);
                 }
             }
@@ -505,7 +518,7 @@ namespace CharacterScript.Player
 
         public bool IsGroundedDown()
         {
-            Vector2 checkPos = (Vector2)col.bounds.center + Vector2.down * 0.2f;
+            Vector2 checkPos = (Vector2)col.bounds.center + Vector2.down * 0.3f;
             Collider2D hit = Physics2D.OverlapPoint(checkPos, groundLayer);
             return hit != null && (hit.CompareTag("GroundA") || hit.CompareTag("GroundC"));
         }
@@ -513,7 +526,7 @@ namespace CharacterScript.Player
         public bool IsGroundedUp()
         {
 
-            Vector2 checkPos = (Vector2)col.bounds.center + Vector2.up * 0.1f;
+            Vector2 checkPos = (Vector2)col.bounds.center + Vector2.up * 0.3f;
             Collider2D hit = Physics2D.OverlapPoint(checkPos, groundLayer);
             return hit != null && (hit.CompareTag("GroundA") || hit.CompareTag("GroundC"));
         }

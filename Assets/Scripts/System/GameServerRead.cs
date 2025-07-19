@@ -188,7 +188,7 @@ public partial class GameServer
                 {
                     try
                     {
-                        long exp = message.readInt();//exp                      
+                        long exp = message.readLong();//exp                      
                         _gameData._DataMain._expCurent += exp;
                         _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
                         _gameEvent.Trigger(ListEvent.UpdateInfoPlayer.ToString());
@@ -376,18 +376,20 @@ public partial class GameServer
                     GetEffect(message);
                 }
                 break;
-            case 60://uplevel
+            case 60://❤❤uplevel
                 {
                     try
                     {
                         int level = message.readByte();//idplayer
-                        long expcurrent = message.readInt();//expCurrent
-                        long expToUP = message.readInt();//expToUp
-                        int Potential = message.readShort();//expToUp
+                        long expcurrent = message.readLong();//expCurrent
+                        long expToUP = message.readLong();//expToUp
+                        int Potential = message.readInt();
+                        int TotalPotential = message.readInt();
                         _gameData._DataMain._expCurent = expcurrent;
                         _gameData._DataMain._expToUp = expToUP;
                         _gameData._DataMain._level = level;
                         _gameData._DataMain._potentialPoint = Potential;
+                        _gameData._DataMain._TotalPoint = TotalPotential;
                         _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
                         _gameEvent.Trigger(ListEvent.UpdateInfoPlayer.ToString());
                         _gameEvent.Trigger(ListEvent.UpdatePotential.ToString());
@@ -1291,6 +1293,18 @@ public partial class GameServer
                 }
 
                 break;
+            case 14:
+                {
+                    _gameData._DataMain._potentialPoint=message.readInt();
+                    _gameData._DataMain._TotalPoint=message.readInt();
+                    _gameData._DataMain._pointDamage=message.readInt();
+                    _gameData._DataMain._pointHP=message.readInt();
+                    _gameData._DataMain._pointMP=message.readInt();
+                    _gameData._DataMain._pointGiap=message.readInt();
+                    _gameData._DataMain._pointXuyenGiap=message.readInt();
+                   
+                }
+                break;
             case 15:
                 {
                     try
@@ -1357,7 +1371,9 @@ public partial class GameServer
             _gameData._DataMain._hp = message.readInt();//Hp  
             _gameData._DataMain._mp = message.readInt();//Mp
             _gameData._DataMain._level = message.readByte();
-            _gameData._DataMain._exp = message.readInt();
+            _gameData._DataMain._expCurent = message.readLong();
+            _gameData._DataMain._expToUp = message.readLong();
+            _gameData._DataMain._exp = message.readLong();           
             _gameData._DataMain._mounthid = message.readShort();
             _gameData._DataMain._parrty._partyID = message.readInt();
             if (GameController.HasInstance)
@@ -1906,7 +1922,7 @@ public partial class GameServer
         {
             int index = message.readSByte();//index quai
             bool isboss = message.readBool();//isboss
-            int level = message.readSByte();//level
+            int level = 0;
             long hp = message.readInt();//hp  int
             EnemyRevive enemyRevive = new EnemyRevive()
             {
@@ -1932,6 +1948,10 @@ public partial class GameServer
             if (player == _gameData._DataMain._playerId)
             {
                 _gameData._DataMain._hp -= dame;
+                if (_gameData._DataMain._hp < 0)
+                {
+                    _gameData._DataMain._hp = 0;
+                }
                 _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
             }
             EnemyAttack enemyAttack = new EnemyAttack()

@@ -124,7 +124,7 @@ namespace CharacterScript.Enemy
                 {
                     float cx=Mathf.Abs(transform.position.x-characterPlayer.gameObject.transform.position.x);
                     float cy=Mathf.Abs(transform.position.y-characterPlayer.gameObject.transform.position.y);
-                    if (cx <= 2 && cy<=2)
+                    if (cx <= 1 && cy<=1)
                     {
                         _enemyAnimation.PlayAnimation(EnemyAnimationState.Enemy_attack1);
                         characterPlayer.TakeDamage(enemyAttack._dame, false);

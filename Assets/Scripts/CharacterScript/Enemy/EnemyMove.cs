@@ -26,22 +26,14 @@ namespace CharacterScript.Enemy
         }
         public void OnsetMove()
         {
-            _pointMove[0] = transform.position + new Vector3(2, 0, 0);
-            _pointMove[1] = transform.position - new Vector3(2, 0, 0);
-            _pointMove[2] = transform.position + new Vector3(0, 2, 0);
+            _pointMove[0] = transform.position + new Vector3(1, 0, 0);
+            _pointMove[1] = transform.position - new Vector3(1, 0, 0);
+            _pointMove[2] = transform.position + new Vector3(0, 1, 0);
+            _pointMove[3] = transform.position - new Vector3(0, 1, 0);
             _EnemyRotate.transform.localScale = Vector3.one;
             _isRight = !(_Enemy._enemyData._idEnemy is 15 or 17 or 18 or 19 or 13);
-
-            switch (_Enemy._enemyData._type)
-            {
-                case 1:
-                    _currentPoint = Random.Range(0, 1);
-
-                    break;
-                case 0:
-                    _currentPoint = Random.Range(0, _pointMove.Length);
-                    break;
-            }
+            _currentPoint = Random.Range(0, _pointMove.Length);
+         
         }
         private void Update()
         {
@@ -50,10 +42,7 @@ namespace CharacterScript.Enemy
                 MonterMove(_Enemy._enemyData._type);
 
             }
-            if (Input.GetKeyDown(KeyCode.M))
-            {
-                EnemyKnock();
-            }
+           
         }
         public void DoUpdate()
         {
@@ -106,17 +95,7 @@ namespace CharacterScript.Enemy
                 else
                 {
                     _timeStop = 0;
-                    switch (id)
-                    {
-                        case 1:
-                            _currentPoint = (_currentPoint == 1) ? 0 : 1;
-
-                            break;
-                        case 0:
-                            _currentPoint = Random.Range(0, _pointMove.Length);
-
-                            break;
-                    }
+                    _currentPoint = Random.Range(0, _pointMove.Length);                
                 }
 
             }
