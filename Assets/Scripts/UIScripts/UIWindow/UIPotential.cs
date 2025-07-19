@@ -17,11 +17,11 @@ namespace UIScripts.UIWindow
 
         [Header("Text")]
         public TextMeshProUGUI _potentialPoint;
-        public TextMeshProUGUI _PointSM;
-        public TextMeshProUGUI _PointTP;
-        public TextMeshProUGUI _PointTL;
-        public TextMeshProUGUI _PointCharka;
-        public TextMeshProUGUI _PointPenetration;
+        public TextMeshProUGUI _PointHP;
+        public TextMeshProUGUI _PointMP;
+        public TextMeshProUGUI _PointDamage;
+        public TextMeshProUGUI _PointGiap;
+        public TextMeshProUGUI _PointXuyenGiap;     
         public TextMeshProUGUI _Des;
         public Button _useItem;
         [SerializeField] private List<Button> _buttonPlus;
@@ -53,12 +53,11 @@ namespace UIScripts.UIWindow
                     });
                 }
 
-                _listPotential[0]._button.onClick.AddListener(() => OnPotentialTabClicked(0, "Sức Mạnh = Tấn Công", 2));
-                _listPotential[1]._button.onClick.AddListener(() => OnPotentialTabClicked(1, "Thân Pháp = Né, Chính Xác", 3));
-                _listPotential[2]._button.onClick.AddListener(() => OnPotentialTabClicked(2, "Thể Lực = HP", 0));
-                _listPotential[3]._button.onClick.AddListener(() => OnPotentialTabClicked(3, "Charka = MP", 1));
-                _listPotential[4]._button.onClick.AddListener(() => OnPotentialTabClicked(4, "Xuyên Giáp = Xuyên tất cả", 4));
-
+                _listPotential[0]._button.onClick.AddListener(() => OnPotentialTabClicked(0, "HP", 0));
+                _listPotential[1]._button.onClick.AddListener(() => OnPotentialTabClicked(1, "MP", 1));
+                _listPotential[2]._button.onClick.AddListener(() => OnPotentialTabClicked(2, "Tấn Công", 2));
+                _listPotential[3]._button.onClick.AddListener(() => OnPotentialTabClicked(3, "Giáp", 4));
+                _listPotential[4]._button.onClick.AddListener(() => OnPotentialTabClicked(4, "Xuyên Giáp", 3));         
                 UpdatePotial();
                 GameEvent.Instance.Subscribe(ListEvent.UpdatePotential.ToString(), UpdatePotial);
             }
@@ -79,18 +78,18 @@ namespace UIScripts.UIWindow
             var data = GameData.Instance._DataMain;
             point = data._potentialPoint;
             _potentialPoint.text = $"Điểm Khả Dụng: {point}";
-            _PointSM.text = data._pointPower.ToString();
-            _PointCharka.text = data._pointCharka.ToString();
-            _PointTP.text = data._pointThanPhap.ToString();
-            _PointTL.text = data._pointStamina.ToString();
-            _PointPenetration.text = data._pointPenetration.ToString();
+            _PointHP.text = data._pointHP.ToString();
+            _PointMP.text = data._pointMP.ToString();
+            _PointDamage.text = data._pointDamage.ToString();
+            _PointGiap.text = data._pointGiap.ToString();
+            _PointXuyenGiap.text = data._pointXuyenGiap.ToString();
+          
         }
 
         private void OnPotentialTabClicked(int index, string description, int type)
         {
             indexPotential = index;
-            typeSend = type;
-            _Des.text = description;
+            typeSend = type;         
             HighlightSelected(_listPotential[index]);
         }
 

@@ -176,6 +176,11 @@ namespace CharacterScript.Player
             if (id == _CharData._playerId)
             {
                 _Animation.PlayAnimation(PlayerAnimationState.PlayerDie);
+                if (_isMain)
+                {
+                    _Movment.rb.bodyType = RigidbodyType2D.Static;
+                    _Movment.jumpPosition=transform.position;
+                }
             }
         }
         private void PlayerLive(int id)
@@ -183,6 +188,10 @@ namespace CharacterScript.Player
             if (id == _CharData._playerId)
             {
                 _Animation.PlayAnimation(PlayerAnimationState.PlayerIdle);
+                if (_isMain)
+                {
+                    _Movment.rb.bodyType = RigidbodyType2D.Dynamic;
+                }
             }
         }
         public void TakeDamage(float damage, bool isCrit)
@@ -193,11 +202,11 @@ namespace CharacterScript.Player
             ppx.SetPos(transform);
             if (isCrit)
             {
-                ppx.Show($"{damage.ToString()}", ReadColor.Yellow);
+                ppx.Show($"-{damage.ToString()}", ReadColor.Yellow);
             }
             else
             {
-                ppx.Show($"{damage.ToString()}", ReadColor.Red);
+                ppx.Show($"-{damage.ToString()}", ReadColor.Red);
             }
         }
 

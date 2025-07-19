@@ -6,11 +6,12 @@ namespace Data
     public class CharData
     {
         public int _potentialPoint;
-        public int _pointPower;
-        public int _pointThanPhap;
-        public int _pointPenetration;
-        public int _pointStamina;
-        public int _pointCharka;
+        public int _TotalPoint;
+        public int _pointDamage;
+        public int _pointHP;
+        public int _pointMP;
+        public int _pointGiap;
+        public int _pointXuyenGiap;      
         public int _skillPoint;
         public bool _isBoss;
         public bool _isDie;

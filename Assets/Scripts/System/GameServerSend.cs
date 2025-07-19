@@ -537,7 +537,7 @@ public partial class GameServer
         }
     }
     /// <summary>Nâng chỉ số tiềm năng</summary>
-    /// <param name="typePotential">0: HP, 1: MP, 2: ATK, 3: Tốc độ</param>
+    /// <param name="typePotential">0: HP, 1: MP, 2: ATK, 3: Né, 4: Giáp, 5: Chính Xác, 6: tấn công lên quái </param>
     /// <param name="num">Số điểm cộng</param>
     public void SendUp(int typePotential, int num)//0 is hp, 1 is mp, 2 is atk, 3 is nhanh nhẹn
     {

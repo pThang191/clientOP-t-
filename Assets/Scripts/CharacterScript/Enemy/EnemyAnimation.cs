@@ -33,7 +33,7 @@ namespace CharacterScript.Enemy
 
             if (idToLoad == 13)
             {
-                idToLoad = 3;
+                idToLoad = 5;
             }
 
             var skeletonAsset = await AddressablesManager.Instance.LoadAssetAsync<SkeletonDataAsset>($"E{idToLoad}");
@@ -113,7 +113,7 @@ namespace CharacterScript.Enemy
         }
         private void HandleSpineEvent(Spine.TrackEntry trackEntry, Spine.Event e)
         {
-
+          
             if (e.Data.Name == "EnemyEvent")
                 switch (e.Int)
                 {
@@ -129,7 +129,8 @@ namespace CharacterScript.Enemy
                     case 4:
                         break;
                     case 5:
-                        _enemyCharacter.AttackAni();
+                        Debug.Log("e.Data.Name" + e.Data.Name);
+                        _enemyCharacter.AttackAni();                       
                         break;
 
 
