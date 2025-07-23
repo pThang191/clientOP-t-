@@ -6,7 +6,7 @@ using System.IO;
 
 public class QuickSceneOpener : EditorWindow
 {
-    [MenuItem("Pirate/Quick Scene Opener")]
+    [MenuItem("Pirate/Tools/Quick Scene Opener")]
     public static void ShowWindow()
     {
         GetWindow<QuickSceneOpener>("Quick Scene Opener");

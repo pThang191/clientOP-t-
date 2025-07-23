@@ -62,6 +62,10 @@ namespace CharacterScript.Player
         public void UseSkill(int idSkill)
         {
             var skillToUse = GameData.Instance._DataMain._Skills.Find(s => s._Id == idSkill);
+            if (skillToUse._Id==10)
+            {
+                GameServer.gI().SendEff(10);
+            }
             if (skillToUse == null || TargetController.Instance._targetNow == null) return;
             /* long currentTime = CurrentTimeMillis();
              if (skillToUse.lastTimeUseThisSkill > currentTime) return;
