@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: 81dd899351e6156438f7aaef500b0d57
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1822472693547043851
+    second: Layer 773_0
+  - first:
+      213: -5044327650249842620
+    second: Layer 773_1
+  - first:
+      213: -3960439124542286357
+    second: Layer 773_2
+  - first:
+      213: -2935377173489175090
+    second: Layer 773_3
+  - first:
+      213: -9199789576565915603
+    second: Layer 773_4
+  - first:
+      213: -3988490819954408574
+    second: Layer 773_5
+  - first:
+      213: 3800721450751418196
+    second: Layer 773_6
+  - first:
+      213: -4613538584580968089
+    second: Layer 773_7
+  - first:
+      213: -1862240554759156027
+    second: Layer 773_8
+  - first:
+      213: 1671366740106312812
+    second: Layer 773_9
+  - first:
+      213: 9199709832594129069
+    second: Layer 773_10
+  - first:
+      213: 6776142286242350240
+    second: Layer 773_11
+  - first:
+      213: -7099026363382206223
+    second: Layer 773_12
+  - first:
+      213: 546574680078382231
+    second: Layer 773_13
+  - first:
+      213: -2897694814235256156
+    second: Layer 773_14
+  - first:
+      213: -1492099404399644449
+    second: Layer 773_15
+  - first:
+      213: -3351352897678891968
+    second: Layer 773_16
+  - first:
+      213: 1118404242455822
+    second: Layer 773_17
+  - first:
+      213: 9117524540861012336
+    second: Layer 773_18
+  - first:
+      213: 3437010974000815384
+    second: Layer 773_19
+  - first:
+      213: -8204782021015796685
+    second: Layer 773_20
+  - first:
+      213: -3617428896930195019
+    second: Layer 773_21
+  - first:
+      213: 5775977676942480285
+    second: Layer 773_22
+  - first:
+      213: -331804374451765861
+    second: Layer 773_23
+  - first:
+      213: 3113934460875009781
+    second: Layer 773_24
+  - first:
+      213: -1203835160045155628
+    second: Layer 773_25
+  - first:
+      213: -4113829186973307876
+    second: Layer 773_26
+  - first:
+      213: 2875091048737623956
+    second: Layer 773_27
+  - first:
+      213: -1308762180450018326
+    second: Layer 773_28
+  - first:
+      213: 2715628813272337146
+    second: Layer 773_29
+  - first:
+      213: -6479040893754500020
+    second: Layer 773_30
+  - first:
+      213: 3052445058849295560
+    second: Layer 773_31
+  - first:
+      213: 1991407656151032798
+    second: Layer 773_32
+  - first:
+      213: -1521916125312250841
+    second: Layer 773_33
+  - first:
+      213: 6788095664577262791
+    second: Layer 773_34
+  - first:
+      213: 5965709719352891455
+    second: Layer 773_35
+  - first:
+      213: -332090106494973887
+    second: Layer 773_36
+  - first:
+      213: -3158538383685344469
+    second: Layer 773_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Layer 773_0
+      rect:
+        serializedVersion: 2
+        x: 5158
+        y: 3086
+        width: 119
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c88b74249ba4910800000000000000
+      internalID: 1822472693547043851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_1
+      rect:
+        serializedVersion: 2
+        x: 5188
+        y: 3118
+        width: 38
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4406d246ab2fef9b0800000000000000
+      internalID: -5044327650249842620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_2
+      rect:
+        serializedVersion: 2
+        x: 4845
+        y: 3071
+        width: 129
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5191b7991b909c0800000000000000
+      internalID: -3960439124542286357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_3
+      rect:
+        serializedVersion: 2
+        x: 5277
+        y: 3098
+        width: 47
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5336453027347d0800000000000000
+      internalID: -2935377173489175090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_4
+      rect:
+        serializedVersion: 2
+        x: 5324
+        y: 3106
+        width: 33
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2082786f18c35080800000000000000
+      internalID: -9199789576565915603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_5
+      rect:
+        serializedVersion: 2
+        x: 4984
+        y: 3059
+        width: 56
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28306be2bb806a8c0800000000000000
+      internalID: -3988490819954408574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_6
+      rect:
+        serializedVersion: 2
+        x: 4769
+        y: 2712
+        width: 174
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fde3ab500eeb430800000000000000
+      internalID: 3800721450751418196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_7
+      rect:
+        serializedVersion: 2
+        x: 4147
+        y: 2432
+        width: 163
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7613e74d91b69ffb0800000000000000
+      internalID: -4613538584580968089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_8
+      rect:
+        serializedVersion: 2
+        x: 4403
+        y: 2408
+        width: 151
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce014ff41ef726e0800000000000000
+      internalID: -1862240554759156027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_9
+      rect:
+        serializedVersion: 2
+        x: 4621
+        y: 2398
+        width: 65
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c7071e133e13710800000000000000
+      internalID: 1671366740106312812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_10
+      rect:
+        serializedVersion: 2
+        x: 4235
+        y: 2298
+        width: 450
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da00170c95febaf70800000000000000
+      internalID: 9199709832594129069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_11
+      rect:
+        serializedVersion: 2
+        x: 4771
+        y: 1900
+        width: 232
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a48afef181b90e50800000000000000
+      internalID: 6776142286242350240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_12
+      rect:
+        serializedVersion: 2
+        x: 3106
+        y: 1636
+        width: 124
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0787f72213b7d90800000000000000
+      internalID: -7099026363382206223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_13
+      rect:
+        serializedVersion: 2
+        x: 2212
+        y: 1312
+        width: 299
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7947b4196c2d59700800000000000000
+      internalID: 546574680078382231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_14
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 586
+        width: 227
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa140a4be159c7d0800000000000000
+      internalID: -2897694814235256156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_15
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 604
+        width: 366
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0ff274f7ffa4be0800000000000000
+      internalID: -1492099404399644449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_16
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 563
+        width: 191
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044afd8bb4a9d71d0800000000000000
+      internalID: -3351352897678891968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_17
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 460
+        width: 57
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d3697ce29f30000800000000000000
+      internalID: 1118404242455822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_18
+      rect:
+        serializedVersion: 2
+        x: 2438
+        y: 465
+        width: 488
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0795de06344f78e70800000000000000
+      internalID: 9117524540861012336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 582
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d10725547b2bf20800000000000000
+      internalID: 3437010974000815384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_20
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 570
+        width: 45
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33487d10932c22e80800000000000000
+      internalID: -8204782021015796685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_21
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 540
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b91e3e859f4ccdc0800000000000000
+      internalID: -3617428896930195019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_22
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 514
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d931eb04815682050800000000000000
+      internalID: 5775977676942480285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_23
+      rect:
+        serializedVersion: 2
+        x: 2374
+        y: 498
+        width: 131
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9db1ededa1356bf0800000000000000
+      internalID: -331804374451765861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_24
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 429
+        width: 243
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe6d42d4eae63b20800000000000000
+      internalID: 3113934460875009781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_25
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 488
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da0265dc4e1b4fe0800000000000000
+      internalID: -1203835160045155628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_26
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 478
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c62d3862eb8e6c0800000000000000
+      internalID: -4113829186973307876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_27
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 469
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f49e0731066e720800000000000000
+      internalID: 2875091048737623956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_28
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 462
+        width: 93
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb9fc22bb756dde0800000000000000
+      internalID: -1308762180450018326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_29
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 441
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afac9e4840adfa520800000000000000
+      internalID: 2715628813272337146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_30
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 421
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c988272a2d516a0800000000000000
+      internalID: -6479040893754500020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_31
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 413
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cccb15cb967c5a20800000000000000
+      internalID: 3052445058849295560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_32
+      rect:
+        serializedVersion: 2
+        x: 2045
+        y: 255
+        width: 664
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed320eb56b6e2ab10800000000000000
+      internalID: 1991407656151032798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_33
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 366
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c03d4f85111eae0800000000000000
+      internalID: -1521916125312250841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_34
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 238
+        width: 70
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c43f74ca09243e50800000000000000
+      internalID: 6788095664577262791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_35
+      rect:
+        serializedVersion: 2
+        x: 5054
+        y: 4
+        width: 357
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38df1fc1657ac250800000000000000
+      internalID: 5965709719352891455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_36
+      rect:
+        serializedVersion: 2
+        x: 5485
+        y: 0
+        width: 227
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14802f0cecd246bf0800000000000000
+      internalID: -332090106494973887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer 773_37
+      rect:
+        serializedVersion: 2
+        x: 5773
+        y: 0
+        width: 180
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23affe131e9a24d0800000000000000
+      internalID: -3158538383685344469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Layer 773_0: 1822472693547043851
+      Layer 773_1: -5044327650249842620
+      Layer 773_10: 9199709832594129069
+      Layer 773_11: 6776142286242350240
+      Layer 773_12: -7099026363382206223
+      Layer 773_13: 546574680078382231
+      Layer 773_14: -2897694814235256156
+      Layer 773_15: -1492099404399644449
+      Layer 773_16: -3351352897678891968
+      Layer 773_17: 1118404242455822
+      Layer 773_18: 9117524540861012336
+      Layer 773_19: 3437010974000815384
+      Layer 773_2: -3960439124542286357
+      Layer 773_20: -8204782021015796685
+      Layer 773_21: -3617428896930195019
+      Layer 773_22: 5775977676942480285
+      Layer 773_23: -331804374451765861
+      Layer 773_24: 3113934460875009781
+      Layer 773_25: -1203835160045155628
+      Layer 773_26: -4113829186973307876
+      Layer 773_27: 2875091048737623956
+      Layer 773_28: -1308762180450018326
+      Layer 773_29: 2715628813272337146
+      Layer 773_3: -2935377173489175090
+      Layer 773_30: -6479040893754500020
+      Layer 773_31: 3052445058849295560
+      Layer 773_32: 1991407656151032798
+      Layer 773_33: -1521916125312250841
+      Layer 773_34: 6788095664577262791
+      Layer 773_35: 5965709719352891455
+      Layer 773_36: -332090106494973887
+      Layer 773_37: -3158538383685344469
+      Layer 773_4: -9199789576565915603
+      Layer 773_5: -3988490819954408574
+      Layer 773_6: 3800721450751418196
+      Layer 773_7: -4613538584580968089
+      Layer 773_8: -1862240554759156027
+      Layer 773_9: 1671366740106312812
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

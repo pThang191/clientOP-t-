@@ -110,9 +110,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 159
-        width: 841
-        height: 535
+        y: 271
+        width: 1096
+        height: 423
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -131,9 +131,9 @@ TextureImporter:
       name: hang cay thap 3_1
       rect:
         serializedVersion: 2
-        x: 1193
+        x: 1445
         y: 1
-        width: 1012
+        width: 1008
         height: 733
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -153,9 +153,9 @@ TextureImporter:
       name: hang cay thap 3_2
       rect:
         serializedVersion: 2
-        x: 2183
+        x: 2431
         y: 4
-        width: 1521
+        width: 1513
         height: 732
       alignment: 0
       pivot: {x: 0, y: 0}
