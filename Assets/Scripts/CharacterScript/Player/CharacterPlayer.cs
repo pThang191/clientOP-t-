@@ -66,13 +66,18 @@ namespace CharacterScript.Player
             }
             catch
             {
-                // Bị cancel → không làm gì cả
+                
+                
             }
+        }
+        public override void DoFixedUpdate()
+        {
+            base.DoFixedUpdate();
         }
         public override void DoUpdate()
         {
             base.DoUpdate();
-            //_Movment.DoUpdate();
+            _Movment.DoUpdate();
            
             int sorting = Mathf.RoundToInt(-transform.position.y * 100);
             if (_Animation.GetSorting() != sorting)
@@ -216,6 +221,8 @@ namespace CharacterScript.Player
             ppx.SetPos(transform);
             ppx.Show($"+{exp.ToString()} exp", ReadColor.Green);
         }
+
+       
     }
 
     public class PlayerTakeDame

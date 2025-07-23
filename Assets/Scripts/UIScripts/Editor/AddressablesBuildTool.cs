@@ -10,7 +10,7 @@ using UnityEngine.AddressableAssets;
 
 public class AddressablesBuildTool : EditorWindow
 {
-    [MenuItem("Ninja/Addressables Build Tool")]
+    [MenuItem("Pirate/Addressables Build Tool")]
     public static void ShowWindow()
     {
         GetWindow<AddressablesBuildTool>("Addressables Tool");

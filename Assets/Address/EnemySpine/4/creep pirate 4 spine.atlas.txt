@@ -1,0 +1,150 @@
+creep pirate 4 spine.png
+size:729,518
+filter:Linear,Linear
+pma:true
+Ban chan L
+bounds:568,110,52,30
+rotate:90
+Ban chan L2
+bounds:656,213,47,32
+rotate:90
+Ban chan R
+bounds:590,14,51,32
+rotate:90
+Ban chan R1
+bounds:606,222,48,35
+Ban chan R3
+bounds:563,164,40,35
+rotate:90
+Ban chan R4
+bounds:689,379,38,58
+Body
+bounds:483,10,55,105
+rotate:90
+Body 2
+bounds:394,164,56,97
+Cang chan L
+bounds:690,240,37,42
+Cang chan R
+bounds:690,200,37,38
+Cang tay L
+bounds:656,262,25,44
+offsets:0,0,35,44
+Canh tay L
+bounds:514,334,43,39
+Canh tay R
+bounds:685,331,46,42
+rotate:90
+Dao
+bounds:565,382,55,122
+rotate:90
+Dao copy
+bounds:391,105,57,97
+rotate:90
+Dao nem@0.33x
+bounds:606,308,75,24
+Dau chay
+bounds:402,11,79,92
+Dau die
+bounds:452,206,76,105
+Dau die 2
+bounds:284,105,76,105
+rotate:90
+Dau hit 1
+bounds:490,67,76,95
+Dau hit 2
+bounds:228,2,74,97
+rotate:90
+Dau idle
+bounds:530,237,74,95
+Dui L
+bounds:600,173,47,47
+Dui R
+bounds:606,259,48,47
+Hong
+bounds:641,140,47,31
+L1
+bounds:639,74,31,31
+L2
+bounds:624,43,30,29
+L3
+bounds:690,129,32,35
+rotate:90
+L4
+bounds:568,67,41,43
+rotate:90
+L5
+bounds:600,128,39,43
+L6
+bounds:565,334,118,46
+L7
+bounds:327,2,101,73
+rotate:90
+Layer 24
+bounds:707,478,18,17
+Layer 26
+bounds:490,375,81,73
+rotate:90
+Layer 27
+bounds:675,125,13,13
+Layer 28
+bounds:624,2,17,16
+Layer 29
+bounds:624,20,21,21
+Layer 30
+bounds:282,78,26,25
+Layer 31
+bounds:707,459,17,17
+Layer 32
+bounds:514,318,14,14
+Layer 33
+bounds:707,497,19,19
+R1
+bounds:649,173,38,38
+R2
+bounds:641,107,32,31
+R3
+bounds:690,163,35,37
+rotate:90
+R4
+bounds:683,284,44,45
+R5
+bounds:233,78,41,47
+rotate:90
+R6
+bounds:233,121,125,49
+rotate:90
+R7
+bounds:284,183,108,78
+VFX slash/vf-toigian-1
+bounds:2,248,267,268
+offsets:0,3,281,291
+VFX slash/vf-toigian-2
+bounds:571,439,134,77
+offsets:6,12,140,90
+VFX slash/vf-toigian-3
+bounds:452,164,109,40
+offsets:0,6,109,46
+VFX slash/vf-toigian-4
+bounds:2,4,224,72
+offsets:1,0,225,72
+VFX slash/vf-toigian-5
+bounds:271,263,171,48
+offsets:3,8,177,56
+VFX slash/vf-toigian-6
+bounds:2,78,229,168
+offsets:7,0,238,191
+VFX slash/vf-toigian-7
+bounds:271,458,298,58
+offsets:2,5,311,70
+VFX slash/vf-toigian-8
+bounds:271,313,241,50
+offsets:10,0,257,52
+VFX slash/vf-toigian-9
+bounds:271,365,217,91
+offsets:6,0,229,98
+cang tay R
+bounds:613,75,24,51
+ghost
+bounds:530,206,29,63
+rotate:90

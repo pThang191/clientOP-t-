@@ -29,7 +29,10 @@ namespace CharacterScript.Base
         {
 
         }
+        public virtual void DoFixedUpdate()
+        {
 
+        }
         protected virtual void OnEnable()
         {
             

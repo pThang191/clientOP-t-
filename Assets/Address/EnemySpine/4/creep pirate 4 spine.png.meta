@@ -1,0 +1,312 @@
+fileFormatVersion: 2
+guid: 72eb821341e6b3e4caab242282dd0a76
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2547870085787123064
+    second: creep pirate 4 spine_0
+  - first:
+      213: -7110636741684723814
+    second: creep pirate 4 spine_1
+  - first:
+      213: 2653688529397904374
+    second: creep pirate 4 spine_2
+  - first:
+      213: 7730038663763261331
+    second: creep pirate 4 spine_3
+  - first:
+      213: -2449461237959011280
+    second: creep pirate 4 spine_4
+  - first:
+      213: 5496747237340515920
+    second: creep pirate 4 spine_5
+  - first:
+      213: 3223890075279233082
+    second: creep pirate 4 spine_6
+  - first:
+      213: 2932363184558249047
+    second: creep pirate 4 spine_7
+  - first:
+      213: 232627863545508218
+    second: creep pirate 4 spine_8
+  - first:
+      213: 2349294965636668056
+    second: creep pirate 4 spine_9
+  - first:
+      213: -7101627647028360614
+    second: creep pirate 4 spine_10
+  - first:
+      213: 8134262900749724923
+    second: creep pirate 4 spine_11
+  - first:
+      213: 7571444146595252636
+    second: creep pirate 4 spine_12
+  - first:
+      213: -2526186562503805173
+    second: creep pirate 4 spine_13
+  - first:
+      213: -3537662303224860681
+    second: creep pirate 4 spine_14
+  - first:
+      213: -4703472395505726356
+    second: creep pirate 4 spine_15
+  - first:
+      213: -8095035237487026327
+    second: creep pirate 4 spine_16
+  - first:
+      213: 8207662076325482789
+    second: creep pirate 4 spine_17
+  - first:
+      213: -6016711065088054513
+    second: creep pirate 4 spine_18
+  - first:
+      213: -3971818760778504705
+    second: creep pirate 4 spine_19
+  - first:
+      213: 3615244049347622855
+    second: creep pirate 4 spine_20
+  - first:
+      213: -7045807858485514002
+    second: creep pirate 4 spine_21
+  - first:
+      213: -7269726903296414566
+    second: creep pirate 4 spine_22
+  - first:
+      213: 6625913471154076881
+    second: creep pirate 4 spine_23
+  - first:
+      213: -4210282041595714125
+    second: creep pirate 4 spine_24
+  - first:
+      213: 9017967194399565860
+    second: creep pirate 4 spine_25
+  - first:
+      213: -3778310791962203557
+    second: creep pirate 4 spine_26
+  - first:
+      213: 6708191511082074680
+    second: creep pirate 4 spine_27
+  - first:
+      213: -9078397090250011791
+    second: creep pirate 4 spine_28
+  - first:
+      213: -3748444427868497173
+    second: creep pirate 4 spine_29
+  - first:
+      213: 982277422942034464
+    second: creep pirate 4 spine_30
+  - first:
+      213: 2097455003545502768
+    second: creep pirate 4 spine_31
+  - first:
+      213: 3159845928322500909
+    second: creep pirate 4 spine_32
+  - first:
+      213: 7751578329771101853
+    second: creep pirate 4 spine_33
+  - first:
+      213: 8794782489553231682
+    second: creep pirate 4 spine_34
+  - first:
+      213: -7635295507576430192
+    second: creep pirate 4 spine_35
+  - first:
+      213: 6817052842185826156
+    second: creep pirate 4 spine_36
+  - first:
+      213: 5433216025304010690
+    second: creep pirate 4 spine_37
+  - first:
+      213: 1043916193708652312
+    second: creep pirate 4 spine_38
+  - first:
+      213: -2982122030255007411
+    second: creep pirate 4 spine_39
+  - first:
+      213: 1848216593776929688
+    second: creep pirate 4 spine_40
+  - first:
+      213: 6991958736127605256
+    second: creep pirate 4 spine_41
+  - first:
+      213: -8673477871380189337
+    second: creep pirate 4 spine_42
+  - first:
+      213: -5235916640515017474
+    second: creep pirate 4 spine_43
+  - first:
+      213: -7586584916168853166
+    second: creep pirate 4 spine_44
+  - first:
+      213: 8952762778686728360
+    second: creep pirate 4 spine_45
+  - first:
+      213: 2776821185604846846
+    second: creep pirate 4 spine_46
+  - first:
+      213: -6320992493339865956
+    second: creep pirate 4 spine_47
+  - first:
+      213: 7313978044306232596
+    second: creep pirate 4 spine_48
+  - first:
+      213: -9173533874177696810
+    second: creep pirate 4 spine_49
+  - first:
+      213: 468393631716739660
+    second: creep pirate 4 spine_50
+  - first:
+      213: -4171479560776850834
+    second: creep pirate 4 spine_51
+  - first:
+      213: -5812284825379838486
+    second: creep pirate 4 spine_52
+  - first:
+      213: 126838526628006936
+    second: creep pirate 4 spine_53
+  - first:
+      213: 905871149426606576
+    second: creep pirate 4 spine_54
+  - first:
+      213: -4430734815172337953
+    second: creep pirate 4 spine_55
+  - first:
+      213: -5346346529159597028
+    second: creep pirate 4 spine_56
+  - first:
+      213: -6856651719914657995
+    second: creep pirate 4 spine_57
+  - first:
+      213: 7524212367537370834
+    second: creep pirate 4 spine_58
+  - first:
+      213: 8152575860473463370
+    second: creep pirate 4 spine_59
+  - first:
+      213: 8325155938225766159
+    second: creep pirate 4 spine_60
+  - first:
+      213: -8611243112010311308
+    second: creep pirate 4 spine_61
+  - first:
+      213: 2175761125511763724
+    second: creep pirate 4 spine_62
+  - first:
+      213: -755400508161834748
+    second: creep pirate 4 spine_63
+  - first:
+      213: -5935642071969722779
+    second: creep pirate 4 spine_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 1
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
