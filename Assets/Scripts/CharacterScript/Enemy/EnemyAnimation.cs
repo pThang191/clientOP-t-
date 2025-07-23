@@ -6,6 +6,7 @@ using System;
 using UIScripts.SystemUI;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
+using UnityEngine.UIElements;
 namespace CharacterScript.Enemy
 {
     public class EnemyAnimation : MonoBehaviour
@@ -24,6 +25,32 @@ namespace CharacterScript.Enemy
             _skeletonAnimation = GetComponent<SkeletonAnimation>();
             _enemyCharacter = GetComponentInParent<EnemyCharacter>();
             _meshRenderer = GetComponent<MeshRenderer>();
+        }
+        private void Update()
+        {
+            int sorting = Mathf.RoundToInt(-transform.position.y * 100);
+            if (GetSorting() != sorting)
+            {
+                ChangeSorting(sorting);
+                _canvas.sortingOrder = sorting;
+            }
+        }
+        public int GetSorting()
+        {
+            return _meshRenderer.sortingOrder;
+        }
+        public void ChangeSorting(int x)
+        {
+            _meshRenderer.sortingOrder = x;
+        }
+        public void DestroyEvent()
+        {
+            if (_skeletonDataAsset != null)
+            {
+                _skeletonAnimation.AnimationState.Event -= HandleSpineEvent;
+                _skeletonAnimation.AnimationState.Complete -= HandleSpineComplete;
+                _skeletonAnimation.AnimationState.Start -= HandleSpineStart;
+            }
         }
         public async void OnLoad()
         {
@@ -47,6 +74,10 @@ namespace CharacterScript.Enemy
                     _skeletonAnimation.AnimationState.Start -= HandleSpineStart;
                 }
                 _skeletonAnimation.skeletonDataAsset = skeletonAsset;
+                if(_meshRenderer is null)
+                {
+                    _meshRenderer = GetComponent<MeshRenderer>();
+                }
                 _meshRenderer.sortingLayerName = "Player";
                 int sorting = Mathf.RoundToInt(-_enemyCharacter.transform.position.y * 100);
                 _meshRenderer.sortingOrder= sorting;

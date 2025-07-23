@@ -60,6 +60,7 @@ public partial class GameController : MonoBehaviour
     {
         MainThreadDispatcher.Enqueue(() =>
         {
+            GameServer.gI().Shutdown();
             SceneManager.LoadScene(2);
             Time.timeScale = 1;
             DOTween.timeScale = 1;

@@ -76,6 +76,10 @@ namespace CharacterScript.Player
                OtherMove();
             }
         }
+        public void DoUpdate()
+        {
+
+        }
         public void Update()
         {
             if (_characterPlayer._isMain)
@@ -284,22 +288,26 @@ namespace CharacterScript.Player
         }
         private void HandleJumpInput()
         {
-            if (isJumping && _inputController.GetMove() != 5)
+            if (isJumping /*&& _inputController.GetMove() != 5*/)
             {
                 if (jumpPosition != Vector3.positiveInfinity)
                 {
-                    float currentY = RoundToStep(transform.position.y, 0.3f);
-                    float targetY = RoundToStep(jumpPosition.y, 0.3f);
-                    if (currentY == targetY)
+                    if (rb.linearVelocityY < 0)
                     {
-                        rb.gravityScale = 0;
-                        isJumping = false;
-                        isDoubleJumping = false;
-                        rb.linearVelocity = Vector2.zero;
-                        transform.position = new Vector3(transform.position.x, jumpPosition.y, transform.position.z);
-                        jumpPosition = new Vector3(-1000, -1000, -1000);
-                        jumpCount = 0;
+                        float currentY = RoundToStep(transform.position.y, 0.3f);
+                        float targetY = RoundToStep(jumpPosition.y, 0.3f);
+                        if (currentY == targetY)
+                        {
+                            rb.gravityScale = 0;
+                            isJumping = false;
+                            isDoubleJumping = false;
+                            rb.linearVelocity = Vector2.zero;
+                            transform.position = new Vector3(transform.position.x, jumpPosition.y, transform.position.z);
+                            jumpPosition = new Vector3(-1000, -1000, -1000);
+                            jumpCount = 0;
+                        }
                     }
+                       
                 }
                 else
                 {
@@ -350,7 +358,7 @@ namespace CharacterScript.Player
                         }
 
                     }
-
+                   
                 }
 
             }

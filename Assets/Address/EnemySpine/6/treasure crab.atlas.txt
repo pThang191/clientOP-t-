@@ -1,0 +1,71 @@
+treasure crab.png
+size:393,205
+filter:Linear,Linear
+pma:true
+Ass
+bounds:260,79,61,43
+Cang L
+bounds:311,47,30,30
+Cang L2
+bounds:357,160,43,28
+rotate:90
+Cang R
+bounds:208,7,36,49
+rotate:90
+Cang R 2
+bounds:249,45,32,29
+rotate:90
+Chan L1
+bounds:217,45,30,32
+Chan L2
+bounds:117,3,40,33
+rotate:90
+Chan L3
+bounds:2,2,41,29
+rotate:90
+Chan R1
+bounds:280,45,29,32
+Chan R2
+bounds:259,10,28,33
+Chan R3
+bounds:343,52,24,30
+Coin
+bounds:368,86,28,22
+rotate:90
+Coin copy
+bounds:313,140,16,63
+F1
+bounds:155,45,60,32
+F2
+bounds:368,116,42,19
+rotate:90
+F3
+bounds:348,2,48,20
+rotate:90
+F4
+bounds:289,12,57,31
+F5
+bounds:331,153,50,24
+rotate:90
+F6
+bounds:323,84,54,43
+rotate:90
+F7
+bounds:59,3,56,40
+F8
+bounds:152,4,54,39
+F9
+bounds:33,2,41,24
+rotate:90
+Layer 10
+bounds:155,79,124,103
+rotate:90
+Layer 13
+bounds:260,124,79,51
+rotate:90
+Layer 25
+bounds:369,61,22,23
+hit
+bounds:2,45,158,151
+offsets:0,1,159,153
+rotate:90

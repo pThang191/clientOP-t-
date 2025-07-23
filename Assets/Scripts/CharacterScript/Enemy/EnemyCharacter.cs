@@ -187,6 +187,7 @@ namespace CharacterScript.Enemy
             GameEvent.Instance.Unsubscribe<EnemyRevive>(EnemyEvent.EnemyLive.ToString(), EnemyRevive);
             GameEvent.Instance.Unsubscribe<int, long>(EnemyEvent.EnemyHealth.ToString(), EnemyHeal);
             GameEvent.Instance.Unsubscribe<EnemyAttack>(EnemyEvent.EnemyAttack.ToString(), EnemyAttack);
+            _enemyAnimation.DestroyEvent();
         }
         protected override void OnDisable()
         {
@@ -213,6 +214,11 @@ namespace CharacterScript.Enemy
             base.OnMouseDown();
             if (UIManager.Instance.IsOpenUI) return;
             Selectobject();
+        }
+
+        public override void DoFixedUpdate()
+        {
+            base.DoFixedUpdate();
         }
         #endregion
 

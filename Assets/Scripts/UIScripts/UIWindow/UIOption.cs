@@ -40,7 +40,8 @@ namespace UIScripts.UIWindow
 
                 _LogOut.onClick.AddListener(() =>
                 {
-                    SceneManager.LoadScene(2); // Trở về scene login
+                    GameController.Instance.ActiveDisConncet();
+                    
                 });
 
                 _Quit.onClick.AddListener(() =>
