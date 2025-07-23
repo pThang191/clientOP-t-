@@ -5,15 +5,6 @@ TextureImporter:
   - first:
       213: 6523827819938997889
     second: hang cay thap 2_0
-  - first:
-      213: -1779482338428357246
-    second: hang cay thap 2_1
-  - first:
-      213: -3820095578583023866
-    second: hang cay thap 2_2
-  - first:
-      213: 6074546494857583351
-    second: hang cay thap 2_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,9 +87,9 @@ TextureImporter:
     buildTarget: Standalone
     maxTextureSize: 4096
     resizeAlgorithm: 0
-    textureFormat: 12
+    textureFormat: 29
     textureCompression: 1
-    compressionQuality: 50
+    compressionQuality: 100
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
@@ -113,9 +104,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 8
-        width: 1947
-        height: 241
+        y: 0
+        width: 3972
+        height: 712
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -126,72 +117,6 @@ TextureImporter:
       bones: []
       spriteID: 186664766da498a50800000000000000
       internalID: 6523827819938997889
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: hang cay thap 2_1
-      rect:
-        serializedVersion: 2
-        x: 2054
-        y: 11
-        width: 540
-        height: 245
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 28575e5cd320e47e0800000000000000
-      internalID: -1779482338428357246
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: hang cay thap 2_2
-      rect:
-        serializedVersion: 2
-        x: 2846
-        y: 0
-        width: 424
-        height: 176
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 60fb48e9f4b4cfac0800000000000000
-      internalID: -3820095578583023866
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: hang cay thap 2_3
-      rect:
-        serializedVersion: 2
-        x: 3390
-        y: 26
-        width: 558
-        height: 171
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7fa949d4adf1d4450800000000000000
-      internalID: 6074546494857583351
       vertices: []
       indices: 
       edges: []
@@ -211,9 +136,6 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       hang cay thap 2_0: 6523827819938997889
-      hang cay thap 2_1: -1779482338428357246
-      hang cay thap 2_2: -3820095578583023866
-      hang cay thap 2_3: 6074546494857583351
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

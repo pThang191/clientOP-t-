@@ -3,6 +3,7 @@ using UnityEditor;
 using System.Collections.Generic;
 using System.IO;
 using System;
+using UIScripts.SystemUI;
 
 public class EnemyToolPos : EditorWindow
 {
@@ -95,8 +96,7 @@ public class EnemyToolPos : EditorWindow
     }
 
     private void SaveCurrentMap()
-    {
-        // Xoá map cũ nếu đã tồn tại
+    {      
         database.maps.RemoveAll(m => m.idMap == currentMapId);
 
         database.maps.Add(new MapData
@@ -112,9 +112,7 @@ public class EnemyToolPos : EditorWindow
             Directory.CreateDirectory(dir);
 
         File.WriteAllText(savePath, json);
-        Debug.Log("✅ Enemy map data saved to: " + savePath);
-
-        // Clear sau khi lưu
+        MainLog.Log("✅ Enemy data saved to: ", $"{savePath}", ReadColor.Gold);
         currentEnemyList.Clear();
     }
 
