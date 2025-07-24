@@ -5,6 +5,8 @@ using UIScripts.SystemUI;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using Sirenix.OdinInspector;
+using UnityEngine.UI;
+using CharacterScript.Player;
 
 namespace UIScripts.UIHUD
 {
@@ -16,7 +18,28 @@ namespace UIScripts.UIHUD
         [Title("Joystick Settings", "Tham chiếu Joystick hiển thị trên HUD", titleAlignment: TitleAlignments.Centered)]
         [Required, Tooltip("Joystick điều khiển di chuyển nhân vật.")]
         public Joystick Joystick;
-
+        public Button _attack;
+        public Button _changeTarget;
+        public Button  _Jump;
+        public CharacterSkillSystem CharacterSkillSystem;
+        public CharacterMovement characterMovement;
+        private void Update()
+        {
+            if (CharacterSkillSystem == null)
+            {
+                if (GameController.Instance._mainCharacter != null)
+                {
+                    CharacterSkillSystem = GameController.Instance._mainCharacter.GetComponentInChildren<CharacterSkillSystem>();
+                }
+            }
+            if (characterMovement == null)
+            {
+                if (GameController.Instance._mainCharacter != null)
+                {
+                    characterMovement = GameController.Instance._mainCharacter.GetComponentInChildren<CharacterMovement>();
+                }
+            }
+        }
         /// <summary>
         /// Gọi khi UI bị đóng (ẩn đi), không huỷ GameObject.
         /// </summary>
@@ -41,6 +64,22 @@ namespace UIScripts.UIHUD
             try
             {
                 base.Init();
+                _attack.onClick.AddListener(() =>
+                {
+                    if (CharacterSkillSystem != null)
+                    {
+                        CharacterSkillSystem.UseSkill(CharacterSkillSystem.idskill);
+                    }   
+                });
+                _changeTarget.onClick.AddListener(() =>
+                {
+                    TargetController.Instance.TarGetNow(TargetController.Instance.FindTargetInMap());
+                });
+                _Jump.onClick.AddListener(() =>
+                {
+                    InputController.Instance.SetMove(5);
+                    characterMovement.MoveInputKey();
+                });
                 InputController.Instance.Joystick = Joystick;
             }
             catch (Exception ex)

@@ -28543,6 +28543,11 @@ MonoBehaviour:
   isNeverHide: 1
   _canvasGroup: {fileID: 4307834285743538413}
   Joystick: {fileID: 7459369962952921971}
+  _attack: {fileID: 4141480211195607886}
+  _changeTarget: {fileID: 8850057095112501940}
+  _Jump: {fileID: 625270643031761897}
+  CharacterSkillSystem: {fileID: 0}
+  characterMovement: {fileID: 0}
 --- !u!1 &1860057146052277386
 GameObject:
   m_ObjectHideFlags: 0
