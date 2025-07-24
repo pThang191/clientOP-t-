@@ -1,0 +1,140 @@
+Creep Son Tac.png
+size:1190,330
+filter:Linear,Linear
+pma:true
+BT L1
+bounds:1092,5,23,30
+rotate:90
+BT L2
+bounds:74,3,23,25
+offsets:0,1,23,26
+BT L3
+bounds:2,2,23,26
+BT L4
+bounds:1012,191,20,22
+rotate:90
+BT R1
+bounds:709,171,17,27
+rotate:90
+BT R2
+bounds:738,174,14,31
+rotate:90
+BT R3
+bounds:1059,4,24,31
+rotate:90
+BT R4
+bounds:712,110,97,59
+offsets:0,0,98,59
+BT R5
+bounds:1045,132,101,58
+BTL4
+bounds:1140,71,30,29
+offsets:0,0,30,30
+BTR4
+bounds:1140,71,30,29
+offsets:0,0,30,30
+BTL5
+bounds:1124,6,29,29
+BTR5
+bounds:1124,6,29,29
+BTL6
+bounds:1107,69,29,30
+rotate:90
+BTR6
+bounds:1107,69,29,30
+rotate:90
+Ban chan L
+bounds:27,3,45,25
+Ban chan R 1
+bounds:1107,100,31,30
+Ban chan R2
+bounds:609,107,48,27
+rotate:90
+Body
+bounds:390,4,38,93
+Body sau
+bounds:430,5,39,92
+Cang chan L
+bounds:575,105,32,50
+Cang chan R
+bounds:1012,286,42,45
+rotate:90
+Cang tay L
+bounds:1036,192,19,30
+rotate:90
+Canh tay R
+bounds:1107,37,23,30
+Dao
+bounds:947,130,96,59
+Dao copy
+bounds:1059,30,46,100
+offsets:0,2,46,102
+Dui L
+bounds:669,108,41,61
+offsets:0,5,41,66
+Dui R
+bounds:105,4,32,54
+H1
+bounds:709,190,138,99
+rotate:90
+H2
+bounds:690,2,137,104
+H3
+bounds:1059,213,123,115
+H4
+bounds:829,2,123,108
+H5
+bounds:954,2,103,126
+H6
+bounds:810,191,137,99
+rotate:90
+H7
+bounds:911,191,137,99
+rotate:90
+Layer 41
+bounds:625,171,82,157
+Rock
+bounds:1036,232,21,19
+Rock fly
+bounds:1036,253,21,31
+Vai L
+bounds:331,60,24,37
+Vai R
+bounds:357,61,31,36
+ghost
+bounds:638,106,29,63
+khăn
+bounds:62,30,28,41
+rotate:90
+vf-toigian-1
+bounds:62,60,267,268
+offsets:0,3,281,291
+vf-toigian-2
+bounds:811,112,134,77
+offsets:6,12,140,90
+vf-toigian-3
+bounds:1148,102,109,40
+offsets:0,6,109,46
+rotate:90
+vf-toigian-4
+bounds:501,104,224,72
+offsets:1,0,225,72
+rotate:90
+vf-toigian-5
+bounds:575,157,171,48
+offsets:3,8,177,56
+rotate:90
+vf-toigian-6
+bounds:331,99,229,168
+offsets:7,0,238,191
+rotate:90
+vf-toigian-7
+bounds:2,30,298,58
+offsets:2,5,311,70
+rotate:90
+vf-toigian-8
+bounds:139,8,241,50
+offsets:10,0,257,52
+vf-toigian-9
+bounds:471,6,217,91
+offsets:6,0,229,98

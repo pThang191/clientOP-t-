@@ -1,0 +1,318 @@
+fileFormatVersion: 2
+guid: 76f3630928a85c74295ed71d93a66ae4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5695359852751684335
+    second: hai quan creep_0
+  - first:
+      213: 5697694749075951630
+    second: hai quan creep_1
+  - first:
+      213: -3298436690443821564
+    second: hai quan creep_2
+  - first:
+      213: 8837851519681707553
+    second: hai quan creep_3
+  - first:
+      213: -8664885123408008988
+    second: hai quan creep_4
+  - first:
+      213: -3853742805400577233
+    second: hai quan creep_5
+  - first:
+      213: -4774103167749247799
+    second: hai quan creep_6
+  - first:
+      213: 6101351163124757100
+    second: hai quan creep_7
+  - first:
+      213: 244840495786814467
+    second: hai quan creep_8
+  - first:
+      213: 9098671012553592849
+    second: hai quan creep_9
+  - first:
+      213: 7826527955309689038
+    second: hai quan creep_10
+  - first:
+      213: -952879730436731527
+    second: hai quan creep_11
+  - first:
+      213: 3514236478626669834
+    second: hai quan creep_12
+  - first:
+      213: -3145550252338300392
+    second: hai quan creep_13
+  - first:
+      213: -8622331797099439481
+    second: hai quan creep_14
+  - first:
+      213: 5720210551570400781
+    second: hai quan creep_15
+  - first:
+      213: -9102041130643765897
+    second: hai quan creep_16
+  - first:
+      213: -2164757444046047309
+    second: hai quan creep_17
+  - first:
+      213: -8646847833279149434
+    second: hai quan creep_18
+  - first:
+      213: 5313896150119465391
+    second: hai quan creep_19
+  - first:
+      213: 2767657679892297624
+    second: hai quan creep_20
+  - first:
+      213: -5678301877348511370
+    second: hai quan creep_21
+  - first:
+      213: 4278812654733834265
+    second: hai quan creep_22
+  - first:
+      213: -8950180437872757924
+    second: hai quan creep_23
+  - first:
+      213: 6486391871262237122
+    second: hai quan creep_24
+  - first:
+      213: 7984629707576081555
+    second: hai quan creep_25
+  - first:
+      213: -927632421088380795
+    second: hai quan creep_26
+  - first:
+      213: 3820658113052789682
+    second: hai quan creep_27
+  - first:
+      213: 7096513250123506813
+    second: hai quan creep_28
+  - first:
+      213: 6855469496115819702
+    second: hai quan creep_29
+  - first:
+      213: -4670502717519383468
+    second: hai quan creep_30
+  - first:
+      213: 693887913520638290
+    second: hai quan creep_31
+  - first:
+      213: 3240407707074318430
+    second: hai quan creep_32
+  - first:
+      213: 3825466125583722534
+    second: hai quan creep_33
+  - first:
+      213: 4444540876198448362
+    second: hai quan creep_34
+  - first:
+      213: -1534891937357166261
+    second: hai quan creep_35
+  - first:
+      213: -3456874173899950234
+    second: hai quan creep_36
+  - first:
+      213: 3498706129765748464
+    second: hai quan creep_37
+  - first:
+      213: -6193527507375122448
+    second: hai quan creep_38
+  - first:
+      213: -6212879065766333996
+    second: hai quan creep_39
+  - first:
+      213: -6072419540274622878
+    second: hai quan creep_40
+  - first:
+      213: -5307911993464811929
+    second: hai quan creep_41
+  - first:
+      213: 5447151547812626727
+    second: hai quan creep_42
+  - first:
+      213: 1164185638467392462
+    second: hai quan creep_43
+  - first:
+      213: -3302939745367805829
+    second: hai quan creep_44
+  - first:
+      213: 4251535875159794462
+    second: hai quan creep_45
+  - first:
+      213: 8358723916101346844
+    second: hai quan creep_46
+  - first:
+      213: 2919938127879529586
+    second: hai quan creep_47
+  - first:
+      213: 8141935094009710944
+    second: hai quan creep_48
+  - first:
+      213: -1345578687310093128
+    second: hai quan creep_49
+  - first:
+      213: -4558504557170352372
+    second: hai quan creep_50
+  - first:
+      213: 483979911348686994
+    second: hai quan creep_51
+  - first:
+      213: 7386563957872761081
+    second: hai quan creep_52
+  - first:
+      213: 5030481593623165184
+    second: hai quan creep_53
+  - first:
+      213: -2916104582156923732
+    second: hai quan creep_54
+  - first:
+      213: -987301029899948458
+    second: hai quan creep_55
+  - first:
+      213: -9217497455033262417
+    second: hai quan creep_56
+  - first:
+      213: 8789849092007704186
+    second: hai quan creep_57
+  - first:
+      213: 7016993827092632476
+    second: hai quan creep_58
+  - first:
+      213: 5804406633719780447
+    second: hai quan creep_59
+  - first:
+      213: 2901682481247441507
+    second: hai quan creep_60
+  - first:
+      213: -568157956227063410
+    second: hai quan creep_61
+  - first:
+      213: -8782511283769062373
+    second: hai quan creep_62
+  - first:
+      213: -8717856520231481785
+    second: hai quan creep_63
+  - first:
+      213: 5983337279567080975
+    second: hai quan creep_64
+  - first:
+      213: 4243188845045177081
+    second: hai quan creep_65
+  - first:
+      213: 3835377597008826441
+    second: hai quan creep_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

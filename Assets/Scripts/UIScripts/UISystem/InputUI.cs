@@ -9,6 +9,11 @@ namespace UIScripts.SystemUI
     {
         public static InputUI Instance { get; private set; }
         public Canvas Canvas;
+
+        public KeyCode keyDown = KeyCode.None;   
+        public KeyCode keyHeld = KeyCode.None;   
+        public KeyCode keyUp = KeyCode.None;     
+
         private void Awake()
         {
             if (Instance == null) Instance = this;
@@ -45,18 +50,32 @@ namespace UIScripts.SystemUI
                 }
             }
 
-            if (Input.GetKeyDown(KeyCode.T) )
-            {
-                var gh = UIManager.Instance.Get<UIUpgarde>(WindowType.UI_Upgrade);
-                gh.Set(TypeUpgarade.FramePunchingEquipment, "Đục Lỗ");
-                gh.OpenMe();
-
-            }
+           
             if (Input.GetKeyDown(KeyCode.X))
             {
                 UIManager.Instance._UIPlayerHUD.OpenMenuOther(GameData.Instance._CharacterInMap[1]._playerId, GameData.Instance._CharacterInMap[1]);
             }
-           
+            keyDown = KeyCode.None;
+            keyHeld = KeyCode.None;
+            keyUp = KeyCode.None;
+
+            foreach (KeyCode key in System.Enum.GetValues(typeof(KeyCode)))
+            {
+                if (Input.GetKeyDown(key))
+                {
+                    keyDown = key;
+                }
+
+                if (Input.GetKey(key))
+                {
+                    keyHeld = key;
+                }
+
+                if (Input.GetKeyUp(key))
+                {
+                    keyUp = key;
+                }
+            }
 
         }
     }

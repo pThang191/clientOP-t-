@@ -2,10 +2,11 @@ using Data;
 using System.Collections.Generic;
 using UIScripts.SystemUI;
 using UnityEngine;
-namespace CharacterScript.Player {
+namespace CharacterScript.Player
+{
     public class CharacterActionSkill : MonoBehaviour
     {
-        [SerializeField]private CharacterPlayer player;       
+        [SerializeField] private CharacterPlayer player;
         public void Attack(CharacterTarger characterTarger)
         {
             if (characterTarger == null) return;
@@ -15,7 +16,10 @@ namespace CharacterScript.Player {
             }
         }
 
-       
+        public void ActionSkill(int id)
+        {
+
+        }
     }
     public class CharacterTarger
     {

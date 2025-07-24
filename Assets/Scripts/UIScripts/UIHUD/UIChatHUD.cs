@@ -99,7 +99,7 @@ namespace UIScripts.UIHUD
                 foreach (var btn in titleShops)
                     btn.button.onClick.AddListener(() => OnTabClicked(btn));
 
-                OnTabClicked(titleShops[0]);
+                OnTabClicked(titleShops[1]);
                 _input.onEndEdit.AddListener(InputEnter);
             }
             catch (Exception ex)

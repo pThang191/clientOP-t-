@@ -32,6 +32,8 @@ namespace UIScripts.UIOverlay
         public bool _isShowAll;
         private Vector2 _position= new Vector2(0,-207);
         private Vector2 _Scale= new Vector2(900,300);
+        public RectTransform _endpos;
+        public RectTransform _endpos1;
         public override void Init()
         {
             base.Init();
@@ -170,14 +172,14 @@ namespace UIScripts.UIOverlay
                 for (int i = 0; i < count; i++)
                 {
                     float xPos = startX + i * (size.x + 10);
-                    buttons[i]._RectTransform.anchoredPosition = new Vector2(xPos, -Screen.height / 2 - (size.y / 2));
+                    buttons[i]._RectTransform.anchoredPosition = new Vector2(xPos, /*-Screen.height / 2 - (size.y / 2)*/_endpos1.localPosition.y);
                 }
                 for (int i = 0; i < buttons.Count; i++)
                 {
                     var btn = buttons[i];
                     Vector2 originalPos = btn._RectTransform.anchoredPosition;
-                    //Vector2 end = new Vector2(originalPos.x, -1080 / 2 - (size.y / 1.5f));
-                    Vector2 end = new Vector2(originalPos.x, -420);
+                    Vector2 end = new Vector2(originalPos.x, _endpos.localPosition.y);
+                    //Vector2 end = new Vector2(originalPos.x, -420);
                     Tween tween = btn._RectTransform.DOAnchorPos(end, moveDuration)
                         .SetEase(easeType)
                         .SetDelay(i * delayBetween);

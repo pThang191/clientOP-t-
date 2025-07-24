@@ -3,6 +3,7 @@ using UnityEditor;
 using System.Collections.Generic;
 using System.IO;
 using System;
+using UIScripts.SystemUI;
 
 public class MapNpcEditor : EditorWindow
 {
@@ -95,8 +96,7 @@ public class MapNpcEditor : EditorWindow
     }
 
     private void SaveCurrentMap()
-    {
-        // Xoá map cũ nếu đã tồn tại
+    {      
         database.maps.RemoveAll(m => m.idMap == currentMapId);
 
         database.maps.Add(new MapData
@@ -112,9 +112,7 @@ public class MapNpcEditor : EditorWindow
             Directory.CreateDirectory(dir);
 
         File.WriteAllText(savePath, json);
-        Debug.Log("✅ Map data saved to: " + savePath);
-
-        // Clear NPC list sau khi lưu
+        MainLog.Log("✅ NPC data saved to: ",$"{savePath}",ReadColor.Gold);      
         currentNpcList.Clear();
     }
 

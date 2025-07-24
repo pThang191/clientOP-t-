@@ -4,8 +4,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UIScripts.SystemUI;
 using System;
-using Unity.VisualScripting;
-using UnityEngine.UIElements;
+
 namespace CharacterScript.Player
 {
     public class CharacterAnimation : MonoBehaviour
@@ -68,46 +67,29 @@ namespace CharacterScript.Player
         private void HandleSpineEvent(Spine.TrackEntry trackEntry, Spine.Event e)
         {
             if (e.Data.Name == "EventActive")
-                switch (e.Int)
-                {
-                    case 0:
-                        break;
-
-                }
+                _characterPlayer._ActionSkill.ActionSkill(e.Int);             
         }
         #endregion
         #region PlayAnimation
-        public void PlayAnimation(PlayerAnimationState playerAnimationState, bool loop = false, int id = 0, float timescale = 1f, int t = 0)
+        public void PlayAnimation(PlayerAnimationState playerAnimationState, bool loop = false, float timescale = 1f, int t = 0)
         {
             try
             {
-                switch (id)
+                if (playerAnimationState == PlayerAnimationState.PlayerJump)
                 {
-                    case 0:
-                        if (playerAnimationState == PlayerAnimationState.PlayerJump)
-                        {
-                            animationName = "Default/" + playerAnimationState.ToString()+"2";
-                        }
-                        else
-                        if (playerAnimationState == PlayerAnimationState.PlayerIdle)
-                        {
-                            animationName = "Default/" + playerAnimationState.ToString();
-                        }
-                        else
-                        {
-                            //animationName = "Default/" + playerAnimationState.ToString();
-                            animationName = "Default/" + playerAnimationState.ToString() + "2";
-                            //animationName =  playerAnimationState.ToString();
-                            //animationName = "base/" + playerAnimationState.ToString();
-                        }
-
-                        break;
-                    case 1:
-                        // animationName = "Default/" + playerAnimationState.ToString();
-                        animationName = "Default/" + playerAnimationState.ToString();
-                        //animationName = "base/" + playerAnimationState.ToString();
-                        //animationName = playerAnimationState.ToString();
-                        break;
+                    animationName = "Default/" + playerAnimationState.ToString() + "2";
+                }
+                else
+                       if (playerAnimationState == PlayerAnimationState.PlayerIdle)
+                {
+                    animationName = "Default/" + playerAnimationState.ToString();
+                }
+                else
+                {
+                    //animationName = "Default/" + playerAnimationState.ToString();
+                    animationName = "Default/" + playerAnimationState.ToString() + "2";
+                    //animationName =  playerAnimationState.ToString();
+                    //animationName = "base/" + playerAnimationState.ToString();
                 }
 
                 var anim = _skeletonAnimation.skeleton.Data.FindAnimation(animationName);
@@ -119,8 +101,6 @@ namespace CharacterScript.Player
                         var entry = _skeletonAnimation.AnimationState.SetAnimation(t, animationName, loop);
                         entry.MixDuration = 0f;
                         _skeletonAnimation.timeScale = timescale;
-
-
                     }
                 }
                 else
@@ -133,8 +113,6 @@ namespace CharacterScript.Player
                 string errorDetail = $"Exception: {ex.GetType().Name}\nMessage: {ex.Message}\nStackTrace:\n{ex.StackTrace}";
                 MainLog.LogError($"Play Animation{animationName} thất bại", errorDetail, ReadColor.PastelGreen);
             }
-
-
         }
         #endregion
         public void LoadSkin()
