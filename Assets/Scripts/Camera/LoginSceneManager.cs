@@ -6,6 +6,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
+using UIScripts.SystemUI;
 
 public class LoginSceneManager : MonoBehaviour
 {
@@ -24,7 +25,7 @@ public class LoginSceneManager : MonoBehaviour
 
     [Header("Input")]
     public TMP_InputField txt_User, txt_Password, currentInputField;
-    public List<TMP_InputField> inputla;
+    public TMP_InputField nameCreateChar;
 
     [Header("Color")]
     private readonly Color defaultColor = Color.white;
@@ -35,6 +36,18 @@ public class LoginSceneManager : MonoBehaviour
     private Tween map;
     public GameObject pannel;
     public TextMeshProUGUI texttp;
+    [Header("CreateCha")]
+    public Button Male;
+    public Button FMale;
+    public Button _selectHair;
+    public Button _selectEyes;
+    public GameObject _tabHair;
+    public GameObject _tabEyes;
+    public List<Button> _ListselectHair;
+    public List<Button> _ListselectEyes;
+    public int gender;
+    public int hair=-1;
+    public int eyes=-1;
 
     public static List<string> ListServer = new() { "Vũ trụ 1:103.249.158.70:14445", "Vũ trụ 2:192.168.123.91:14445", "Vũ trụ 3:192.168.123.186:14445" };
     public static LoginSceneManager Instance;
@@ -95,10 +108,43 @@ public class LoginSceneManager : MonoBehaviour
         btn_Back.onClick.AddListener(BackToSelection);
         btn_Login.onClick.AddListener(Login);
         btn_Server.onClick.AddListener(ChooseSerVer);
+        Male.onClick.AddListener(() =>
+        {
+            gender = 0;
+            Image image = Male.GetComponent<Image>();
+            Image image1 = FMale.GetComponent<Image>();
+            image.color = ReadColor.FromHex(ReadColor.Green);
+            image1.color = ReadColor.FromHex(ReadColor.White);
+        }
 
+        );
+
+        FMale.onClick.AddListener(() => {
+            gender = 1;
+            Image image = Male.GetComponent<Image>();
+            Image image1 = FMale.GetComponent<Image>();
+            image1.color = ReadColor.FromHex(ReadColor.Green);
+            image.color = ReadColor.FromHex(ReadColor.White);
+        } );
+        _selectHair.onClick.AddListener(() => SwitchTabHair());
+        _selectEyes.onClick.AddListener(() => SwitchTabEyes());
+        for(int i = 0; i < _ListselectHair.Count; i++)
+        {
+            int c = i;
+            _ListselectHair[i].onClick.AddListener(
+                () =>
+                SelectHair(c)
+             );
+
+        }
+        for (int i = 0; i < _ListselectEyes.Count; i++)
+        {
+            int c = i;
+            _ListselectEyes[i].onClick.AddListener(() => SelectEye(c));
+        }
         btn_Create.onClick.AddListener(() =>
         {
-            string name = inputla[0].text;
+            string name = nameCreateChar.text;
             if (string.IsNullOrEmpty(name))
             {
                 ActiveThongBao("Bạn cần nhập tên nhân vật!");
@@ -110,7 +156,7 @@ public class LoginSceneManager : MonoBehaviour
                 return;
             }
 
-            GameServer.gI().CreateChar(name, byte.Parse(inputla[1].text), byte.Parse(inputla[2].text), byte.Parse(inputla[3].text));
+            GameServer.gI().CreateChar(name, gender, hair, eyes);
         });
     }
 
@@ -260,5 +306,58 @@ public class LoginSceneManager : MonoBehaviour
         char[] sanitized = input.ToLower().ToCharArray();
         sanitized = Array.FindAll(sanitized, c => char.IsLetterOrDigit(c) || c == '.' || c == '@');
         return new string(sanitized);
+    }
+    //createChar
+    public void SwitchTabHair()
+    {
+        _tabHair.SetActive(true);
+        _tabEyes.SetActive(false);
+        Image image= _selectHair.GetComponent<Image>();
+        Image image1= _selectEyes.GetComponent<Image>();
+        image.color = ReadColor.FromHex(ReadColor.Green);
+        image1.color = ReadColor.FromHex(ReadColor.White);
+    }
+    public void SwitchTabEyes()
+    {
+        _tabHair.SetActive(false);
+        _tabEyes.SetActive(true);
+        Image image = _selectHair.GetComponent<Image>();
+        Image image1 = _selectEyes.GetComponent<Image>();
+        image1.color = ReadColor.FromHex(ReadColor.Green);
+        image.color = ReadColor.FromHex(ReadColor.White);
+    }
+    public void SelectHair(int x)
+    {
+        hair = x;
+        for(int i = 0; i < _ListselectHair.Count; i++)
+        {
+            if (i == x)
+            {
+                Image image= _ListselectHair[i].GetComponent<Image>();
+                image.color=ReadColor.FromHex(ReadColor.Green);
+            }
+            else
+            {
+                Image image = _ListselectHair[i].GetComponent<Image>();
+                image.color = ReadColor.FromHex(ReadColor.White);
+            }
+        }
+    }
+    public void SelectEye(int x)
+    {
+        eyes = x;
+        for (int i = 0; i < _ListselectEyes.Count; i++)
+        {
+            if (i == x)
+            {
+                Image image = _ListselectEyes[i].GetComponent<Image>();
+                image.color = ReadColor.FromHex(ReadColor.Green);
+            }
+            else
+            {
+                Image image = _ListselectEyes[i].GetComponent<Image>();
+                image.color = ReadColor.FromHex(ReadColor.White);
+            }
+        }
     }
 }

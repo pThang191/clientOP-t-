@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 133f03f73593af14092895304e99c56d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3729154594242356636
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_0"
+  - first:
+      213: 1532269340599492901
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_1"
+  - first:
+      213: -2046270628875053670
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_2"
+  - first:
+      213: 8570914542935986466
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_3"
+  - first:
+      213: 3294148652184491282
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_4"
+  - first:
+      213: 8870649232106693906
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_5"
+  - first:
+      213: 5235218086544801436
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_6"
+  - first:
+      213: -6810178770816693110
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_7"
+  - first:
+      213: -6109784912235584277
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_8"
+  - first:
+      213: -2340127952149743200
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_9"
+  - first:
+      213: 1568720623763028205
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_10"
+  - first:
+      213: 1049067332852030075
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_11"
+  - first:
+      213: 8401404066926914677
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_12"
+  - first:
+      213: 73674205942121452
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_13"
+  - first:
+      213: -8216394714616240215
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_14"
+  - first:
+      213: 6445805651823917111
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_15"
+  - first:
+      213: -6452535883014504078
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_16"
+  - first:
+      213: 3036249210086978842
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_17"
+  - first:
+      213: -4724905120203658390
+    second: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_18"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95e456785e90c330800000000000000
+      internalID: 3729154594242356636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_1"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 10
+        width: 12
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521a7a2d8d6b34510800000000000000
+      internalID: 1532269340599492901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_2"
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 10
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95569364bf2a93e0800000000000000
+      internalID: -2046270628875053670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_3"
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 10
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221ddebbd5102f670800000000000000
+      internalID: 8570914542935986466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_4"
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 10
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215d9cafeba27bd20800000000000000
+      internalID: 3294148652184491282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_5"
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 0
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215afc65a70ea1b70800000000000000
+      internalID: 8870649232106693906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_6"
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 10
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ef332cc1b37a840800000000000000
+      internalID: 5235218086544801436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_7"
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 10
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c80946d726d71a0800000000000000
+      internalID: -6810178770816693110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_8"
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4282c4efea53ba0800000000000000
+      internalID: -6109784912235584277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_9"
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 10
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9f62ba602368fd0800000000000000
+      internalID: -2340127952149743200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_10"
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 0
+        width: 88
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8793b881735c510800000000000000
+      internalID: 1568720623763028205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_11"
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 10
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a9c185e290f8e00800000000000000
+      internalID: 1049067332852030075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_12"
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 10
+        width: 28
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c63bf7c78c79470800000000000000
+      internalID: 8401404066926914677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_13"
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 10
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce30a4acc4eb50100800000000000000
+      internalID: 73674205942121452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_14"
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 10
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7e6e41a8089fd80800000000000000
+      internalID: -8216394714616240215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_15"
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 10
+        width: 12
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7387b28c61a147950800000000000000
+      internalID: 6445805651823917111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_16"
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 10
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27185782dccf376a0800000000000000
+      internalID: -6452535883014504078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_17"
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 10
+        width: 12
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a157bc0e19ce22a20800000000000000
+      internalID: 3036249210086978842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_18"
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 10
+        width: 50
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b26d8a3d3cd6eb0800000000000000
+      internalID: -4724905120203658390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_0": 3729154594242356636
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_1": 1532269340599492901
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_10": 1568720623763028205
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_11": 1049067332852030075
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_12": 8401404066926914677
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_13": 73674205942121452
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_14": -8216394714616240215
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_15": 6445805651823917111
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_16": -6452535883014504078
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_17": 3036249210086978842
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_18": -4724905120203658390
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_2": -2046270628875053670
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_3": 8570914542935986466
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_4": 3294148652184491282
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_5": 8870649232106693906
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_6": 5235218086544801436
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_7": -6810178770816693110
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_8": -6109784912235584277
+      "\u0110i \u0111\u1EBFn qu\u1EA7y r\u01B0\u1EE3u c\u1EE7a Ririka_9": -2340127952149743200
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

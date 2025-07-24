@@ -551,18 +551,7 @@ public partial class GameServer
     {
         try
         {
-            _gameData._DataMain._pointHokageVukhi = message.readInt();//vukhi
-            _gameData._DataMain._pointHokageNon = message.readInt();//non
-            _gameData._DataMain._pointHokageAo = message.readInt();//ao
-            _gameData._DataMain._pointHokageQuan = message.readInt();//quan
-            _gameData._DataMain._pointHokageGiay = message.readInt();//giay
-            _gameData._DataMain._pointHokageGang = message.readInt();//gang
-            _gameData._DataMain._pointHokageLien = message.readInt();//gang
-            _gameData._DataMain._pointHokageNhan = message.readInt();//nhan
-            _gameData._DataMain._pointHokageNgocBoi = message.readInt();//ngocboi
-            _gameData._DataMain._pointHokagePhu = message.readInt();//phu
-            if (!GameController.HasInstance) return;
-            _gameEvent.Trigger(ListEvent.UpdateInfoPlayer.ToString());
+           
 
         }
         catch (Exception ex)
@@ -1068,7 +1057,8 @@ public partial class GameServer
                         _gameData._DataMain._hair = message.readByte();//character.InfoChar.Hair
                         _gameData._DataMain._face = message.readByte();//character.InfoChar.Hair
                         _gameData._DataMain._level = message.readByte();//character.InfoChar.Level
-                        _gameData._DataMain._class = message.readByte();
+                        _gameData._DataMain._eyes = message.readByte();//character.InfoChar.Level
+                        _gameData._DataMain._class = message.readSByte();
                         _gameData._DataMain._namePlayer = message.readUTF();//character.Name
                         _gameData._DataMain._typePK = message.readByte();//character.InfoChar.TypePk                    
                         int count0s = message.readByte();//countSkill

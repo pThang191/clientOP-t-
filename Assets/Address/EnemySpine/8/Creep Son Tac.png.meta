@@ -1,0 +1,300 @@
+fileFormatVersion: 2
+guid: 6ee3d10d5db3a52409438ca1264569af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1410939518911540028
+    second: Creep Son Tac_0
+  - first:
+      213: -2870611701159452485
+    second: Creep Son Tac_1
+  - first:
+      213: 3120243744413915487
+    second: Creep Son Tac_2
+  - first:
+      213: -3261721194497053936
+    second: Creep Son Tac_3
+  - first:
+      213: 7641870413931891183
+    second: Creep Son Tac_4
+  - first:
+      213: 4281499268647663082
+    second: Creep Son Tac_5
+  - first:
+      213: -3005789729998184596
+    second: Creep Son Tac_6
+  - first:
+      213: 2914456766943147845
+    second: Creep Son Tac_7
+  - first:
+      213: -6932769172684563109
+    second: Creep Son Tac_8
+  - first:
+      213: -4753696043684064366
+    second: Creep Son Tac_9
+  - first:
+      213: -1614561183109551268
+    second: Creep Son Tac_10
+  - first:
+      213: 635091702514394269
+    second: Creep Son Tac_11
+  - first:
+      213: 8059638460258879127
+    second: Creep Son Tac_12
+  - first:
+      213: -1402708189379200858
+    second: Creep Son Tac_13
+  - first:
+      213: -150706006899743250
+    second: Creep Son Tac_14
+  - first:
+      213: 4422091051198584988
+    second: Creep Son Tac_15
+  - first:
+      213: -3386388840260903601
+    second: Creep Son Tac_16
+  - first:
+      213: -349295454983216101
+    second: Creep Son Tac_17
+  - first:
+      213: -5087713302040411482
+    second: Creep Son Tac_18
+  - first:
+      213: -2588955980323207885
+    second: Creep Son Tac_19
+  - first:
+      213: -7803868019699729036
+    second: Creep Son Tac_20
+  - first:
+      213: 98839537323628596
+    second: Creep Son Tac_21
+  - first:
+      213: -4601295718438929321
+    second: Creep Son Tac_22
+  - first:
+      213: -7901451674553442670
+    second: Creep Son Tac_23
+  - first:
+      213: -1947723543252057279
+    second: Creep Son Tac_24
+  - first:
+      213: -4656115893274149569
+    second: Creep Son Tac_25
+  - first:
+      213: -6871939380932696082
+    second: Creep Son Tac_26
+  - first:
+      213: 808312358313095524
+    second: Creep Son Tac_27
+  - first:
+      213: 754663981648673882
+    second: Creep Son Tac_28
+  - first:
+      213: -311671240651970920
+    second: Creep Son Tac_29
+  - first:
+      213: -1526263648635323111
+    second: Creep Son Tac_30
+  - first:
+      213: -2862002841238746281
+    second: Creep Son Tac_31
+  - first:
+      213: 2342175635403958272
+    second: Creep Son Tac_32
+  - first:
+      213: -736005340519434704
+    second: Creep Son Tac_33
+  - first:
+      213: 5264745977304350313
+    second: Creep Son Tac_34
+  - first:
+      213: 647420336123904983
+    second: Creep Son Tac_35
+  - first:
+      213: 550874247717729569
+    second: Creep Son Tac_36
+  - first:
+      213: 6073909740238204184
+    second: Creep Son Tac_37
+  - first:
+      213: 6302540783889955728
+    second: Creep Son Tac_38
+  - first:
+      213: 6488334076748103428
+    second: Creep Son Tac_39
+  - first:
+      213: -7116179378326994356
+    second: Creep Son Tac_40
+  - first:
+      213: -6133754562666767122
+    second: Creep Son Tac_41
+  - first:
+      213: 4711976253393384990
+    second: Creep Son Tac_42
+  - first:
+      213: -3244487419508852287
+    second: Creep Son Tac_43
+  - first:
+      213: -7444210092321868637
+    second: Creep Son Tac_44
+  - first:
+      213: -5454003976390031856
+    second: Creep Son Tac_45
+  - first:
+      213: -4821069934806250616
+    second: Creep Son Tac_46
+  - first:
+      213: -2821163389094110643
+    second: Creep Son Tac_47
+  - first:
+      213: 5655957342766423149
+    second: Creep Son Tac_48
+  - first:
+      213: 4200567882059315524
+    second: Creep Son Tac_49
+  - first:
+      213: -6130874245847540008
+    second: Creep Son Tac_50
+  - first:
+      213: -6696040705619120014
+    second: Creep Son Tac_51
+  - first:
+      213: -6755570401206404189
+    second: Creep Son Tac_52
+  - first:
+      213: -6911004642914819798
+    second: Creep Son Tac_53
+  - first:
+      213: 3835506209412702898
+    second: Creep Son Tac_54
+  - first:
+      213: -1168629900640155295
+    second: Creep Son Tac_55
+  - first:
+      213: -2185220971649407193
+    second: Creep Son Tac_56
+  - first:
+      213: -8212710749385927242
+    second: Creep Son Tac_57
+  - first:
+      213: -7283822938299555542
+    second: Creep Son Tac_58
+  - first:
+      213: -2705167488789510770
+    second: Creep Son Tac_59
+  - first:
+      213: -1881187256912189305
+    second: Creep Son Tac_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

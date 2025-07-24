@@ -87,7 +87,7 @@ namespace UIScripts.UIHUD
         #region MenuButton
         [Header("MenuButton")]
         public RectTransform[] buttons;
-        public CanvasGroup[] canvasGroups;
+        
         public Button arrowToggle;
         public Button _buttonMe;
         public Button _buttonSkill;
@@ -100,6 +100,11 @@ namespace UIScripts.UIHUD
         public Button _buttonClan;
         public float moveDistance = 60f; // khoảng cách giữa các nút
         public float duration = 0.3f;
+        private Tween currentTween;
+        [SerializeField] private RectTransform togglerGroup;
+        [SerializeField] private Vector2 shownPosition = new Vector2(0, 0);
+        [SerializeField] private Vector2 hiddenPosition = new Vector2(-500, 0); // Ví dụ: trượt ra trái
+        [SerializeField] private float tweenDuration = 0.3f;
         #endregion
         [SerializeField] private bool isShown = false;
         #region InitData
@@ -116,7 +121,7 @@ namespace UIScripts.UIHUD
                 GameEvent.Instance.Subscribe<ItemTime>(ListEvent.RemoveItemTime.ToString(), RemoveItemTime);
                 if (!GameData.HasInstance) return;
 
-                arrowToggle.onClick.AddListener(ToggleButtons);
+               
                 _buttonMe.onClick.AddListener(() =>
                 {
                     UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(1);
@@ -160,8 +165,8 @@ namespace UIScripts.UIHUD
 
                 });
                 _buttonPK.GetComponentInChildren<TextMeshProUGUI>().text=GameData.Instance._DataMain.textPK;
-                HideButtonsInstantly();
 
+                HideTogger();
                 InitValue();
             }
             catch(Exception ex)
@@ -189,63 +194,38 @@ namespace UIScripts.UIHUD
             else { _canvasGroupOther.alpha = 0; ; }
         }
         #region Toggle
-        void ToggleButtons()
+        public void ShowTogger()
         {
-            arrowToggle.interactable = !arrowToggle.interactable;
-            if (isShown)
-                HideButtons();
-            else
-                ShowButtons();
+            if (togglerGroup == null) return;
 
-            
-        }
-
-        void ShowButtons()
-        {           
-            arrowToggle.GetComponent<RectTransform>().localScale = new Vector3(1,-1,1);
-            for (int i = 0; i < buttons.Length; i++)
+            togglerGroup.gameObject.SetActive(true);
+            currentTween?.Kill();
+            currentTween = togglerGroup.DOAnchorPos(shownPosition, tweenDuration).SetEase(Ease.OutCubic);
+            arrowToggle.onClick.AddListener(() =>
             {
-                RectTransform btn = buttons[i];
-                CanvasGroup cg = canvasGroups[i];
-               
-                cg.DOFade(1, duration);
-                btn.DOAnchorPosY(btn.anchoredPosition.y-btn.sizeDelta.y*i-btn.sizeDelta.y, duration).SetEase(Ease.OutBack).SetDelay(i * 0.05f).OnComplete(() =>
-                {
-                    isShown = !isShown;
-                    arrowToggle.interactable = !arrowToggle.interactable;
-                }); 
-            }
+                HideTogger();
+            });
         }
 
-        void HideButtons()
-        {         
-            arrowToggle.GetComponent<RectTransform>().localScale = new Vector3(1, 1, 1);
-            for (int i = 0; i < buttons.Length; i++)
-            {
-                RectTransform btn = buttons[i];
-                CanvasGroup cg = canvasGroups[i];
-
-                cg.DOFade(0, duration);
-                btn.DOAnchorPosY(0, duration).SetEase(Ease.InBack).SetDelay((buttons.Length - i - 1) * 0.05f).OnComplete(() =>
-                {
-                    isShown = !isShown;
-                    arrowToggle.interactable = !arrowToggle.interactable;
-                });
-            }
-        }
-
-        void HideButtonsInstantly()
+        public void HideTogger()
         {
-            foreach (var btn in buttons)
-            {
-                btn.anchoredPosition = Vector2.zero;
-              
-            }
+            if (togglerGroup == null) return;
 
-            foreach (var cg in canvasGroups)
-                cg.alpha = 0;
-            isShown = false;
+            currentTween?.Kill();
+            currentTween = togglerGroup
+                .DOAnchorPos(hiddenPosition, tweenDuration)
+                .SetEase(Ease.InCubic)
+                .OnComplete(() => togglerGroup.gameObject.SetActive(false)); // Ẩn sau khi rút ra khỏi màn
+            arrowToggle.onClick.AddListener(() =>
+            {
+                ShowTogger();
+            });
         }
+
+
+
+
+
         #endregion
         #region OpenMenuOther
         public void OpenMenuOther(int id, CharData charData = null)

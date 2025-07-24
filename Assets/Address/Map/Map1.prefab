@@ -279,7 +279,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.09554291, y: 4.7801714}
+  m_Offset: {x: 0.09554291, y: 4.0220795}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -289,7 +289,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 60.680733, y: 24.549868}
+  m_Size: {x: 60.680733, y: 26.066051}
   m_EdgeRadius: 0
 --- !u!1 &1333770717602054988
 GameObject:
@@ -663,12 +663,6 @@ MonoBehaviour:
     offsetLayout: {x: 0, y: 0, z: 0}
     parallaxX: 0.2
     parallaxY: 0.1
-  - obj: {fileID: 1812015247244872177}
-    rootLayout: {x: 0, y: 0, z: 0}
-    offsetCamera: {x: 0, y: 0}
-    offsetLayout: {x: 0, y: 0, z: 0}
-    parallaxX: 0.35
-    parallaxY: 0.2
   - obj: {fileID: 6416314435707266575}
     rootLayout: {x: 0, y: 0, z: 0}
     offsetCamera: {x: 0, y: 0}

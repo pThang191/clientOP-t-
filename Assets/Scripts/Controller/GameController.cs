@@ -43,6 +43,7 @@ public partial class GameController : MonoBehaviour
     [ShowInInspector, ReadOnly] public List<CharacterPlayer> _characterPlayers;
     [ShowInInspector, ReadOnly] public List<EnemyCharacter> _enemyCharacters;
     [ShowInInspector, ReadOnly] public List<NpcCharacter> _npcCharacters;
+    [ShowInInspector, ReadOnly] public List<NpcCharacter> _listItemMap;
     [ShowInInspector, ReadOnly] public List<BoxLeaveMap> _listBox;
     #endregion
     private void Awake()

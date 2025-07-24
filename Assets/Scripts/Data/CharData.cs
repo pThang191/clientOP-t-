@@ -18,6 +18,7 @@ namespace Data
         public int _gender;//nam nu
         public int _hair;//1-6
         public int _face;//1-6
+        public int _eyes;//1-6
         public int _bag;        
         public int _level;
         public int _class;
@@ -76,18 +77,7 @@ namespace Data
         public List<int> _listFriend = new List<int>();
         public List<Item> _listItemBag = new List<Item>();
         public List<Item> _listItemBox = new List<Item>();
-        public List<Item> _ListItemBody = new List<Item>();
-        //pointHokage
-        public int _pointHokageVukhi;
-        public int _pointHokageNon;
-        public int _pointHokageAo;
-        public int _pointHokageQuan;
-        public int _pointHokageGiay;
-        public int _pointHokageGang;
-        public int _pointHokageLien;
-        public int _pointHokageNhan;
-        public int _pointHokageNgocBoi;
-        public int _pointHokagePhu;
+        public List<Item> _ListItemBody = new List<Item>();      
         public CharData()
         {
 
