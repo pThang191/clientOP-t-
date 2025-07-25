@@ -60,7 +60,7 @@ namespace CharacterScript.Enemy
 
             if (idToLoad == 13)
             {
-                idToLoad = 7;
+                idToLoad = 4;
             }
 
             var skeletonAsset = await AddressablesManager.Instance.LoadAssetAsync<SkeletonDataAsset>($"E{idToLoad}");
@@ -98,6 +98,7 @@ namespace CharacterScript.Enemy
             string animName = trackEntry.Animation.Name;
             if (animName == EnemyAnimationState.Enemy_attack1.ToString() || animName == EnemyAnimationState.Enemy_attack2.ToString())
             {
+                _isBlock = false;
                 _isAttack = true;
                 _enemyCharacter._enemyMove.TargetCharacter();
             }
@@ -113,10 +114,12 @@ namespace CharacterScript.Enemy
             if (animName == EnemyAnimationState.Enemy_attack1.ToString() || animName == EnemyAnimationState.Enemy_attack2.ToString())
             {
                 _isAttack = false;
+                PlayAnimation(EnemyAnimationState.Enemy_idle);
             }
             if (animName == EnemyAnimationState.Enemy_block.ToString())
             {
                 _isBlock = false;
+                PlayAnimation(EnemyAnimationState.Enemy_idle);
             }
             if (animName == EnemyAnimationState.Enemy_die.ToString())
             {
