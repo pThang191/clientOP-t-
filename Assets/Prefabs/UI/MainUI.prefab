@@ -12402,7 +12402,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: -291.23, y: 0}
-  m_SizeDelta: {x: 582.45, y: 633.12}
+  m_SizeDelta: {x: 582.45, y: 576.99}
   m_Pivot: {x: 0, y: 1}
 --- !u!222 &5145991053380464326
 CanvasRenderer:
@@ -19156,7 +19156,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -21866,7 +21866,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 0}
   m_FillRect: {fileID: 708630875970099430}
   m_HandleRect: {fileID: 0}
@@ -24048,7 +24048,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -351, y: -160}
+  m_AnchoredPosition: {x: -316, y: -153}
   m_SizeDelta: {x: 116, y: 116}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &9221159562451434912
@@ -30904,8 +30904,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.0011406, y: 26.937}
-  m_SizeDelta: {x: 582.45, y: 643.87}
+  m_AnchoredPosition: {x: -6.9179, y: 44.234695}
+  m_SizeDelta: {x: 568.612, y: 576.9857}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4420712472351185445
 CanvasRenderer:
@@ -38375,8 +38375,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.0014343, y: 9.6731}
-  m_SizeDelta: {x: 582.45, y: 633.1185}
+  m_AnchoredPosition: {x: 0.0014343, y: 0.00018406}
+  m_SizeDelta: {x: 582.45, y: 576.99}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8063319923505476465
 CanvasRenderer:
@@ -42115,7 +42115,7 @@ MonoBehaviour:
   m_BlockingObjects: 0
   m_BlockingMask:
     serializedVersion: 2
-    m_Bits: 16375
+    m_Bits: 4087
 --- !u!225 &772335126292342
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -47873,7 +47873,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 0}
   m_FillRect: {fileID: 4847904867281806200}
   m_HandleRect: {fileID: 0}
@@ -52430,7 +52430,7 @@ MonoBehaviour:
   WindowType: 11
   isOpen: 0
   isHide: 1
-  isNeverHide: 0
+  isNeverHide: 1
   _canvasGroup: {fileID: 5649462858436228299}
   _itemUpgradePre: {fileID: 4466468373303798924}
   _itemSlot: {fileID: 0}
@@ -55555,11 +55555,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2482353274765252249}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -20, y: -21}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -138, y: -6}
   m_SizeDelta: {x: 50, y: 50}
-  m_Pivot: {x: 0, y: 0.5}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6139834835883893824
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -89409,7 +89409,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 989.50745, y: -400}
+  m_AnchoredPosition: {x: 980.2352, y: -380.0261}
   m_SizeDelta: {x: 582.4504, y: 780}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7671546360006777655
@@ -97503,8 +97503,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 341.27478, y: -400}
-  m_SizeDelta: {x: 664.0149, y: 761.4316}
+  m_AnchoredPosition: {x: 332.005, y: -380.0261}
+  m_SizeDelta: {x: 664.01, y: 755.72}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &9036667045239011681
 CanvasRenderer:
@@ -104061,7 +104061,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 0}
   m_FillRect: {fileID: 8478619664166135028}
   m_HandleRect: {fileID: 0}
@@ -111917,7 +111917,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 35, y: -345}
+  m_AnchoredPosition: {x: 7, y: -313}
   m_SizeDelta: {x: 400, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5984033939645700546
@@ -112038,7 +112038,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1300, y: 800}
+  m_SizeDelta: {x: 1350, y: 850}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3413022186692164403
 CanvasRenderer:
@@ -119124,8 +119124,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -1.1531982, y: -8.072205}
+  m_SizeDelta: {x: -80.7223, y: -89.9478}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &934859917510236322
 CanvasRenderer:
@@ -130066,7 +130066,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -139221,6 +139221,7 @@ MonoBehaviour:
   _MP: {fileID: 5525224870827546665}
   _EXP: {fileID: 5791899309778901670}
   _lever: {fileID: 4601626382174042355}
+  _namePlayer: {fileID: 8675930374714053145}
   _sliderHP: {fileID: 430102710747393796}
   _sliderHP2: {fileID: 3586585883807042911}
   _sliderMP: {fileID: 6117401156656180875}

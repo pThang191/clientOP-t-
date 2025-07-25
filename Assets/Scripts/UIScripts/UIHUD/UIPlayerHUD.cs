@@ -27,6 +27,7 @@ namespace UIScripts.UIHUD
         [SerializeField] private TextMeshProUGUI _MP;
         [SerializeField] private TextMeshProUGUI _EXP;
         [SerializeField] private TextMeshProUGUI _lever;
+        [SerializeField] private TextMeshProUGUI _namePlayer;
         [SerializeField] private Slider _sliderHP;
         [SerializeField] private Slider _sliderHP2;
         [SerializeField] private Slider _sliderMP;
@@ -120,7 +121,7 @@ namespace UIScripts.UIHUD
                 GameEvent.Instance.Subscribe<int, CharData>(ListEvent.OpenOther.ToString(), OpenMenuOther);
                 GameEvent.Instance.Subscribe<ItemTime>(ListEvent.RemoveItemTime.ToString(), RemoveItemTime);
                 if (!GameData.HasInstance) return;
-
+                _namePlayer.text = GameData.Instance._DataMain._namePlayer;
                
                 _buttonMe.onClick.AddListener(() =>
                 {
