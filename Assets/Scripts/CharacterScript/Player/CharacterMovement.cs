@@ -286,7 +286,7 @@ namespace CharacterScript.Player
 
             rb.gravityScale = 0;
         }
-        private void HandleJumpInput()
+        public void HandleJumpInput()
         {
             if (isJumping /*&& _inputController.GetMove() != 5*/)
             {
@@ -341,7 +341,7 @@ namespace CharacterScript.Player
                 {
                     if (jumpCount < 1)
                     {
-                        if (Input.GetKeyDown(KeyCode.K))
+                        if (Input.GetKeyDown(KeyCode.Space))
                         {
                             isDoubleJumping = true;
                             _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerDoubleJump);
@@ -363,6 +363,52 @@ namespace CharacterScript.Player
 
             }
 
+        }
+        public void MoveInputKey()
+        {
+            if (currentGround != null && _inputController.GetMove() == 5)
+            {
+                if (!isJumping)
+                {
+                    jumpPosition = currentGround.CompareTag("GroundB")
+                   ? Vector3.positiveInfinity
+                   : transform.position;
+
+                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerJump);
+
+                    if (_inputController.GetMove() == 1 || _inputController.GetMove() == 2)
+                        HandleDirection(_inputController.GetMove() == 1 ? -1 : 1);
+                    rb.linearVelocity = Vector2.zero;
+                    rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+                    isJumping = true;
+                    rb.bodyType = RigidbodyType2D.Dynamic;
+                    rb.gravityScale = 3;
+                    float x = _parentAnimation.transform.localScale.x >= 0 ? 1f : -1f;
+                    GameServer.gI().OnSendCharMove(5, transform.position, (short)x);
+                    return;
+                }
+                else
+                {
+                    if (jumpCount < 1)
+                    {
+                        isDoubleJumping = true;
+                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerDoubleJump);
+                        if (_inputController.GetMove() == 1 || _inputController.GetMove() == 2)
+                            HandleDirection(_inputController.GetMove() == 1 ? -1 : 1);
+                        rb.linearVelocity = Vector2.zero;
+                        rb.AddForce(Vector2.up * (jumpForce / 1.2f), ForceMode2D.Impulse);
+                        isJumping = true;
+                        rb.bodyType = RigidbodyType2D.Dynamic;
+                        rb.gravityScale = 3;
+                        float x = _parentAnimation.transform.localScale.x >= 0 ? 1f : -1f;
+                        GameServer.gI().OnSendCharMove(5, transform.position, (short)x);
+                        jumpCount++;
+
+                    }
+
+                }
+
+            }
         }
         private void HandleMovement()
         {

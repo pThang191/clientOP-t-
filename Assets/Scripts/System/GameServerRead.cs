@@ -73,6 +73,7 @@ public partial class GameServer
                         _gameData._DataMain._yen = message.readInt();
                         _gameData._DataMain._luong = message.readInt();
                         _gameData._DataMain._luongKhoa = message.readInt();
+                        _gameEvent.Trigger(ListEvent.Currency.ToString());
                     }
                     catch (Exception ex)
                     {
@@ -598,7 +599,7 @@ public partial class GameServer
                     {
                         if (isonline)
                         {
-                            uIChatHUD.SetChatFriend(uIMessage._messcurrent);
+                           
                             var data = uIMessage.dataMessages.FirstOrDefault(x => x.id == uIMessage._idPlayerSend);
                             if (data != null)
                             {
@@ -690,14 +691,14 @@ public partial class GameServer
                     {
                         messageChat.IsInviteParty = false;
                         _Uimanager.Get<UIMessage>(WindowType.UI_Message).SetMessagePartyChat(messageChat);
-                        _Uimanager.Get<UIChatHUD>(WindowType.UI_ChatHUD).SetChatParty(messageChat);
+                       
                     }
                     if (type == 2 && _gameData._DataMain._roleInParty == 0)
                     {
                         messageChat.IsInviteParty = true;
                         _Uimanager.Get<UIMessage>(WindowType.UI_Message).SetMessagePartyChat(messageChat);
                         _Uimanager.Get<UIConfirm>(WindowType.UI_Confirm).SetConfirm2(messageChat.text, 0, messageChat.id);
-                        _Uimanager.Get<UIChatHUD>(WindowType.UI_ChatHUD).SetChatParty(messageChat);
+                        
                     }
                 }
 
@@ -1777,7 +1778,8 @@ public partial class GameServer
         charData._clan._ID = message.readShort();      // clanId
 
         charData._level = message.readByte();
-        charData._class = message.readByte();
+        charData._eyes = message.readByte();
+        charData._class = message.readSByte();
         charData._typePK = message.readByte();
         charData._gender = message.readByte();
 
@@ -2021,7 +2023,7 @@ public partial class GameServer
             {
                 player.ShowText(textchat);
             }
-            _Uimanager.Get<UIChatHUD>(WindowType.UI_ChatHUD).SetChatArea(messageChat);
+            
 
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
@@ -2094,8 +2096,8 @@ public partial class GameServer
             messageChat.IsInviteParty = false;
             if (!GameController.HasInstance) return;
             _Uimanager.Get<UIMessage>(WindowType.UI_Message).SetMessageWorldChat(messageChat);
-            _Uimanager.Get<UIChatHUD>(WindowType.UI_ChatHUD).SetChatWorld(messageChat);
-            //_Uimanager.Get<UIWorldChat>(WindowType.WorldChat)._listMess.Add(messageChat);
+            
+            _Uimanager.Get<UIWorldChat>(WindowType.UI_WorldChat).SetMessChat(messageChat);
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
 
@@ -2113,7 +2115,7 @@ public partial class GameServer
             messageChat.role = -1;
             messageChat.IsInviteParty = false;
             _Uimanager.Get<UIMessage>(WindowType.UI_Message).SetMessage(messageChat);
-            _Uimanager.Get<UIChatHUD>(WindowType.UI_ChatHUD).SetChatFriend(messageChat);
+          
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
 
