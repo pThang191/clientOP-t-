@@ -25,13 +25,17 @@ public class TargetController : Singleton<TargetController>
                 if(_targetNow is NpcCharacter)
                 {
                     float distance = Vector2.Distance(_targetNow.transform.localPosition, GameController.Instance._mainCharacter.transform.localPosition);
-                    if (distance < 1)
+                    if (distance < 5)
                     {
                         NpcCharacter character = (NpcCharacter)_targetNow;
                         character.Selectobject();
                     }
                    
                 }
+            }
+            if (!IsInView(Camera.main, _targetNow.gameObject))
+            {
+                TarGetNow(null);
             }
         }
         if (InputUI.Instance.keyDown is KeyCode.Tab)

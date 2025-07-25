@@ -81,7 +81,7 @@ public class InputController : Singleton<InputController>
         float angle = Mathf.Atan2(joyDir.y, joyDir.x) * Mathf.Rad2Deg;
 
         // Ưu tiên các hướng chéo
-        if (Input.GetKey(KeyCode.K))
+        if (Input.GetKey(KeyCode.Space))
             SetMove(5);
         else if (CheckDirection(KeyCode.UpArrow, KeyCode.RightArrow, angle, 30, 70))
             SetMove(7);

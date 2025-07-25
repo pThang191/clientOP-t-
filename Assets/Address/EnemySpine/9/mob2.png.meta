@@ -1,0 +1,204 @@
+fileFormatVersion: 2
+guid: c3808b2f0ba1f67418214424732ce474
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5907018951621837192
+    second: mob2_0
+  - first:
+      213: -7021490380109031624
+    second: mob2_1
+  - first:
+      213: -7679094211371122623
+    second: mob2_2
+  - first:
+      213: -4802256115403692453
+    second: mob2_3
+  - first:
+      213: 2025551448316646861
+    second: mob2_4
+  - first:
+      213: -8213213194218762054
+    second: mob2_5
+  - first:
+      213: 2258398958780190888
+    second: mob2_6
+  - first:
+      213: 1356064630901624574
+    second: mob2_7
+  - first:
+      213: -979790266606833833
+    second: mob2_8
+  - first:
+      213: 8877909651937095225
+    second: mob2_9
+  - first:
+      213: 6774701778470980932
+    second: mob2_10
+  - first:
+      213: 7382864593014840681
+    second: mob2_11
+  - first:
+      213: 2999388999397821061
+    second: mob2_12
+  - first:
+      213: 220388350149204877
+    second: mob2_13
+  - first:
+      213: -5207149685150563464
+    second: mob2_14
+  - first:
+      213: -3653490950160005469
+    second: mob2_15
+  - first:
+      213: 4717202697648963123
+    second: mob2_16
+  - first:
+      213: 3106729475333998241
+    second: mob2_17
+  - first:
+      213: 9073338068716736678
+    second: mob2_18
+  - first:
+      213: 3641532179279174892
+    second: mob2_19
+  - first:
+      213: -7427933140100831529
+    second: mob2_20
+  - first:
+      213: 7680102072275016101
+    second: mob2_21
+  - first:
+      213: -6670407158446320088
+    second: mob2_22
+  - first:
+      213: 7116804014087945743
+    second: mob2_23
+  - first:
+      213: -1321467232670610438
+    second: mob2_24
+  - first:
+      213: 3833890575816835946
+    second: mob2_25
+  - first:
+      213: 6750433642607220448
+    second: mob2_26
+  - first:
+      213: 8949554356034083771
+    second: mob2_27
+  - first:
+      213: -7624161496963507591
+    second: mob2_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 1
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

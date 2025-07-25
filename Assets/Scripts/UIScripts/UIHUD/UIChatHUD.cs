@@ -11,6 +11,8 @@ using UIScripts.UIWindow;
 using System;
 using Sirenix.OdinInspector;
 
+
+
 namespace UIScripts.UIHUD
 {
     /// <summary>
@@ -56,24 +58,13 @@ namespace UIScripts.UIHUD
 
         [FoldoutGroup("Tin nhắn theo kênh")]
         public List<MessageChat> _listWorldChat;
-        public List<MessageChat> _listAreaChat;
-        public List<MessageChat> _listPartyChat;
-        public List<MessageChat> _listClanChat;
-        public List<MessageChat> _listFriendChat;
-        public List<MessageChat> _listAll;
-
-        [FoldoutGroup("Bộ đệm tin nhắn")]
-        public StringBuilder _chatAll = new();
-        public StringBuilder _chatWorld = new();
-        public StringBuilder _chatArea = new();
-        public StringBuilder _chatParty = new();
-        public StringBuilder _chatClan = new();
-        public StringBuilder _chatFriend = new();
-
-        [Title("Tab Bar")]
-        public List<TitleShop> titleShops;
-        [ReadOnly] public TitleShop _TitleCurrent;
-        [ReadOnly] public int _idTitle;
+        public RectTransform _minimap;
+        public Button _close;
+        public Button _Open;
+        private Tween currentTween;
+        public Vector2 _position1 = Vector2.zero;
+        public Vector2 _end1 = Vector2.zero;
+        [SerializeField] private float tweenDuration = 0.3f;
 
         #endregion
 
@@ -85,7 +76,8 @@ namespace UIScripts.UIHUD
             {
                 base.Init();
                 idfriend = -1;
-
+                _position1 = _minimap.anchoredPosition;
+                _end1 = new Vector2(_position1.x, _position1.y + 500);
                 _position = _panelMission.anchoredPosition;
 
                 _closePanel.onClick.AddListener(HideChatPanel);
@@ -95,11 +87,16 @@ namespace UIScripts.UIHUD
                 {
                     UIManager.Instance.Get<UIMission>(WindowType.UI_Mission).OpenMe();
                 });
+                _close.onClick.AddListener(() =>
+                {
+                    HideTogger();
+                });
 
-                foreach (var btn in titleShops)
-                    btn.button.onClick.AddListener(() => OnTabClicked(btn));
+                _Open.onClick.AddListener(() =>
+                {
+                    ShowTogger();
+                });
 
-                OnTabClicked(titleShops[1]);
                 _input.onEndEdit.AddListener(InputEnter);
             }
             catch (Exception ex)
@@ -114,7 +111,31 @@ namespace UIScripts.UIHUD
         protected override void OnDestroy() => base.OnDestroy();
 
         #endregion
+        public void ShowTogger()
+        {
+            if (_minimap == null) return;
 
+            _minimap.gameObject.SetActive(true);
+            currentTween?.Kill();
+            currentTween = _minimap.DOAnchorPos(_position1, tweenDuration).SetEase(Ease.OutCubic).OnComplete(() =>
+            {
+                _Open.gameObject.SetActive(false);
+                _close.gameObject.SetActive(true);
+            });
+
+        }
+        public void HideTogger()
+        {
+            if (_minimap == null) return;
+            _close.gameObject.SetActive(false);
+            _minimap.gameObject.SetActive(true);
+            currentTween?.Kill();
+            currentTween = _minimap.DOAnchorPos(_end1, tweenDuration).SetEase(Ease.OutCubic).OnComplete(() =>
+            {
+                _Open.gameObject.SetActive(true);
+            });
+
+        }
         #region Input Handling
 
         /// <summary>
@@ -125,29 +146,7 @@ namespace UIScripts.UIHUD
         {
             if ((Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)) && t.Length > 0)
             {
-                switch (_idTitle)
-                {
-                    case 1: GameServer.gI().WorldChat(t); break;
-                    case 2:
-                        GameServer.gI().ChatZone(t);
-                        if (int.TryParse(t, out int number))
-                            GameServer.gI().OpenMenu(number);
-                        break;
-                    case 3: GameServer.gI().SendParty(7, t); break;
-                    case 5:
-                        if (idfriend != -1)
-                        {
-                            var msg = UIManager.Instance.Get<UIMessage>(WindowType.UI_Message)._messcurrent;
-                            var data = GameData.Instance._DataMain;
-                            msg.text = t;
-                            msg.name = data._namePlayer;
-                            msg.id = data._playerId;
-                            msg.level = data._level;
-                            msg.IsInviteParty = false;
-                            GameServer.gI().ChatPrivate(idfriend, t);
-                        }
-                        break;
-                }
+                GameServer.gI().WorldChat(t);             
                 _input.text = null;
             }
         }
@@ -156,95 +155,18 @@ namespace UIScripts.UIHUD
 
         #region Chat Logic
 
-        public void SetChatWorld(MessageChat m) => AppendChat(_chatWorld, m, "Thế Giới", 1);
-        public void SetChatArea(MessageChat m) => AppendChat(_chatArea, m, "Khu vực", 2);
-        public void SetChatParty(MessageChat m) => AppendChat(_chatParty, m, "Tổ Đội", 3);
-        public void SetChatClan(MessageChat m) => AppendChat(_chatClan, m, "Gia Tộc", 4);
+      
 
-        public void SetChatFriend(MessageChat m)
-        {
-            if (m.id != GameData.Instance._DataMain._playerId)
-            {
-                idfriend = m.id;
-                UIManager.Instance.Get<UIMessage>(WindowType.UI_Message)._idPlayerSend = idfriend;
-            }
-            AppendChat(_chatFriend, m, "Bạn Bè", 5);
-        }
+      
 
-        private void AppendChat(StringBuilder target, MessageChat msg, string tag, int type)
-        {
-            target.AppendLine().AppendLine()
-                  .AppendLine($"<size=24><color={ReadColor.Blue}>{msg.name}({msg.level})</color></size>: {msg.text}");
-            SetChatAll(msg, type);
-        }
-
-        public void SetChatAll(MessageChat msg, int type)
-        {
-            _chatAll.AppendLine().AppendLine();
-
-            string prefix = type switch
-            {
-                1 => "(Thế Giới)",
-                2 => "(Khu vực)",
-                3 => "(Tổ Đội)",
-                4 => "(Gia Tộc)",
-                5 => "(Bạn Bè)",
-                _ => ""
-            };
-
-            _chatAll.AppendLine($"{prefix}<size=24><color={ReadColor.Blue}>{msg.name}({msg.level})</color></size>: {msg.text}");
-
-            _textChat.text = type switch
-            {
-                0 => _chatAll.ToString(),
-                1 => _chatWorld.ToString(),
-                2 => _chatArea.ToString(),
-                3 => _chatParty.ToString(),
-                4 => _chatClan.ToString(),
-                5 => _chatFriend.ToString(),
-                _ => _chatAll.ToString()
-            };
-        }
+       
+       
 
         #endregion
 
         #region Tab Logic
 
-        /// <summary>
-        /// Khi người dùng chọn tab chat mới.
-        /// </summary>
-        public void OnTabClicked(TitleShop clicked)
-        {
-            for (int i = 0; i < titleShops.Count; i++)
-            {
-                if (titleShops[i] == clicked)
-                {
-                    if (i == 3 && GameData.Instance._DataMain._roleInParty == -1) return;
-                    if (i == 4 && GameData.Instance._DataMain._roleInClan == -1) return;
-
-                    titleShops[i]._icon.color = ReadColor.FromHex(ReadColor.Green);
-                    _idTitle = i;
-                }
-                else
-                {
-                    titleShops[i]._icon.color = ReadColor.FromHex(ReadColor.White);
-                }
-            }
-
-            _TitleCurrent = clicked;
-            UIManager.Instance.SelectUI(null);
-
-            (_textChat.text, _textDes.text) = _idTitle switch
-            {
-                0 => (_chatAll.ToString(), "Tất cả tin nhắn sẽ hiển thị ở đây"),
-                1 => (_chatWorld.ToString(), "Chat Thế Giới, phí 5 lượng khóa"),
-                2 => (_chatArea.ToString(), "Chat Khu Vực"),
-                3 => (_chatParty.ToString(), "Chat Tổ Đội"),
-                4 => (_chatClan.ToString(), "Chat Gia Tộc"),
-                5 => (_chatFriend.ToString(), "Chat với người nhắn gần nhất"),
-                _ => (_chatAll.ToString(), "")
-            };
-        }
+       
 
         #endregion
 

@@ -13,59 +13,106 @@ namespace UIScripts.UIWindow
     public class UIWorldChat : UIBase
     {
         public PanelChat _panelChat;
-        public GameObject _backGround;
+        public RectTransform _backGround;
         public List<MessageChat> _listMess = new List<MessageChat>();
+        public List<PanelChat> panelChats = new List<PanelChat>();
         public TextMeshProUGUI _textTime;
         private Tween countdownTween;
         public bool isHidea;
         public Button _ShowChat;
-        private void Update()
+        public TMP_InputField _input;
+        public GameObject _content;
+        public Button _chat;
+        public Button _close;
+        public Button _Open;
+        private Tween currentTween;
+        public Vector2 _position = Vector2.zero;
+        public Vector2 _end = Vector2.zero;
+        [SerializeField] private float tweenDuration = 0.3f;
+        public void SetMessChat(MessageChat messageChat)
         {
-            if (_listMess.Count > 0&& !_panelChat.gameObject.activeInHierarchy&& isHidea)
+            _listMess.Add(messageChat);
+            var panel=Instantiate(_panelChat, _content.transform);
+            panelChats.Add(panel);
+            panel._Name.text = messageChat.name;
+            panel._Description.text = messageChat.text;
+            panel.gameObject.SetActive(true);
+            if (panelChats.Count > 20)
             {
-                _panelChat.gameObject.transform.SetParent(gameObject.transform);
-                _panelChat._Name.text = _listMess[0].name;
-                _panelChat._Description.text = _listMess[0].text;
-                _listMess.RemoveAt(0);
-                _panelChat.gameObject.SetActive(true);
-                _panelChat.gameObject.transform.SetParent(_backGround.transform);
-                isHidea = false;
-                StartCountdown(20);
+                Destroy(panelChats[0]);
+                panelChats.RemoveAt(0);
             }
-        }
-        public void StartCountdown(int seconds)
-        {          
-            countdownTween?.Kill();
-
-            int currentTime = seconds;
-
-            countdownTween = DOTween.To(() => currentTime, x => {
-                currentTime = x;
-                _textTime.text = currentTime.ToString();
-            }, 0, seconds).SetEase(Ease.Linear).OnComplete(() => {
-                _textTime.text = "0";
-                isHidea = true;
-                _panelChat.gameObject.SetActive(false);
-                
-            });
         }
         public override void Init()
         {
             base.Init();
-            _panelChat.gameObject.SetActive(false);
-            isHidea = true;
-            _ShowChat.onClick.AddListener(() =>
+            _position=_backGround.anchoredPosition;
+            _end=new Vector2(_position.x,_position.y+500);
+            _input.onEndEdit.AddListener(InputEnter);
+            _chat.onClick.AddListener(() =>
             {
-
-                UIMessage uIMessage = UIManager.Instance.Get<UIMessage>(WindowType.UI_Message);
-                if (uIMessage != null)
+                if (_input.text.Length > 0)
                 {
-                    uIMessage.OpenMe();
-                    uIMessage.OnTabClicked(uIMessage._listTitle[1]);
+                    string t= _input.text;
+                    GameServer.gI().WorldChat(t);
+                    _input.text = null;
                 }
+                
             });
+            _close.onClick.AddListener(() =>
+            {
+                HideTogger();
+            });
+
+            _Open.onClick.AddListener(() =>
+            {
+                ShowTogger();
+            });
+            /* _ShowChat.onClick.AddListener(() =>
+             {
+
+                 UIMessage uIMessage = UIManager.Instance.Get<UIMessage>(WindowType.UI_Message);
+                 if (uIMessage != null)
+                 {
+                     uIMessage.OpenMe();
+                     uIMessage.OnTabClicked(uIMessage._listTitle[1]);
+                 }
+             });*/
         }
 
+        public void ShowTogger()
+        {
+            if (_backGround == null) return;
+
+            _backGround.gameObject.SetActive(true);
+            currentTween?.Kill();
+            currentTween = _backGround.DOAnchorPos(_position, tweenDuration).SetEase(Ease.OutCubic).OnComplete(() =>
+            {
+                _Open.gameObject.SetActive(false);
+                _close.gameObject.SetActive(true);
+            });
+           
+        }
+        public void HideTogger()
+        {
+            if (_backGround == null) return;
+            _close.gameObject.SetActive(false);
+            _backGround.gameObject.SetActive(true);
+            currentTween?.Kill();
+            currentTween = _backGround.DOAnchorPos(_end, tweenDuration).SetEase(Ease.OutCubic).OnComplete(() =>
+            {
+                _Open.gameObject.SetActive(true);
+            });
+
+        }
+        public void InputEnter(string t)
+        {
+            if ((Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)) && t.Length > 0)
+            {
+                GameServer.gI().WorldChat(t);
+                _input.text = null;
+            }
+        }
         public override void OnPointerClick(PointerEventData pointerEventData)
         {
             base.OnPointerClick(pointerEventData);

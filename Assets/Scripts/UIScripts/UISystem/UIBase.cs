@@ -29,7 +29,7 @@ namespace UIScripts.SystemUI
         UI_Input, UI_Party, UI_Confirm, UI_ShowItem, UI_Upgrade,
         UI_Noti, UI_Shop, UI_PlayerDie, UI_Friend,
         UI_Mission, UI_Area, UI_Option, UI_MenuMe,UI_Clan,
-        UI_InfoOther,UI_Pet,UI_TailedBeast, UI_TradeItem, UI_VFX
+        UI_InfoOther,UI_Pet,UI_TailedBeast, UI_TradeItem, UI_VFX,UI_WorldChat
     }
 
     /// <summary>
