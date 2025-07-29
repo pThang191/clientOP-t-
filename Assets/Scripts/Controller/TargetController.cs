@@ -25,7 +25,7 @@ public class TargetController : Singleton<TargetController>
                 if(_targetNow is NpcCharacter)
                 {
                     float distance = Vector2.Distance(_targetNow.transform.localPosition, GameController.Instance._mainCharacter.transform.localPosition);
-                    if (distance < 5)
+                    if (distance < 3)
                     {
                         NpcCharacter character = (NpcCharacter)_targetNow;
                         character.Selectobject();

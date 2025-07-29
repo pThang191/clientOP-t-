@@ -5,6 +5,7 @@ using CharacterScript.Player;
 using Cysharp.Threading.Tasks;
 using Data;
 using DG.Tweening;
+using DG.Tweening.Core.Easing;
 using Sirenix.OdinInspector;
 using Spine;
 using Spine.Unity;
@@ -47,6 +48,13 @@ namespace CharacterScript.Enemy
         public void Selectobject()
         {
             if(UIManager.Instance.IsOpenUI)return;
+            if (TargetController.Instance._targetNow == this)
+            {
+              
+                InputController.Instance.isAuto = true;
+                InputController.Instance.isAttack = true;
+                InputController.Instance.isDoubleEnter = true;
+            }
             GameEvent.Instance.Trigger<Character>(ListEventGame.Game_SelectTarget.ToString(), this);
         }
 

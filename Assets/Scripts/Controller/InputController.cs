@@ -16,7 +16,7 @@ public class InputController : Singleton<InputController>
 
     [ShowInInspector, ReadOnly]
     public float firstLeftClickTime;
-    public Vector2 clickPosition;
+    public Vector3 clickPosition;
     public LayerMask groundLayer;
 
     [SerializeField] private int key;
@@ -50,7 +50,7 @@ public class InputController : Singleton<InputController>
       /*  if (Main.main.IsIphone())
             HandleTouchInput();
         else*/
-            //HandleMouseInput();
+        HandleMouseInput();
 
         CheckInputKeyboard();
 
@@ -142,31 +142,33 @@ public class InputController : Singleton<InputController>
 
     private void DoubleClickHandle()
     {
+        if (!isDoubleClick || GameController.Instance._mainCharacter == null || !GameController.Instance._mainCharacter.gameObject.activeInHierarchy)
+            return;
+
         Vector3 mousePosition = Input.mousePosition;
         Vector3 worldPosition = Camera.main.ScreenToWorldPoint(mousePosition);
-        Vector2 clickPosition1 = new Vector2(worldPosition.x, worldPosition.y);
+        Vector2 clickPos = new Vector2(worldPosition.x, worldPosition.y);
 
-        int layerMask = ~(1 << LayerMask.NameToLayer("Box"));
-        RaycastHit2D hit = Physics2D.Raycast(clickPosition1, Vector2.zero, Mathf.Infinity, layerMask);
-
-        if (hit.collider == null || hit.collider.tag == "Ground")
+        int layerMask = ~(1 << LayerMask.NameToLayer("MainCamera"));
+        RaycastHit2D hit = Physics2D.Raycast(clickPos, Vector2.down, Mathf.Infinity, layerMask);
+        Debug.Log(hit.collider.name.ToLower());
+        if (hit.collider != null&& hit.collider.CompareTag("GroundA"))
         {
-            if (isDoubleClick && GameController.Instance._mainCharacter != null && GameController.Instance._mainCharacter.gameObject.activeInHierarchy)
-            {
-                isAuto = true;
-                clickPosition = new Vector2(Mathf.Round(clickPosition1.x), Mathf.Round(clickPosition1.y));
+            isAuto = true;
+            clickPosition = new Vector2(Mathf.Round(clickPos.x), Mathf.Round(clickPos.y));
 
-                // Uncomment if you use pooling for click effects:
-                /*
-                GameObject click = PoolingContronller.Instance.GetClickPool();
-                click.transform.position = clickPosition;
-                TargetController.Instance.TarGetNow(null);
-                isAttack = false;
-                GameController.Instance.mainChar.GetComponent<Character>().isStartTuDongLuyenTap = false;
-                */
-            }
+            // Hiển thị hiệu ứng click nếu cần
+            /*
+            GameObject click = PoolingContronller.Instance.GetClickPool();
+            click.transform.position = clickPosition;
+
+            TargetController.Instance.TarGetNow(null);
+            isAttack = false;
+            GameController.Instance.mainChar.GetComponent<Character>().isStartTuDongLuyenTap = false;
+            */
         }
     }
+
 
     private void HandleMouseInput()
     {

@@ -51,6 +51,7 @@ namespace UIScripts.UIWindow
         public List<Item> _ListItemSend;
         public TypeUpgarade _TypeUpgarade;
         public List<UpgradeType> updateTypes;
+        public List<UpgradeType> updateTypes2;
         public int _typeSend;
         [Header("FrameUpgrageItem")]
         public ItemSlot _ItemUpgrage;
@@ -66,6 +67,19 @@ namespace UIScripts.UIWindow
         [Header("FrameGemStone")]
         public ItemSlot _itemGemStone;
         public ItemSlot _GemStone;
+        public List<Item> _listitemUpGradeShow;
+        public List<Item> _listitemOtherShow;
+        public List<ItemBase> _listItemBaseUPgradeShow;
+        public List<ItemBase> _listItemBaseotherShow;
+        public List<ItemSlot> _listItemSlotUPgradeShow;
+        public List<ItemSlot> _listItemSlototherShow;
+        [Header("ContentUpgrade2")]
+        public GameObject _contenUpgradeItem1;
+        public GameObject _contenUpgradeItem2;
+        public GameObject _contenUpgradeStone;
+        public GameObject _contenPuchingItem;
+        public GameObject _conten_ProtectionStone1;
+        public GameObject _conten_ProtectionStone2;
         public GameData gameData => GameData.Instance;
         public override void Init()
         {
@@ -95,7 +109,125 @@ namespace UIScripts.UIWindow
             }
 
         }
+        public void UpdateItemShow()
+        {
+            foreach(var Item in _listItemSlotUPgradeShow)
+            {
+                foreach(var data in gameData._DataMain._listItemBag)
+                {
+                    if (data._indexUI == Item.Item._indexUI)
+                    {
+                        Item.Item=data;
+                    }
+                }
+            }
+            foreach (var Item in _listItemSlototherShow)
+            {
+                foreach (var data in gameData._DataMain._listItemBag)
+                {
+                    if (data._indexUI == Item.Item._indexUI)
+                    {
+                        Item.Item = data;
+                        ItemUpgrade itemUpgrade=Item.ItemBase.GetComponent<ItemUpgrade>();
+                        if (itemUpgrade != null)
+                        {
+                            itemUpgrade._textInfo.text = data._quantity.ToString();
+                        }
+                    }
+                }
+            }
+        }
+        public void Create()
+        {
+            foreach(var data in GameData.Instance._DataMain._listItemBag)
+            {
+                var template = data._template;
+                var type = template._type;
+                var typeBody = template._typeBody;
+                switch (_TypeUpgarade)
+                {
+                    case TypeUpgarade.FrameUpgrageStone:
+                        if (type is 8 or 10 or 11)
+                        {
+                            _listitemOtherShow.Add(data);
+                        }
+                       
+                        break;
+                    case TypeUpgarade.FrameUpgrageItem:
+                        if(type >= 1 && type <= 6)
+                        {
+                            _listitemUpGradeShow.Add(data);
+                        }
+                        if(type is 8 or 10 or 11)
+                        {
+                            _listitemOtherShow.Add(data);
+                        }
+                        break;
+                    case TypeUpgarade.FramePunchingEquipment:
+                        if (type >= 1 && type <= 6)
+                        {
+                            _listitemUpGradeShow.Add(data);
+                        }
+                        break;
+                    case TypeUpgarade.FrameGemStone:
+                        if (typeBody != -1)
+                        {
+                            _listitemUpGradeShow.Add(data);
+                        }
+                        if(type is 16)
+                        {
+                            _listitemOtherShow.Add(data);
+                        }
+                        break;
+                }
+            }
+            var vbn = new GameObject();
+            var vbn2 = new GameObject();
+            switch (_TypeUpgarade)
+            {
+                case TypeUpgarade.FrameUpgrageStone:
+                    vbn = _contenUpgradeStone;
+                    break;
+                case TypeUpgarade.FrameUpgrageItem:
+                    vbn = _contenUpgradeItem2;
+                    vbn2 = _contenUpgradeItem1;
+                    break;
+                case TypeUpgarade.FramePunchingEquipment:
+                    vbn2 = _contenPuchingItem;
+                    break;
+                case TypeUpgarade.FrameGemStone:
+                    vbn = _conten_ProtectionStone2;
+                    vbn2 = _conten_ProtectionStone1;
+                    break;
+            }
+            foreach (var item in _listitemOtherShow)
+            {
+                var slot = Instantiate(_itemSlot, vbn.transform);
+                ItemUpgrade Item = slot.ItemBase.GetComponent<ItemUpgrade>() ;              
+                Item._rectTransform.sizeDelta = new Vector2(100, 100);
+                Item._rectTransform.anchoredPosition = Vector2.zero;
+                slot.ItemBase = Item;
+                slot.Item = item;
+                Item._textInfo.text = $"{item._quantity}";
+                Item._textInfo.gameObject.SetActive(true);
+                slot.gameObject.SetActive(true);
+                Item.gameObject.SetActive(true);
+                _listItemSlototherShow.Add(slot);
+            }
+            foreach (var item in _listitemUpGradeShow)
+            {
+                var slot = Instantiate(_itemSlot, vbn2.transform);              
+                ItemUpgrade Item = slot.ItemBase.GetComponent<ItemUpgrade>();
+                Item._rectTransform.sizeDelta = new Vector2(100, 100);
+                Item._rectTransform.anchoredPosition = Vector2.zero;
+                slot.ItemBase = Item;
+                slot.Item = item;
+                slot.gameObject.SetActive(true);
+                Item.gameObject.SetActive(true);
+                _listItemSlotUPgradeShow.Add(slot);
+            }
 
+        }
         public void AddItemToUpgrade(Item item)
         {
             UIManager.Instance.SelectUI(null);
@@ -115,9 +247,87 @@ namespace UIScripts.UIWindow
                     AddItemToGem(item);
                     break;
             }
-            UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.RemoveItem(item);
+            RemoveItem(item);
+            //UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.RemoveItem(item);
         }
+        public void RemoveItem(Item item)
+        {
+            foreach(var data in _listItemSlotUPgradeShow)
+            {
+                if (data.Item._indexUI == item._indexUI)
+                {
+                    if (data.ItemBase != null)
+                    {
+                        data.ItemBase.gameObject.SetActive(false);                      
+                        UIManager.Instance.SelectUI(null);
+                        break;
+                    }
+                }
+            }
+            foreach (var data in _listItemSlototherShow)
+            {
+                if (data.Item._indexUI == item._indexUI)
+                {
+                    if (data.ItemBase != null)
+                    {
+                        data.ItemBase.gameObject.SetActive(false);
+                        ItemUpgrade itemUpgrade=data.ItemBase.GetComponent<ItemUpgrade>();
+                        if (itemUpgrade != null)
+                        {
+                            itemUpgrade._textInfo.gameObject.SetActive(false);
+                        }                      
+                        UIManager.Instance.SelectUI(null);
+                        break;
+                    }
+                }
+            }
 
+
+        }
+        public void AddItemToSlot(Item item)
+        {
+            foreach (var data in _listItemSlotUPgradeShow)
+            {
+                if (data.Item._indexUI == item._indexUI)
+                {
+                    if (data.ItemBase != null)
+                    {
+                        data.ItemBase.gameObject.SetActive(true);
+                        data.ItemBase.OnInit();
+                        UIManager.Instance.SelectUI(null);
+                        break;
+                    }
+                }
+            }
+            foreach (var data in _listItemSlototherShow)
+            {
+                if (data.Item._indexUI == item._indexUI)
+                {
+                    if (data.ItemBase != null)
+                    {
+                        data.ItemBase.gameObject.SetActive(true);
+                        ItemUpgrade itemUpgrade = data.ItemBase.GetComponent<ItemUpgrade>();
+                        if (itemUpgrade != null)
+                        {
+                            itemUpgrade._textInfo.gameObject.SetActive(true);    
+                            foreach(var data1 in gameData._DataMain._listItemBag)
+                            {
+                                if (data1._indexUI == item._indexUI)
+                                {
+                                    data.Item = data1;
+                                    data.ItemBase._item=data1;
+                                    itemUpgrade._textInfo.text = $"{data1._quantity}";
+                                }
+                            }
+                        }
+                        data.ItemBase.OnInit();
+                        UIManager.Instance.SelectUI(null);
+                        break;
+                    }
+                }
+            }
+
+        }
         private void CreateAndAssignUpgradeItem(ItemSlot slot, Item item)
         {
             var newItemUI = Instantiate(_itemUpgradePre, slot.transform);
@@ -192,6 +402,7 @@ namespace UIScripts.UIWindow
 
         public void RemoveItemSlot(ItemSlot slot)
         {
+            AddItemToSlot(slot.Item);
             if (slot.ItemBase != null)
             {
                 _ListItemSend.Remove(slot.Item);
@@ -258,6 +469,13 @@ namespace UIScripts.UIWindow
                 if (item.gameObject.activeSelf != shouldShow)
                     item.gameObject.SetActive(shouldShow);
             }
+            foreach (var item in updateTypes2)
+            {
+                bool shouldShow = item.TypeUpgarade == _TypeUpgarade;
+                if (item.gameObject.activeSelf != shouldShow)
+                    item.gameObject.SetActive(shouldShow);
+            }
+            Create();
         }
         public string AddLineBreakAfterPeriod(string input)
         {
@@ -281,70 +499,97 @@ namespace UIScripts.UIWindow
             switch (_TypeUpgarade)
             {
                 case TypeUpgarade.FrameUpgrageStone:
-                    foreach (var item in GameData.Instance._DataMain._listItemBag)
+                    
+                    if (UIManager.Instance._UIInventory._itemSlotList[_Stone.Item._indexUI].Item._itemId != -1)
                     {
-                        if (item._indexUI == _Stone.Item._indexUI)
-                        {
-                            UpdateStone(item);
-                        }
+                        UpdateStone(UIManager.Instance._UIInventory._itemSlotList[_Stone.Item._indexUI].Item);
                     }
-
+                    else
+                    {
+                        _ListItemSend.Remove(_Stone.Item);
+                        _listItemBaseUpgrade.Remove(_Stone.ItemBase);
+                        Destroy(_Stone.ItemBase.gameObject);
+                    }
+                   
                     break;
                 case TypeUpgarade.FrameUpgrageItem:
-
-                    foreach (var item in GameData.Instance._DataMain._listItemBag)
+                    if (UIManager.Instance._UIInventory._itemSlotList[_ItemUpgrage.Item._indexUI].Item._itemId != -1)
                     {
-                        if (item._indexUI == _ItemUpgrage.Item._indexUI
-                            || item._indexUI == _UpgrageStone.Item._indexUI
-                            || item._indexUI == _luckyStone.Item._indexUI
-                            || item._indexUI == _ProtectionStone.Item._indexUI)
-                        {
-
-                            UpdateItemFrameUpgrageItem(item);
-
-                        }
+                        UpdateItemFrameUpgrageItem(UIManager.Instance._UIInventory._itemSlotList[_ItemUpgrage.Item._indexUI].Item);
                     }
-                    if (_UpgrageStone.Item._indexUI > gameData._DataMain._listItemBag.Count)
+                    else
+                    {
+
+                    }
+                    if (UIManager.Instance._UIInventory._itemSlotList[_UpgrageStone.Item._indexUI].Item._itemId != -1)
+                    {
+                        UpdateItemFrameUpgrageItem(UIManager.Instance._UIInventory._itemSlotList[_UpgrageStone.Item._indexUI].Item);
+                    }
+                    else
                     {
                         _ListItemSend.Remove(_UpgrageStone.Item);
                         _listItemBaseUpgrade.Remove(_UpgrageStone.ItemBase);
                         Destroy(_UpgrageStone.ItemBase.gameObject);
                     }
-                    if (_luckyStone.Item._indexUI > gameData._DataMain._listItemBag.Count)
+                    if (UIManager.Instance._UIInventory._itemSlotList[_luckyStone.Item._indexUI].Item._itemId != -1)
+                    {
+                        UpdateItemFrameUpgrageItem(UIManager.Instance._UIInventory._itemSlotList[_luckyStone.Item._indexUI].Item);
+                    }
+                    else
                     {
                         _ListItemSend.Remove(_luckyStone.Item);
                         _listItemBaseUpgrade.Remove(_luckyStone.ItemBase);
                         Destroy(_luckyStone.ItemBase.gameObject);
                     }
-                    if (_ProtectionStone.Item._indexUI > gameData._DataMain._listItemBag.Count)
+                    if (UIManager.Instance._UIInventory._itemSlotList[_ProtectionStone.Item._indexUI].Item._itemId != -1)
+                    {
+                        UpdateItemFrameUpgrageItem(UIManager.Instance._UIInventory._itemSlotList[_ProtectionStone.Item._indexUI].Item);
+                    }
+                    else
                     {
                         _ListItemSend.Remove(_ProtectionStone.Item);
                         _listItemBaseUpgrade.Remove(_ProtectionStone.ItemBase);
                         Destroy(_ProtectionStone.ItemBase.gameObject);
                     }
+                    
+                   
                     break;
                 case TypeUpgarade.FramePunchingEquipment:
-                    foreach (var item in GameData.Instance._DataMain._listItemBag)
+                    if (UIManager.Instance._UIInventory._itemSlotList[_itemPunchingEquipment.Item._indexUI].Item._itemId != -1)
                     {
-                        if (item._indexUI == _itemPunchingEquipment.Item._indexUI)
-                        {
-                            UpdatePuching(item);
-                        }
+                        UpdatePuching(UIManager.Instance._UIInventory._itemSlotList[_itemPunchingEquipment.Item._indexUI].Item);
                     }
+                    else
+                    {
+                        _ListItemSend.Remove(_itemPunchingEquipment.Item);
+                        _listItemBaseUpgrade.Remove(_itemPunchingEquipment.ItemBase);
+                        Destroy(_itemPunchingEquipment.ItemBase.gameObject);
+                    }
+                  
 
                     break;
                 case TypeUpgarade.FrameGemStone:
-                    foreach (var item in GameData.Instance._DataMain._listItemBag)
+                    if (UIManager.Instance._UIInventory._itemSlotList[_itemGemStone.Item._indexUI].Item._itemId != -1)
                     {
-                        if (item._indexUI == _itemGemStone.Item._indexUI
-                            || item._indexUI == _GemStone.Item._indexUI
-                           )
-                        {
-
-                            UpdateGem(item);
-
-                        }
+                        UpdateGem(UIManager.Instance._UIInventory._itemSlotList[_itemGemStone.Item._indexUI].Item);
                     }
+                    else
+                    {
+                        _ListItemSend.Remove(_itemGemStone.Item);
+                        _listItemBaseUpgrade.Remove(_itemGemStone.ItemBase);
+                        Destroy(_itemGemStone.ItemBase.gameObject);
+                    }
+                    if (UIManager.Instance._UIInventory._itemSlotList[_GemStone.Item._indexUI].Item._itemId != -1)
+                    {
+                        UpdateGem(UIManager.Instance._UIInventory._itemSlotList[_GemStone.Item._indexUI].Item);
+                    }
+                    else
+                    {
+                        _ListItemSend.Remove(_GemStone.Item);
+                        _listItemBaseUpgrade.Remove(_GemStone.ItemBase);
+                        Destroy(_GemStone.ItemBase.gameObject);
+                    }
+                    
                     break;
             }
         }
@@ -694,10 +939,23 @@ namespace UIScripts.UIWindow
             _itemPunchingEquipment.Item = new Item();
             _itemGemStone.Item = new Item();
             _GemStone.Item = new Item();
-
+            foreach(var item in _listItemSlotUPgradeShow)
+            {
+                Destroy(item.gameObject);
+            }
+            foreach(var item in _listItemSlototherShow)
+            {
+                Destroy(item.gameObject);
+            }
+            _listItemSlototherShow.Clear();
+            _listItemSlotUPgradeShow.Clear();
+            _listItemBaseUpgrade.Clear();
+            _listItemSlotUPgradeShow.Clear();
+            _listitemOtherShow.Clear();
+            _listitemUpGradeShow.Clear();
             UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.UpdateInventory();
 
-            GameServer.gI().UpdateBag();
+           
         }
         public override void OnPointerClick(PointerEventData pointerEventData)
         {
@@ -707,7 +965,7 @@ namespace UIScripts.UIWindow
         public override void Open()
         {
             base.Open();
-            UIManager.Instance.SettranformUIInventory(_viewShop);
+            //UIManager.Instance.SettranformUIInventory(_viewShop);
             //UIManager.Instance.GetInventory().transform.SetAsFirstSibling();
             /* foreach (TitleShop btn in _listButtonShop)
              {
@@ -775,18 +1033,7 @@ namespace UIScripts.UIWindow
         {
 
         }
-        /*private void CreateActionButton(UIShowItem uIShowItem, string label, UnityAction action)
-        {
-            var btn = uIShowItem.CreateButtonconfirm();
-            btn._des.text = label;
-            btn.button.onClick.AddListener(() =>
-            {
-                action?.Invoke();
-                uIShowItem.CloseMe();
-                _currentItemSelect = null;
-                _useItem.gameObject.SetActive(false);
-            });
-        }*/
+        
 
     }
 }

@@ -28,7 +28,14 @@ namespace CharacterScript.NPC
         {
             if (TargetController.Instance._targetNow == this && !UIManager.Instance.IsOpenUI)
             {
-                GameServer.gI().OpenMenu(_npcData._npcId);
+                InputController.Instance.isAuto = true;
+                InputController.Instance.isAttack = true;
+                float distance = Vector2.Distance(transform.localPosition, GameController.Instance._mainCharacter.transform.localPosition);
+                if (distance < 3)
+                {
+                    GameServer.gI().OpenMenu(_npcData._npcId);
+                }
+              
                 return;
             }
             {

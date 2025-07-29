@@ -62,7 +62,7 @@ namespace CharacterScript.Player
 
             if (_characterPlayer._isMain)
             {
-                if (UIManager.Instance.IsOpenUI) return;
+                if (UIManager.Instance.IsOpenUI||InputController.Instance.isAuto) return;
                 if (_characterPlayer._CharData._isDie)
                 {
                     rb.bodyType = RigidbodyType2D.Static;
@@ -84,7 +84,7 @@ namespace CharacterScript.Player
         {
             if (_characterPlayer._isMain)
             {
-                if ( UIManager.Instance.IsOpenUI) return;
+                if ( UIManager.Instance.IsOpenUI||InputController.Instance.isAuto) return;
                 if (_characterPlayer._CharData._isDie)
                 {
                     rb.bodyType=RigidbodyType2D.Static;
@@ -209,6 +209,10 @@ namespace CharacterScript.Player
                     }
                 }
             }
+            if (collision.gameObject.CompareTag("GroundD"))
+            {
+                InputController.Instance.isAuto=false;
+            }
         }
 
         private void OnTriggerEnter2D(Collider2D collision)
@@ -277,6 +281,15 @@ namespace CharacterScript.Player
            
         }
 
+        public bool IsClickOnGroundD()
+        {
+            Vector3 worldPos = Camera.main.ScreenToWorldPoint(transform.position);
+            Vector2 checkPos = new Vector2(worldPos.x, worldPos.y);
+
+            Collider2D col = Physics2D.OverlapPoint(checkPos);
+
+            return col != null && col.CompareTag("GroundD");
+        }
 
 
         [Button]
@@ -626,69 +639,13 @@ namespace CharacterScript.Player
             hasTargetPosition = true;
         }
 
-        private void HandleDirection(float dir)
+        public void HandleDirection(float dir)
         {
             Vector3 scale = _parentAnimation.transform.localScale;
             if (dir < 0) scale.x = -Mathf.Abs(scale.x);
             else scale.x = Mathf.Abs(scale.x);
             _parentAnimation.transform.localScale = scale;
-        }
-
-        /*private void OtherMove()
-        {
-            if (_characterPlayer._CharData._playerId > 0)
-            {
-                targetPosition = new Vector2(_characterPlayer._CharData._x, _characterPlayer._CharData._y);
-                currentDir = (short)_characterPlayer._CharData._z;
-            }
-
-            if (hasTargetPosition)
-            {
-                var x = RoundToStep(targetPosition.x, 0.2f);
-                var y = RoundToStep(targetPosition.y, 0.2f);
-                var x1 = RoundToStep(transform.position.x, 0.2f);
-                var y1 = RoundToStep(transform.position.y, 0.2f);
-
-                HandleDirection(currentDir);
-
-                if (y > y1)
-                {
-                    if(_characterPlayer._CharData._key is 5)
-                    {
-                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerJump, true);
-
-                    }
-                    else
-                    {
-                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
-                    }
-                }
-                else if (y < y1)
-                {
-                    if (_characterPlayer._CharData._key is 5)
-                    {
-                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerFall, true);
-
-                    }
-                    else
-                    {
-                        _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
-                    }
-                    
-                }
-                else if (x != x1)
-                {
-                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerRun, true);
-                }
-                else
-                {
-                    _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle, true);
-                }
-
-                Vector2 newPos = Vector2.Lerp(transform.position, targetPosition, moveSmoothSpeed * Time.unscaledDeltaTime);
-                rb.MovePosition(newPos);
-            }
-        }*/
+        }      
         private Tween moveTween;
 
         private void OtherMove()
