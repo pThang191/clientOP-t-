@@ -116,7 +116,7 @@ namespace UIScripts.Items
             switch (typeItemSlot)
             {
                 case TypeItemSlot.Inventory:
-                    if (Item._quantity > 0)
+                    if (Item._quantity > 0&& ItemBase.gameObject.activeInHierarchy)
                     {                       
                         if (uIManager._UiWindowCurrent.WindowType == WindowType.UI_MenuMe)
                         {
@@ -180,7 +180,7 @@ namespace UIScripts.Items
                     }
                     break;
                 case TypeItemSlot.Equiment:
-                    if (Item._quantity > 0)
+                    if (Item._quantity > 0 && ItemBase.gameObject.activeInHierarchy)
                     {
                         ButtonItem item = uIShowItem.CreateButtonItem();
                         item.text.text = "Tháo Xuống";
@@ -195,13 +195,13 @@ namespace UIScripts.Items
                     }
                     break;
                 case TypeItemSlot.Upgrade:
-                    if (Item._quantity > 0)
+                    if (Item._quantity > 0 && ItemBase.gameObject.activeInHierarchy)
                     {
                         ButtonItem item = uIShowItem.CreateButtonItem();
                         item.text.text = "Bỏ ra";
                         item.button.onClick.AddListener(() =>
                         {
-                            uIManager.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.AddItem(Item);
+                           
                             uIManager.Get<UIUpgarde>(WindowType.UI_Upgrade).RemoveItemSlot(this);
                             uIShowItem.CloseMe();
                         });
@@ -212,7 +212,7 @@ namespace UIScripts.Items
                     break;
                 case TypeItemSlot.Skill:
                     
-                    if (_Skill._Id >-1)
+                    if (_Skill._Id >-1 && ItemBase.gameObject.activeInHierarchy)
                     {
                         uIManager.Get<UIInfoMe>(WindowType.UI_MenuMe).UISkill._currentItemSelect = _Skill;
                         if (_Skill._isActive)

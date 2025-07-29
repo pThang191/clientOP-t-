@@ -16,7 +16,7 @@ public class BoxLeaveMap : MonoBehaviour {
     float distanx;
     float distany;
     public bool isSpecial;
-
+    public int pos;
 
 
     private  void Update()

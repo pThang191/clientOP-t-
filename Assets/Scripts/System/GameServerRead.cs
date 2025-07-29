@@ -1513,12 +1513,14 @@ public partial class GameServer
             }
             if (UIManager.HasInstance)
             {
+                GameEvent.Instance.Trigger(ListEvent.UpdateItemBag.ToString());
                 var data = _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade);
                 if (data.isOpen)
                 {
                     data.UpdateItem();
+                    data.UpdateItemShow();
                 }
-                GameEvent.Instance.Trigger(ListEvent.UpdateItemBag.ToString());
+               
             }
               
            

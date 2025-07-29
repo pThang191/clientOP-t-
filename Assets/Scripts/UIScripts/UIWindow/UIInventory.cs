@@ -155,45 +155,18 @@ namespace UIScripts.UIWindow
             CleanAllData();
             for (int i=0;i< gameData._DataMain._listItemBag.Count;i++)
             {
-                var data = UIManager.Instance.Get<UIUpgarde>(WindowType.UI_Upgrade);
-                if (data != null)
+                if (_itemSlotList.Count >= i)
                 {
-                    var it = data._ListItemSend.FirstOrDefault(x => x._indexUI == gameData._DataMain._listItemBag[i]._indexUI && x._itemId== gameData._DataMain._listItemBag[i]._itemId);
-                    if (it != null) continue;
-                    if (_itemSlotList.Count >= i)
+                    var xz = gameData._DataMain._listItemBag[i];
+                    var value = _itemSlotList[xz._indexUI].ItemBase;
+                    _itemSlotList[xz._indexUI].Item = xz;
+                    value._item = xz;
+                    value.gameObject.SetActive(true);
+                    if (xz._quantity > 0)
                     {
-                        var xz = gameData._DataMain._listItemBag[i];
-                        var value = _itemSlotList[i].ItemBase;
-                        _itemSlotList[i].Item = xz;
-                        value._item = xz;
-                        value.gameObject.SetActive(true);
-                        if (xz._quantity > 0)
-                        {
-                            value.OnInit();
-                        }
+                        value.OnInit();
                     }
                 }
-                else
-                {
-                    if (_itemSlotList.Count >= i)
-                    {
-                        var xz = gameData._DataMain._listItemBag[i];
-                        var value = _itemSlotList[i].ItemBase;
-                        _itemSlotList[i].Item = xz;
-                        value._item = xz;
-                        value.gameObject.SetActive(true);
-                        if (xz._quantity > 0)
-                        {
-                            value.OnInit();
-                        }
-                    }
-                }
-               
-               
-               
-
-
-
             }        
         }
         /// <summary>Thêm vật phẩm vào inventory.</summary>

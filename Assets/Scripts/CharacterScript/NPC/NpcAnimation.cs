@@ -33,7 +33,7 @@ namespace CharacterScript.NPC
             }
             if (_npcCharacter == null) { _npcCharacter = GetComponentInParent<NpcCharacter>(); }
                 
-            var skeletonAsset = await AddressablesManager.Instance.LoadAssetAsync<SkeletonDataAsset>($"{_npcCharacter._npcData._npcId}");
+            var skeletonAsset = await AddressablesManager.Instance.LoadAssetAsync<SkeletonDataAsset>($"N{_npcCharacter._npcData._npcId}");
 
             if (skeletonAsset != null)
             {

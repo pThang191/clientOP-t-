@@ -26,7 +26,7 @@ namespace CharacterScript.Player
         #endregion 
         #region BoolValue
         [Header("BoolValue")]
-        public bool _isMain;
+        public bool _isMain,_isAuto;
         #endregion
         #region Gameobject
         public Canvas _Canvas;
