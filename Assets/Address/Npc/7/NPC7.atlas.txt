@@ -1,0 +1,24 @@
+NPC7.png
+size:245,263
+filter:Linear,Linear
+pma:true
+Layer 1
+bounds:153,2,38,32
+Layer 2
+bounds:215,41,33,28
+rotate:90
+Layer 5
+bounds:215,76,27,72
+Layer 7
+bounds:193,8,45,26
+Leg_R
+bounds:128,147,65,114
+body
+bounds:2,13,121,149
+rotate:90
+body_R
+bounds:153,36,60,109
+head
+bounds:2,136,124,125
+leg_L
+bounds:195,150,39,111

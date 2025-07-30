@@ -1,0 +1,25 @@
+NPC9.png
+size:454,103
+filter:Linear,Linear
+pma:true
+Layer 1
+bounds:204,33,68,90
+rotate:90
+Layer 2
+bounds:415,5,37,96
+Leg_R
+bounds:365,5,48,96
+arm_L
+bounds:204,2,33,29
+arm_R
+bounds:296,11,38,58
+rotate:90
+back_hair
+bounds:296,51,67,50
+hand_L
+bounds:239,7,24,39
+rotate:90
+head
+bounds:103,3,99,98
+head copy
+bounds:2,3,99,98

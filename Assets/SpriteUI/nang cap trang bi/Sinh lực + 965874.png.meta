@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 95b124858a9ef524b83833dd637190c5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1360224960724632704
+    second: "Sinh l\u1EF1c + 965874_0"
+  - first:
+      213: 8055050123632593600
+    second: "Sinh l\u1EF1c + 965874_1"
+  - first:
+      213: 6566331179207867414
+    second: "Sinh l\u1EF1c + 965874_2"
+  - first:
+      213: 5894356488582841483
+    second: "Sinh l\u1EF1c + 965874_3"
+  - first:
+      213: 4585683084511935731
+    second: "Sinh l\u1EF1c + 965874_4"
+  - first:
+      213: -7290696425369155763
+    second: "Sinh l\u1EF1c + 965874_5"
+  - first:
+      213: 8735563679835976431
+    second: "Sinh l\u1EF1c + 965874_6"
+  - first:
+      213: -7135538345511960095
+    second: "Sinh l\u1EF1c + 965874_7"
+  - first:
+      213: -7499767283170731578
+    second: "Sinh l\u1EF1c + 965874_8"
+  - first:
+      213: 730496668018840687
+    second: "Sinh l\u1EF1c + 965874_9"
+  - first:
+      213: 1064372957707128018
+    second: "Sinh l\u1EF1c + 965874_10"
+  - first:
+      213: 8317697580010618486
+    second: "Sinh l\u1EF1c + 965874_11"
+  - first:
+      213: -6398723893134219852
+    second: "Sinh l\u1EF1c + 965874_12"
+  - first:
+      213: -8235724523260702116
+    second: "Sinh l\u1EF1c + 965874_13"
+  - first:
+      213: 7742100617524445818
+    second: "Sinh l\u1EF1c + 965874_14"
+  - first:
+      213: -2456328856208469422
+    second: "Sinh l\u1EF1c + 965874_15"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_0"
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 14
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0848c9e156d70e210800000000000000
+      internalID: 1360224960724632704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_1"
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 41
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca4613f86949cf60800000000000000
+      internalID: 8055050123632593600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_2"
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 14
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61cb146ea6b402b50800000000000000
+      internalID: 6566331179207867414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_3"
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 14
+        width: 7
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84cf792ff5fcc150800000000000000
+      internalID: 5894356488582841483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_4"
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 14
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fcf9d8287e93af30800000000000000
+      internalID: 4585683084511935731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_5"
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 13
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4749a89a3e32da90800000000000000
+      internalID: -7290696425369155763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_6"
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 14
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe27d6142e4fa3970800000000000000
+      internalID: 8735563679835976431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_7"
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 14
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1c4923ea979fc90800000000000000
+      internalID: -7135538345511960095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_8"
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 14
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9138434697be790800000000000000
+      internalID: -7499767283170731578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_9"
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 14
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f649ed669de332a00800000000000000
+      internalID: 730496668018840687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_10"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 14
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc4aa4d09965ce00800000000000000
+      internalID: 1064372957707128018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_11"
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 14
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67eb8a541e56e6370800000000000000
+      internalID: 8317697580010618486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_12"
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 14
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b52ee5658a2337a0800000000000000
+      internalID: -6398723893134219852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_13"
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 14
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52921b4e24d4bd80800000000000000
+      internalID: -8235724523260702116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_14"
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 14
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7280e20e77717b60800000000000000
+      internalID: 7742100617524445818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sinh l\u1EF1c + 965874_15"
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 5
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25217226bed59edd0800000000000000
+      internalID: -2456328856208469422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Sinh l\u1EF1c + 965874_0": 1360224960724632704
+      "Sinh l\u1EF1c + 965874_1": 8055050123632593600
+      "Sinh l\u1EF1c + 965874_10": 1064372957707128018
+      "Sinh l\u1EF1c + 965874_11": 8317697580010618486
+      "Sinh l\u1EF1c + 965874_12": -6398723893134219852
+      "Sinh l\u1EF1c + 965874_13": -8235724523260702116
+      "Sinh l\u1EF1c + 965874_14": 7742100617524445818
+      "Sinh l\u1EF1c + 965874_15": -2456328856208469422
+      "Sinh l\u1EF1c + 965874_2": 6566331179207867414
+      "Sinh l\u1EF1c + 965874_3": 5894356488582841483
+      "Sinh l\u1EF1c + 965874_4": 4585683084511935731
+      "Sinh l\u1EF1c + 965874_5": -7290696425369155763
+      "Sinh l\u1EF1c + 965874_6": 8735563679835976431
+      "Sinh l\u1EF1c + 965874_7": -7135538345511960095
+      "Sinh l\u1EF1c + 965874_8": -7499767283170731578
+      "Sinh l\u1EF1c + 965874_9": 730496668018840687
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

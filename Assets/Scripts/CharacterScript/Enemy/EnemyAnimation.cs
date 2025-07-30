@@ -60,7 +60,7 @@ namespace CharacterScript.Enemy
 
             if (idToLoad == 13)
             {
-                idToLoad = 4;
+                idToLoad = 2;
             }
 
             var skeletonAsset = await AddressablesManager.Instance.LoadAssetAsync<SkeletonDataAsset>($"E{idToLoad}");

@@ -1371,6 +1371,7 @@ public partial class GameServer
             _gameData._DataMain._exp = message.readLong();           
             _gameData._DataMain._mounthid = message.readShort();
             _gameData._DataMain._parrty._partyID = message.readInt();
+            _gameData._DataMain._Speed= message.readByte();
             if (GameController.HasInstance)
             {
                 _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
@@ -1517,8 +1518,8 @@ public partial class GameServer
                 var data = _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade);
                 if (data.isOpen)
                 {
-                    data.UpdateItem();
                     data.UpdateItemShow();
+                    data.UpdateItem();
                 }
                
             }

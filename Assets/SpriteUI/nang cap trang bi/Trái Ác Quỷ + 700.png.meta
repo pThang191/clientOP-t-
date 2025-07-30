@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 58b1e4598edd03548a71736c2ea6717b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4478883458882440886
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_0"
+  - first:
+      213: 2027414830019987896
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_1"
+  - first:
+      213: -4252706265181297671
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_2"
+  - first:
+      213: -1109550803706501357
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_3"
+  - first:
+      213: 1325890844100392876
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_4"
+  - first:
+      213: 1182775676610668423
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_5"
+  - first:
+      213: 6981361882768480575
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_6"
+  - first:
+      213: 9058153995947399828
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_7"
+  - first:
+      213: 1206619149718681647
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_8"
+  - first:
+      213: 6944927218533278788
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_9"
+  - first:
+      213: 7662552064128258775
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_10"
+  - first:
+      213: -3676404025410864808
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_11"
+  - first:
+      213: 4964657971857871762
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_12"
+  - first:
+      213: -2264354835882362537
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_13"
+  - first:
+      213: 2088489818302999294
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_14"
+  - first:
+      213: -1731123399692662322
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_15"
+  - first:
+      213: -6626903371189163530
+    second: "Tr\xE1i \xC1c Qu\u1EF7 + 700_16"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_0"
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 12
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be8f0596c0382e30800000000000000
+      internalID: 4478883458882440886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_1"
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 38
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b943b3db03d22c10800000000000000
+      internalID: 2027414830019987896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_2"
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 39
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f36ac10f2a5bf4c0800000000000000
+      internalID: -4252706265181297671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_3"
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 12
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31723d43c651a90f0800000000000000
+      internalID: -1109550803706501357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_4"
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 46
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7fb85a2b2866210800000000000000
+      internalID: 1325890844100392876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_5"
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 7
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787e95516301a6010800000000000000
+      internalID: 1182775676610668423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_6"
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 38
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f391edeb4a7c2e060800000000000000
+      internalID: 6981361882768480575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_7"
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 12
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ada31311705bd70800000000000000
+      internalID: 9058153995947399828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_8"
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 12
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f287a2649b5ceb010800000000000000
+      internalID: 1206619149718681647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_9"
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 12
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4442e9b6286516060800000000000000
+      internalID: 6944927218533278788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_10"
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 12
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d21d4f118ad65a60800000000000000
+      internalID: 7662552064128258775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_11"
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 12
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859b19e640acafcc0800000000000000
+      internalID: -3676404025410864808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_12"
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 12
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29356eb1f1206e440800000000000000
+      internalID: 4964657971857871762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_13"
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 12
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7593bc916456390e0800000000000000
+      internalID: -2264354835882362537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_14"
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 12
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa68f8ac6ecbfc10800000000000000
+      internalID: 2088489818302999294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_15"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 2
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9c3fa9070d9f7e0800000000000000
+      internalID: -1731123399692662322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tr\xE1i \xC1c Qu\u1EF7 + 700_16"
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 11
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f96e67ae728804a0800000000000000
+      internalID: -6626903371189163530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_0": 4478883458882440886
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_1": 2027414830019987896
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_10": 7662552064128258775
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_11": -3676404025410864808
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_12": 4964657971857871762
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_13": -2264354835882362537
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_14": 2088489818302999294
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_15": -1731123399692662322
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_16": -6626903371189163530
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_2": -4252706265181297671
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_3": -1109550803706501357
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_4": 1325890844100392876
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_5": 1182775676610668423
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_6": 6981361882768480575
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_7": 9058153995947399828
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_8": 1206619149718681647
+      "Tr\xE1i \xC1c Qu\u1EF7 + 700_9": 6944927218533278788
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

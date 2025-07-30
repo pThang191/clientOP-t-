@@ -1,0 +1,24 @@
+NPC1.png
+size:295,488
+filter:Linear,Linear
+pma:true
+body
+bounds:2,316,170,203
+rotate:90
+chain
+bounds:2,9,124,94
+face
+bounds:207,274,86,105
+face copy
+bounds:207,381,86,105
+hand_L
+bounds:158,95,124,177
+luoiriu
+bounds:128,2,91,98
+rotate:90
+tay_L
+bounds:228,43,50,62
+rotate:90
+tocsau
+bounds:2,105,209,154
+rotate:90

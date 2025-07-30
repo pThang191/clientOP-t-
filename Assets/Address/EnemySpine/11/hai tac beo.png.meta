@@ -1,0 +1,228 @@
+fileFormatVersion: 2
+guid: 2c3fdd507e93225469a5e2937bd6751a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 341508692646553075
+    second: hai tac beo_0
+  - first:
+      213: 431665191035540115
+    second: hai tac beo_1
+  - first:
+      213: 8956621326864565045
+    second: hai tac beo_2
+  - first:
+      213: -924952791191288634
+    second: hai tac beo_3
+  - first:
+      213: -219085056969214552
+    second: hai tac beo_4
+  - first:
+      213: -8186643688917408425
+    second: hai tac beo_5
+  - first:
+      213: -1276934683775502711
+    second: hai tac beo_6
+  - first:
+      213: -2744983160612173991
+    second: hai tac beo_7
+  - first:
+      213: 371924321208893023
+    second: hai tac beo_8
+  - first:
+      213: 1481327342614481984
+    second: hai tac beo_9
+  - first:
+      213: 6563142227148266973
+    second: hai tac beo_10
+  - first:
+      213: 6777970081728823630
+    second: hai tac beo_11
+  - first:
+      213: -8057251130699949835
+    second: hai tac beo_12
+  - first:
+      213: -6779671358868418011
+    second: hai tac beo_13
+  - first:
+      213: -4590631036474025843
+    second: hai tac beo_14
+  - first:
+      213: -5677290801738308539
+    second: hai tac beo_15
+  - first:
+      213: 1223991779785402183
+    second: hai tac beo_16
+  - first:
+      213: -743102228267676833
+    second: hai tac beo_17
+  - first:
+      213: 5754633192537084184
+    second: hai tac beo_18
+  - first:
+      213: 3865138602945736314
+    second: hai tac beo_19
+  - first:
+      213: -7241474590238252789
+    second: hai tac beo_20
+  - first:
+      213: -4798741883348933671
+    second: hai tac beo_21
+  - first:
+      213: 5995653588981683276
+    second: hai tac beo_22
+  - first:
+      213: -2950459623417132627
+    second: hai tac beo_23
+  - first:
+      213: 145058297508399632
+    second: hai tac beo_24
+  - first:
+      213: -8589227558641294326
+    second: hai tac beo_25
+  - first:
+      213: 6625330856480252356
+    second: hai tac beo_26
+  - first:
+      213: 7719577773640228694
+    second: hai tac beo_27
+  - first:
+      213: 6451549680509873693
+    second: hai tac beo_28
+  - first:
+      213: -2367479026316195532
+    second: hai tac beo_29
+  - first:
+      213: -6484087087501593788
+    second: hai tac beo_30
+  - first:
+      213: 5177691740309863380
+    second: hai tac beo_31
+  - first:
+      213: 3499308932965691719
+    second: hai tac beo_32
+  - first:
+      213: 153275403211107544
+    second: hai tac beo_33
+  - first:
+      213: 3557748526775601105
+    second: hai tac beo_34
+  - first:
+      213: 5303221344481517973
+    second: hai tac beo_35
+  - first:
+      213: -1903282593769153479
+    second: hai tac beo_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

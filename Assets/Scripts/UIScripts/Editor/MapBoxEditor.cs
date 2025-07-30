@@ -12,6 +12,8 @@ public class MapBoxEditor : EditorWindow
         public int index;
         public float x;
         public float y;
+        public float mapNext;
+        public string namemapNext;
     }
 
     [Serializable]
@@ -33,6 +35,8 @@ public class MapBoxEditor : EditorWindow
     private int tempIndex;
     private float tempX;
     private float tempY;
+    private float MapNext;
+    public string nameMap;
 
     private MapDatabase database = new MapDatabase();
 
@@ -61,6 +65,8 @@ public class MapBoxEditor : EditorWindow
         tempIndex = EditorGUILayout.IntField("Box Index", tempIndex);
         tempX = EditorGUILayout.FloatField("Position X", tempX);
         tempY = EditorGUILayout.FloatField("Position Y", tempY);
+        MapNext = EditorGUILayout.FloatField("IdMapNext", MapNext);
+        nameMap = EditorGUILayout.TextField("NameMap", nameMap);
 
         if (GUILayout.Button("Add Box"))
         {
@@ -68,7 +74,9 @@ public class MapBoxEditor : EditorWindow
             {
                 index = tempIndex,
                 x = tempX,
-                y = tempY
+                y = tempY,
+                mapNext= MapNext,
+                namemapNext= nameMap
             });
         }
 
@@ -78,7 +86,7 @@ public class MapBoxEditor : EditorWindow
         {
             var box = currentBoxList[i];
             EditorGUILayout.BeginHorizontal();
-            EditorGUILayout.LabelField($"Box {box.index} at ({box.x}, {box.y})");
+            EditorGUILayout.LabelField($"Box {box.index} at ({box.x}, {box.y}) indexMapNext:{box.mapNext}  NameMap:{box.namemapNext}");
             if (GUILayout.Button("❌", GUILayout.Width(30)))
             {
                 currentBoxList.RemoveAt(i);

@@ -1,0 +1,25 @@
+NPC6.png
+size:468,94
+filter:Linear,Linear
+pma:true
+Leg_R
+bounds:402,4,26,43
+Leg_l
+bounds:402,49,35,43
+arm_R
+bounds:430,16,27,31
+body
+bounds:118,3,89,106
+rotate:90
+cang_tay_R
+bounds:439,61,31,27
+rotate:90
+fan
+bounds:2,5,87,114
+rotate:90
+head
+bounds:314,2,90,86
+rotate:90
+head copy
+bounds:226,2,90,86
+rotate:90
