@@ -12,7 +12,7 @@ public class MapBoxEditor : EditorWindow
         public int index;
         public float x;
         public float y;
-        public float mapNext;
+        public int mapNext;
         public string namemapNext;
     }
 
@@ -35,7 +35,7 @@ public class MapBoxEditor : EditorWindow
     private int tempIndex;
     private float tempX;
     private float tempY;
-    private float MapNext;
+    private int MapNext;
     public string nameMap;
 
     private MapDatabase database = new MapDatabase();
@@ -65,7 +65,7 @@ public class MapBoxEditor : EditorWindow
         tempIndex = EditorGUILayout.IntField("Box Index", tempIndex);
         tempX = EditorGUILayout.FloatField("Position X", tempX);
         tempY = EditorGUILayout.FloatField("Position Y", tempY);
-        MapNext = EditorGUILayout.FloatField("IdMapNext", MapNext);
+        MapNext = EditorGUILayout.IntField("IdMapNext", MapNext);
         nameMap = EditorGUILayout.TextField("NameMap", nameMap);
 
         if (GUILayout.Button("Add Box"))

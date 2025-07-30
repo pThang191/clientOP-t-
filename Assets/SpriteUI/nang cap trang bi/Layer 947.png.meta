@@ -1,19 +1,10 @@
 fileFormatVersion: 2
-guid: dbc3e17ac9106e042a337005b7cc6701
+guid: 493c3981a9ccb1a489263907bc897ec9
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4090254503617021353
-    second: kham_0
-  - first:
-      213: 1640070552432638036
-    second: kham_1
-  - first:
-      213: -9126746859272481705
-    second: kham_2
-  - first:
-      213: 3007186340093108759
-    second: kham_3
+      213: -3848516086301791441
+    second: Layer 947_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -55,9 +46,9 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -109,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: kham_0
+      name: Layer 947_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 56
-        height: 68
+        width: 916
+        height: 312
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -124,74 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9a5c809ccc083c830800000000000000
-      internalID: 4090254503617021353
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: kham_1
-      rect:
-        serializedVersion: 2
-        x: 56
-        y: 0
-        width: 55
-        height: 68
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 458735c5a73b2c610800000000000000
-      internalID: 1640070552432638036
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: kham_2
-      rect:
-        serializedVersion: 2
-        x: 112
-        y: 0
-        width: 60
-        height: 68
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 754d62a4618475180800000000000000
-      internalID: -9126746859272481705
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: kham_3
-      rect:
-        serializedVersion: 2
-        x: 172
-        y: 0
-        width: 68
-        height: 68
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 71228a62b0cabb920800000000000000
-      internalID: 3007186340093108759
+      spriteID: f2bea938203579ac0800000000000000
+      internalID: -3848516086301791441
       vertices: []
       indices: 
       edges: []
@@ -200,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -210,10 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      kham_0: 4090254503617021353
-      kham_1: 1640070552432638036
-      kham_2: -9126746859272481705
-      kham_3: 3007186340093108759
+      Layer 947_0: -3848516086301791441
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -209,8 +209,7 @@ public class LoginSceneManager : MonoBehaviour
     public void ChooseSerVer()
     {
         SelectSever.SetActive(true);
-        for (int i = 0; i < btn_ChooseServer.Count; i++)
-            btn_ChooseServer[i].gameObject.SetActive(i < ListServer.Count);
+        
     }
 
     private void ChangeInputFieldColor(TMP_InputField inputField, Color color)
