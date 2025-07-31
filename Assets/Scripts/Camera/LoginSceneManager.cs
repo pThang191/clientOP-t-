@@ -65,8 +65,8 @@ public class LoginSceneManager : MonoBehaviour
 
         txt_Status.text = "Version: " + GameMidlet.VERSION;
 
-        if (!string.IsNullOrEmpty(PlayerPrefs.GetString("TK")))
-            txt_UserContinue.text = "Chơi Tiếp: " + PlayerPrefs.GetString("TK");
+        if (!string.IsNullOrEmpty(PlayerPrefs.GetString("TK"))) ;
+            //txt_UserContinue.text = "Chơi Tiếp: " + PlayerPrefs.GetString("TK");
     }
     private void Start()
     {
@@ -177,7 +177,7 @@ public class LoginSceneManager : MonoBehaviour
         ChangeAccCount.SetActive(false);
 
         bool hasTK = !string.IsNullOrEmpty(PlayerPrefs.GetString("TK"));
-        txt_UserContinue.text = hasTK ? "Chơi Tiếp: " + PlayerPrefs.GetString("TK") : "";
+        //txt_UserContinue.text = hasTK ? "Chơi Tiếp: " + PlayerPrefs.GetString("TK") : "";
         btn_KeepContinune.gameObject.SetActive(hasTK);
     }
 
@@ -209,8 +209,7 @@ public class LoginSceneManager : MonoBehaviour
     public void ChooseSerVer()
     {
         SelectSever.SetActive(true);
-        for (int i = 0; i < btn_ChooseServer.Count; i++)
-            btn_ChooseServer[i].gameObject.SetActive(i < ListServer.Count);
+        
     }
 
     private void ChangeInputFieldColor(TMP_InputField inputField, Color color)

@@ -1,0 +1,37 @@
+NPC5.png
+size:111,536
+filter:Linear,Linear
+pma:true
+Layer 1
+bounds:2,257,54,125
+Leg_l
+bounds:2,189,35,66
+ao_L
+bounds:2,83,26,48
+ao_R
+bounds:58,305,49,77
+ao_back
+bounds:39,143,69,84
+arm_R
+bounds:62,2,24,46
+rotate:90
+arm_l
+bounds:92,261,17,42
+back hair
+bounds:2,384,71,100
+rotate:90
+face
+bounds:2,7,58,74
+face copy
+bounds:35,83,58,74
+rotate:90
+front hair
+bounds:2,457,77,106
+rotate:90
+hand_L
+bounds:62,28,53,37
+rotate:90
+hand_R
+bounds:2,133,31,54
+leg_R
+bounds:58,229,32,74

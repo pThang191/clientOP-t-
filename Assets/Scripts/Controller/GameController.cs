@@ -15,6 +15,7 @@ using CharacterScript.NPC;
 using Data;
 using CharacterScript.Base;
 
+
 public partial class GameController : MonoBehaviour
 {
     public static GameController Instance;
@@ -146,7 +147,22 @@ public partial class GameController : MonoBehaviour
     {
         try
         {
-            GameObject newo = PoolingContronller.Instance.Spawn(PrefabManager.Instance.GetPrefab(KeyPrefab.Box.ToString()), new Vector2(waypoint._x, waypoint._y));
+            GameObject newo = new GameObject();
+            switch (waypoint._type)
+            {
+                case 0:
+                    newo = PoolingContronller.Instance.Spawn(PrefabManager.Instance.GetPrefab(KeyPrefab.BoxMiddle.ToString()), new Vector2(waypoint._x, waypoint._y));
+
+                    break;
+                case 1:
+                    newo = PoolingContronller.Instance.Spawn(PrefabManager.Instance.GetPrefab(KeyPrefab.BoxLeft.ToString()), new Vector2(waypoint._x, waypoint._y));
+
+                    break;
+                case 2:
+                    newo = PoolingContronller.Instance.Spawn(PrefabManager.Instance.GetPrefab(KeyPrefab.BoxRight.ToString()), new Vector2(waypoint._x, waypoint._y));
+
+                    break;
+            }
             BoxLeaveMap character = newo.GetComponent<BoxLeaveMap>();         
             character.Onload(waypoint._name, waypoint._type);
             _listBox.Add(character);
@@ -348,6 +364,7 @@ public partial class GameController : MonoBehaviour
             _enemyCharacters.Clear();
             _npcCharacters.Clear();
             _listBox.Clear();
+            _gameData._titleMapData._lstWayPoint.Clear();
         }
         catch { }
         //_dataBox.RemoveBox();

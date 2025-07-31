@@ -1,0 +1,89 @@
+hai tac beo.png
+size:1257,204
+filter:Linear,Linear
+pma:true
+Ban chan P1
+bounds:1206,9,26,34
+rotate:90
+Ban chan P2
+bounds:728,2,40,20
+Ban chan P3
+bounds:1030,4,33,22
+Ban chan T
+bounds:678,3,36,17
+Bap tay P
+bounds:854,4,69,79
+Bap tay T
+bounds:489,2,58,83
+rotate:90
+Bd1
+bounds:347,47,134,155
+Bd1 flip
+bounds:211,47,134,155
+Cang tay P
+bounds:603,71,48,58
+rotate:90
+Cang tay T
+bounds:211,2,59,43
+offsets:0,0,75,43
+Chan P
+bounds:436,9,36,51
+rotate:90
+Chan T
+bounds:1217,154,35,48
+H1
+bounds:865,98,86,104
+H2
+bounds:953,116,86,86
+H3
+bounds:1030,28,86,86
+H4
+bounds:1041,116,86,86
+H5
+bounds:1118,28,86,86
+H6
+bounds:1129,116,86,86
+Hand L1
+bounds:1217,121,31,38
+rotate:90
+Hand L2
+bounds:728,24,46,45
+rotate:90
+Hand L3
+bounds:574,3,52,57
+Hand R1
+bounds:272,3,49,42
+Hand R2
+bounds:1206,37,33,44
+rotate:90
+Hand R3
+bounds:678,22,48,48
+Hand R4
+bounds:628,16,48,53
+Hand R5
+bounds:323,3,42,46
+rotate:90
+Hand R6
+bounds:1206,72,42,42
+Hip
+bounds:761,85,117,102
+rotate:90
+Key P
+bounds:2,8,194,207
+offsets:0,1,194,208
+rotate:90
+Layer 45 copy
+bounds:483,121,178,81
+Layer 45-2
+bounds:483,62,118,57
+Layer 46
+bounds:925,13,83,103
+rotate:90
+Mug
+bounds:775,3,80,77
+rotate:90
+VFX
+bounds:663,72,96,130
+ghost
+bounds:371,16,29,63
+rotate:90

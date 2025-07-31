@@ -508,7 +508,8 @@ namespace CharacterScript.Player
         {
             HandleDirection(moveX);
             Vector2 velocity = rb.linearVelocity;
-            velocity.x = moveX * moveSpeed;
+            velocity.x = moveX * _characterPlayer._CharData._Speed;
+            velocity.y = 0;
             rb.linearVelocity = velocity;
         }
 

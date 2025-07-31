@@ -44,12 +44,13 @@ namespace CharacterScript.NPC
                     _skeletonAnimation.AnimationState.Start -= HandleSpineStart;
                 }
                 _skeletonAnimation.skeletonDataAsset = skeletonAsset;
-                _skeletonAnimation.Initialize(true);
+               
                 int sorting = Mathf.RoundToInt(-_npcCharacter.transform.position.y * 100);
                 _renderer.sortingLayerName = "Player";
                 _renderer.sortingOrder = sorting;
                 _canvas.sortingLayerName = "Player";
                 _canvas.sortingOrder = sorting;
+                _skeletonAnimation.Initialize(true);
                 _skeletonAnimation.AnimationState.Event += HandleSpineEvent;
                 _skeletonAnimation.AnimationState.Complete += HandleSpineComplete;
                 _skeletonAnimation.AnimationState.Start += HandleSpineStart;
@@ -86,7 +87,7 @@ namespace CharacterScript.NPC
         {
             try
             {
-                _animationName = "animation";
+                _animationName = playerAnimationState.ToString();
                 if (_currentStatus != _animationName)
                 {
                     _currentStatus = _animationName;
@@ -108,7 +109,7 @@ namespace CharacterScript.NPC
         #endregion
         private async void OnDisable()
         {
-             AddressablesManager.Instance.ReleaseAsset($"{_npcCharacter._npcData._npcId}");
+             AddressablesManager.Instance.ReleaseAsset($"N{_npcCharacter._npcData._npcId}");
         }
     }
 }

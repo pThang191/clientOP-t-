@@ -1,0 +1,118 @@
+hai tac da den.png
+size:427,518
+filter:Linear,Linear
+pma:true
+Ban chan P 1
+bounds:163,35,26,24
+rotate:90
+Ban chan P2
+bounds:400,68,40,25
+rotate:90
+Ban chan T1
+bounds:293,21,39,28
+offsets:0,0,107,34
+Ban chan T2
+bounds:213,39,24,23
+Body 1
+bounds:324,333,45,98
+rotate:90
+Body 1F
+bounds:251,69,45,98
+Body 2
+bounds:298,105,45,98
+rotate:90
+Cang chan P
+bounds:363,71,35,32
+Cang chan T
+bounds:298,152,26,41
+rotate:90
+Cang tay P
+bounds:324,301,30,10
+rotate:90
+Cang tay T
+bounds:183,2,17,24
+rotate:90
+Canh tay P
+bounds:334,2,22,32
+Canh tay T
+bounds:396,35,31,29
+rotate:90
+Dui P
+bounds:348,36,33,46
+rotate:90
+Dui T
+bounds:251,34,40,33
+H1
+bounds:241,294,81,113
+H2
+bounds:182,169,78,113
+H3
+bounds:262,180,77,112
+H4
+bounds:341,219,78,112
+H5
+bounds:341,380,62,84
+rotate:90
+H6
+bounds:2,404,188,112
+Hand L1
+bounds:396,2,23,31
+Hand L2
+bounds:189,36,22,26
+Hand L3
+bounds:209,2,20,17
+Hand R1
+bounds:163,2,30,18
+offsets:0,0,34,18
+rotate:90
+Hand R2
+bounds:2,63,124,80
+rotate:90
+Hand R3
+bounds:100,195,124,80
+rotate:90
+Layer 41
+bounds:358,6,28,36
+rotate:90
+Layer 41 copy
+bounds:398,110,40,27
+offsets:1,0,41,27
+rotate:90
+Layer 41 copy 2
+bounds:298,51,48,21
+Layer 42
+bounds:126,15,35,46
+Layer 43
+bounds:69,2,55,59
+Layer 44
+bounds:2,2,59,65
+rotate:90
+Layer 45
+bounds:341,152,65,75
+rotate:90
+Layer 45 copy
+bounds:2,321,178,81
+Layer 45-2
+bounds:182,284,118,57
+rotate:90
+Layer 46
+bounds:166,64,83,103
+Mu
+bounds:337,444,72,88
+rotate:90
+Sung
+bounds:84,63,124,80
+rotate:90
+That lung
+bounds:213,21,16,22
+rotate:90
+VFX
+bounds:2,189,96,130
+bullet
+bounds:262,169,9,9
+ghost
+bounds:298,74,29,63
+rotate:90
+keyp
+bounds:192,409,107,143
+rotate:90

@@ -10,11 +10,17 @@ namespace CharacterScript.Player
 
         private Vector2 currentDirection;
         public CharacterPlayer player;
+        public CharacterMovement characterMovement=>player._Movment;
         void Update()
         {
             if (InputController.Instance.isAuto)
             {
-                Vector2 target = new Vector2();
+                if(!characterMovement.IsGroundedDown()||!characterMovement.IsGroundedLeft()|| !characterMovement.IsGroundedRight() || !characterMovement.IsGroundedUp())
+                {
+                    InputController.Instance.isAuto = false;
+                    InputController.Instance.isAttack=false;
+                }
+               
                 if (InputController.Instance.isAttack)
                 {
                     target=TargetController.Instance._targetNow.transform.position;
@@ -38,7 +44,7 @@ namespace CharacterScript.Player
                         player._Animation.PlayAnimation(PlayerAnimationState.PlayerRun,true);
                     }
                    
-                    player.transform.position = Vector2.MoveTowards(player.transform.position, target, 5 * Time.deltaTime);
+                    player.transform.position = Vector2.MoveTowards(player.transform.position, target, player._CharData._Speed * Time.deltaTime);
                 }
                 else
                 {
@@ -57,6 +63,7 @@ namespace CharacterScript.Player
                         }
                     }
                     InputController.Instance.isAuto=false;
+                    InputController.Instance.isAttack = false;
                 }
             }
            

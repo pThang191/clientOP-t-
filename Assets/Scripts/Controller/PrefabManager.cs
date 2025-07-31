@@ -18,7 +18,10 @@ public enum KeyPrefab
     NPC,
     Box,
     TextPopUp,
-    BulletEnemy
+    BulletEnemy,
+    BoxRight,
+    BoxLeft,
+    BoxMiddle
 }
 
 public class PrefabManager : MonoBehaviour

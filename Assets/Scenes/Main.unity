@@ -973,6 +973,12 @@ MonoBehaviour:
     KeyPrefab: 4
   - prefab: {fileID: 1987591643744857874, guid: bfbd07053a48da14c90f7854e415b79b, type: 3}
     KeyPrefab: 5
+  - prefab: {fileID: 4533332657636592296, guid: 9a911ba0d9499b6478ee6610f9f2d643, type: 3}
+    KeyPrefab: 8
+  - prefab: {fileID: 4533332657636592296, guid: 87e579f2f38bcc740b0967116dd755da, type: 3}
+    KeyPrefab: 7
+  - prefab: {fileID: 4533332657636592296, guid: b5fd0b36339aaaf4a9578ce70eda6e3e, type: 3}
+    KeyPrefab: 6
 --- !u!114 &992500435
 MonoBehaviour:
   m_ObjectHideFlags: 0

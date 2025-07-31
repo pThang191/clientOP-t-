@@ -50,6 +50,7 @@ namespace CharacterScript.Enemy
                 _skeletonAnimation.AnimationState.Event -= HandleSpineEvent;
                 _skeletonAnimation.AnimationState.Complete -= HandleSpineComplete;
                 _skeletonAnimation.AnimationState.Start -= HandleSpineStart;
+                _skeletonDataAsset=null;
             }
         }
         public async void OnLoad()
@@ -60,7 +61,7 @@ namespace CharacterScript.Enemy
 
             if (idToLoad == 13)
             {
-                idToLoad = 4;
+                idToLoad = 2;
             }
 
             var skeletonAsset = await AddressablesManager.Instance.LoadAssetAsync<SkeletonDataAsset>($"E{idToLoad}");

@@ -1,0 +1,306 @@
+fileFormatVersion: 2
+guid: 14d4cea1717214c4fbce24cbfc0061d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4394949833922637061
+    second: hai tac da den_0
+  - first:
+      213: -4671538589066691790
+    second: hai tac da den_1
+  - first:
+      213: -2008339651027731496
+    second: hai tac da den_2
+  - first:
+      213: 135371393772723257
+    second: hai tac da den_3
+  - first:
+      213: -9117991368795338660
+    second: hai tac da den_4
+  - first:
+      213: -4784865043123300850
+    second: hai tac da den_5
+  - first:
+      213: 1805216721042452183
+    second: hai tac da den_6
+  - first:
+      213: -1663463812475561135
+    second: hai tac da den_7
+  - first:
+      213: 1426684254478443794
+    second: hai tac da den_8
+  - first:
+      213: -4450106448793302190
+    second: hai tac da den_9
+  - first:
+      213: 2030686504242252379
+    second: hai tac da den_10
+  - first:
+      213: 3512407087943509437
+    second: hai tac da den_11
+  - first:
+      213: -5751793777833763734
+    second: hai tac da den_12
+  - first:
+      213: 7045570728609941384
+    second: hai tac da den_13
+  - first:
+      213: -3192692447711857521
+    second: hai tac da den_14
+  - first:
+      213: 2875898169237764975
+    second: hai tac da den_15
+  - first:
+      213: 4324593295999584415
+    second: hai tac da den_16
+  - first:
+      213: 4407943852213222540
+    second: hai tac da den_17
+  - first:
+      213: -4402026151541056990
+    second: hai tac da den_18
+  - first:
+      213: 4384175693309606356
+    second: hai tac da den_19
+  - first:
+      213: 1944591130722433588
+    second: hai tac da den_20
+  - first:
+      213: -1717637289591242060
+    second: hai tac da den_21
+  - first:
+      213: -212182852123366786
+    second: hai tac da den_22
+  - first:
+      213: 2682495695098171271
+    second: hai tac da den_23
+  - first:
+      213: 5001525948940407100
+    second: hai tac da den_24
+  - first:
+      213: -2330188093963704364
+    second: hai tac da den_25
+  - first:
+      213: -482222813294734083
+    second: hai tac da den_26
+  - first:
+      213: -1704893953236611285
+    second: hai tac da den_27
+  - first:
+      213: -3542806264305645469
+    second: hai tac da den_28
+  - first:
+      213: 8771790364196345144
+    second: hai tac da den_29
+  - first:
+      213: -3165252529630988253
+    second: hai tac da den_30
+  - first:
+      213: -1854026127871270804
+    second: hai tac da den_31
+  - first:
+      213: 2309358940017474202
+    second: hai tac da den_32
+  - first:
+      213: 6911615038267357689
+    second: hai tac da den_33
+  - first:
+      213: -7686333957950858844
+    second: hai tac da den_34
+  - first:
+      213: -8712636061212764873
+    second: hai tac da den_35
+  - first:
+      213: 8663824873024736269
+    second: hai tac da den_36
+  - first:
+      213: -1631663739128107271
+    second: hai tac da den_37
+  - first:
+      213: 4205899260057695797
+    second: hai tac da den_38
+  - first:
+      213: -1100547014973768962
+    second: hai tac da den_39
+  - first:
+      213: 8611942018597254427
+    second: hai tac da den_40
+  - first:
+      213: -2187539416012805515
+    second: hai tac da den_41
+  - first:
+      213: -5601907731138745773
+    second: hai tac da den_42
+  - first:
+      213: -1245433384333973287
+    second: hai tac da den_43
+  - first:
+      213: 2449603019550002944
+    second: hai tac da den_44
+  - first:
+      213: 3875550942963287636
+    second: hai tac da den_45
+  - first:
+      213: 135768080703072080
+    second: hai tac da den_46
+  - first:
+      213: -1721499792417034597
+    second: hai tac da den_47
+  - first:
+      213: 3392989661757366066
+    second: hai tac da den_48
+  - first:
+      213: -8697997131511227816
+    second: hai tac da den_49
+  - first:
+      213: 4461946799265190720
+    second: hai tac da den_50
+  - first:
+      213: 728446810267470460
+    second: hai tac da den_51
+  - first:
+      213: -7147823698134497805
+    second: hai tac da den_52
+  - first:
+      213: -6075161700048759324
+    second: hai tac da den_53
+  - first:
+      213: 1805731820390931783
+    second: hai tac da den_54
+  - first:
+      213: 6532370730176077682
+    second: hai tac da den_55
+  - first:
+      213: -1853776829487839640
+    second: hai tac da den_56
+  - first:
+      213: -5757683589720633941
+    second: hai tac da den_57
+  - first:
+      213: -4082161295993298315
+    second: hai tac da den_58
+  - first:
+      213: -4665147846940406911
+    second: hai tac da den_59
+  - first:
+      213: 3764781197452429216
+    second: hai tac da den_60
+  - first:
+      213: 8827414301408200626
+    second: hai tac da den_61
+  - first:
+      213: 7708500084133934244
+    second: hai tac da den_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,306 @@
+fileFormatVersion: 2
+guid: 381ed3c9e1802af43bd7acf3b07fab71
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8393276787593860711
+    second: hai tac sung luc_0
+  - first:
+      213: -8006154156436966187
+    second: hai tac sung luc_1
+  - first:
+      213: -2106716692854811875
+    second: hai tac sung luc_2
+  - first:
+      213: -7173982609467012648
+    second: hai tac sung luc_3
+  - first:
+      213: 982166758856544486
+    second: hai tac sung luc_4
+  - first:
+      213: 4727089853800377519
+    second: hai tac sung luc_5
+  - first:
+      213: -1002298665217243180
+    second: hai tac sung luc_6
+  - first:
+      213: -376674076524793689
+    second: hai tac sung luc_7
+  - first:
+      213: 182114593254552931
+    second: hai tac sung luc_8
+  - first:
+      213: 5613079977800953232
+    second: hai tac sung luc_9
+  - first:
+      213: -5395181379364112868
+    second: hai tac sung luc_10
+  - first:
+      213: -8624673910873770434
+    second: hai tac sung luc_11
+  - first:
+      213: 6594521077150775910
+    second: hai tac sung luc_12
+  - first:
+      213: 2613083189664964657
+    second: hai tac sung luc_13
+  - first:
+      213: 7518075620774703111
+    second: hai tac sung luc_14
+  - first:
+      213: -3844754471728361621
+    second: hai tac sung luc_15
+  - first:
+      213: -5834835578813227360
+    second: hai tac sung luc_16
+  - first:
+      213: -4851790426889503989
+    second: hai tac sung luc_17
+  - first:
+      213: 6021559232502492882
+    second: hai tac sung luc_18
+  - first:
+      213: 6116459716631222137
+    second: hai tac sung luc_19
+  - first:
+      213: -3721976686024133697
+    second: hai tac sung luc_20
+  - first:
+      213: 8560684168996694488
+    second: hai tac sung luc_21
+  - first:
+      213: -1982347482655055145
+    second: hai tac sung luc_22
+  - first:
+      213: 6639947992939370718
+    second: hai tac sung luc_23
+  - first:
+      213: -6298906487447550710
+    second: hai tac sung luc_24
+  - first:
+      213: 5263966674497408083
+    second: hai tac sung luc_25
+  - first:
+      213: 6619327971421165499
+    second: hai tac sung luc_26
+  - first:
+      213: 8250711065301205225
+    second: hai tac sung luc_27
+  - first:
+      213: -1801822559721360117
+    second: hai tac sung luc_28
+  - first:
+      213: 2123113780080176476
+    second: hai tac sung luc_29
+  - first:
+      213: -8093081560131876379
+    second: hai tac sung luc_30
+  - first:
+      213: -705636683965387293
+    second: hai tac sung luc_31
+  - first:
+      213: 9114544674039956699
+    second: hai tac sung luc_32
+  - first:
+      213: 8876672488256850160
+    second: hai tac sung luc_33
+  - first:
+      213: 2292761042357876299
+    second: hai tac sung luc_34
+  - first:
+      213: 4115058454359427441
+    second: hai tac sung luc_35
+  - first:
+      213: 9069874034392114349
+    second: hai tac sung luc_36
+  - first:
+      213: -7195784426864085858
+    second: hai tac sung luc_37
+  - first:
+      213: -3118303349462961986
+    second: hai tac sung luc_38
+  - first:
+      213: -38911098601589134
+    second: hai tac sung luc_39
+  - first:
+      213: -5382572610595227826
+    second: hai tac sung luc_40
+  - first:
+      213: -5760560880588130430
+    second: hai tac sung luc_41
+  - first:
+      213: 5937917581257789919
+    second: hai tac sung luc_42
+  - first:
+      213: -1734647896447641113
+    second: hai tac sung luc_43
+  - first:
+      213: 7474774750471872922
+    second: hai tac sung luc_44
+  - first:
+      213: -5883349625958100945
+    second: hai tac sung luc_45
+  - first:
+      213: 8280836015783801673
+    second: hai tac sung luc_46
+  - first:
+      213: -8504429813302579104
+    second: hai tac sung luc_47
+  - first:
+      213: 2422686198998326385
+    second: hai tac sung luc_48
+  - first:
+      213: -1273267972755903577
+    second: hai tac sung luc_49
+  - first:
+      213: 6325886166488086461
+    second: hai tac sung luc_50
+  - first:
+      213: 3123545645849758120
+    second: hai tac sung luc_51
+  - first:
+      213: -1791199662184064386
+    second: hai tac sung luc_52
+  - first:
+      213: 2843471318891995584
+    second: hai tac sung luc_53
+  - first:
+      213: 671666296854928944
+    second: hai tac sung luc_54
+  - first:
+      213: 1456517920904102715
+    second: hai tac sung luc_55
+  - first:
+      213: 7002554753059209981
+    second: hai tac sung luc_56
+  - first:
+      213: 7606590621538287999
+    second: hai tac sung luc_57
+  - first:
+      213: -5072546683323396767
+    second: hai tac sung luc_58
+  - first:
+      213: 3347399002150631086
+    second: hai tac sung luc_59
+  - first:
+      213: -595731501310136454
+    second: hai tac sung luc_60
+  - first:
+      213: -4828170753005200293
+    second: hai tac sung luc_61
+  - first:
+      213: -3118874392320049509
+    second: hai tac sung luc_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
