@@ -1,22 +1,10 @@
 fileFormatVersion: 2
-guid: 30457baea40a6ee49bde305911d57867
+guid: 502935d816c42e24db83a01d3c9a0fac
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8070720199349683178
-    second: ty le _ 200 %_0
-  - first:
-      213: -7579601283346407392
-    second: ty le _ 200 %_1
-  - first:
-      213: 5031925806851878758
-    second: ty le _ 200 %_2
-  - first:
-      213: 2034083561410490333
-    second: ty le _ 200 %_3
-  - first:
-      213: -2374386622968243581
-    second: ty le _ 200 %_4
+      213: 3610598739861876388
+    second: Layer 2 (2)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -64,7 +52,7 @@ TextureImporter:
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
-  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteBorder: {x: 65, y: 78, z: 101, w: 73}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
@@ -112,111 +100,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ty le _ 200 %_0
+      name: Layer 2 (2)_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 1
-        width: 100
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae3cec3c245f00070800000000000000
-      internalID: 8070720199349683178
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ty le _ 200 %_1
-      rect:
-        serializedVersion: 2
-        x: 108
         y: 0
-        width: 87
-        height: 76
+        width: 976
+        height: 712
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 020ea0f8ac8dfc690800000000000000
-      internalID: -7579601283346407392
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ty le _ 200 %_2
-      rect:
-        serializedVersion: 2
-        x: 207
-        y: 1
-        width: 33
-        height: 57
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 66fe68d6cddf4d540800000000000000
-      internalID: 5031925806851878758
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ty le _ 200 %_3
-      rect:
-        serializedVersion: 2
-        x: 247
-        y: 0
-        width: 142
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ddf6559d8348a3c10800000000000000
-      internalID: 2034083561410490333
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ty le _ 200 %_4
-      rect:
-        serializedVersion: 2
-        x: 397
-        y: 0
-        width: 78
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 38ad98a42fb7c0fd0800000000000000
-      internalID: -2374386622968243581
+      spriteID: 4aea0f39c6c6b1230800000000000000
+      internalID: 3610598739861876388
       vertices: []
       indices: 
       edges: []
@@ -226,7 +126,7 @@ TextureImporter:
     physicsShape: []
     bones: []
     spriteID: 5e97eb03825dee720800000000000000
-    internalID: 0
+    internalID: 1537655665
     vertices: []
     indices: 
     edges: []
@@ -235,11 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ty le _ 200 %_0: 8070720199349683178
-      ty le _ 200 %_1: -7579601283346407392
-      ty le _ 200 %_2: 5031925806851878758
-      ty le _ 200 %_3: 2034083561410490333
-      ty le _ 200 %_4: -2374386622968243581
+      Layer 2 (2)_0: 3610598739861876388
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -62,8 +62,11 @@ namespace UIScripts.UIWindow
         [Header("FrameUpgrageStone")]
         public ItemSlot _Stone;
         public ItemSlot _StoneNew;
+        public GameObject _parenStone;
+        public GameObject _parenStoneNew;
         [Header("FramePunchingEquipment")]
         public ItemSlot _itemPunchingEquipment;
+        public GameObject _ParentPuching;
         [Header("FrameGemStone")]
         public ItemSlot _itemGemStone;
         public ItemSlot _GemStone;
@@ -165,7 +168,7 @@ namespace UIScripts.UIWindow
             }
 
             // Kiểm tra lại itemBag để thêm item mới nếu chưa hiển thị
-           /* foreach (var item in itemBag)
+            foreach (var item in itemBag)
             {
                 bool inUpgrade = _listitemUpGradeShow.Contains(item);
                 bool inOther = _listitemOtherShow.Contains(item);
@@ -237,10 +240,10 @@ namespace UIScripts.UIWindow
                         slot.gameObject.SetActive(true);
                         upgrade.gameObject.SetActive(true);
                         _listItemSlototherShow.Add(slot);
-                       
+
                     }
                 }
-            }*/
+            }
         }
 
         public void Create()
@@ -270,7 +273,7 @@ namespace UIScripts.UIWindow
                         }
                         break;
                     case TypeUpgarade.FramePunchingEquipment:
-                        if (type >= 1 && type <= 6)
+                        if (typeBody >= 1 && typeBody <= 6)
                         {
                             _listitemUpGradeShow.Add(data);
                         }
@@ -912,7 +915,7 @@ namespace UIScripts.UIWindow
                     Destroy(_itemPunchingEquipment.ItemBase.gameObject);
                 }
             }
-            var newItemUI = Instantiate(_itemUpgradePre, _itemPunchingEquipment.transform);
+            var newItemUI = Instantiate(_itemUpgradePre, _ParentPuching.transform);
             newItemUI._item = item;
             /* newItemUI._textInfo.text = $"{item._quantity}";
              newItemUI._textInfo.gameObject.SetActive(true);*/

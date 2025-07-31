@@ -1099,9 +1099,9 @@ public partial class GameServer
                 {
                     try
                     {
-                        _gameData._DataMain._yen = message.readInt();//yen
-                        _gameData._DataMain._luongKhoa = message.readInt();//xu
-                        _gameData._DataMain._luong = message.readInt();//luong
+                        _gameData._DataMain._yen = message.readLong();//yen
+                        _gameData._DataMain._luongKhoa = message.readLong();//xu
+                        _gameData._DataMain._luong = message.readLong();//luong
                         _gameEvent.Trigger(ListEvent.Currency.ToString());
                     }
                     catch (Exception ex)
@@ -1889,19 +1889,24 @@ public partial class GameServer
     {
         try
         {
-            int indexquai = message.readSByte();//indexquai
-            long hp = message.readInt();//hpcon  int
-            long damage = message.readInt();// damage   int            
-            bool iscrit = message.readBool();//chimang          
-            MainLog.LogError($"Nhận quái Index: ", $"{indexquai}", ReadColor.Yellow);
-            EnemyTakeDamage enemyTakeDamage = new EnemyTakeDamage()
+            int countEnemy=message.readByte();
+            for(int i = 0; i < countEnemy; i++)
             {
-                _index = indexquai,
-                _hp = hp,
-                _damage = damage,             
-                _iscrit = iscrit,             
-            };
-            _gameEvent.Trigger<EnemyTakeDamage>(EnemyEvent.EnemyTakeDamage.ToString(), enemyTakeDamage);
+                int indexquai = message.readSByte();//indexquai
+                bool iscrit = message.readBool();//chimang          
+                long damage = message.readInt();// damage   int            
+                long hp = message.readInt();//hpcon  int
+                MainLog.LogError($"Nhận quái Index: ", $"{indexquai}", ReadColor.Yellow);
+                EnemyTakeDamage enemyTakeDamage = new EnemyTakeDamage()
+                {
+                    _index = indexquai,
+                    _hp = hp,
+                    _damage = damage,
+                    _iscrit = iscrit,
+                };
+                _gameEvent.Trigger<EnemyTakeDamage>(EnemyEvent.EnemyTakeDamage.ToString(), enemyTakeDamage);
+            }
+            
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
 
@@ -1910,8 +1915,13 @@ public partial class GameServer
     {
         try
         {
-            int index = message.readSByte();//index quai
-            _gameEvent.Trigger<int>(EnemyEvent.EnemyDead.ToString(), index);
+            int countEnemy=message.readByte();
+            for(int i = 0; i < countEnemy; i++)
+            {
+                int index = message.readSByte();//index quai
+                _gameEvent.Trigger<int>(EnemyEvent.EnemyDead.ToString(), index);
+            }
+           
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
     }

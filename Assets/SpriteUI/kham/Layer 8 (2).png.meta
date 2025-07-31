@@ -1,22 +1,10 @@
 fileFormatVersion: 2
-guid: 6177ff25e669afc4aadf162919a4b946
+guid: 44f767caaba591f488f2aabf7f7708ae
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4291514703604460576
-    second: 80_15_0
-  - first:
-      213: -8496759266644150466
-    second: 80_15_1
-  - first:
-      213: 1425586067469913408
-    second: 80_15_2
-  - first:
-      213: 4111264840854235596
-    second: 80_15_3
-  - first:
-      213: -3072168241716030317
-    second: 80_15_4
+      213: -4662638493299768128
+    second: Layer 8 (2)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -58,9 +46,9 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -112,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 80_15_0
+      name: Layer 8 (2)_0
       rect:
         serializedVersion: 2
-        x: 257
-        y: 13
-        width: 22
-        height: 32
+        x: 2
+        y: 0
+        width: 930
+        height: 20
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -127,96 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 02ca5b0b2e58e8b30800000000000000
-      internalID: 4291514703604460576
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 80_15_1
-      rect:
-        serializedVersion: 2
-        x: 280
-        y: 13
-        width: 22
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e37baa9f672751a80800000000000000
-      internalID: -8496759266644150466
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 80_15_2
-      rect:
-        serializedVersion: 2
-        x: 302
-        y: 11
-        width: 18
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 04d4a4ca9f2b8c310800000000000000
-      internalID: 1425586067469913408
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 80_15_3
-      rect:
-        serializedVersion: 2
-        x: 322
-        y: 13
-        width: 12
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cc96ba027952e0930800000000000000
-      internalID: 4111264840854235596
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 80_15_4
-      rect:
-        serializedVersion: 2
-        x: 341
-        y: 13
-        width: 21
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 394974ed2477d55d0800000000000000
-      internalID: -3072168241716030317
+      spriteID: 0c40eca7efafa4fb0800000000000000
+      internalID: -4662638493299768128
       vertices: []
       indices: 
       edges: []
@@ -225,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -235,11 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      80_15_0: 4291514703604460576
-      80_15_1: -8496759266644150466
-      80_15_2: 1425586067469913408
-      80_15_3: 4111264840854235596
-      80_15_4: -3072168241716030317
+      Layer 8 (2)_0: -4662638493299768128
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

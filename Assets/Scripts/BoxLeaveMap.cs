@@ -41,7 +41,7 @@ public class BoxLeaveMap : MonoBehaviour {
             float x = Mathf.Abs(transform.position.x - GameController.Instance._mainCharacter.transform.position.x);
             float y = Mathf.Abs(transform.position.y - GameController.Instance._mainCharacter.transform.position.y);
             Debug.Log("x" + x + "y" + y);
-            if (x < 0.5f&& y<0.5f)
+            if (x < 0.5f&& y<2f)
             {
                 GameServer.gI().OnSendCharMove(1,transform.position,1);
                 GameServer.gI().RequestChangeMap();
@@ -51,7 +51,7 @@ public class BoxLeaveMap : MonoBehaviour {
     public void Onload(string name, int x) {
         _namemap = name;    
         _textMeshPro.text = name.ToUpper();
-        
+        pos = x;
     }
 
     public void LeaveMap()
@@ -59,7 +59,7 @@ public class BoxLeaveMap : MonoBehaviour {
         if (player is null) return;
         float x = Mathf.Abs(player.transform.position.x - transform.position.x);
         float y = Mathf.Abs(player.transform.position.y - transform.position.y);
-        if (x <= 7 && y <= 7)
+        if (x <= 2 && y <= 2)
         {
             switch (GameController.Instance._idMap)
             {
@@ -79,12 +79,12 @@ public class BoxLeaveMap : MonoBehaviour {
         if (isSpecial)
         {
             distanx = 10.4f;
-            distany = 0.4f;
+            distany = 0.5f;
         }
         else
         {
             distanx = 0.5f;
-            distany = 0.4f;
+            distany = 0.5f;
         }
 
         if (x <= distanx && y <= distany && player.activeInHierarchy)

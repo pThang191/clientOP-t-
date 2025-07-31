@@ -134,7 +134,16 @@ namespace UIScripts.Items
                                 GameServer.gI().ThrowItem((short)Item._indexUI, 0);
                                 uIShowItem.CloseMe();
 
-                            });                        
+                            });
+                            ButtonItem item2 = uIShowItem.CreateButtonItem();
+                            item2.text.text = "Bán";
+                            item2.button.onClick.AddListener(() =>
+                            {
+                                GameServer.gI().SellItem(0, 1, (short)Item._indexUI);
+                                uIShowItem.CloseMe();
+
+                            });
+
                         }
                         if (uIManager._UiWindowCurrent.WindowType == WindowType.UI_Upgrade)
                         {

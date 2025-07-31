@@ -1,28 +1,19 @@
 fileFormatVersion: 2
-guid: be8adc64a5244b24ca6a152dd6a3d672
+guid: 1acdedfc26a6d2742b53a665e419b188
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5968257032333077503
-    second: "Trang b\u1ECB_0"
+      213: 6733486307547285592
+    second: dragon4 (1)_0
   - first:
-      213: -4326364388297281379
-    second: "Trang b\u1ECB_1"
+      213: 3098299322792011086
+    second: dragon4 (1)_1
   - first:
-      213: 7822684739765200249
-    second: "Trang b\u1ECB_2"
+      213: 1590994041055937772
+    second: dragon4 (1)_2
   - first:
-      213: -549372432669490566
-    second: "Trang b\u1ECB_3"
-  - first:
-      213: 50815738769533084
-    second: "Trang b\u1ECB_4"
-  - first:
-      213: 2711442452122211299
-    second: "Trang b\u1ECB_5"
-  - first:
-      213: -7241121392507415779
-    second: "Trang b\u1ECB_6"
+      213: -873341562535790493
+    second: dragon4 (1)_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -64,9 +55,9 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -118,13 +109,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Trang b\u1ECB_0"
+      name: dragon4 (1)_0
       rect:
         serializedVersion: 2
-        x: 167
-        y: 2
-        width: 11
-        height: 54
+        x: 267
+        y: 784
+        width: 257
+        height: 161
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -133,20 +124,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ffba074562283d250800000000000000
-      internalID: 5968257032333077503
+      spriteID: 85800550f16227d50800000000000000
+      internalID: 6733486307547285592
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Trang b\u1ECB_1"
+      name: dragon4 (1)_1
       rect:
         serializedVersion: 2
-        x: 197
-        y: 2
-        width: 27
-        height: 50
+        x: 66
+        y: 350
+        width: 190
+        height: 137
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -155,20 +146,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d90f3aac28aa5f3c0800000000000000
-      internalID: -4326364388297281379
+      spriteID: e45e9de81de5ffa20800000000000000
+      internalID: 3098299322792011086
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Trang b\u1ECB_2"
+      name: dragon4 (1)_2
       rect:
         serializedVersion: 2
-        x: 225
-        y: 1
-        width: 40
-        height: 51
+        x: 312
+        y: 279
+        width: 220
+        height: 215
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -177,20 +168,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 975e29f0352cf8c60800000000000000
-      internalID: 7822684739765200249
+      spriteID: ce407e0a6a8541610800000000000000
+      internalID: 1590994041055937772
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Trang b\u1ECB_3"
+      name: dragon4 (1)_3
       rect:
         serializedVersion: 2
-        x: 275
-        y: 2
-        width: 44
-        height: 50
+        x: 595
+        y: 167
+        width: 194
+        height: 333
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -199,74 +190,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a72c755eeac3068f0800000000000000
-      internalID: -549372432669490566
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Trang b\u1ECB_4"
-      rect:
-        serializedVersion: 2
-        x: 327
-        y: 0
-        width: 46
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c986b5a25a884b000800000000000000
-      internalID: 50815738769533084
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Trang b\u1ECB_5"
-      rect:
-        serializedVersion: 2
-        x: 405
-        y: 1
-        width: 48
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3e398ab5b8af0a520800000000000000
-      internalID: 2711442452122211299
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Trang b\u1ECB_6"
-      rect:
-        serializedVersion: 2
-        x: 461
-        y: 2
-        width: 11
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d131d18657e528b90800000000000000
-      internalID: -7241121392507415779
+      spriteID: 368387dd97441e3f0800000000000000
+      internalID: -873341562535790493
       vertices: []
       indices: 
       edges: []
@@ -275,7 +200,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -285,13 +210,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Trang b\u1ECB_0": 5968257032333077503
-      "Trang b\u1ECB_1": -4326364388297281379
-      "Trang b\u1ECB_2": 7822684739765200249
-      "Trang b\u1ECB_3": -549372432669490566
-      "Trang b\u1ECB_4": 50815738769533084
-      "Trang b\u1ECB_5": 2711442452122211299
-      "Trang b\u1ECB_6": -7241121392507415779
+      dragon4 (1)_0: 6733486307547285592
+      dragon4 (1)_1: 3098299322792011086
+      dragon4 (1)_2: 1590994041055937772
+      dragon4 (1)_3: -873341562535790493
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

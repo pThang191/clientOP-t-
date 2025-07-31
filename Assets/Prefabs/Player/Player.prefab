@@ -654,7 +654,7 @@ MonoBehaviour:
   physicsMovementRelativeTo: {fileID: 0}
   updateTiming: 1
   unscaledTime: 0
-  _animationName: default/PlayerIdle
+  _animationName: Default/PlayerIdle
   loop: 1
   timeScale: 1
 --- !u!33 &1714054303189559389

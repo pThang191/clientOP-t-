@@ -232,7 +232,7 @@ namespace UIScripts.UIWindow
         public override void Open()
         {
             base.Open();
-            UIManager.Instance.SettranformUIInventory(_viewShop);
+            //UIManager.Instance.SettranformUIInventory(_viewShop);
             //OnTabClicked(_listButtonShop[0]);
         }
 

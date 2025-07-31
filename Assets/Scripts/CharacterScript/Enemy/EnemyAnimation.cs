@@ -50,6 +50,7 @@ namespace CharacterScript.Enemy
                 _skeletonAnimation.AnimationState.Event -= HandleSpineEvent;
                 _skeletonAnimation.AnimationState.Complete -= HandleSpineComplete;
                 _skeletonAnimation.AnimationState.Start -= HandleSpineStart;
+                _skeletonDataAsset=null;
             }
         }
         public async void OnLoad()

@@ -165,7 +165,7 @@ namespace UIScripts.UIHUD
                     GameServer.gI().ChangeTypePK(GameData.Instance._DataMain._typePK == -1 ? 1 : -1);
 
                 });
-                _buttonPK.GetComponentInChildren<TextMeshProUGUI>().text=GameData.Instance._DataMain.textPK;
+               // _buttonPK.GetComponentInChildren<TextMeshProUGUI>().text=GameData.Instance._DataMain.textPK;
 
                 HideTogger();
                 InitValue();

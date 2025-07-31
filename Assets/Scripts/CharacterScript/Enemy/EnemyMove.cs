@@ -31,7 +31,7 @@ namespace CharacterScript.Enemy
             _pointMove[2] = transform.position + new Vector3(0, 1, 0);
             _pointMove[3] = transform.position - new Vector3(0, 1, 0);
             _EnemyRotate.transform.localScale = Vector3.one;
-            _isRight = !(_Enemy._enemyData._idEnemy is 15 or 17 or 18 or 19 or 13);
+            _isRight = false;
             _currentPoint = Random.Range(0, _pointMove.Length);
          
         }
