@@ -7,6 +7,7 @@ using UIScripts.SystemUI;
 using Sirenix.OdinInspector;
 using UnityEngine.UI;
 using UIScripts.UIOverlay;
+using Spine.Unity;
 public class BoxLeaveMap : MonoBehaviour {
     [ShowInInspector,ReadOnly] private string _namemap;
     public TextMeshProUGUI _textMeshPro;  
@@ -17,7 +18,8 @@ public class BoxLeaveMap : MonoBehaviour {
     float distany;
     public bool isSpecial;
     public int pos;
-
+    public SkeletonAnimation skeletonAnimation;
+    public SkeletonDataAsset SkeletonDataAsset;
 
     private  void Update()
     {
@@ -41,7 +43,7 @@ public class BoxLeaveMap : MonoBehaviour {
             float x = Mathf.Abs(transform.position.x - GameController.Instance._mainCharacter.transform.position.x);
             float y = Mathf.Abs(transform.position.y - GameController.Instance._mainCharacter.transform.position.y);
             Debug.Log("x" + x + "y" + y);
-            if (x < 0.5f&& y<2f)
+            if (x < 0.5f&& y<0.5f)
             {
                 GameServer.gI().OnSendCharMove(1,transform.position,1);
                 GameServer.gI().RequestChangeMap();

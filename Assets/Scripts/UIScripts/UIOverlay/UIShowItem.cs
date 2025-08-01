@@ -274,22 +274,21 @@ namespace UIScripts.UIOverlay
 
             var sb = _sb;
             int level = item.FindLevelItem();
-            sb.AppendLine(ColorWrap(item._template._name + (level > 0 ? $" +{level}" : ""), ReadColor.BrownDark));
-            sb.AppendLine($"Mô Tả: {ColorWrap(item._template._description, ReadColor.Blue)}");
-            sb.AppendLine(item._isLock ? ColorWrap("Đã Khóa", ReadColor.Red) : ColorWrap("Không Khóa", ReadColor.Green));
-
-            string levelColor = GameData.Instance._DataMain._level < item._template._level ? ReadColor.Red : ReadColor.Green;
+            sb.AppendLine(ColorWrap(item._template._name + (level > 0 ? $" +{level}" : ""), ReadColor.Red));          
+            sb.AppendLine($"Mô Tả: {ColorWrap(item._template._description, ReadColor.Black)}");         
+            string levelColor = GameData.Instance._DataMain._level < item._template._level ? ReadColor.Black : ReadColor.Black;
+           
             sb.AppendLine(ColorWrap($"Yêu Cầu Trình Độ Cấp: {item._template._level}", levelColor));
 
-           /* if (item._buyYen > 0)
-                sb.AppendLine(ColorWrap($"Giá: {item._buyYen:N0} Vàng", GameData.Instance._DataMain._yen >= item._buyYen ? ReadColor.Green : ReadColor.Red));
-            if (item._buyLuongKhoa > 0)
-                sb.AppendLine(ColorWrap($"Giá: {item._buyLuongKhoa:N0} Bery Khóa ", GameData.Instance._DataMain._luongKhoa >= item._buyLuongKhoa ? ReadColor.Green : ReadColor.Red));
-            if (item._buyLuong > 0)
-                sb.AppendLine(ColorWrap($"Giá: {item._buyLuong:N0} Bery", GameData.Instance._DataMain._luong >= item._buyLuong ? ReadColor.Green : ReadColor.Red));
-*/
-           /* if (item._element != 0)
-                sb.AppendLine($"Hệ: {GetElementNameColored(item._element)}");*/
+            /* if (item._buyYen > 0)
+                 sb.AppendLine(ColorWrap($"Giá: {item._buyYen:N0} Vàng", GameData.Instance._DataMain._yen >= item._buyYen ? ReadColor.Green : ReadColor.Red));
+             if (item._buyLuongKhoa > 0)
+                 sb.AppendLine(ColorWrap($"Giá: {item._buyLuongKhoa:N0} Bery Khóa ", GameData.Instance._DataMain._luongKhoa >= item._buyLuongKhoa ? ReadColor.Green : ReadColor.Red));
+             if (item._buyLuong > 0)
+                 sb.AppendLine(ColorWrap($"Giá: {item._buyLuong:N0} Bery", GameData.Instance._DataMain._luong >= item._buyLuong ? ReadColor.Green : ReadColor.Red));
+ */
+            /* if (item._element != 0)
+                 sb.AppendLine($"Hệ: {GetElementNameColored(item._element)}");*/
 
             if (item._itemOption != null && item._itemOption.Length > 0)
             {
@@ -306,10 +305,10 @@ namespace UIScripts.UIOverlay
                         }
                         continue;
                     }
-                    string name = option._optionTemplate.name.Replace("#", option._param.ToString());
-                    string color = option._active == 1 ? ReadColor.Blue : ReadColor.Blue;
+                    string name = $"- {option._optionTemplate.name.Replace("#", option._param.ToString())}";
+                    string color = option._active == 1 ? ReadColor.PastelGreen : ReadColor.PastelGreen;
                     //string color = option._active == 1 ? ReadColor.Blue : ReadColor.WhiteFade;
-                    sb.AppendLine($"- {ColorWrap(name, color)}");
+                    sb.AppendLine($" {ColorWrap(name, color)}");
                    /* if (option._type is 1 or 2 or 3)
                         sb.AppendLine($"{ColorWrap(name, ReadColor.Black)}:");
                     else

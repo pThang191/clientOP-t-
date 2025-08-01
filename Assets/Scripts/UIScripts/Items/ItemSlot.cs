@@ -104,7 +104,7 @@ namespace UIScripts.Items
         }
         public async void SeletecMe()
         {
-            if(typeItemSlot != TypeItemSlot.Shop)
+            if(typeItemSlot is not TypeItemSlot.Shop && typeItemSlot is not TypeItemSlot.Upgrade)
             {
                 uIManager.SelectUI(rectTransform);
 

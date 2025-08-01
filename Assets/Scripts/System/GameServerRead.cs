@@ -194,7 +194,7 @@ public partial class GameServer
                         if (!GameController.HasInstance) return;
                         _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
                         _gameEvent.Trigger(ListEvent.UpdateInfoPlayer.ToString());
-                        CharacterPlayer characterPlayer= GameController.Instance._mainCharacter;
+                        CharacterPlayer characterPlayer = GameController.Instance._mainCharacter;
                         if (characterPlayer != null)
                         {
                             characterPlayer.PlusExp(exp);
@@ -491,10 +491,65 @@ public partial class GameServer
                 {
 
                 }
-            break;
+                break;
+            case 83:
+                {
+
+                    GetItemUpgrade(message);
+                }
+                break;
 
         }
     }
+    #region
+    private void GetItemUpgrade(Message message)
+    {
+        try
+        {
+            int type= message.readByte();
+            switch (type)
+            {
+                case 0:
+                    {
+                        int beri = message.readInt();
+                        float rate12 = message.readFloat();
+                        int idStone = message.readShort();
+                        string namestone = message.readUTF();
+                        int quantity = message.readInt();
+                        Debug.Log("70:" + idStone);
+                        UIUpgarde UIM = UIManager.Instance.Get<UIUpgarde>(WindowType.UI_Upgrade);
+                        UIM.SetRateUpgradeItem(rate12, beri, idStone, quantity, namestone);
+                    }
+                   
+                    break;
+                case 1:
+                    {
+                        int gold = message.readInt();
+                        float rate = message.readFloat();
+                        UIUpgarde UIM = UIManager.Instance.Get<UIUpgarde>(WindowType.UI_Upgrade);
+                        UIM.SetInfoPuching(gold, rate);
+                        
+                    }
+                    
+                    break;
+                case 2:
+                    {
+                        int gold = message.readInt();
+                        float rate = message.readFloat();
+                        int soluong=message.readInt();
+                        UIUpgarde UIM = UIManager.Instance.Get<UIUpgarde>(WindowType.UI_Upgrade);
+                        UIM.SetInfoStone2(gold, rate, soluong);
+                        
+                    }
+                   
+                    break;
+            }
+        }catch(Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command}", ex.ToString(), ReadColor.Yellow);
+        }
+    }
+    #endregion
     #endregion
     private void ChangeTypePK(Message message)
     {
@@ -536,7 +591,7 @@ public partial class GameServer
                             characterPlayer.SetNameColor(ReadColor.Red);
                         }
                     }
-                   
+
                 }
             }
 
@@ -552,7 +607,7 @@ public partial class GameServer
     {
         try
         {
-           
+
 
         }
         catch (Exception ex)
@@ -560,7 +615,7 @@ public partial class GameServer
             MainLog.LogError($"Xuất Hiện lỗi {message.Command}", ex.ToString(), ReadColor.Yellow);
 
         }
-        
+
     }
     #endregion
     #region GetFriend
@@ -599,7 +654,7 @@ public partial class GameServer
                     {
                         if (isonline)
                         {
-                           
+
                             var data = uIMessage.dataMessages.FirstOrDefault(x => x.id == uIMessage._idPlayerSend);
                             if (data != null)
                             {
@@ -691,14 +746,14 @@ public partial class GameServer
                     {
                         messageChat.IsInviteParty = false;
                         _Uimanager.Get<UIMessage>(WindowType.UI_Message).SetMessagePartyChat(messageChat);
-                       
+
                     }
                     if (type == 2 && _gameData._DataMain._roleInParty == 0)
                     {
                         messageChat.IsInviteParty = true;
                         _Uimanager.Get<UIMessage>(WindowType.UI_Message).SetMessagePartyChat(messageChat);
                         _Uimanager.Get<UIConfirm>(WindowType.UI_Confirm).SetConfirm2(messageChat.text, 0, messageChat.id);
-                        
+
                     }
                 }
 
@@ -741,7 +796,7 @@ public partial class GameServer
         charData._originDef = message.readShort();//OriginalDefence
         charData._originCrit = message.readShort();//OriginalCrit
         charData._mounthid = message.readShort();//MountId 
-        charData._Speed = message.readByte();         
+        charData._Speed = message.readByte();
         charData._hair = message.readByte();//hair
         sbyte countAll = message.readSByte();//so do          
         for (int i = 0; i < countAll; i++)
@@ -765,7 +820,7 @@ public partial class GameServer
                 items._itemOption = new ItemOption[count1];
                 for (int j = 0; j < count1; j++)
                 {
-                    ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(),  message.readSByte(), message.readSByte(), message.readSByte());
+                    ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readSByte(), message.readSByte());
                     items._itemOption[j] = itemOption;
                 }
                 items._template._level = message.readByte();//level              
@@ -792,7 +847,7 @@ public partial class GameServer
     {
         int type = message.readSByte();//0 thatbai 1 thanhcong
         string info = message.readUTF();
-        MainLog.Log($"case 71 nhận: {type}", info, ReadColor.Blue);        
+        MainLog.Log($"case 71 nhận: {type}", info, ReadColor.Blue);
         switch (type)
         {
             case 0:
@@ -800,7 +855,7 @@ public partial class GameServer
                 {
                     _gameEvent.Trigger(ListEvent.Noti.ToString(), info);
                     UIUpgarde uIUpgarde = _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade);
-                    
+
                 }
                 break;
             case 1:
@@ -809,7 +864,7 @@ public partial class GameServer
 
                     _gameEvent.Trigger(ListEvent.Noti.ToString(), info);
                     UIUpgarde uIUpgarde = _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade);
-                    
+
                 }
                 break;
             case 2:
@@ -842,11 +897,11 @@ public partial class GameServer
                 uIUpgarde.Set(TypeUpgarade.FramePunchingEquipment, title, type);
                 uIUpgarde.OpenMe();
                 break;
-            case 2 :
+            case 2:
                 uIUpgarde.Set(TypeUpgarade.FrameUpgrageStone, title, type);
                 uIUpgarde.OpenMe();
                 break;
-            case 3 :
+            case 3:
                 uIUpgarde.Set(TypeUpgarade.FrameGemStone, title, type);
                 uIUpgarde.OpenMe();
                 break;
@@ -863,7 +918,7 @@ public partial class GameServer
             Debug.Log("dddd" + type1);
             switch (type1)
             {
-                case 0 or 1:
+                case 0 or 2:
                     {
                         Item item = new Item();
                         item._itemId = message.readShort();//id item
@@ -875,16 +930,18 @@ public partial class GameServer
                         item._template._type = type;
                         item._template.ConvertTypeBody(item._template._type);
                         item._template._strRequire = message.readLong();//require
-                        item._element = message.readShort();//element
+                        Debug.Log("70:" + item._itemId);
                         sbyte count2 = message.readSByte();//countop
                         item._itemOption = new ItemOption[count2];
                         for (int k = 0; k < count2; k++)
                         {
-                            ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readInt(), message.readSByte(), message.readSByte(), message.readSByte());
+                            ItemOption option = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readByte());
                             item._itemOption[k] = option;
                         }
-                        item._template._level = message.readByte();//level
-                        
+                        item._template._level = message.readShort();//level
+                        UIUpgarde UIM = UIManager.Instance.Get<UIUpgarde>(WindowType.UI_Upgrade);
+                        UIM.SetInfoUpgradeItem(item);
+                        UIM.SetInfoStone(item);
                     }
                     break;
             }
@@ -926,7 +983,7 @@ public partial class GameServer
                     int idchartrung = message.readInt();
                     AttackPlayer(idskill, idchartrung);
                 }
-               
+
             }
             byte countBoss = message.readByte();
             Debug.Log("78:Boss" + countBoss);
@@ -1051,7 +1108,7 @@ public partial class GameServer
                 {
                     try
                     {
-                       
+
                         _gameData._DataMain._playerId = message.readInt();//character.Id                      
                         _gameData._DataMain._taskMaint._taskId = message.readSByte();//character.InfoTask.Id
                         _gameData._DataMain._gender = message.readSByte();//character.InfoChar.Gender
@@ -1063,11 +1120,11 @@ public partial class GameServer
                         _gameData._DataMain._namePlayer = message.readUTF();//character.Name
                         _gameData._DataMain._typePK = message.readByte();//character.InfoChar.TypePk                    
                         int count0s = message.readByte();//countSkill
-                        Debug.Log("Skill"+ count0s);
+                        Debug.Log("Skill" + count0s);
                         for (int i = 0; i < count0s; i++)
                         {
                             Skill skillchar = new Skill();
-                            skillchar._Id = (short)message.readInt();                         
+                            skillchar._Id = (short)message.readInt();
                             skillchar._SkillId = (short)message.readInt();
                             skillchar._Point = message.readByte();
                             skillchar._Type = message.readSByte();
@@ -1290,14 +1347,14 @@ public partial class GameServer
                 break;
             case 14:
                 {
-                    _gameData._DataMain._potentialPoint=message.readInt();
-                    _gameData._DataMain._TotalPoint=message.readInt();
-                    _gameData._DataMain._pointDamage=message.readInt();
-                    _gameData._DataMain._pointHP=message.readInt();
-                    _gameData._DataMain._pointMP=message.readInt();
-                    _gameData._DataMain._pointGiap=message.readInt();
-                    _gameData._DataMain._pointXuyenGiap=message.readInt();
-                   
+                    _gameData._DataMain._potentialPoint = message.readInt();
+                    _gameData._DataMain._TotalPoint = message.readInt();
+                    _gameData._DataMain._pointDamage = message.readInt();
+                    _gameData._DataMain._pointHP = message.readInt();
+                    _gameData._DataMain._pointMP = message.readInt();
+                    _gameData._DataMain._pointGiap = message.readInt();
+                    _gameData._DataMain._pointXuyenGiap = message.readInt();
+
                 }
                 break;
             case 15:
@@ -1347,7 +1404,7 @@ public partial class GameServer
     private void LoadCharInfo(Message message)//2
     {
         try
-        {                      
+        {
             _gameData._DataMain._hpFull = message.readInt();//HpFull  
             _gameData._DataMain._mpFull = message.readInt(); // MpFull            
             _gameData._DataMain._damageFull = message.readInt();//DamageFull 
@@ -1356,8 +1413,8 @@ public partial class GameServer
             _gameData._DataMain._DamagecritFull = message.readInt();//CritFull    
             _gameData._DataMain._dodge = message.readShort();//DefenceFull        
             _gameData._DataMain._Precision = message.readShort();//Precision    
-            _gameData._DataMain._hpPerS= message.readInt();
-            _gameData._DataMain._mpPerS= message.readInt();
+            _gameData._DataMain._hpPerS = message.readInt();
+            _gameData._DataMain._mpPerS = message.readInt();
             _gameData._DataMain._penetration = message.readShort();
             _gameData._DataMain._CounterRate = message.readShort();
             _gameData._DataMain._CritDamageReduction = message.readShort();
@@ -1368,10 +1425,10 @@ public partial class GameServer
             _gameData._DataMain._level = message.readByte();
             _gameData._DataMain._expCurent = message.readLong();
             _gameData._DataMain._expToUp = message.readLong();
-            _gameData._DataMain._exp = message.readLong();           
+            _gameData._DataMain._exp = message.readLong();
             _gameData._DataMain._mounthid = message.readShort();
             _gameData._DataMain._parrty._partyID = message.readInt();
-            _gameData._DataMain._Speed= message.readByte();
+            _gameData._DataMain._Speed = message.readByte();
             if (GameController.HasInstance)
             {
                 _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
@@ -1391,7 +1448,7 @@ public partial class GameServer
     private void LoadInfoBody(Message message)
     {
         try
-        {           
+        {
             byte countAll = message.readByte();//so do          
             Debug.Log("Sodo:" + countAll);
             _gameData._DataMain._ListItemBody.Clear();
@@ -1411,7 +1468,7 @@ public partial class GameServer
                     items._template._name = message.readUTF();//name
                     items._template._description = message.readUTF();//des
                     items._template._type = message.readByte();//type
-                    items._template.ConvertTypeBody(items._template._type);                      
+                    items._template.ConvertTypeBody(items._template._type);
                     sbyte count1 = message.readSByte();//count
                     items._itemOption = new ItemOption[count1];
                     for (int j = 0; j < count1; j++)
@@ -1421,9 +1478,9 @@ public partial class GameServer
                     }
                     items._template._level = message.readSByte();//level    byte          
                     _gameData._DataMain._ListItemBody.Add(items);
-                   
+
                 }
-                
+
 
             }
             if (UIManager.HasInstance)
@@ -1501,7 +1558,7 @@ public partial class GameServer
                 item._template._name = message.readUTF();//name
                 item._template._description = message.readUTF();//des                
                 item._template._type = message.readByte();//type ;
-                item._template.ConvertTypeBody(item._template._type);              
+                item._template.ConvertTypeBody(item._template._type);
                 byte count2 = message.readByte();//countop
                 item._itemOption = new ItemOption[count2];
                 for (int k = 0; k < count2; k++)
@@ -1521,10 +1578,10 @@ public partial class GameServer
                     data.UpdateItemShow();
                     data.UpdateItem();
                 }
-               
+
             }
-              
-           
+
+
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
 
@@ -1774,8 +1831,8 @@ public partial class GameServer
         message.readByte(); // Bỏ qua byte đầu
 
         charData._playerId = message.readInt();        // id player
-        charData._hair= message.readByte(); // face 
-        charData._face= message.readByte(); // hair 
+        charData._hair = message.readByte(); // face 
+        charData._face = message.readByte(); // hair 
 
         charData._clan = new Clan();
         charData._clan._ID = message.readShort();      // clanId
@@ -1823,7 +1880,7 @@ public partial class GameServer
         {
             await UniTask.Yield();
         }
-       
+
 
     }
     #endregion
@@ -1847,14 +1904,14 @@ public partial class GameServer
             int idnhanvat56 = message.readInt();
             long hp1 = message.readInt();    //int
             long hpMinus = message.readInt();  //int           
-            bool flag4 = message.readBool();        
+            bool flag4 = message.readBool();
             _charData = _gameData.FindPlayerInMap(idnhanvat56);
             if (!GameController.HasInstance) return;
             if (idnhanvat56 == _gameData._DataMain._playerId)
             {
                 _gameData._DataMain._hp = hp1;
                 _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
-                 
+
             }
             else
             {
@@ -1889,8 +1946,8 @@ public partial class GameServer
     {
         try
         {
-            int countEnemy=message.readByte();
-            for(int i = 0; i < countEnemy; i++)
+            int countEnemy = message.readByte();
+            for (int i = 0; i < countEnemy; i++)
             {
                 int indexquai = message.readSByte();//indexquai
                 bool iscrit = message.readBool();//chimang          
@@ -1906,7 +1963,7 @@ public partial class GameServer
                 };
                 _gameEvent.Trigger<EnemyTakeDamage>(EnemyEvent.EnemyTakeDamage.ToString(), enemyTakeDamage);
             }
-            
+
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
 
@@ -1915,13 +1972,13 @@ public partial class GameServer
     {
         try
         {
-            int countEnemy=message.readByte();
-            for(int i = 0; i < countEnemy; i++)
+            int countEnemy = message.readByte();
+            for (int i = 0; i < countEnemy; i++)
             {
                 int index = message.readSByte();//index quai
                 _gameEvent.Trigger<int>(EnemyEvent.EnemyDead.ToString(), index);
             }
-           
+
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
     }
@@ -2036,7 +2093,7 @@ public partial class GameServer
             {
                 player.ShowText(textchat);
             }
-            
+
 
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
@@ -2109,7 +2166,7 @@ public partial class GameServer
             messageChat.IsInviteParty = false;
             if (!GameController.HasInstance) return;
             _Uimanager.Get<UIMessage>(WindowType.UI_Message).SetMessageWorldChat(messageChat);
-            
+
             _Uimanager.Get<UIWorldChat>(WindowType.UI_WorldChat).SetMessChat(messageChat);
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
@@ -2128,7 +2185,7 @@ public partial class GameServer
             messageChat.role = -1;
             messageChat.IsInviteParty = false;
             _Uimanager.Get<UIMessage>(WindowType.UI_Message).SetMessage(messageChat);
-          
+
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
 
@@ -2197,7 +2254,7 @@ public partial class GameServer
         }
 
 
-       
+
     }
     private void ItemTime(Message message)
     {
@@ -2266,7 +2323,7 @@ public partial class GameServer
         try
         {
             List<Shop> shops = new List<Shop>();
-            int idnpc=message.readByte();
+            int idnpc = message.readByte();
             int type = message.readByte();//type shop
             int cout39 = message.readByte();// số shop con
             Debug.Log("id" + cout39);
@@ -2306,7 +2363,7 @@ public partial class GameServer
                             item._quantityItemTrade = message.readInt();
                             break;
                     }
-                   
+
                     item._isMuaNhieu = message.readBool();//muanhieu                 
                     int countItemOp = message.readByte();//countitemop
 
@@ -2323,7 +2380,7 @@ public partial class GameServer
             }
             if (GameController.HasInstance)
             {
-                
+
                 _gameEvent.Trigger(ListEvent.CreateShop.ToString(), shops);
             }
         }
@@ -2387,7 +2444,7 @@ public partial class GameServer
 
             if (popUpDialogNPC == null)
             {
-                await UIDelaySystem.Delay(2, this); 
+                await UIDelaySystem.Delay(2, this);
                 popUpDialogNPC = _Uimanager.Get<PopUpDialogNPC>(WindowType.UI_PopupNPC);
             }
             if (popUpDialogNPC != null)
@@ -2395,7 +2452,7 @@ public partial class GameServer
                 popUpDialogNPC?.Set(keyValuePairs, npcIDDialog, _Uimanager.SplitByNewline(mainDescription));
                 popUpDialogNPC?.OpenMe();
             }
-               
+
 
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }

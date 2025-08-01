@@ -1,0 +1,15 @@
+skeleton.png
+size:1115,856
+filter:Linear,Linear
+pma:true
+Layer 1 Glow
+bounds:900,409,25,219
+offsets:1,4,27,228
+Layer 1 copy
+bounds:900,188,25,219
+offsets:1,4,27,228
+logo dich chuyen
+bounds:2,2,852,896
+rotate:90
+logo dich chuyen copy
+bounds:900,630,213,224

@@ -88,7 +88,7 @@ namespace UIScripts.UIHUD
         #region MenuButton
         [Header("MenuButton")]
         public RectTransform[] buttons;
-        
+        public Button _ChatArea;
         public Button arrowToggle;
         public Button _buttonMe;
         public Button _buttonSkill;
@@ -103,7 +103,7 @@ namespace UIScripts.UIHUD
         public float duration = 0.3f;
         private Tween currentTween;
         [SerializeField] private RectTransform togglerGroup;
-        [SerializeField] private Vector2 shownPosition = new Vector2(0, 0);
+        [SerializeField] private Vector2 shownPosition = new Vector2(0, 200);
         [SerializeField] private Vector2 hiddenPosition = new Vector2(-500, 0); // Ví dụ: trượt ra trái
         [SerializeField] private float tweenDuration = 0.3f;
         #endregion
@@ -122,7 +122,15 @@ namespace UIScripts.UIHUD
                 GameEvent.Instance.Subscribe<ItemTime>(ListEvent.RemoveItemTime.ToString(), RemoveItemTime);
                 if (!GameData.HasInstance) return;
                 _namePlayer.text = GameData.Instance._DataMain._namePlayer;
-               
+                _ChatArea.onClick.AddListener(() =>
+                {
+                    UIInput uIInput = UIManager.Instance.Get<UIInput>(WindowType.UI_Input);
+                    if (uIInput != null)
+                    {
+                        uIInput.SetTypeInput(TypeInput.ChatZone);
+                        uIInput.OpenMe();
+                    }
+                });
                 _buttonMe.onClick.AddListener(() =>
                 {
                     UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(1);

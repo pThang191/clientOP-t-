@@ -1,0 +1,24 @@
+NPC11.png
+size:542,119
+filter:Linear,Linear
+pma:true
+Layer 19
+bounds:286,18,99,122
+rotate:90
+Leg
+bounds:2,2,115,130
+rotate:90
+arm_L
+bounds:410,5,43,29
+arm_r
+bounds:410,36,49,81
+body
+bounds:461,63,54,79
+rotate:90
+hand_L
+bounds:461,7,54,52
+rotate:90
+head
+bounds:210,2,74,115
+head copy
+bounds:134,2,74,115
