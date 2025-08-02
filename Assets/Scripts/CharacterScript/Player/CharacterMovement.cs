@@ -76,6 +76,11 @@ namespace CharacterScript.Player
                OtherMove();
             }
         }
+        private void OnEnable()
+        {
+            isFall=false;
+            isJumping=false;
+        }
         public void DoUpdate()
         {
 
@@ -509,7 +514,7 @@ namespace CharacterScript.Player
             HandleDirection(moveX);
             Vector2 velocity = rb.linearVelocity;
             velocity.x = moveX * _characterPlayer._CharData._Speed;
-            velocity.y = 0;
+            //velocity.y = 0;
             rb.linearVelocity = velocity;
         }
 

@@ -7,6 +7,7 @@ using CharacterScript.Player;
 using System.Collections.Generic;
 using System.Linq;
 using UIScripts.SystemUI;
+using UIScripts.UIWindow;
 using UnityEngine;
 
 
@@ -20,7 +21,7 @@ public class TargetController : Singleton<TargetController>
     {
         if (_targetNow != null )
         {
-            if (InputUI.Instance.keyDown is KeyCode.Return or KeyCode.KeypadEnter)
+            if (InputUI.Instance.keyDown is KeyCode.Return or KeyCode.KeypadEnter && !UIManager.Instance.IsOpenUI)
             {
                 if(_targetNow is NpcCharacter)
                 {

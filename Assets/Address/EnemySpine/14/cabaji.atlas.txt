@@ -1,0 +1,196 @@
+cabaji.png
+size:1969,299
+filter:Linear,Linear
+pma:true
+Ao choang
+bounds:1655,193,104,176
+rotate:90
+Ao sau
+bounds:860,82,82,156
+rotate:90
+Ban chan L
+bounds:131,2,43,25
+offsets:0,0,43,97
+Ban chan R
+bounds:1893,58,30,29
+offsets:0,0,30,40
+rotate:90
+Ban chan R2
+bounds:84,3,45,24
+Body 12
+bounds:667,82,70,191
+rotate:90
+Body 34
+bounds:571,2,70,192
+rotate:90
+Cang chan L
+bounds:1756,3,28,53
+rotate:90
+Cang chan R
+bounds:1811,7,34,62
+rotate:90
+Cang tay L
+bounds:176,8,41,19
+Cang tay R
+bounds:1919,206,31,36
+Canh tay L
+bounds:1869,246,30,51
+Canh tay R
+bounds:1925,244,31,53
+Dui L
+bounds:1599,269,28,54
+rotate:90
+Dui R
+bounds:1885,198,32,46
+Hand L
+bounds:1900,161,35,35
+Hand L2
+bounds:1893,122,44,32
+Hand L3
+bounds:1833,250,47,34
+rotate:90
+Hand L4
+bounds:1875,5,36,48
+rotate:90
+Hand L5
+bounds:1893,90,30,30
+Hand L6
+bounds:1939,133,33,27
+rotate:90
+Hand R s
+bounds:1399,175,139,89
+Hand R s2
+bounds:1484,16,110,71
+offsets:0,0,110,73
+Hand R s3
+bounds:916,5,114,75
+Hand R s4
+bounds:765,8,149,72
+Hand R1
+bounds:1937,168,27,36
+Hand R2
+bounds:1924,59,29,29
+Hand R3
+bounds:219,2,25,26
+rotate:90
+Hand R4
+bounds:1939,102,29,28
+rotate:90
+Hand R5
+bounds:1925,30,27,28
+rotate:90
+Hand R6
+bounds:1862,156,40,36
+rotate:90
+Hand R7
+bounds:1833,199,50,43
+Hand R8
+bounds:1804,152,56,39
+Hand R9
+bounds:1925,2,26,27
+rotate:90
+Head Attak
+bounds:1132,84,84,111
+rotate:90
+Head Ded
+bounds:1245,87,84,111
+rotate:90
+Head Idle
+bounds:1018,84,84,112
+offsets:1,1,86,113
+rotate:90
+Head L
+bounds:1540,180,86,107
+rotate:90
+Head R
+bounds:1584,92,86,107
+rotate:90
+Head attak 2
+bounds:1358,88,84,111
+rotate:90
+Head hit
+bounds:1371,2,84,111
+rotate:90
+Head idle 2
+bounds:1471,89,84,111
+rotate:90
+Hong
+bounds:1744,95,54,45
+rotate:90
+Khan sau
+bounds:1257,11,112,74
+Khan trc
+bounds:1285,174,112,71
+Knife
+bounds:2,6,80,21
+Layer 32
+bounds:1596,11,79,79
+offsets:0,0,79,80
+Layer 33
+bounds:1693,94,49,55
+Layer 34
+bounds:1756,33,30,60
+Layer 35
+bounds:1677,12,78,77
+rotate:90
+Layer 36
+bounds:1280,247,50,101
+rotate:90
+Layer 45 copy
+bounds:809,216,178,81
+Layer 45-2
+bounds:1165,173,118,57
+Sword
+bounds:1006,170,48,157
+rotate:90
+Sword 2
+bounds:1125,232,65,153
+offsets:0,1,65,154
+rotate:90
+Sword 3
+bounds:1032,7,75,114
+offsets:0,0,77,114
+rotate:90
+Toc mai
+bounds:1148,4,78,107
+rotate:90
+Toc mai 2
+bounds:1791,43,100,106
+Vat ao L
+bounds:1383,266,31,149
+rotate:90
+flash
+bounds:441,148,149,147
+offsets:3,2,153,150
+rotate:90
+ghost
+bounds:1534,268,29,63
+rotate:90
+vf-toigian-1
+bounds:2,29,267,268
+offsets:0,3,281,291
+vf-toigian-2
+bounds:989,220,134,77
+offsets:6,12,140,90
+vf-toigian-3
+bounds:1693,151,109,40
+offsets:0,6,109,46
+vf-toigian-4
+bounds:441,74,224,72
+offsets:1,0,225,72
+vf-toigian-5
+bounds:833,166,171,48
+offsets:3,8,177,56
+vf-toigian-6
+bounds:271,68,229,168
+offsets:7,0,238,191
+rotate:90
+vf-toigian-7
+bounds:271,8,298,58
+offsets:2,5,311,70
+vf-toigian-8
+bounds:590,154,241,50
+offsets:10,0,257,52
+vf-toigian-9
+bounds:590,206,217,91
+offsets:6,0,229,98

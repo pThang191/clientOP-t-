@@ -24,7 +24,7 @@ namespace CharacterScript.Player
             {
                 idskill1 = new List<sbyte>()
             {
-                0,0,0,0,0,0,0,0,0,0
+                0,0,0,0,0
             };
                 for (int i = 0; i < idskill1.Count; i++)
                 {

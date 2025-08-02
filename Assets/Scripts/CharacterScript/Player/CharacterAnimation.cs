@@ -36,6 +36,7 @@ namespace CharacterScript.Player
         private string animationName = string.Empty;
         #endregion
 
+       
 
         void OnDestroy()
         {
@@ -44,10 +45,7 @@ namespace CharacterScript.Player
                 _skeletonAnimation.AnimationState.Event -= HandleSpineEvent;
             }
         }
-        private void Start()
-        {
-
-        }
+      
         public void Init()
         {
             _skeletonAnimation = GetComponent<SkeletonAnimation>();

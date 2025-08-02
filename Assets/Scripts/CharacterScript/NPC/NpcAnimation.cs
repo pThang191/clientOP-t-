@@ -88,14 +88,11 @@ namespace CharacterScript.NPC
             try
             {
                 _animationName = playerAnimationState.ToString();
-                if (_currentStatus != _animationName)
+                _currentStatus = _animationName;
+                if (_skeletonAnimation.skeleton.Data.FindAnimation(_animationName) != null)
                 {
-                    _currentStatus = _animationName;
-                    if (_skeletonAnimation.skeleton.Data.FindAnimation(_animationName) != null)
-                    {
-                        _skeletonAnimation.AnimationState.SetAnimation(t, _animationName, loop);
-                        _skeletonAnimation.timeScale = timescale;
-                    }
+                    _skeletonAnimation.AnimationState.SetAnimation(t, _animationName, loop);
+                    _skeletonAnimation.timeScale = timescale;
                 }
             }
             catch (Exception ex)
@@ -109,7 +106,7 @@ namespace CharacterScript.NPC
         #endregion
         private async void OnDisable()
         {
-             AddressablesManager.Instance.ReleaseAsset($"N{_npcCharacter._npcData._npcId}");
+            
         }
     }
 }
