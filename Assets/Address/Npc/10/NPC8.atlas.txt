@@ -1,0 +1,26 @@
+NPC8.png
+size:327,170
+filter:Linear,Linear
+pma:true
+Layer 1
+bounds:148,8,65,76
+rotate:90
+Leg_L
+bounds:276,23,42,53
+Leg_R
+bounds:2,2,32,58
+rotate:90
+arm_L
+bounds:226,7,48,66
+arm_R
+bounds:68,16,57,78
+rotate:90
+body
+bounds:2,36,64,132
+offsets:0,1,64,133
+head
+bounds:68,75,92,93
+head2
+bounds:162,75,92,93
+toc
+bounds:256,78,69,90

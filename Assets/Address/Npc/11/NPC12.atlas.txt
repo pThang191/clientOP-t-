@@ -1,0 +1,20 @@
+NPC12.png
+size:359,320
+filter:Linear,Linear
+pma:true
+arm_L
+bounds:239,6,80,74
+arm_R
+bounds:266,201,87,117
+body
+bounds:2,39,144,279
+hand_L
+bounds:266,105,91,94
+hand_R
+bounds:148,2,89,78
+head
+bounds:148,82,117,116
+rotate:90
+head copy
+bounds:148,201,117,116
+rotate:90

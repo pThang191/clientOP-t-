@@ -661,12 +661,6 @@ MonoBehaviour:
   _mainCamera: {fileID: 0}
   _rootPosCamera: {x: 0, y: 0}
   parallaxObjects:
-  - obj: {fileID: 3982171573849601257}
-    rootLayout: {x: 0, y: 0, z: 0}
-    offsetCamera: {x: 0, y: 0}
-    offsetLayout: {x: 0, y: 0, z: 0}
-    parallaxX: 0.2
-    parallaxY: 0.1
   - obj: {fileID: 6416314435707266575}
     rootLayout: {x: 0, y: 0, z: 0}
     offsetCamera: {x: 0, y: 0}
@@ -679,6 +673,12 @@ MonoBehaviour:
     offsetLayout: {x: 0, y: 0, z: 0}
     parallaxX: 0.5
     parallaxY: 0.2
+  - obj: {fileID: 3982171573849601257}
+    rootLayout: {x: 0, y: 0, z: 0}
+    offsetCamera: {x: 0, y: 0}
+    offsetLayout: {x: 0, y: 0, z: 0}
+    parallaxX: 0.05
+    parallaxY: 0
 --- !u!1 &2348689262349167583
 GameObject:
   m_ObjectHideFlags: 0

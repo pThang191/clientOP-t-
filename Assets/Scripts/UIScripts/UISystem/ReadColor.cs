@@ -53,6 +53,9 @@ namespace UIScripts.SystemUI
         public static readonly string Turquoise = "#40E0D0"; // Xanh ngọc
         public static readonly string Coral = "#FF7F50";     // Cam hồng
         public static readonly string Tomato = "#FF6347";    // Đỏ cà chua 
+        public static readonly string Tomato1 = "#72520C";    // Đỏ cà chua 
+                                                              //Ma mau  1B7915
+        public static readonly string NameTB = "#1B7915";
         public static Color FromHex(string hex)
         {
             Color color;
