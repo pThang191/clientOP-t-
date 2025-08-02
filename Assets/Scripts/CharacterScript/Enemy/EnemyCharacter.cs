@@ -36,8 +36,8 @@ namespace CharacterScript.Enemy
         [SerializeField] private GameObject vfxElite;
         [SerializeField] private GameObject vfxBoss;
         [SerializeField] private GameObject _arrow;
-        [SerializeField] private Slider _healthBar;
-        [SerializeField] private Image _iconElemen;
+         public Slider _healthBar;
+        public RectTransform _rec;
         #endregion
         #region Character method
         public void Attack(Character target)
@@ -95,26 +95,19 @@ namespace CharacterScript.Enemy
                
             }
         }
-        private void LoadIconElement(int id)
-        {
-            if (id > 0)
-            {
-                _iconElemen.sprite = Resources.Load<Sprite>("Enemy/" + id);
-                _iconElemen.gameObject.SetActive(true);
-            }
-            else
-            {
-                _iconElemen.gameObject.SetActive(false);
-            }
-        }
+      
         public override void Init()
         {
             base.Init();
+            if (LoadData.GetEnemyBulletInfo(5, out var fireOffset, out var bulletId, out var pos))
+            {
+                _rec.localPosition = pos;
+            }
             transform.position = new Vector2(_enemyData._xEnemy, _enemyData._yEnemy);
-            _enemyAnimation.OnLoad();
-            LoadIconElement(_enemyData._chakra);
+            _enemyAnimation.OnLoad();        
             SetHealth();
-            _enemyMove.OnsetMove();
+           
+                _enemyMove.OnsetMove();
             GameEvent.Instance.Subscribe<EnemyTakeDamage>(EnemyEvent.EnemyTakeDamage.ToString(), TakeDame);
             GameEvent.Instance.Subscribe<int>(EnemyEvent.EnemyDead.ToString(), EnemyDead);
             GameEvent.Instance.Subscribe<EnemyRevive>(EnemyEvent.EnemyLive.ToString(), EnemyRevive);

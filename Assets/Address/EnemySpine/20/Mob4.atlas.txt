@@ -1,0 +1,56 @@
+Mob4.png
+size:276,728
+filter:Linear,Linear
+pma:true
+Dui_L
+bounds:236,382,34,63
+Dui_R
+bounds:228,230,40,70
+Layer 4
+bounds:234,306,38,70
+Leg_L
+bounds:236,451,36,51
+Leg_R
+bounds:177,430,34,53
+rotate:90
+ao_L
+bounds:3,7,64,136
+rotate:90
+ao_R
+bounds:3,77,63,142
+rotate:90
+ao_back
+bounds:151,3,114,131
+arm_R
+bounds:177,321,23,49
+rotate:90
+arm_R copy
+bounds:177,285,45,30
+body
+bounds:177,470,53,80
+chakram
+bounds:164,140,84,84
+dead face
+bounds:3,146,155,139
+face hit
+bounds:3,421,168,129
+fx chem/vf-toigian-6
+bounds:3,556,231,169
+offsets:6,0,238,191
+hand_R
+bounds:177,350,74,51
+rotate:90
+head
+bounds:3,291,168,124
+hip
+bounds:240,678,47,33
+rotate:90
+shoe_L
+bounds:240,616,56,31
+rotate:90
+shoe_R1
+bounds:236,508,40,37
+rotate:90
+shoe_R2
+bounds:240,554,56,31
+rotate:90

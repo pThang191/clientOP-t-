@@ -42,6 +42,18 @@ namespace CharacterScript.Enemy
                 MonterMove(_Enemy._enemyData._type);
 
             }
+            if (GameController.Instance._mainCharacter != null)
+            {
+                float x = Vector2.Distance(GameController.Instance._mainCharacter.gameObject.transform.position, transform.position);
+                if (x > 5)
+                {
+                    _Enemy._healthBar.gameObject.SetActive(false);
+                }
+                else
+                {
+                    _Enemy._healthBar.gameObject.SetActive(true);
+                }
+            }
            
         }
         public void DoUpdate()

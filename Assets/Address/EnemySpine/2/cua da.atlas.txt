@@ -1,72 +1,50 @@
 cua da.png
-size:126,473
+size:148,332
 filter:Linear,Linear
 pma:true
 Layer 3
-bounds:61,30,50,37
+bounds:4,157,56,43
 Layer 5
-bounds:79,227,43,43
-atk fx/1
-bounds:2,263,75,29
-offsets:0,0,76,29
-atk fx/10
-bounds:2,81,60,28
-offsets:1,1,61,29
-atk fx/2
-bounds:2,232,72,29
-atk fx/3
-bounds:2,201,72,29
-atk fx/4
-bounds:2,170,65,29
-offsets:0,0,72,29
-atk fx/5
-bounds:2,294,79,29
-offsets:0,0,80,29
-atk fx/6
-bounds:2,138,64,30
-offsets:0,0,67,30
-atk fx/7
-bounds:2,50,57,29
-offsets:0,0,61,29
-atk fx/8
-bounds:64,69,59,29
-offsets:0,0,61,29
-atk fx/9
-bounds:2,111,61,25
-offsets:0,1,61,29
+bounds:4,58,48,49
+rotate:90
 atk fx/atk1
-bounds:2,356,101,43
+bounds:4,204,101,43
 atk fx/atk2
-bounds:90,272,59,31
+bounds:109,71,59,31
 rotate:90
 atk fx/atk3
-bounds:53,2,38,26
-offsets:0,0,38,27
+bounds:104,40,38,27
 body
-bounds:2,325,86,29
+bounds:109,134,92,33
+rotate:90
 cang_R
-bounds:2,11,37,49
+bounds:4,110,43,55
 rotate:90
 chan_L_1
-bounds:105,336,14,22
-offsets:0,0,15,22
+bounds:124,264,20,28
 chan_L_2
-bounds:90,333,13,21
-chan_L_3
-bounds:105,387,12,19
+bounds:104,18,18,27
 rotate:90
+chan_L_3
+bounds:82,8,18,25
 chan_R_1
-bounds:113,43,11,24
+bounds:124,230,17,30
 chan_R_2
-bounds:113,19,11,22
+bounds:51,16,17,27
+rotate:90
 chan_R_3
-bounds:105,360,15,25
+bounds:124,296,18,31
 head/close_eyes
-bounds:76,185,48,40
-offsets:1,0,49,40
+bounds:4,4,50,43
+rotate:90
 head/dead
-bounds:69,143,52,40
+bounds:64,148,52,41
+rotate:90
 head/fatk
-bounds:68,100,50,41
+bounds:63,92,52,42
+rotate:90
+head/ht
+bounds:57,37,51,43
+rotate:90
 stone
-bounds:2,401,112,70
+bounds:4,251,116,76

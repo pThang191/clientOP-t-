@@ -23,6 +23,7 @@ public partial class GameController : MonoBehaviour
     [Header("Controller")]
     public CharacterPlayer _mainCharacter;  
     [SerializeField] GameObject _MainDataGame;
+    public LoadData loadData;
     public Canvas _CanvasTextPopUp;
     public RectTransform _rectTransformcanvas;
     private PoolingContronller _poolingContronller=>PoolingContronller.Instance;
@@ -112,7 +113,7 @@ public partial class GameController : MonoBehaviour
                 Instantiate(_mainUI);
             }
             _boxMap2.Init();
-          
+            LoadData.Initialize();
             Physics2D.IgnoreLayerCollision(7, 7);
             Physics2D.IgnoreLayerCollision(6, 10);
             //Physics2D.IgnoreLayerCollision(6, 9);

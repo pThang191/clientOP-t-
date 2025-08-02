@@ -1,71 +1,71 @@
 treasure crab.png
-size:393,205
+size:160,520
 filter:Linear,Linear
 pma:true
 Ass
-bounds:260,79,61,43
+bounds:2,149,61,43
 Cang L
-bounds:311,47,30,30
+bounds:128,178,30,30
 Cang L2
-bounds:357,160,43,28
+bounds:130,311,43,28
 rotate:90
 Cang R
-bounds:208,7,36,49
+bounds:2,2,36,49
 rotate:90
 Cang R 2
-bounds:249,45,32,29
+bounds:127,114,32,29
 rotate:90
 Chan L1
-bounds:217,45,30,32
+bounds:128,212,30,32
 Chan L2
-bounds:117,3,40,33
+bounds:88,6,40,33
 rotate:90
 Chan L3
-bounds:2,2,41,29
+bounds:55,3,41,29
 rotate:90
 Chan R1
-bounds:280,45,29,32
+bounds:125,7,29,32
 Chan R2
-bounds:259,10,28,33
+bounds:130,274,28,33
 Chan R3
-bounds:343,52,24,30
-Coin
-bounds:368,86,28,22
+bounds:128,150,24,30
 rotate:90
+Coin
+bounds:130,248,28,22
 Coin copy
-bounds:313,140,16,63
+bounds:60,114,16,63
+rotate:90
 F1
-bounds:155,45,60,32
+bounds:74,50,60,32
+rotate:90
 F2
-bounds:368,116,42,19
+bounds:110,68,42,19
 rotate:90
 F3
-bounds:348,2,48,20
-rotate:90
+bounds:67,134,48,20
 F4
-bounds:289,12,57,31
+bounds:67,158,57,31
 F5
-bounds:331,153,50,24
+bounds:46,48,50,24
 rotate:90
 F6
-bounds:323,84,54,43
-rotate:90
+bounds:2,102,54,43
 F7
-bounds:59,3,56,40
+bounds:2,42,56,40
+rotate:90
 F8
-bounds:152,4,54,39
+bounds:85,193,54,39
+rotate:90
 F9
-bounds:33,2,41,24
+bounds:133,69,41,24
 rotate:90
 Layer 10
-bounds:155,79,124,103
-rotate:90
+bounds:2,251,124,103
 Layer 13
-bounds:260,124,79,51
-rotate:90
+bounds:2,196,79,51
 Layer 25
-bounds:369,61,22,23
+bounds:133,43,22,23
+rotate:90
 hit
-bounds:2,45,158,151
-offsets:0,1,159,153
+bounds:2,358,159,153
 rotate:90

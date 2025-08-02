@@ -15,14 +15,14 @@ MonoBehaviour:
   m_GroupName: Enemy
   m_GUID: 129a9943a8158a1469b3664d7c7552ee
   m_SerializeEntries:
-  - m_GUID: 042576c532cb23446967a6a86f5f7a5f
-    m_Address: E6
+  - m_GUID: 03d23a0fef00ef847a75eb2239ffa9f0
+    m_Address: E3
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 08177598abd7e3140b335f267fc00f27
-    m_Address: E4
+  - m_GUID: 042576c532cb23446967a6a86f5f7a5f
+    m_Address: E6
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload
@@ -33,20 +33,25 @@ MonoBehaviour:
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 1a5561c199cc78d419d219ffb2939de6
-    m_Address: E3
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1d55f371b47da7849ac7a0163b343f5f
     m_Address: E9
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 42a791fb7174e84498b3e27e4f0c17a5
+    m_Address: E20
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 4a4d14cfe0098f74cb436b4e454bd2e0
     m_Address: E10
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5ba64486a1c35bd49a1dc16b6c046879
+    m_Address: E14
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload
@@ -56,6 +61,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c59c3c18b7576b46ad528c8657f5dbf
+    m_Address: E4
+    m_ReadOnly: 0
+    m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a2d34177211f269458db1664eec2afe3
     m_Address: E11
@@ -75,11 +85,10 @@ MonoBehaviour:
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: c84ae299ffeead943ba97f9574af7c99
+  - m_GUID: ce4ff8108d3c1194c81b5652dd485299
     m_Address: E2
     m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
+    m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: fb3dcf2a03d75d945bdb81af7945fd83
     m_Address: E1

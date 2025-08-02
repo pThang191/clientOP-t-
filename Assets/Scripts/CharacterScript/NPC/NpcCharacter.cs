@@ -18,6 +18,7 @@ namespace CharacterScript.NPC
         [SerializeField] private TextMeshProUGUI _namePlayer;
         [SerializeField] private GameObject _arrow;
         [SerializeField]private BoxCollider2D _BoxCollider2D;
+        [SerializeField] private RectTransform _rec;
         #region Character
         public void Attack(Character target)
         {
@@ -61,7 +62,11 @@ namespace CharacterScript.NPC
         {
             base.Init();
             if (_npcAnimation == null) { _npcAnimation = GetComponentInChildren<NpcAnimation>(); }
-            _npcAnimation.OnLoad();
+            if (LoadData.GetNpcPosition(_npcData._npcId, out Vector2 npcPos))
+            {
+                _rec.anchoredPosition = npcPos;
+            }
+                _npcAnimation.OnLoad();
             transform.position = Vector3.zero;
             transform.position = new Vector2(_npcData._x, _npcData._y);
             transform.position = new Vector3(transform.position.x + 0.1f, transform.position.y, transform.position.z);
