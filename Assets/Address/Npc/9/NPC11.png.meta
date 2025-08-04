@@ -20,12 +20,6 @@ TextureImporter:
   - first:
       213: 2552507644800737756
     second: NPC11_5
-  - first:
-      213: 1981347347425676933
-    second: NPC11_6
-  - first:
-      213: -5602482628202765834
-    second: NPC11_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -69,14 +63,14 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
-  alphaIsTransparency: 0
+  alphaIsTransparency: 1
   spriteTessellationDetail: -1
   textureType: 8
   textureShape: 1

@@ -87,7 +87,7 @@ namespace UIScripts.UIHUD
         #endregion
         #region MenuButton
         [Header("MenuButton")]
-        public RectTransform[] buttons;
+        public Button _inforMe;
         public Button _ChatArea;
         public Button arrowToggle;
         public Button _buttonInventory;
@@ -173,14 +173,7 @@ namespace UIScripts.UIHUD
             });
             _buttonMessage.onClick.AddListener(() => { UIManager.Instance.Get<UIMessage>(WindowType.UI_Message).OpenMe(); });
             _buttonClan.onClick.AddListener(() => {
-                if (GameData.Instance._DataMain._roleInParty != -1)
-                {
-                    GameServer.gI().GetInfoPartyMe();
-                }
-                else
-                {
-                    GameServer.gI().SendParty(0);
-                }
+                UIManager.Instance.Get<UIClan>(WindowType.UI_Clan).OpenMe();
             });
          _buttonRanking.onClick.AddListener(() => {
              UIManager.Instance.Get<UIRanking>(WindowType.UI_Rankking).OpenMe();
@@ -188,48 +181,10 @@ namespace UIScripts.UIHUD
         _buttonGift.onClick.AddListener(() => { UIManager.Instance.Get<UIGift>(WindowType.UI_Gift).OpenMe(); });
          _buttonTopUp.onClick.AddListener(() => { });
          _buttonArea.onClick.AddListener(() => { GameServer.gI().CallZone(); });
-        /* _buttonMe.onClick.AddListener(() =>
-         {
-             UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(1);
-         });
-         _buttonSkill.onClick.AddListener(() =>
-         {
-             UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(2);
-
-         });
-         _buttonInventory.onClick.AddListener(() =>
-         {
-             UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(0);
-
-         });
-         _buttonArea.onClick.AddListener(() =>
-         {
-             GameServer.gI().CallZone();
-         });
-         _buttonChat.onClick.AddListener(() =>
-         {
-             UIManager.Instance.Get<UIMessage>(WindowType.UI_Message).OpenMe();
-         });
-         _buttonOption.onClick.AddListener(() =>
-         {
-             UIManager.Instance.Get<UIOption>(WindowType.UI_Option).OpenMe();
-         });
-         _buttonParty.onClick.AddListener(() =>
-         {
-             if (GameData.Instance._DataMain._roleInParty != -1)
-             {
-                 GameServer.gI().GetInfoPartyMe();
-             }
-             else
-             {
-                 GameServer.gI().SendParty(0);
-             }
-         });
-         _buttonPK.onClick.AddListener(() =>
-         {
-             GameServer.gI().ChangeTypePK(GameData.Instance._DataMain._typePK == -1 ? 1 : -1);
-
-         });*/
+            _inforMe.onClick.AddListener(() => {
+                UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(0);
+            });
+       
     }
         #endregion
         #region Toggle

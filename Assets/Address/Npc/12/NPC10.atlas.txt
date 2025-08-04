@@ -1,40 +1,42 @@
 NPC10.png
-size:258,277
+size:288,280
 filter:Linear,Linear
 pma:true
 Layer 1
-bounds:89,39,56,111
+bounds:93,219,58,113
 rotate:90
 Layer 2
-bounds:202,39,25,49
-rotate:90
+bounds:144,2,27,52
 Layer 3
-bounds:202,66,32,43
-Layer 5
-bounds:224,13,24,29
-offsets:1,0,25,29
+bounds:93,7,34,46
 rotate:90
+Layer 5
+bounds:93,54,25,29
 Layer 6
-bounds:186,192,68,83
+bounds:2,4,72,86
+rotate:90
 arm_L
-bounds:193,146,55,44
+bounds:144,59,57,46
+rotate:90
 back hair 1
-bounds:166,118,25,64
+bounds:211,214,23,62
+rotate:90
 back_hair
-bounds:87,184,97,91
+bounds:93,121,100,93
 body
-bounds:2,81,83,194
+bounds:2,81,86,196
 front hair
-bounds:89,8,29,87
+bounds:176,12,29,87
 rotate:90
 hand_L
-bounds:178,11,26,44
+bounds:93,88,28,46
 rotate:90
 hand_R
-bounds:193,111,33,63
+bounds:211,242,35,67
 rotate:90
 head
-bounds:2,2,77,85
+bounds:198,46,79,88
 rotate:90
 head copy
-bounds:87,97,77,85
+bounds:198,130,79,88
+rotate:90

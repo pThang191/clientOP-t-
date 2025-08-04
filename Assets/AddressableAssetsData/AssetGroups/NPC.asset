@@ -15,98 +15,98 @@ MonoBehaviour:
   m_GroupName: NPC
   m_GUID: 435257f6f6016014b804a76f05424d07
   m_SerializeEntries:
-  - m_GUID: 1179eae8b0cd3fb4a9336559bbce8c8c
+  - m_GUID: 00bd85d3c5572d944b32ec7a0e19ba84
     m_Address: N12
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 12c44434801065849ac883b63f9a249c
-    m_Address: N13
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 21662b4cd6eec90428b018ee9ca93c84
-    m_Address: N15
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 2e9bb27e79c00154eb4fa74c5cf0b002
-    m_Address: N7
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 417eac23ea3abe84cbe561658f3ee74d
-    m_Address: N11
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 5fa70e77b56b69f499e20c96778513ba
-    m_Address: N8
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 6710b265c14129c459412d73a0f93888
-    m_Address: N16
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 8698535c67d2d814199ad69ad6514172
-    m_Address: N9
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 8bcbc63712ccee84cae5b5469afa70ab
-    m_Address: N3
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 8c9108c2152c1c5428496b86584cb7d7
-    m_Address: N2
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 9a189c9271ffe994d847f64148d9eec9
+  - m_GUID: 33749206dee68b84983dd6235a099de0
     m_Address: N6
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: a497dfa9008eb7d43a29a6838797bf0f
-    m_Address: N17
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: b4ff6a0a3f48fdc43a8e67c863f9ad89
-    m_Address: N10
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Preload
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: c6f3ff1eb7c15c14cb94ea4e4843da68
+  - m_GUID: 4566229487fae0848937b5e3925485a3
     m_Address: N4
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: e2f14078313f71e4ca46db9262a82581
+  - m_GUID: 478097231005f21448e617016875cdd8
+    m_Address: N16
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57700aec33589c248ac18119ee0f0a21
+    m_Address: N5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cd22143a4a4e684387073125d088073
+    m_Address: N15
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92362fe32d6f2084399f2cd47968485c
+    m_Address: N2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a2ec5e401e0c9447b468f5dc27a8ab6
+    m_Address: N7
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3291dd5fb573e74684f92725f255a15
+    m_Address: N9
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a45abe358706968468f9c19614e3627a
+    m_Address: N10
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b89dc5518a14cfd41b040119319931f7
+    m_Address: N11
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c082319ae10db974985fc8d34a9f6586
+    m_Address: N3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8cfe20ca27464049bf664a77d4e43ae
     m_Address: N1
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: eddacd7a7fa3f6849937fc518676ed58
-    m_Address: N5
+  - m_GUID: e9897b175e816b4429ebf0ffab9087bc
+    m_Address: N17
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f078a8205bf62894a94d1712201c0a7a
+    m_Address: N8
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7ecfffe655e55c498d4f5fb4025d56c
+    m_Address: N13
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload

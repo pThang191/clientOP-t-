@@ -1,12 +1,12 @@
 NPC14.png
-size:169,192
+size:188,212
 filter:Linear,Linear
 pma:true
 body
-bounds:2,2,79,188
+bounds:5,12,83,192
 head
-bounds:83,2,93,84
+bounds:93,5,97,88
 rotate:90
 head copy
-bounds:83,97,93,84
+bounds:93,107,97,88
 rotate:90

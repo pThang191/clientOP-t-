@@ -478,7 +478,7 @@ namespace UIScripts.SystemUI
                 MainLog.LogError("[UIManager] Close Fail - Not found", $"{key}", ReadColor.Cyan);
             }
 
-            if (_UiWindowCurrent == null)
+            if (_UiWindowCurrent == null&& _popUpCurrent== null)
             {
                 _CanvasGroupUIPlayerHUD.alpha = 1;
             }
