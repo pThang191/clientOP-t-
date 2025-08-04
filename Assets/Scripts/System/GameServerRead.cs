@@ -568,7 +568,7 @@ public partial class GameServer
                 {
                     if (GameController.HasInstance)
                     {
-                        UIManager.Instance._UIPlayerHUD._buttonPK.GetComponentInChildren<TextMeshProUGUI>().text = texttype;
+                        //UIManager.Instance._UIPlayerHUD._buttonPK.GetComponentInChildren<TextMeshProUGUI>().text = texttype;
                     }
                     else
                     {
