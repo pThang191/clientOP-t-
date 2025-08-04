@@ -22,8 +22,7 @@ namespace UIScripts.UIWindow
         [Title("Prefab và UI thành phần")]
         [Required] public ItemSlotArea _itemSlotPre;
         [Required] public GameObject _content;
-        [Required] public TextMeshProUGUI _nameArea;
-        [Required] public TextMeshProUGUI _des;
+        [Required] public TextMeshProUGUI _nameArea;      
         [Required] public Button _use;
 
         #endregion
@@ -100,8 +99,7 @@ namespace UIScripts.UIWindow
             _listSlot.Clear();
             ListzoneAreas.Clear();
             _use.gameObject.SetActive(false);
-            _nameArea.text = null;
-            _des.text = null;
+            _nameArea.text = string.Empty;            
             _areSelect = -1;
 
             gameObject.SetActive(false);
@@ -139,7 +137,7 @@ namespace UIScripts.UIWindow
 
                     neo.Button.onClick.AddListener(() =>
                     {
-                        _des.text = $"Dân số: <color={color}>{current}/{max}</color>, Khu Vực Hiện Tại: {GameData.Instance._titleMapData._zoneID}";
+                       _nameArea.text  += $"\nDân số: <color={color}>{current}/{max}</color>, Khu Vực Hiện Tại: {GameData.Instance._titleMapData._zoneID}";
                         UIManager.Instance.SelectUI(neo.rectTransform);
                         _areSelect = neo.id;
                         _use.gameObject.SetActive(true);
@@ -147,9 +145,7 @@ namespace UIScripts.UIWindow
 
                     neo.gameObject.SetActive(true);
                     _listSlot.Add(neo);
-                }
-
-                _des.text = $"Khu Vực Hiện Tại: {GameData.Instance._titleMapData._zoneID}";
+                }             
                 OpenMe();
             }
             catch (Exception ex)

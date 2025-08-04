@@ -1,16 +1,16 @@
 {
 "skeleton": {
-	"hash": "mHIh20bYFn0",
+	"hash": "MAcklYuaYa0",
 	"spine": "4.2.43",
-	"x": -87.78,
-	"y": -9.01,
+	"x": -75.22,
+	"y": -9,
 	"width": 163,
 	"height": 256.39,
 	"images": "./mob4_images/",
 	"audio": "./audio"
 },
 "bones": [
-	{ "name": "root" },
+	{ "name": "root", "scaleX": -1 },
 	{ "name": "bone", "parent": "root", "x": -21, "y": 82.3 },
 	{ "name": "hip", "parent": "bone", "length": 19.5, "rotation": -89.3, "x": 9.51, "y": 6.18 },
 	{ "name": "body", "parent": "hip", "length": 22.34, "rotation": 167.63, "x": -1.18, "y": 0.49 },
@@ -103,18 +103,10 @@
 	{ "name": "ao_back2", "parent": "ao_back", "length": 28.11, "rotation": 0.03, "x": 36.78, "color": "abe323ff" },
 	{ "name": "Dui_R", "parent": "hip", "length": 44.72, "rotation": 6.04, "x": 1.06, "y": 9.94 },
 	{ "name": "Leg_R", "parent": "Dui_R", "length": 27.95, "rotation": -7.32, "x": 44.42, "y": -0.11 },
-	{
-		"name": "shoe_R1",
-		"parent": "Leg_R",
-		"length": 15.47,
-		"rotation": -90,
-		"x": 27.68,
-		"y": -0.85,
-		"inherit": "noRotationOrReflection"
-	},
+	{ "name": "shoe_R1", "parent": "Leg_R", "length": 15.47, "rotation": 360.58, "x": 27.68, "y": -0.85 },
 	{ "name": "Dui_L", "parent": "hip", "length": 39.97, "rotation": -4.77, "x": 5.81, "y": -7.86 },
 	{ "name": "Leg_L", "parent": "Dui_L", "length": 29.25, "rotation": 18.11, "x": 39.94, "y": 0.42 },
-	{ "name": "Leg_L2", "parent": "Leg_L", "length": 14.19, "rotation": -90, "x": 29.25, "inherit": "noRotationOrReflection" },
+	{ "name": "Leg_L2", "parent": "Leg_L", "length": 14.19, "rotation": 345.98, "x": 29.25 },
 	{ "name": "target", "parent": "root", "x": -14.59, "y": 14.32, "color": "ff3f00ff", "icon": "ik" },
 	{ "name": "target2", "parent": "root", "x": 3.29, "y": 15.46, "color": "ff3f00ff", "icon": "ik" },
 	{ "name": "chakram", "parent": "Layer 5", "x": 49, "y": 3.2, "icon": "sword" },
@@ -523,24 +515,35 @@
 			},
 			"shoe_R1": {
 				"rotate": [
-					{ "time": 0.1333, "value": -63.27 }
+					{ "value": -462.8, "curve": "stepped" },
+					{ "time": 0.0667, "value": -435.96, "curve": "stepped" },
+					{ "time": 0.1333, "value": -395.09 }
 				],
 				"translate": [
 					{ "curve": "stepped" },
-					{ "time": 0.0667, "x": 0.96, "y": 7.47, "curve": "stepped" },
+					{ "time": 0.0667, "x": -0.55, "y": 5.61, "curve": "stepped" },
 					{ "time": 0.1333, "x": -3.84, "y": 3.95, "curve": "stepped" },
 					{ "time": 0.2, "x": -3.59, "y": 3.49 }
+				],
+				"scale": [
+					{ "y": -1 }
+				],
+				"inherit": [
+					{ "inherit": "noRotationOrReflection" }
 				]
 			},
 			"Leg_L2": {
 				"rotate": [
-					{ "curve": "stepped" },
-					{ "time": 0.0667, "value": -15.77, "curve": "stepped" },
-					{ "time": 0.1333, "value": 6.68 }
+					{ "value": -436.57, "curve": "stepped" },
+					{ "time": 0.0667, "value": -397.38, "curve": "stepped" },
+					{ "time": 0.1333, "value": -436.75 }
 				],
 				"scale": [
-					{ "curve": "stepped" },
-					{ "time": 0.0667, "y": -1 }
+					{ "y": -1, "curve": "stepped" },
+					{ "time": 0.0667 }
+				],
+				"inherit": [
+					{ "inherit": "noRotationOrReflection" }
 				]
 			},
 			"hand_R2": {
@@ -677,27 +680,35 @@
 			},
 			"shoe_R1": {
 				"rotate": [
-					{ "value": 452.14, "curve": "stepped" },
-					{ "time": 0.0667, "value": 452.14, "curve": "stepped" },
-					{ "time": 0.1333, "value": 415.35 }
+					{ "value": -450.18, "curve": "stepped" },
+					{ "time": 0.1333, "value": -400.46 }
+				],
+				"scale": [
+					{ "y": -1, "curve": "stepped" },
+					{ "time": 0.1333 }
 				],
 				"inherit": [
-					{}
+					{ "inherit": "noRotationOrReflection" },
+					{ "time": 0.1333 }
 				]
 			},
 			"Leg_L2": {
 				"rotate": [
-					{ "value": 420.07, "curve": "stepped" },
-					{ "time": 0.0667, "value": 443.92, "curve": "stepped" },
-					{ "time": 0.1333, "value": 400.57, "curve": "stepped" },
-					{ "time": 0.2, "value": 412.46 }
+					{ "value": -432.57, "curve": "stepped" },
+					{ "time": 0.1333, "value": -391.2, "curve": "stepped" },
+					{ "time": 0.2, "value": -386.99 }
 				],
 				"translate": [
-					{ "time": 0.0667 },
+					{ "time": 0.0667, "curve": "stepped" },
 					{ "time": 0.1333, "x": -1.38, "y": -0.59 }
 				],
+				"scale": [
+					{ "y": -1, "curve": "stepped" },
+					{ "time": 0.1333 }
+				],
 				"inherit": [
-					{}
+					{ "inherit": "noRotationOrReflection" },
+					{ "time": 0.1333 }
 				]
 			},
 			"body2": {
@@ -826,19 +837,19 @@
 			},
 			"ao_R2": {
 				"rotate": [
-					{ "time": 0.0667 },
+					{ "time": 0.0667, "curve": "stepped" },
 					{ "time": 0.1333, "value": -1.94 }
 				]
 			},
 			"ao_R3": {
 				"rotate": [
-					{ "time": 0.0667 },
+					{ "time": 0.0667, "curve": "stepped" },
 					{ "time": 0.1333, "value": 3.37 }
 				]
 			},
 			"ao_R4": {
 				"rotate": [
-					{ "time": 0.0667 },
+					{ "time": 0.0667, "curve": "stepped" },
 					{ "time": 0.1333, "value": 7.01 }
 				]
 			},
@@ -1109,18 +1120,18 @@
 			},
 			"shoe_R1": {
 				"rotate": [
-					{}
+					{ "value": -463.66 }
 				],
-				"scale": [
-					{ "y": -1 }
+				"inherit": [
+					{ "inherit": "noRotationOrReflection" }
 				]
 			},
 			"Leg_L2": {
 				"rotate": [
-					{}
+					{ "value": -425.47 }
 				],
-				"scale": [
-					{ "y": -1 }
+				"inherit": [
+					{ "inherit": "noRotationOrReflection" }
 				]
 			},
 			"root": {
@@ -1178,28 +1189,37 @@
 			},
 			"shoe_R1": {
 				"rotate": [
-					{ "curve": "stepped" },
-					{ "time": 0.0667, "value": 62.62, "curve": "stepped" },
-					{ "time": 0.2, "value": 62.62, "curve": "stepped" },
-					{ "time": 0.2667, "value": 126.3, "curve": "stepped" },
-					{ "time": 0.3, "value": 108.02 }
+					{ "value": -453.08, "curve": "stepped" },
+					{ "time": 0.0667, "value": -717.72, "curve": "stepped" },
+					{ "time": 0.1333, "value": 178.94, "curve": "stepped" },
+					{ "time": 0.2, "value": 149.3, "curve": "stepped" },
+					{ "time": 0.2667, "value": 143.34, "curve": "stepped" },
+					{ "time": 0.3, "value": 172.07, "curve": "stepped" },
+					{ "time": 0.7667, "value": 181.89 }
 				],
-				"scale": [
-					{ "y": -1 }
+				"inherit": [
+					{ "inherit": "noRotationOrReflection" },
+					{ "time": 0.0667 },
+					{ "time": 0.1333, "inherit": "noRotationOrReflection" }
 				]
 			},
 			"Leg_L2": {
 				"rotate": [
-					{ "curve": "stepped" },
-					{ "time": 0.1333, "curve": "stepped" },
-					{ "time": 0.2, "value": 43.39, "curve": "stepped" },
-					{ "time": 0.2667, "value": 89.54, "curve": "stepped" },
-					{ "time": 0.3, "value": 27.81, "curve": "stepped" },
-					{ "time": 0.3667, "value": 102.81, "curve": "stepped" },
+					{ "value": -439.35, "curve": "stepped" },
+					{ "time": 0.0667, "value": -67.12, "curve": "stepped" },
+					{ "time": 0.1333, "value": 263.15, "curve": "stepped" },
+					{ "time": 0.2, "value": -132.21, "curve": "stepped" },
+					{ "time": 0.2667, "value": 212.82, "curve": "stepped" },
+					{ "time": 0.3, "value": 211.98, "curve": "stepped" },
+					{ "time": 0.3667, "value": 216.2, "curve": "stepped" },
 					{ "time": 0.7667, "value": 27.81 }
 				],
 				"scale": [
-					{ "y": -1 }
+					{ "time": 0.0667, "curve": "stepped" },
+					{ "time": 0.7667, "y": -1 }
+				],
+				"inherit": [
+					{ "inherit": "noRotationOrReflection" }
 				]
 			},
 			"head": {
@@ -1658,6 +1678,28 @@
 						"curve": [ 0.467, 2.37, 0.567, 0 ]
 					},
 					{ "time": 0.6667 }
+				]
+			},
+			"shoe_R1": {
+				"rotate": [
+					{ "value": -267.72 }
+				],
+				"scale": [
+					{ "x": -1 }
+				],
+				"inherit": [
+					{ "inherit": "noRotationOrReflection" }
+				]
+			},
+			"Leg_L2": {
+				"rotate": [
+					{ "value": -618.78 }
+				],
+				"scale": [
+					{ "x": -1 }
+				],
+				"inherit": [
+					{ "inherit": "noRotationOrReflection" }
 				]
 			}
 		}

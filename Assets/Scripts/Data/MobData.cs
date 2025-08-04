@@ -12,15 +12,8 @@ namespace Data
         public float _xEnemy;
         public float _yEnemy;
         public long _hpEnemy;
-        public long _maxHp;
-        public int _atk;
-        public bool _isMobMe;
-        public bool _isStunned;
-        public int _KhangLua;
-        public int _KhangGio;
-        public int _KhangBang;
-        public int _lever;
-        public long _maxExp;
+        public long _maxHp;     
+        public int _lever;     
         public int _status;
         public int _levelBoss;
         public bool _isBoss;
@@ -30,8 +23,6 @@ namespace Data
         public int _type;
         public float _distanceMove;
         public int _speed;
-        public int _chakra;
-        public int _effectStatus;
 
     }
 }

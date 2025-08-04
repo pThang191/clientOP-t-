@@ -90,21 +90,19 @@ namespace UIScripts.UIHUD
         public RectTransform[] buttons;
         public Button _ChatArea;
         public Button arrowToggle;
-        public Button _buttonMe;
-        public Button _buttonSkill;
-        public Button _buttonOption;
-        public Button _buttonChat;
-        public Button _buttonPK;
-        public Button _buttonArea;
         public Button _buttonInventory;
-        public Button _buttonParty;
+        public Button _buttonOption;
+        public Button _buttonMessage;
         public Button _buttonClan;
+        public Button _buttonRanking;
+        public Button _buttonGift;
+        public Button _buttonTopUp;
+        public Button _buttonArea;
         public float moveDistance = 60f; // khoảng cách giữa các nút
         public float duration = 0.3f;
         private Tween currentTween;
         [SerializeField] private RectTransform togglerGroup;
-        [SerializeField] private Vector2 shownPosition = new Vector2(0, 200);
-        [SerializeField] private Vector2 hiddenPosition = new Vector2(-500, 0); // Ví dụ: trượt ra trái
+        [SerializeField] private RectTransform shownPosition;       
         [SerializeField] private float tweenDuration = 0.3f;
         #endregion
         [SerializeField] private bool isShown = false;
@@ -122,57 +120,8 @@ namespace UIScripts.UIHUD
                 GameEvent.Instance.Subscribe<ItemTime>(ListEvent.RemoveItemTime.ToString(), RemoveItemTime);
                 if (!GameData.HasInstance) return;
                 _namePlayer.text = GameData.Instance._DataMain._namePlayer;
-                _ChatArea.onClick.AddListener(() =>
-                {
-                    UIInput uIInput = UIManager.Instance.Get<UIInput>(WindowType.UI_Input);
-                    if (uIInput != null)
-                    {
-                        uIInput.SetTypeInput(TypeInput.ChatZone);
-                        uIInput.OpenMe();
-                    }
-                });
-                _buttonMe.onClick.AddListener(() =>
-                {
-                    UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(1);
-                });
-                _buttonSkill.onClick.AddListener(() =>
-                {
-                    UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(2);
-
-                });
-                _buttonInventory.onClick.AddListener(() =>
-                {
-                    UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(0);
-
-                });
-                _buttonArea.onClick.AddListener(() =>
-                {
-                    GameServer.gI().CallZone();
-                });
-                _buttonChat.onClick.AddListener(() =>
-                {
-                    UIManager.Instance.Get<UIMessage>(WindowType.UI_Message).OpenMe();
-                });
-                _buttonOption.onClick.AddListener(() =>
-                {
-                    UIManager.Instance.Get<UIOption>(WindowType.UI_Option).OpenMe();
-                });
-                _buttonParty.onClick.AddListener(() =>
-                {
-                    if (GameData.Instance._DataMain._roleInParty != -1)
-                    {
-                        GameServer.gI().GetInfoPartyMe();
-                    }
-                    else
-                    {
-                        GameServer.gI().SendParty(0);
-                    }
-                });
-                _buttonPK.onClick.AddListener(() =>
-                {
-                    GameServer.gI().ChangeTypePK(GameData.Instance._DataMain._typePK == -1 ? 1 : -1);
-
-                });
+                SetMenuBar();
+               
                // _buttonPK.GetComponentInChildren<TextMeshProUGUI>().text=GameData.Instance._DataMain.textPK;
 
                 HideTogger();
@@ -202,6 +151,87 @@ namespace UIScripts.UIHUD
             }
             else { _canvasGroupOther.alpha = 0; ; }
         }
+        #region Button
+        private void SetMenuBar()
+        {
+            _ChatArea.onClick.AddListener(() =>
+            {
+                UIInput uIInput = UIManager.Instance.Get<UIInput>(WindowType.UI_Input);
+                if (uIInput != null)
+                {
+                    uIInput.SetTypeInput(TypeInput.ChatZone);
+                    uIInput.OpenMe();
+                }
+            });
+            _buttonInventory.onClick.AddListener(() =>
+            {
+                UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(0);
+            });
+            _buttonOption.onClick.AddListener(() =>
+            {
+                UIManager.Instance.Get<UIOption>(WindowType.UI_Option).OpenMe();
+            });
+            _buttonMessage.onClick.AddListener(() => { UIManager.Instance.Get<UIMessage>(WindowType.UI_Message).OpenMe(); });
+            _buttonClan.onClick.AddListener(() => {
+                if (GameData.Instance._DataMain._roleInParty != -1)
+                {
+                    GameServer.gI().GetInfoPartyMe();
+                }
+                else
+                {
+                    GameServer.gI().SendParty(0);
+                }
+            });
+         _buttonRanking.onClick.AddListener(() => {
+             UIManager.Instance.Get<UIRanking>(WindowType.UI_Rankking).OpenMe();
+         });
+        _buttonGift.onClick.AddListener(() => { UIManager.Instance.Get<UIGift>(WindowType.UI_Gift).OpenMe(); });
+         _buttonTopUp.onClick.AddListener(() => { });
+         _buttonArea.onClick.AddListener(() => { GameServer.gI().CallZone(); });
+        /* _buttonMe.onClick.AddListener(() =>
+         {
+             UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(1);
+         });
+         _buttonSkill.onClick.AddListener(() =>
+         {
+             UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(2);
+
+         });
+         _buttonInventory.onClick.AddListener(() =>
+         {
+             UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).OpenTab(0);
+
+         });
+         _buttonArea.onClick.AddListener(() =>
+         {
+             GameServer.gI().CallZone();
+         });
+         _buttonChat.onClick.AddListener(() =>
+         {
+             UIManager.Instance.Get<UIMessage>(WindowType.UI_Message).OpenMe();
+         });
+         _buttonOption.onClick.AddListener(() =>
+         {
+             UIManager.Instance.Get<UIOption>(WindowType.UI_Option).OpenMe();
+         });
+         _buttonParty.onClick.AddListener(() =>
+         {
+             if (GameData.Instance._DataMain._roleInParty != -1)
+             {
+                 GameServer.gI().GetInfoPartyMe();
+             }
+             else
+             {
+                 GameServer.gI().SendParty(0);
+             }
+         });
+         _buttonPK.onClick.AddListener(() =>
+         {
+             GameServer.gI().ChangeTypePK(GameData.Instance._DataMain._typePK == -1 ? 1 : -1);
+
+         });*/
+    }
+        #endregion
         #region Toggle
         public void ShowTogger()
         {
@@ -209,11 +239,11 @@ namespace UIScripts.UIHUD
 
             togglerGroup.gameObject.SetActive(true);
             currentTween?.Kill();
-            currentTween = togglerGroup.DOAnchorPos(shownPosition, tweenDuration).SetEase(Ease.OutCubic);
-            arrowToggle.onClick.AddListener(() =>
+            currentTween = togglerGroup.DOAnchorPos(new Vector2(shownPosition.anchoredPosition.x, shownPosition.anchoredPosition.y), tweenDuration).SetEase(Ease.OutCubic).OnComplete(() =>
             {
-                HideTogger();
+                arrowToggle.gameObject.SetActive(false);
             });
+           
         }
 
         public void HideTogger()
@@ -222,13 +252,12 @@ namespace UIScripts.UIHUD
 
             currentTween?.Kill();
             currentTween = togglerGroup
-                .DOAnchorPos(hiddenPosition, tweenDuration)
+                .DOAnchorPos(new Vector2(shownPosition.localPosition.x - 500, shownPosition.localPosition.y), tweenDuration)
                 .SetEase(Ease.InCubic)
-                .OnComplete(() => togglerGroup.gameObject.SetActive(false)); // Ẩn sau khi rút ra khỏi màn
-            arrowToggle.onClick.AddListener(() =>
-            {
-                ShowTogger();
-            });
+                .OnComplete(() => { 
+                    arrowToggle.gameObject.SetActive(true);
+                });
+            
         }
 
 
