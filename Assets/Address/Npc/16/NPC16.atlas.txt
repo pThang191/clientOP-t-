@@ -1,16 +1,16 @@
 NPC16.png
-size:445,92
+size:472,100
 filter:Linear,Linear
 pma:true
 Head
-bounds:96,2,88,92
+bounds:104,4,92,96
 rotate:90
 Head copy
-bounds:2,2,88,92
+bounds:4,4,92,96
 rotate:90
 arm
-bounds:373,19,71,70
+bounds:393,21,75,74
 rotate:90
 body
-bounds:190,18,72,181
+bounds:204,20,76,185
 rotate:90
