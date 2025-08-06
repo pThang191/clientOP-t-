@@ -1,10 +1,16 @@
 fileFormatVersion: 2
-guid: 0c8f326faf44a4e458e13a3b1106e76e
+guid: 69f51f2a5f3b5f743a9882e83be76a0d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8922328891513336043
-    second: npc_0
+      213: -7105100471775048777
+    second: cua so_0
+  - first:
+      213: 276448636121213408
+    second: cua so_1
+  - first:
+      213: 7273004831709375538
+    second: cua so_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -87,12 +93,12 @@ TextureImporter:
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: 29
+    textureFormat: -1
     textureCompression: 1
-    compressionQuality: 100
+    compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
-    overridden: 1
+    overridden: 0
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
@@ -100,13 +106,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: npc_0
+      name: cua so_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 76
-        height: 167
+        y: 636
+        width: 175
+        height: 290
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +121,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 51f842c45258d2480800000000000000
-      internalID: -8922328891513336043
+      spriteID: 7bb436ee3cc956d90800000000000000
+      internalID: -7105100471775048777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cua so_1
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 326
+        width: 177
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e965a2e19426d300800000000000000
+      internalID: 276448636121213408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cua so_2
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 0
+        width: 175
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cacb34c57eee460800000000000000
+      internalID: 7273004831709375538
       vertices: []
       indices: 
       edges: []
@@ -135,7 +185,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      npc_0: -8922328891513336043
+      cua so_0: -7105100471775048777
+      cua so_1: 276448636121213408
+      cua so_2: 7273004831709375538
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

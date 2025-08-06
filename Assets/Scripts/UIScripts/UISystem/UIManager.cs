@@ -48,6 +48,9 @@ namespace UIScripts.SystemUI
                 Destroy(gameObject);
                 return;
             }
+            RegisterAllWindows();
+            IsOpenUI = false;
+            isInitComplete = false;
         }
 
         #endregion
@@ -79,17 +82,14 @@ namespace UIScripts.SystemUI
         [ShowInInspector, ReadOnly] public UIBase _UiWindowCurrent;
         [ShowInInspector, ReadOnly] public UIBase _popUpCurrent;
         [ShowInInspector, ReadOnly] public bool IsOpenUI;
+        public bool isInitComplete;
 
         #endregion
 
         private CultureInfo vi = new CultureInfo("vi-VN");
         public GameData gameData => GameData.Instance;
-
-        private void Start()
-        {
-            RegisterAllWindows();
-            IsOpenUI = false;
-        }
+       
+       
         private void Update()
         {
             if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))

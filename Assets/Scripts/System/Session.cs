@@ -63,7 +63,7 @@ public class Session : ISession {
     private void DoConnect(string host, int port) {
         try {
             client = new TcpClient();
-            client.Connect("192.168.1.23", 14446);
+            client.Connect("192.168.1.20", 14446);
 
             if (client.Connected) {
                 networkStream = client.GetStream();

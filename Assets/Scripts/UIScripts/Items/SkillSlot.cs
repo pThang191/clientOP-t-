@@ -18,18 +18,26 @@ namespace UIScripts.Items
         public TextMeshProUGUI _time;
         public TextMeshProUGUI _count;
         public Image fillAmountl;
+        CharacterSkillSystem characterSkillSystem ;
 
         private Tweener cooldownTweener;
 
         public void Init()
         {
             imageSkill.gameObject.SetActive(idSkill != -1);
+
             _use.onClick.AddListener(() =>
             {
-               CharacterSkillSystem characterSkillSystem=GameController.Instance._mainCharacter.GetComponentInChildren<CharacterSkillSystem>();
-                if (characterSkillSystem != null)
+                if(characterSkillSystem is null)
                 {
-                    characterSkillSystem.UseSkill(idSkill);
+                    characterSkillSystem = GameController.Instance._mainCharacter.GetComponentInChildren<CharacterSkillSystem>();
+                }
+                if (idSkill >0)
+                {
+                    if (characterSkillSystem is not null)
+                    {
+                      characterSkillSystem.UseSkill(idSkill);
+                    }
                 }
             });
         }
