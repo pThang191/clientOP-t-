@@ -1716,10 +1716,10 @@ public partial class GameServer
     }
     private async UniTaskVoid CreateBox(Waypoint waypoint)
     {
-        while (GameController.Instance == null)
+        while (GameController.Instance == null|| !PoolingContronller.HasInstance|| PrefabManager.Instance==null)
         {
             await UniTask.Yield();
-        }
+        }      
         _gameEvent.Trigger<Waypoint>(ListEventGame.Game_LoadBox.ToString(), waypoint);
     }
     private async UniTaskVoid CreateEnemy(MobData mobData)

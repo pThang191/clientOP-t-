@@ -8,10 +8,10 @@ using System.ComponentModel;
 using System.Threading;
 using TMPro;
 using UIScripts.SystemUI;
+using UIScripts.UIWindow;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.UIElements;
 namespace CharacterScript.Player
 {
     public class CharacterPlayer : Character, ISelect, IAttackable
@@ -26,11 +26,12 @@ namespace CharacterScript.Player
         #endregion 
         #region BoolValue
         [Header("BoolValue")]
-        public bool _isMain,_isAuto;
+        public bool _isMain,_isAuto,_isBoss;
         #endregion
         #region Gameobject
         public Canvas _Canvas;
         [SerializeField]private GameObject _arrow;
+        [SerializeField]private Button _Select;
         [SerializeField]private TextMeshProUGUI _name;
         public TextMeshProUGUI popupText;
         public float displayDuration = 3f;
@@ -98,6 +99,17 @@ namespace CharacterScript.Player
             GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerLive.ToString(), PlayerLive);
             _Animation.Init();
             _SkillSystem.Init();
+            _Select.onClick.AddListener(() =>
+            {
+                UISelectOther uIManager = UIManager.Instance.Get<UISelectOther>(WindowType.UI_SelectOther);
+                if (TargetController.Instance._targetNow!=null && TargetController.Instance._targetNow is CharacterPlayer)
+                {
+                    CharacterPlayer characterPlayer= TargetController.Instance._targetNow as CharacterPlayer;
+                    uIManager.idplayer= characterPlayer._CharData._playerId;
+                }
+                uIManager.OpenMe();
+                _Select.gameObject.SetActive(false);
+            });
         }
         public void SetBoxActive(bool value)
         {
@@ -156,6 +168,7 @@ namespace CharacterScript.Player
         public void ActiveArow(bool value)
         {
             _arrow.SetActive(value);
+            _Select.gameObject.SetActive(value);
         }
 
         protected override void OnMouseDown()

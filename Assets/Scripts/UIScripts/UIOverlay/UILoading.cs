@@ -34,8 +34,7 @@ namespace UIScripts.UIOverlay
             if (pt < _Sprite.Count-1)
             {
                 pt++;
-            }else pt=0;
-            Invoke("CloseMe", 1);
+            }else pt=0;           
         }
 
         public override void OpenMe()

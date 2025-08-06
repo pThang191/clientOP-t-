@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UIScripts.SystemUI;
 using System;
-
+using Spine;
 namespace CharacterScript.Player
 {
     public class CharacterAnimation : MonoBehaviour
@@ -26,8 +26,9 @@ namespace CharacterScript.Player
         #endregion
         #region  BoolValue
         [Header("BoolValue")]
-        [ShowInInspector, ReadOnly]
+     
         public bool _isSkill;
+        public int _skillid;
         #endregion
         #region String Value
         [Header("String Value")]
@@ -53,16 +54,24 @@ namespace CharacterScript.Player
             // ChangeSkinFull(3, 2, 1);
         }
         #region Event
-        private void HandleSpineStart(Spine.TrackEntry trackEntry)
+        private void HandleSpineStart(TrackEntry trackEntry)
         {
+            string animName = trackEntry.Animation.Name;
+            if(animName== GetSkill(_skillid))
+            {
+                _isSkill = true;
+            }
+        }
+        private void HandleSpineComplete(TrackEntry trackEntry)
+        {
+            string animName = trackEntry.Animation.Name;
+            if (animName == GetSkill(_skillid))
+            {
+                _isSkill = false;
+            }
 
         }
-        private void HandleSpineComplete(Spine.TrackEntry trackEntry)
-        {
-
-
-        }
-        private void HandleSpineEvent(Spine.TrackEntry trackEntry, Spine.Event e)
+        private void HandleSpineEvent(TrackEntry trackEntry, Spine.Event e)
         {
             if (e.Data.Name == "EventActive")
                 _characterPlayer._ActionSkill.ActionSkill(e.Int);             
@@ -73,23 +82,21 @@ namespace CharacterScript.Player
         {
             try
             {
-                if (playerAnimationState == PlayerAnimationState.PlayerJump)
+                switch (playerAnimationState)
                 {
-                    animationName = "Default/" + playerAnimationState.ToString() + "2";
-                }
-                else
-                       if (playerAnimationState == PlayerAnimationState.PlayerIdle)
-                {
-                    animationName = "Default/" + playerAnimationState.ToString();
-                }
-                else
-                {
-                    //animationName = "Default/" + playerAnimationState.ToString();
-                    animationName = "Default/" + playerAnimationState.ToString() + "2";
-                    //animationName =  playerAnimationState.ToString();
-                    //animationName = "base/" + playerAnimationState.ToString();
-                }
-
+                    case PlayerAnimationState.PlayerJump:
+                        animationName = "Default/" + playerAnimationState.ToString() + "2";
+                        break;
+                    case PlayerAnimationState.PlayerIdle:
+                        animationName = "Default/" + playerAnimationState.ToString();
+                        break;
+                    case PlayerAnimationState.PlayerSkill:
+                        animationName = GetSkill(_skillid);
+                        break;
+                    default:
+                        animationName = "Default/" + playerAnimationState.ToString() + "2";
+                        break;
+                }              
                 var anim = _skeletonAnimation.skeleton.Data.FindAnimation(animationName);
                 if (anim != null)
                 {
@@ -113,6 +120,10 @@ namespace CharacterScript.Player
             }
         }
         #endregion
+        public string GetSkill(int id)
+        {
+            return $"{PlayerAnimationState.PlayerSkill}_{_skillid}";
+        }
         public void LoadSkin()
         {
 
@@ -188,10 +199,10 @@ namespace CharacterScript.Player
         {
             for (int i = 0; i < slotName.Length; i++)
             {
-                Spine.Slot slot = _skeletonAnimation.skeleton.FindSlot(slotName[i]);
+                Slot slot = _skeletonAnimation.skeleton.FindSlot(slotName[i]);
                 if (slot != null)
                 {
-                    Spine.Attachment attachment = _skeletonAnimation.skeleton.GetAttachment(slotName[i], attachmentName[i]);
+                    Attachment attachment = _skeletonAnimation.skeleton.GetAttachment(slotName[i], attachmentName[i]);
                     if (attachment != null)
                     {
                         slot.Attachment = attachment;

@@ -13,7 +13,7 @@ namespace CharacterScript.Player
         public CharacterMovement characterMovement=>player._Movment;
         void Update()
         {
-            if (InputController.Instance.isAuto)
+            if (InputController.Instance.isAuto && player._isMain)
             {
 
 

@@ -18,6 +18,21 @@ namespace CharacterScript.Player
 
         public void ActionSkill(int id)
         {
+            if (player._isBoss)
+            {
+                ActionSkillBoss(id);
+            }
+            else
+            {
+                ActionSkillPlayer(id);
+            }
+        }
+        private void ActionSkillPlayer(int id)
+        {
+
+        }
+        private void ActionSkillBoss(int id)
+        {
 
         }
     }
