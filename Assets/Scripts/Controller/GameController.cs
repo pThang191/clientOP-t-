@@ -106,6 +106,13 @@ public partial class GameController : MonoBehaviour
     {
         try
         {
+            _gameEvent.Subscribe<CharData>(ListEventGame.Game_PlayerJoinMap.ToString(), PlayerJoinMap);
+            _gameEvent.Subscribe<int>(ListEventGame.Game_PlayerLeaveMap.ToString(), PlayerLeaveMap);
+            _gameEvent.Subscribe<MobData>(ListEventGame.Game_LoadEnemy.ToString(), LoadEnemy);
+            _gameEvent.Subscribe<NpcData>(ListEventGame.Game_LoadNPC.ToString(), LoadNpc);
+            _gameEvent.Subscribe<Waypoint>(ListEventGame.Game_LoadBox.ToString(), LoadBox);
+            _gameEvent.Subscribe(ListEventGame.Game_LoadMap.ToString(), LoadDaTaMap);
+            _gameEvent.Subscribe<Character>(ListEventGame.Game_SelectTarget.ToString(), TargetController.Instance.TarGetNow);
             Time.timeScale = 1;
             QualitySettings.vSyncCount = 0;
             Application.targetFrameRate = 60;
@@ -120,17 +127,7 @@ public partial class GameController : MonoBehaviour
             _boxMap2.Init();
             LoadData.Initialize();
             Physics2D.IgnoreLayerCollision(7, 7);
-            Physics2D.IgnoreLayerCollision(6, 10);
-            //Physics2D.IgnoreLayerCollision(6, 9);
-            //Physics2D.IgnoreLayerCollision(6, 10);
-            //Physics2D.IgnoreLayerCollision(8, 10);
-            _gameEvent.Subscribe<CharData>(ListEventGame.Game_PlayerJoinMap.ToString(), PlayerJoinMap);
-            _gameEvent.Subscribe<int>(ListEventGame.Game_PlayerLeaveMap.ToString(), PlayerLeaveMap);
-            _gameEvent.Subscribe<MobData>(ListEventGame.Game_LoadEnemy.ToString(), LoadEnemy);
-            _gameEvent.Subscribe<NpcData>(ListEventGame.Game_LoadNPC.ToString(), LoadNpc);
-            _gameEvent.Subscribe<Waypoint>(ListEventGame.Game_LoadBox.ToString(), LoadBox);
-            _gameEvent.Subscribe(ListEventGame.Game_LoadMap.ToString(), LoadDaTaMap);
-            _gameEvent.Subscribe<Character>(ListEventGame.Game_SelectTarget.ToString(),TargetController.Instance.TarGetNow);
+            Physics2D.IgnoreLayerCollision(6, 10);                  
             await UIDelaySystem.WaitUntil(() => _boxMap2.iscomplete, this);         
             foreach (var data in GameData.Instance._CharacterInMap)
             {
@@ -152,20 +149,20 @@ public partial class GameController : MonoBehaviour
     private void LoadBox(Waypoint waypoint)
     {
         try
-        {
+        {          
             GameObject newo = new GameObject();
             switch (waypoint._type)
             {
                 case 0:
-                    newo = PoolingContronller.Instance.Spawn(PrefabManager.Instance.GetPrefab(KeyPrefab.BoxMiddle.ToString()), new Vector2(waypoint._x, waypoint._y));
+                    newo = _poolingContronller.Spawn(_prefabManager.GetPrefab(KeyPrefab.BoxMiddle.ToString()), new Vector2(waypoint._x, waypoint._y));
 
                     break;
                 case 1:
-                    newo = PoolingContronller.Instance.Spawn(PrefabManager.Instance.GetPrefab(KeyPrefab.BoxLeft.ToString()), new Vector2(waypoint._x, waypoint._y));
+                    newo = _poolingContronller.Spawn(_prefabManager.GetPrefab(KeyPrefab.BoxLeft.ToString()), new Vector2(waypoint._x, waypoint._y));
 
                     break;
                 case 2:
-                    newo = PoolingContronller.Instance.Spawn(PrefabManager.Instance.GetPrefab(KeyPrefab.BoxRight.ToString()), new Vector2(waypoint._x, waypoint._y));
+                    newo = _poolingContronller.Spawn(_prefabManager.GetPrefab(KeyPrefab.BoxRight.ToString()), new Vector2(waypoint._x, waypoint._y));
 
                     break;
             }
@@ -207,7 +204,6 @@ public partial class GameController : MonoBehaviour
                
             }
             await UIDelaySystem.WaitUntil(() => CameraFollow.Instance.transform.position == CameraFollow.Instance.transformTarget, this);
-
             _uiManager.Get<UILoading>(WindowType.UI_Loading).CloseMe();
         }
         catch (Exception ex)
