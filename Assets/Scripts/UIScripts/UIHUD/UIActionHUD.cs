@@ -7,6 +7,8 @@ using UnityEngine.EventSystems;
 using Sirenix.OdinInspector;
 using UnityEngine.UI;
 using CharacterScript.Player;
+using CharacterScript.NPC;
+using CharacterScript.Enemy;
 
 namespace UIScripts.UIHUD
 {
@@ -66,6 +68,14 @@ namespace UIScripts.UIHUD
                 base.Init();
                 _attack.onClick.AddListener(() =>
                 {
+                    switch (TargetController.Instance._targetNow)
+                    {
+                        case NpcCharacter /*or EnemyCharacter*/:
+                            InputController.Instance.isAuto=true;
+                            InputController.Instance.isAttack=true;
+                            InputController.Instance.isDoubleEnter=true;
+                            break;
+                    }
                     if (CharacterSkillSystem != null)
                     {
                         CharacterSkillSystem.UseSkill(CharacterSkillSystem.idskill);

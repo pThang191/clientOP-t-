@@ -2323,14 +2323,14 @@ public partial class GameServer
         try
         {
             List<Shop> shops = new List<Shop>();
-            int idnpc = message.readByte();
+          
             int type = message.readByte();//type shop
             int cout39 = message.readByte();// số shop con
             Debug.Log("id" + cout39);
             Debug.Log("typeShop" + type);
             for (int i = 0; i < cout39; i++)
             {
-
+                int x= message.readByte();
                 string nameshop = message.readUTF();
                 int countItemInShop = message.readByte();
                 Debug.Log("nameShop" + nameshop);
@@ -2381,7 +2381,7 @@ public partial class GameServer
             if (GameController.HasInstance)
             {
 
-                _gameEvent.Trigger(ListEvent.CreateShop.ToString(), shops);
+                _gameEvent.Trigger(ListEvent.CreateShop.ToString(), shops,type);
             }
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }

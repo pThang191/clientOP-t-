@@ -14,7 +14,7 @@ public class CameraFollow : Singleton<CameraFollow> {
     public BoxCollider2D cameraBounds;
     private float camHeight, camWidth;
     private Camera cam;
-
+    public Vector3 transformTarget;
     void Start()
     {
         cam = Camera.main;
@@ -43,7 +43,8 @@ public class CameraFollow : Singleton<CameraFollow> {
             targetPosition.x = Mathf.Clamp(targetPosition.x, minX, maxX);
             targetPosition.y = Mathf.Clamp(targetPosition.y, minY, maxY);
             targetPosition.z = -10;
-            transform.position = Vector3.SmoothDamp(transform.position, new Vector3(targetPosition.x, targetPosition.y + 1.8f, targetPosition.z), ref _velocity, _smoothTime);
+            transformTarget = new Vector3(targetPosition.x, targetPosition.y + 1.8f,targetPosition.z);
+            transform.position = Vector3.SmoothDamp(transform.position, transformTarget, ref _velocity, _smoothTime);
 
         }
 

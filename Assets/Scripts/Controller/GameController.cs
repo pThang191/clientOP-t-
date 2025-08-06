@@ -14,6 +14,7 @@ using CharacterScript.Enemy;
 using CharacterScript.NPC;
 using Data;
 using CharacterScript.Base;
+using UIScripts.UIOverlay;
 
 
 public partial class GameController : MonoBehaviour
@@ -30,6 +31,8 @@ public partial class GameController : MonoBehaviour
     private PrefabManager _prefabManager=>PrefabManager.Instance;
     private GameData _gameData=>GameData.Instance;
     private GameEvent _gameEvent=>GameEvent.Instance;
+
+    private UIManager _uiManager=>UIManager.Instance;
     [SerializeField] private AsyncOperationHandle<GameObject>? handleMapCurrent = null;
     #endregion
     #region
@@ -112,6 +115,8 @@ public partial class GameController : MonoBehaviour
             {
                 Instantiate(_mainUI);
             }
+            await UIDelaySystem.WaitUntil(() => _uiManager.Get<UILoading>(WindowType.UI_Loading) != null, this);
+            _uiManager.Get<UILoading>(WindowType.UI_Loading).OpenMe();
             _boxMap2.Init();
             LoadData.Initialize();
             Physics2D.IgnoreLayerCollision(7, 7);
@@ -126,13 +131,13 @@ public partial class GameController : MonoBehaviour
             _gameEvent.Subscribe<Waypoint>(ListEventGame.Game_LoadBox.ToString(), LoadBox);
             _gameEvent.Subscribe(ListEventGame.Game_LoadMap.ToString(), LoadDaTaMap);
             _gameEvent.Subscribe<Character>(ListEventGame.Game_SelectTarget.ToString(),TargetController.Instance.TarGetNow);
-            await UIDelaySystem.WaitUntil(() => _boxMap2.iscomplete, this);
-
-            LoadDaTaMap();
+            await UIDelaySystem.WaitUntil(() => _boxMap2.iscomplete, this);         
             foreach (var data in GameData.Instance._CharacterInMap)
             {
                 PlayerJoinMap(data);
             }
+            LoadDaTaMap();
+           
         }
         catch (Exception ex)
         {
@@ -200,7 +205,10 @@ public partial class GameController : MonoBehaviour
                //_dataBox.ReadDataBoxHere();
                 _boxMap2.LoadData();
                
-            }          
+            }
+            await UIDelaySystem.WaitUntil(() => CameraFollow.Instance.transform.position == CameraFollow.Instance.transformTarget, this);
+
+            _uiManager.Get<UILoading>(WindowType.UI_Loading).CloseMe();
         }
         catch (Exception ex)
         {

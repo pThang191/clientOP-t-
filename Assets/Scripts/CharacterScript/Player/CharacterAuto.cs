@@ -15,15 +15,11 @@ namespace CharacterScript.Player
         {
             if (InputController.Instance.isAuto)
             {
-                if(!characterMovement.IsGroundedDown()||!characterMovement.IsGroundedLeft()|| !characterMovement.IsGroundedRight() || !characterMovement.IsGroundedUp())
-                {
-                    InputController.Instance.isAuto = false;
-                    InputController.Instance.isAttack=false;
-                }
-               
+
+
                 if (InputController.Instance.isAttack)
                 {
-                    target=TargetController.Instance._targetNow.transform.position;
+                    target = TargetController.Instance._targetNow.transform.position;
                 }
                 else
                 {
@@ -51,10 +47,12 @@ namespace CharacterScript.Player
                     player._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle);
                     if (InputController.Instance.isAttack)
                     {
-                        if(TargetController.Instance._targetNow is NpcCharacter  )
+                        Debug.Log("Chay vao npc");
+                        if (TargetController.Instance._targetNow is NpcCharacter  )
                         {
                            NpcCharacter npcCharacter= TargetController.Instance._targetNow as NpcCharacter;
                             npcCharacter.Selectobject();
+                          
                         }
                         if(TargetController.Instance._targetNow is EnemyCharacter)
                         {
@@ -62,8 +60,13 @@ namespace CharacterScript.Player
                             enemyCharacter.Selectobject();
                         }
                     }
-                    InputController.Instance.isAuto=false;
-                    InputController.Instance.isAttack = false;
+                   InputController.Instance.isAuto=false;
+                   InputController.Instance.isAttack = false;
+                }
+                if (!characterMovement.IsGroundedDown() || !characterMovement.IsGroundedLeft() || !characterMovement.IsGroundedRight() || !characterMovement.IsGroundedUp())
+                {
+                    //InputController.Instance.isAuto = false;
+                    //InputController.Instance.isAttack = false;
                 }
             }
            

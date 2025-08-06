@@ -21,21 +21,21 @@ namespace UIScripts.UIWindow
         public TitleShop _shopTitlePre;
         public GameObject _contenShopPre;
         public ItemSlot _itemSlot;
-
-        [Header("GameObject")]
-        public TitleShop _inventory;
+        public ItemSlot _itemslotNomalShop;
+        [Header("GameObject")]     
         public GameObject _contenTitleShop;
         public GameObject _viewShop;
         public ScrollRect _scrollRect;
         public GameObject _viewPort;
-
+        [Header("tradeShop")]
+        public GameObject _contentTrade;
         [Header("Text & Button")]
         public TextMeshProUGUI _luongkhoa;
         public TextMeshProUGUI _luong;
-        public TextMeshProUGUI _yen;
-        public TextMeshProUGUI _Des;
-        public Button _useItem;
-
+        public TextMeshProUGUI _yen;            
+        public int _typeShop;
+        public GameObject tradeShop;
+        public GameObject nomalShop;
         #endregion
 
         #region Data
@@ -61,12 +61,9 @@ namespace UIScripts.UIWindow
                 //_listButtonShop.Add(_inventory);
 
                 if (GameData.HasInstance)
-                    UpdateCurrency();
-
-                _useItem.onClick.AddListener(ShowUseItem);
-
+                    UpdateCurrency();             
                 GameEvent.Instance.Subscribe(ListEvent.Currency.ToString(), UpdateCurrency);
-                GameEvent.Instance.Subscribe<List<Shop>>(ListEvent.CreateShop.ToString(), CreateShop);
+                GameEvent.Instance.Subscribe<List<Shop>, int>(ListEvent.CreateShop.ToString(), CreateShop);
                 GameEvent.Instance.Subscribe(ListEvent.UseItem.ToString(), ShowUseItem);
             }
             catch(Exception ex)
@@ -108,7 +105,39 @@ namespace UIScripts.UIWindow
 
         #region Shop Creation & Destruction
 
-        public void CreateShop(List<Shop> shops)
+        public void CreateShop(List<Shop> shops, int type)
+        {
+            _typeShop = type;
+            switch (type)
+            {
+                case 0:
+                    OpenNomalShop(shops);
+                    break;
+                case 1:
+                    OpenTradeShop(shops);
+                    break;
+            }
+        }
+            
+        
+        private void OpenTradeShop(List<Shop> shops)
+        {
+            for (int i = 0; i < shops.Count; i++)
+            {
+                var shop = shops[i];
+              
+                List<ItemSlot> itemSlots = new();
+                foreach (var item in shop.Items)
+                {
+                    CreateItemSlot(item, _contentTrade.transform, itemSlots);
+                }
+                //UIManager.Instance.SetNavigation(itemSlots);
+            }
+
+
+            OpenMe();
+        }
+        private void OpenNomalShop(List<Shop> shops)
         {
             for (int i = 0; i < shops.Count; i++)
             {
@@ -126,23 +155,28 @@ namespace UIScripts.UIWindow
                 {
                     CreateItemSlot(item, content.transform, itemSlots);
                 }
-
-                UIManager.Instance.SetNavigation(itemSlots);
+                //UIManager.Instance.SetNavigation(itemSlots);
             }
 
+
+            OpenMe();
             foreach (var btn in _listButtonShop)
                 btn.button.onClick.AddListener(() => OnTabClicked(btn));
-
-             OnTabClicked(_listButtonShop[0]);
-            OpenMe();
+            OnTabClicked(_listButtonShop[0]);
         }
-
         private void CreateItemSlot(Item item, Transform parent, List<ItemSlot> slotList)
         {
-            var slot = Instantiate(_itemSlot, parent);
-            //var shopItem = Instantiate(_ItemShopPre, slot.transform);
-
-           // shopItem._rectTransform.localPosition = Vector3.zero;
+            ItemSlot gameObject=null;
+            switch (_typeShop)
+            {
+                case 0:
+                    gameObject = _itemslotNomalShop;
+                    break;
+                case 1:
+                    gameObject=_itemSlot;
+                    break;
+            }
+            var slot = Instantiate(gameObject, parent);
             slot.ItemBase._item = item;           
             slot.Item = item;
             ItemSlotShop itemSlotShop=slot.GetComponent<ItemSlotShop>();
@@ -156,19 +190,13 @@ namespace UIScripts.UIWindow
             UIManager.Instance.SelectUI(null);
 
             foreach (var btn in _listButtonShop)
-                btn.button.onClick.RemoveAllListeners();
-
-            for (int i = _listButtonShop.Count - 1; i > 0; i--)
+                Destroy(btn.gameObject);           
+            foreach(var data in _listContent)
             {
-                Destroy(_listButtonShop[i].gameObject);
-                _listButtonShop.RemoveAt(i);
+                Destroy(data.gameObject);
             }
-
-            for (int i = _listContent.Count - 1; i > 0; i--)
-            {
-                Destroy(_listContent[i].gameObject);
-                _listContent.RemoveAt(i);
-            }
+            _listButtonShop.Clear();
+            _listContent.Clear();
         }
 
         #endregion
@@ -177,28 +205,7 @@ namespace UIScripts.UIWindow
 
         public void ShowUseItem()
         {
-            if (!gameObject.activeInHierarchy || _currentItemSelect == null) return;
-
-            _useItem.gameObject.SetActive(false);
-
-            var popup = UIManager.Instance.Get<UIShowItem>(WindowType.UI_ShowItem);
-            if (popup == null) return;
-
-            bool isInventoryTab = _listContent[0].activeInHierarchy;
-
-            var btn = popup.CreateButtonconfirm();
-            btn._des.text = isInventoryTab ? "Bán" : "Mua";
-            btn.button.onClick.AddListener(() =>
-            {
-                if (isInventoryTab)
-                    GameServer.gI().SellItem(0, 1, (short)_currentItemSelect._indexUI);
-                else
-                    GameServer.gI().BuyItem(0, (short)_currentItemSelect._itemId, 1);
-
-                popup.CloseMe();
-            });
-
-            popup.OpenMe();
+            
         }
 
         public override void ShowInfoItem(StringBuilder sb, Item item, Skill skill = null, ItemSlot itemSlot = null)
@@ -206,23 +213,6 @@ namespace UIScripts.UIWindow
             base.ShowInfoItem(sb, item, skill, itemSlot);
             _itemSlotCurrent = itemSlot;
 
-            if (sb != null)
-            {
-                _Des.text = sb.ToString();
-
-                var label = _useItem.GetComponentInChildren<TextMeshProUGUI>();
-                if (label != null)
-                    label.text = _listContent[0].activeInHierarchy ? "Bán" : "Mua";
-
-                _useItem.gameObject.SetActive(true);
-                _currentItemSelect = item;
-            }
-            else
-            {
-                _Des.text = "Chọn một vật phẩm để xem thông tin!";
-                _useItem.gameObject.SetActive(false);
-                _currentItemSelect = null;
-            }
         }
 
         #endregion
@@ -232,8 +222,17 @@ namespace UIScripts.UIWindow
         public override void Open()
         {
             base.Open();
-            //UIManager.Instance.SettranformUIInventory(_viewShop);
-            //OnTabClicked(_listButtonShop[0]);
+            switch (_typeShop)
+            {
+                case 0:
+                    nomalShop.SetActive(true);
+                    tradeShop.SetActive(false);
+                    break;
+                case 1:
+                    tradeShop.SetActive(true);
+                    nomalShop.SetActive(false);
+                    break;
+            }
         }
 
         public override void OpenMe() => base.OpenMe();
@@ -243,19 +242,9 @@ namespace UIScripts.UIWindow
         public override void Close()
         {
             base.Close();
-            UIManager.Instance.ReturnUiInventory();
+           // UIManager.Instance.ReturnUiInventory();
             DeleteShop();
-            gameObject.SetActive(false);
-            foreach (var item in _listContent)
-            {
-                Destroy(item.gameObject);
-            }
-            foreach(var Item in _listButtonShop)
-            {
-                Destroy(Item.gameObject);
-            }
-            _listButtonShop.Clear();
-            _listContent.Clear();
+            gameObject.SetActive(false);          
         }
 
         protected override void OnEnable() => base.OnEnable();
@@ -265,8 +254,8 @@ namespace UIScripts.UIWindow
         {
             base.OnDestroy();
             GameEvent.Instance.Unsubscribe(ListEvent.Currency.ToString(), UpdateCurrency);
-            GameEvent.Instance.Unsubscribe<List<Shop>>(ListEvent.CreateShop.ToString(), CreateShop);
-            _useItem.onClick.RemoveAllListeners();
+            GameEvent.Instance.Unsubscribe<List<Shop>,int>(ListEvent.CreateShop.ToString(), CreateShop);
+           
         }
 
         #endregion

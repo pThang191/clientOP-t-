@@ -14,6 +14,7 @@ namespace UIScripts.UIOverlay
         public Image _BackGround;
         public List<Sprite> _Sprite;
         public int pt;
+        public bool _isLoading;
         public override void Init()
         {
             pt = 0;
