@@ -3,11 +3,11 @@ guid: cafedf67fc58b5f4ab315fa977d3cd57
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6391291298026796764
-    second: dat (3) (1)_0
+      213: 4674664583945727727
+    second: dat_0
   - first:
-      213: 2547659656989186360
-    second: dat (3) (1)_1
+      213: -8772462230466032852
+    second: dat_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -103,7 +103,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: dat (3) (1)_0
+      name: dat_0
       rect:
         serializedVersion: 2
         x: 0
@@ -118,14 +118,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cd6bee2b29d62b850800000000000000
-      internalID: 6391291298026796764
+      spriteID: fee2f22fbaebfd040800000000000000
+      internalID: 4674664583945727727
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: dat (3) (1)_1
+      name: dat_1
       rect:
         serializedVersion: 2
         x: 5657
@@ -140,8 +140,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8391f6fb5fa1b5320800000000000000
-      internalID: 2547659656989186360
+      spriteID: c2b8a837414f14680800000000000000
+      internalID: -8772462230466032852
       vertices: []
       indices: 
       edges: []
@@ -160,8 +160,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      dat (3) (1)_0: 6391291298026796764
-      dat (3) (1)_1: 2547659656989186360
+      dat_0: 4674664583945727727
+      dat_1: -8772462230466032852
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

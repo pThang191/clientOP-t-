@@ -651,6 +651,7 @@ MonoBehaviour:
   _smoothTime: 0.3
   yChar: 0
   cameraBounds: {fileID: 457104613}
+  transformTarget: {x: 0, y: 0, z: 0}
 --- !u!1 &554984987
 GameObject:
   m_ObjectHideFlags: 0
@@ -1901,8 +1902,10 @@ MonoBehaviour:
   _ActionSkill: {fileID: 7453409948694942961}
   _isMain: 1
   _isAuto: 0
+  _isBoss: 0
   _Canvas: {fileID: 0}
   _arrow: {fileID: 4853835432874661186}
+  _Select: {fileID: 0}
   _name: {fileID: 972298550080216645}
   popupText: {fileID: 0}
   displayDuration: 3
@@ -2067,6 +2070,7 @@ MonoBehaviour:
   _characterPlayer: {fileID: 5804451038255817400}
   _defaultSkeletonDataAsset: {fileID: 11400000, guid: 65137f7a013e7b944b2e7bbee447431a, type: 2}
   _isSkill: 0
+  _skillid: 0
   _currentStatus: 
 --- !u!114 &7059017869287879967
 MonoBehaviour:
