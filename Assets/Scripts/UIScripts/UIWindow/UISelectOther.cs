@@ -3,11 +3,19 @@ using UIScripts.Items;
 using UIScripts.SystemUI;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 namespace UIScripts.UIWindow
 {
     public class UISelectOther : UIBase
     {
         public int idplayer;
+        [Header("Button")]
+        [SerializeField] Button ShowInfo;
+        [SerializeField] Button Friend;
+        [SerializeField] Button Solo;
+        [SerializeField] Button Trade;
+        [SerializeField] Button InviteToClan;
+        [SerializeField] Button InviteToParty;
         public override void Close()
         {
             base.Close();
