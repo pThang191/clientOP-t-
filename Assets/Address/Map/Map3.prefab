@@ -846,7 +846,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2233789594897850951
 Transform:
   m_ObjectHideFlags: 0
@@ -934,7 +934,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4377709123623418272}
-  - component: {fileID: 5540162326794698420}
+  - component: {fileID: 6884150243365892478}
   m_Layer: 6
   m_Name: GroundA
   m_TagString: GroundA
@@ -957,8 +957,8 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3776532727772332337}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!60 &5540162326794698420
-PolygonCollider2D:
+--- !u!61 &6884150243365892478
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -991,7 +991,7 @@ PolygonCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 10.501148, y: -0.74753904}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1001,15 +1001,8 @@ PolygonCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: 23.034689, y: -4.204631}
-      - {x: 0.48337525, y: -4.637226}
-      - {x: -6.9619656, y: -4.6424155}
-      - {x: -7.1228976, y: -7.321118}
-      - {x: 25.85858, y: -6.6933384}
-      - {x: 25.698235, y: -4.5262527}
-  m_UseDelaunayMesh: 0
+  m_Size: {x: 32.966217, y: 14.526904}
+  m_EdgeRadius: 0
 --- !u!1 &6317715290860408896
 GameObject:
   m_ObjectHideFlags: 0

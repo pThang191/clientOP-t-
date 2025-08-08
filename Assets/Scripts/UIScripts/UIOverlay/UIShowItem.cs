@@ -14,55 +14,159 @@ namespace UIScripts.UIOverlay
     {
         #region UI References
 
+        /// <summary>
+        /// Dữ liệu vật phẩm hiện tại.
+        /// </summary>
         public Item _item;
+
+        /// <summary>
+        /// Thông tin cơ bản của vật phẩm.
+        /// </summary>
         public ItemBase _itemBase;
 
         [Header("info")]
+
+        /// <summary>
+        /// Hiệu ứng đặc biệt hiển thị khi chọn vật phẩm.
+        /// </summary>
         public Image _eff;
+
+        /// <summary>
+        /// Hình ảnh đại diện của vật phẩm.
+        /// </summary>
         public Image _ImageItem;
+
+        /// <summary>
+        /// Tên vật phẩm.
+        /// </summary>
         public TextMeshProUGUI _nameItem;
+
+        /// <summary>
+        /// Mô tả chi tiết vật phẩm.
+        /// </summary>
         public TextMeshProUGUI _descriptionItem;
+
+        /// <summary>
+        /// Nút xác nhận sử dụng hoặc chọn vật phẩm.
+        /// </summary>
         public ButtonConfirm _confirmItem;
+
+        /// <summary>
+        /// Danh sách các nút xác nhận lựa chọn.
+        /// </summary>
         public List<ButtonConfirm> _select;
+
+        /// <summary>
+        /// GameObject chứa các nút lựa chọn.
+        /// </summary>
         public GameObject listButton;
 
         [Header("ShowItem")]
+
+        /// <summary>
+        /// Panel hiển thị thông tin chi tiết vật phẩm.
+        /// </summary>
         public RectTransform _panelShow;
+
+        /// <summary>
+        /// Canvas chứa UI.
+        /// </summary>
         public Canvas _canvas;
 
         [Header("ButtonItem")]
+
+        /// <summary>
+        /// GameObject cha chứa các ButtonItem.
+        /// </summary>
         public GameObject _parent;
+
+        /// <summary>
+        /// Danh sách các nút vật phẩm được tạo ra.
+        /// </summary>
         public List<ButtonItem> buttonItems;
+
+        /// <summary>
+        /// Prefab mẫu cho một nút vật phẩm.
+        /// </summary>
         public ButtonItem _buttonItemPre;
+
+        /// <summary>
+        /// Icon mặc định hoặc icon tổng thể.
+        /// </summary>
         public Image _icon;
+
         [Header("Puching")]
+
+        /// <summary>
+        /// Hiệu ứng khi đục lỗ hoặc tương tác đặc biệt.
+        /// </summary>
         public GameObject puchingEff;
+
+        /// <summary>
+        /// Danh sách ảnh cho hiệu ứng đục lỗ.
+        /// </summary>
         public List<Image> puchingImage;
+
         #endregion
 
         #region Settings
 
+        /// <summary>
+        /// Kích thước mặc định cho các phần tử UI.
+        /// </summary>
         private Vector2 size;
+
+        /// <summary>
+        /// Độ trễ giữa các thao tác khi hiển thị từng nút (theo giây).
+        /// </summary>
         private readonly float delayBetween = 0.05f;
+
+        /// <summary>
+        /// Thời gian thực hiện di chuyển (animation) UI.
+        /// </summary>
         private readonly float moveDuration = 0.1f;
+
+        /// <summary>
+        /// Kiểu easing cho animation chuyển động.
+        /// </summary>
         public Ease easeType;
+
+        /// <summary>
+        /// Bộ StringBuilder dùng để format hoặc hiển thị thông tin vật phẩm.
+        /// </summary>
         public static StringBuilder _sb = new StringBuilder();
 
         #endregion
 
         #region Init / Unity Lifecycle
 
+        /// <summary>
+        /// Khởi tạo UI, gọi khi UI được tạo hoặc mở lần đầu.
+        /// Thiết lập kích thước mặc định cho các phần tử UI.
+        /// </summary>
         public override void Init()
         {
             base.Init();
-            size = new Vector2(150, 150);
+            size = new Vector2(150, 150); // Kích thước mặc định
         }
 
+        /// <summary>
+        /// Gọi khi GameObject được bật. Dùng để xử lý logic khi UI hiển thị.
+        /// </summary>
         protected override void OnEnable() => base.OnEnable();
+
+        /// <summary>
+        /// Gọi khi GameObject bị tắt. Dùng để xử lý logic khi UI bị ẩn.
+        /// </summary>
         protected override void OnDisable() => base.OnDisable();
+
+        /// <summary>
+        /// Gọi khi GameObject bị huỷ. Dùng để dọn dẹp tài nguyên hoặc huỷ đăng ký sự kiện.
+        /// </summary>
         protected override void OnDestroy() => base.OnDestroy();
 
         #endregion
+
 
         #region UIBase Overrides
 
@@ -92,6 +196,11 @@ namespace UIScripts.UIOverlay
 
         #region UI Logic
 
+        /// <summary>
+        /// Tạo một nút vật phẩm mới từ prefab `_buttonItemPre`,
+        /// gán vào `_parent`, thêm vào danh sách `buttonItems` và hiển thị.
+        /// </summary>
+        /// <returns>ButtonItem vừa được tạo.</returns>
         public ButtonItem CreateButtonItem()
         {
             var btn = Instantiate(_buttonItemPre, _parent.transform);
@@ -100,6 +209,11 @@ namespace UIScripts.UIOverlay
             return btn;
         }
 
+        /// <summary>
+        /// Tạo một nút xác nhận (ButtonConfirm) mới từ prefab `_confirmItem`,
+        /// gán vào `listButton`, thêm vào danh sách `_select` và hiển thị.
+        /// </summary>
+        /// <returns>ButtonConfirm vừa được tạo.</returns>
         public ButtonConfirm CreateButtonconfirm()
         {
             var btn = Instantiate(_confirmItem, listButton.transform);
@@ -109,15 +223,31 @@ namespace UIScripts.UIOverlay
             return btn;
         }
 
+        /// <summary>
+        /// Bọc một chuỗi văn bản trong thẻ màu để hiển thị trên UI.
+        /// </summary>
+        /// <param name="text">Văn bản cần hiển thị.</param>
+        /// <param name="colorHex">Mã màu dạng hex (VD: "#FF0000").</param>
+        /// <returns>Chuỗi đã được bọc thẻ màu.</returns>
         public static string ColorWrap(string text, string colorHex) => $"<color={colorHex}>{text}</color>";
 
+        /// <summary>
+        /// Gán dữ liệu vật phẩm cho UI hiện tại và mở giao diện.
+        /// </summary>
+        /// <param name="item">Vật phẩm.</param>
+        /// <param name="itemBase">Thông tin cơ bản của vật phẩm.</param>
         public void SetDataItem(Item item, ItemBase itemBase)
         {
             _item = item;
             _itemBase = itemBase;
-            OpenMe();
+            OpenMe(); // Mở UI hoặc cập nhật giao diện
         }
 
+        /// <summary>
+        /// Tải hình ảnh icon của vật phẩm dựa trên ID từ thư mục Resources.
+        /// Nếu không tìm thấy thì dùng icon mặc định có tên "7".
+        /// </summary>
+        /// <param name="item">Vật phẩm cần hiển thị icon.</param>
         public void LoadItem(Item item)
         {
             _icon.sprite = Resources.Load<Sprite>($"Item/{item._itemId}") ?? Resources.Load<Sprite>("Item/7");
@@ -125,8 +255,14 @@ namespace UIScripts.UIOverlay
 
         #endregion
 
+
         #region Show / Hide List & Tooltip
 
+        /// <summary>
+        /// Hiển thị danh sách các ButtonConfirm (nút xác nhận), căn giữa theo số lượng.
+        /// Thiết lập điều hướng trái-phải giữa các nút.
+        /// Thực hiện tween (DOAnchorPos) để chuyển từ vị trí ngoài màn hình vào chỗ hiển thị.
+        /// </summary>
         public void ShowList()
         {
             UIManager.Instance.SetSelectUICurrent(null);
@@ -136,27 +272,34 @@ namespace UIScripts.UIOverlay
 
             for (int i = 0; i < count; i++)
             {
+                // Cài đặt điều hướng trái-phải giữa các nút
                 var nav = _select[i].button.navigation;
                 nav.mode = Navigation.Mode.Explicit;
                 nav.selectOnLeft = _select[(i - 1 + count) % count].button;
                 nav.selectOnRight = _select[(i + 1) % count].button;
                 _select[i].button.navigation = nav;
 
+                // Vị trí xuất phát từ dưới màn hình
                 _select[i].rectTransform.sizeDelta = size;
                 float xPos = startX + i * (size.x + 10);
                 Vector2 startPos = new Vector2(xPos, -UIManager.Instance.GetResCanvaScale().y / 2 - (size.y / 2));
-                _select[i].rectTransform.anchoredPosition = startPos;
 
+                // Vị trí kết thúc (nơi hiển thị)
                 Vector2 endPos = new Vector2(startPos.x, -420);
                 Tween tween = _select[i].rectTransform.DOAnchorPos(endPos, moveDuration)
                     .SetEase(easeType)
                     .SetDelay(i * delayBetween);
 
+                // Sau khi tween xong, chọn nút đầu tiên
                 if (i == count - 1)
                     tween.OnComplete(() => UIManager.Instance.SetSelectUICurrent(_select[0].gameObject));
             }
         }
 
+        /// <summary>
+        /// Ẩn toàn bộ danh sách nút xác nhận bằng tween rút xuống ngoài màn hình.
+        /// Sau khi ẩn hết thì xoá toàn bộ và tắt UI hiện tại.
+        /// </summary>
         public void HideList()
         {
             for (int i = 0; i < _select.Count; i++)
@@ -170,6 +313,7 @@ namespace UIScripts.UIOverlay
                     .SetEase(easeType)
                     .SetDelay(i * delayBetween);
 
+                // Xoá các button sau khi tween cuối cùng kết thúc
                 if (i == _select.Count - 1)
                     tween.OnComplete(() =>
                     {
@@ -182,6 +326,12 @@ namespace UIScripts.UIOverlay
             }
         }
 
+        /// <summary>
+        /// Hiển thị thông tin tooltip vật phẩm dựa trên nội dung chuỗi được truyền vào.
+        /// Gán tên và mô tả, tính toán lại layout, điều chỉnh vị trí để tránh tràn màn hình.
+        /// Đồng thời chọn item đầu tiên nếu có.
+        /// </summary>
+        /// <param name="sb">Chuỗi nội dung mô tả, dòng đầu là tên, phần còn lại là mô tả.</param>
         public void ShowItem(StringBuilder sb)
         {
             if (sb == null) return;
@@ -198,22 +348,27 @@ namespace UIScripts.UIOverlay
             float sw = Screen.width;
             float sh = Screen.height;
 
-            //Vector2 pos = Input.mousePosition + new Vector3(10, -10);
+            // Lấy vị trí của slot item để hiển thị tooltip gần đó
             Vector2 pos = UIManager.Instance.ItemSlottarget.rectTransform.position + new Vector3(10, -10);
             pos.x = Mathf.Clamp(pos.x, 10, sw - w - 10);
             pos.y = Mathf.Clamp(pos.y, h + 10, sh - 10);
 
-            
-          
             if (buttonItems.Count > 0)
             {
                 UIManager.Instance.SetSelectUICurrent(buttonItems[0].gameObject);
                 SetNavigation(buttonItems);
-            }           
+            }
+
             OpenMe();
             _panelShow.transform.position = pos;
             _panelShow.gameObject.SetActive(true);
         }
+
+        /// <summary>
+        /// Thiết lập điều hướng (Navigation) 4 chiều cho danh sách nút item:
+        /// trái – phải – lên – xuống theo hàng ngang 5 cột.
+        /// </summary>
+        /// <param name="itemSlots">Danh sách nút vật phẩm.</param>
         public void SetNavigation(List<ButtonItem> itemSlots)
         {
             for (int k = 0; k < itemSlots.Count; k++)
@@ -234,11 +389,15 @@ namespace UIScripts.UIOverlay
             }
         }
 
+        /// <summary>
+        /// Ẩn tooltip vật phẩm và tắt hiệu ứng đục lỗ.
+        /// </summary>
         public void HideItem()
         {
             _panelShow.gameObject.SetActive(false);
             puchingEff.SetActive(false);
-            foreach(var data in puchingImage)
+
+            foreach (var data in puchingImage)
             {
                 data.gameObject.SetActive(false);
             }
@@ -246,8 +405,14 @@ namespace UIScripts.UIOverlay
 
         #endregion
 
+
         #region Helpers & Info Formatting
 
+        /// <summary>
+        /// Trả về tên hệ nguyên tố có màu sắc dựa trên ID hệ.
+        /// </summary>
+        /// <param name="element">ID hệ (1: Hỏa, 2: Thủy, 3: Phong).</param>
+        /// <returns>Chuỗi tên hệ đã được bọc màu.</returns>
         string GetElementNameColored(int element) => element switch
         {
             1 => "<color=#FF5500>Hỏa</color>",
@@ -256,6 +421,11 @@ namespace UIScripts.UIOverlay
             _ => "Không có hệ"
         };
 
+        /// <summary>
+        /// Tìm cấp độ (Level) của vật phẩm dựa trên option có ID là 81.
+        /// </summary>
+        /// <param name="item">Vật phẩm cần kiểm tra.</param>
+        /// <returns>Giá trị cấp độ nếu tìm thấy, ngược lại trả về 0.</returns>
         public int FindLevelItem(Item item)
         {
             if (item._itemOption == null) return 0;
@@ -267,6 +437,12 @@ namespace UIScripts.UIOverlay
             return 0;
         }
 
+        /// <summary>
+        /// Tạo chuỗi mô tả thông tin chi tiết vật phẩm cho người chơi.
+        /// Gồm tên, mô tả, yêu cầu cấp độ, thuộc tính và hiệu ứng đục lỗ.
+        /// </summary>
+        /// <param name="item">Vật phẩm cần hiển thị.</param>
+        /// <returns>Đối tượng StringBuilder chứa nội dung mô tả.</returns>
         public StringBuilder GetPlayerInfoStringBuilder(Item item)
         {
             _sb.Clear();
@@ -274,21 +450,13 @@ namespace UIScripts.UIOverlay
 
             var sb = _sb;
             int level = item.FindLevelItem();
-            sb.AppendLine(ColorWrap(item._template._name + (level > 0 ? $" +{level}" : ""), ReadColor.Red));          
-            sb.AppendLine($"Mô Tả: {ColorWrap(item._template._description, ReadColor.Black)}");         
-            string levelColor = GameData.Instance._DataMain._level < item._template._level ? ReadColor.Black : ReadColor.Black;
-           
-            sb.AppendLine(ColorWrap($"Yêu Cầu Trình Độ Cấp: {item._template._level}", levelColor));
+            sb.AppendLine(ColorWrap(item._template._name + (level > 0 ? $" +{level}" : ""), ReadColor.Red));
+            sb.AppendLine($"Mô Tả: {ColorWrap(item._template._description, ReadColor.Black)}");
 
-            /* if (item._buyYen > 0)
-                 sb.AppendLine(ColorWrap($"Giá: {item._buyYen:N0} Vàng", GameData.Instance._DataMain._yen >= item._buyYen ? ReadColor.Green : ReadColor.Red));
-             if (item._buyLuongKhoa > 0)
-                 sb.AppendLine(ColorWrap($"Giá: {item._buyLuongKhoa:N0} Bery Khóa ", GameData.Instance._DataMain._luongKhoa >= item._buyLuongKhoa ? ReadColor.Green : ReadColor.Red));
-             if (item._buyLuong > 0)
-                 sb.AppendLine(ColorWrap($"Giá: {item._buyLuong:N0} Bery", GameData.Instance._DataMain._luong >= item._buyLuong ? ReadColor.Green : ReadColor.Red));
- */
-            /* if (item._element != 0)
-                 sb.AppendLine($"Hệ: {GetElementNameColored(item._element)}");*/
+            string levelColor = GameData.Instance._DataMain._level < item._template._level
+                                ? ReadColor.Black : ReadColor.Black;
+
+            sb.AppendLine(ColorWrap($"Yêu Cầu Trình Độ Cấp: {item._template._level}", levelColor));
 
             if (item._itemOption != null && item._itemOption.Length > 0)
             {
@@ -296,31 +464,33 @@ namespace UIScripts.UIOverlay
                 foreach (var option in item._itemOption)
                 {
                     if (option?._optionTemplate == null || option._optionTemplate.id == 8 || option._optionTemplate.id == 22) continue;
+
+                    // Nếu là thuộc tính "đục lỗ"
                     if (option._optionTemplate.id == 9)
                     {
                         puchingEff.SetActive(true);
-                        for(int i = 0; i < option._param; i++)
+                        for (int i = 0; i < option._param; i++)
                         {
                             puchingImage[i].gameObject.SetActive(true);
                         }
                         continue;
                     }
+
                     string name = $"- {option._optionTemplate.name.Replace("#", option._param.ToString())}";
                     string color = option._active == 1 ? ReadColor.PastelGreen : ReadColor.PastelGreen;
-                    //string color = option._active == 1 ? ReadColor.Blue : ReadColor.WhiteFade;
+
                     sb.AppendLine($" {ColorWrap(name, color)}");
-                   /* if (option._type is 1 or 2 or 3)
-                        sb.AppendLine($"{ColorWrap(name, ReadColor.Black)}:");
-                    else
-                        sb.AppendLine(option._min > 0 && option._max > 0 && UIManager.Instance._UiWindowCurrent.WindowType == WindowType.UI_Shop
-                            ? $"- {ColorWrap(name, color)} {ColorWrap($"({option._min} - {option._max})", color)}"
-                            : $"- {ColorWrap(name, color)}");*/
                 }
             }
 
             return sb;
         }
 
+        /// <summary>
+        /// Tạo chuỗi mô tả chi tiết kỹ năng: tên, mô tả, mana, cooldown, sát thương, cấp tối đa,...
+        /// </summary>
+        /// <param name="skill">Kỹ năng cần hiển thị.</param>
+        /// <returns>Đối tượng StringBuilder chứa thông tin kỹ năng.</returns>
         public StringBuilder GetSkillInfo(Skill skill)
         {
             _sb.Clear();
@@ -330,12 +500,14 @@ namespace UIScripts.UIOverlay
             sb.AppendLine(ColorWrap(skill._Name, ReadColor.Gold));
             sb.AppendLine(ColorWrap(skill._Description, ReadColor.Gold));
             sb.AppendLine($"Cấp Hiện Tại: {ColorWrap(skill._Point.ToString(), ReadColor.Gold)}");
+
             sb.AppendLine(skill._Type == 0
                 ? $"Mana Tiêu Hao: {ColorWrap(skill._manaUse.ToString(), ReadColor.Gold)}"
                 : $"Mana Tiêu Hao: {ColorWrap(skill._manaUse.ToString(), ReadColor.Gold)} %");
+
             sb.AppendLine($"Thời Gian Hồi Chiêu: {ColorWrap((skill._coolDown / 1000f).ToString("0.00"), ReadColor.Gold)} giây");
-            sb.AppendLine($"Tấn Công + {ColorWrap((skill._Damage).ToString(), ReadColor.Gold)} %");
-            sb.AppendLine($"Tấn Công Hệ + {ColorWrap((skill._DamageElement).ToString(), ReadColor.Gold)} %");
+            sb.AppendLine($"Tấn Công + {ColorWrap(skill._Damage.ToString(), ReadColor.Gold)} %");
+            sb.AppendLine($"Tấn Công Hệ + {ColorWrap(skill._DamageElement.ToString(), ReadColor.Gold)} %");
             sb.AppendLine($"Phạm Vi Ảnh Hưởng: {ColorWrap(skill._dy.ToString(), ReadColor.Gold)}");
             sb.AppendLine($"Cấp Tối Đa: {ColorWrap(skill._maxPoint.ToString(), ReadColor.Gold)}");
 
@@ -343,5 +515,6 @@ namespace UIScripts.UIOverlay
         }
 
         #endregion
+
     }
 }

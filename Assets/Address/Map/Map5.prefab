@@ -896,7 +896,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &5751211113997897061
 Transform:
   m_ObjectHideFlags: 0
@@ -932,8 +932,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3166401745697186840}
-  - component: {fileID: 3527568844317413953}
   - component: {fileID: 3394183205901970363}
+  - component: {fileID: 4380242587541302168}
   m_Layer: 6
   m_Name: BoxA
   m_TagString: GroundA
@@ -956,8 +956,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 6554640756210054407}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!60 &3527568844317413953
-PolygonCollider2D:
+--- !u!114 &3394183205901970363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3256983009786001754}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bc74b0d6533793478dfa81c309680fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Collider2D: {fileID: 0}
+--- !u!61 &4380242587541302168
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -986,11 +999,11 @@ PolygonCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -1.0481663, y: 5.559824}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1000,62 +1013,8 @@ PolygonCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: -0.08169365, y: 4.894055}
-      - {x: -6.043281, y: 4.4753833}
-      - {x: -17.864542, y: 4.035241}
-      - {x: -26.79987, y: 4.7021117}
-      - {x: -24.722347, y: 8.685168}
-      - {x: 17.45984, y: 9.012663}
-      - {x: 20.146212, y: 15.607792}
-      - {x: 8.178782, y: 15.52232}
-      - {x: -0.90999174, y: 15.55232}
-      - {x: -11.272962, y: 15.505661}
-      - {x: -26.678654, y: 15.480278}
-      - {x: -32.783676, y: 15.427445}
-      - {x: -32.578167, y: 9.041728}
-      - {x: -28.056591, y: 8.950864}
-      - {x: -29.502817, y: 5.657286}
-      - {x: -32.31777, y: 2.514938}
-      - {x: -28.183655, y: -0.1711241}
-      - {x: -29.176102, y: -4.057929}
-      - {x: -28.353554, y: -7.9154387}
-      - {x: -25.476618, y: -8.228955}
-      - {x: -25.364788, y: -10.133638}
-      - {x: -27.682932, y: -10.697721}
-      - {x: -27.04169, y: -11.965806}
-      - {x: -26.233738, y: -12.384837}
-      - {x: -24.361147, y: -10.404096}
-      - {x: -23.28224, y: -10.767267}
-      - {x: -23.08634, y: -11.729014}
-      - {x: -20.799255, y: -11.493083}
-      - {x: -21.065727, y: -10.313086}
-      - {x: -20.13975, y: -10.067609}
-      - {x: -15.832596, y: -10.966237}
-      - {x: 3.004855, y: -3.2781954}
-      - {x: 5.044228, y: -2.1045098}
-      - {x: 2.791591, y: 0.4084893}
-      - {x: 5.616539, y: 1.1540349}
-      - {x: 7.8028636, y: 0.4114523}
-      - {x: 9.169021, y: 2.3083272}
-      - {x: 6.0964127, y: 2.8496032}
-      - {x: 4.5539184, y: 2.1000266}
-      - {x: 0.24304664, y: 2.3241224}
-  m_UseDelaunayMesh: 0
---- !u!114 &3394183205901970363
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3256983009786001754}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7bc74b0d6533793478dfa81c309680fe, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Collider2D: {fileID: 3527568844317413953}
+  m_Size: {x: 61.611195, y: 51.858723}
+  m_EdgeRadius: 0
 --- !u!1 &3492009617820588152
 GameObject:
   m_ObjectHideFlags: 0
@@ -2178,7 +2137,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1878607402197999805
 Transform:
   m_ObjectHideFlags: 0
@@ -3739,7 +3698,7 @@ SpriteRenderer:
   m_Size: {x: 4.66, y: 3.07}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
 --- !u!1 &7716088208154002289

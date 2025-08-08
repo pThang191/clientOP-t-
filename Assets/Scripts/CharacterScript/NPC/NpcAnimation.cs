@@ -7,13 +7,47 @@ namespace CharacterScript.NPC
 {
     public class NpcAnimation : MonoBehaviour
     {
-        [ShowInInspector] NpcCharacter _npcCharacter;
-        [ShowInInspector] SkeletonAnimation _skeletonAnimation;
-        [ShowInInspector] SkeletonDataAsset _skeletonDataAsset;
-        [ShowInInspector, ReadOnly] public string _currentStatus;
-        [ShowInInspector, ReadOnly] public string _animationName;
+        /// <summary>
+        /// Tham chiếu đến nhân vật NPC tương ứng đang được điều khiển.
+        /// </summary>
+        [ShowInInspector]
+        NpcCharacter _npcCharacter;
+
+        /// <summary>
+        /// Thành phần `SkeletonAnimation` dùng để hiển thị và điều khiển hoạt ảnh của nhân vật NPC (Spine).
+        /// </summary>
+        [ShowInInspector]
+        SkeletonAnimation _skeletonAnimation;
+
+        /// <summary>
+        /// Dữ liệu hoạt ảnh của nhân vật NPC được tải từ Spine (chứa thông tin xương, skin, animation...).
+        /// </summary>
+        [ShowInInspector]
+        SkeletonDataAsset _skeletonDataAsset;
+
+        /// <summary>
+        /// Trạng thái hoạt ảnh hiện tại đang được phát.
+        /// Giá trị này sẽ được cập nhật mỗi khi gọi `PlayAnimation()`.
+        /// </summary>
+        [ShowInInspector, ReadOnly]
+        public string _currentStatus;
+
+        /// <summary>
+        /// Tên hoạt ảnh đang chạy, dùng để đồng bộ hiển thị hoặc debug trong inspector.
+        /// </summary>
+        [ShowInInspector, ReadOnly]
+        public string _animationName;
+
+        /// <summary>
+        /// Renderer của nhân vật dùng để điều chỉnh sorting layer, sorting order, v.v.
+        /// </summary>
         public Renderer _renderer;
+
+        /// <summary>
+        /// Canvas gắn trên nhân vật NPC (dùng hiển thị UI như tên, thanh máu...).
+        /// </summary>
         public Canvas _canvas;
+
         private void Awake()
         {
             _skeletonAnimation = GetComponent<SkeletonAnimation>();
@@ -25,6 +59,10 @@ namespace CharacterScript.NPC
             _skeletonAnimation.GetComponent<SkeletonAnimation>();
             _npcCharacter = GetComponentInParent<NpcCharacter>();
         }
+        /// <summary>
+        /// Tải và khởi tạo dữ liệu hoạt ảnh (SkeletonDataAsset) cho NPC từ Addressables.
+        /// Thiết lập lại sorting order theo vị trí nhân vật, gán sự kiện hoạt ảnh và phát hoạt ảnh mặc định.
+        /// </summary>
         public async void OnLoad()
         {
             if (_skeletonAnimation == null)
@@ -82,7 +120,15 @@ namespace CharacterScript.NPC
                 }
         }
         #endregion
+
         #region PlayAnimation
+        /// <summary>
+        /// Phát một hoạt ảnh cụ thể cho NPC thông qua Spine.
+        /// </summary>
+        /// <param name="playerAnimationState">Tên animation dưới dạng enum (ví dụ: NPC_Idle, NPC_Walk...).</param>
+        /// <param name="loop">Có lặp lại animation không (default = false).</param>
+        /// <param name="timescale">Tốc độ phát animation (default = 1f).</param>
+        /// <param name="t">Track index để phát animation (default = 0).</param>
         public void PlayAnimation(NPCAnimationState playerAnimationState, bool loop = false, float timescale = 1f, int t = 0)
         {
             try

@@ -913,7 +913,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8809307662965127931}
-  - component: {fileID: 5660204380070802201}
+  - component: {fileID: 7101349238690910812}
   m_Layer: 6
   m_Name: BoxA
   m_TagString: GroundA
@@ -936,8 +936,8 @@ Transform:
   m_Children: []
   m_Father: {fileID: 741385682230412418}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!60 &5660204380070802201
-PolygonCollider2D:
+--- !u!61 &7101349238690910812
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -970,7 +970,7 @@ PolygonCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 5.4309216, y: 8.80389}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -980,24 +980,8 @@ PolygonCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: 28.906261, y: -0.5883069}
-      - {x: 25.863403, y: 7.8473487}
-      - {x: 5.445403, y: 7.4140677}
-      - {x: 3.4006329, y: 6.533773}
-      - {x: 2.084029, y: 7.298523}
-      - {x: -2.5901062, y: 7.26702}
-      - {x: -2.6075687, y: 7.66331}
-      - {x: -4.3248057, y: 7.669623}
-      - {x: -4.254512, y: 7.146796}
-      - {x: -5.615127, y: 7.0687065}
-      - {x: -6.047337, y: 7.482746}
-      - {x: -20.842878, y: 7.323929}
-      - {x: -21.280542, y: -3.4675221}
-      - {x: 30.180996, y: -3.6586266}
-      - {x: 29.61153, y: -2.2404368}
-  m_UseDelaunayMesh: 0
+  m_Size: {x: 67.076935, y: 37.431114}
+  m_EdgeRadius: 0
 --- !u!1 &1153241122626059848
 GameObject:
   m_ObjectHideFlags: 0
@@ -2016,7 +2000,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &3268461007396714160
 Transform:
   m_ObjectHideFlags: 0
@@ -5164,7 +5148,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &4680784122594393440
 Transform:
   m_ObjectHideFlags: 0
