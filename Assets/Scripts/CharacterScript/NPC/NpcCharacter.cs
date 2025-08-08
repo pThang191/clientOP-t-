@@ -13,18 +13,49 @@ namespace CharacterScript.NPC
     public class NpcCharacter : Character, IAttackable, ISelect
     {
         [Header("NPC")]
+
+        /// <summary>
+        /// Dữ liệu cơ bản của NPC, chứa thông tin ID, tên, vị trí, nhiệm vụ,...
+        /// </summary>
         [ShowInInspector, ReadOnly] public NpcData _npcData;
+
+        /// <summary>
+        /// Component điều khiển hoạt ảnh của NPC, sử dụng Spine.
+        /// </summary>
         [SerializeField] private NpcAnimation _npcAnimation;
+
+        /// <summary>
+        /// UI hiển thị tên của NPC bằng TextMeshPro.
+        /// </summary>
         [SerializeField] private TextMeshProUGUI _namePlayer;
+
+        /// <summary>
+        /// Biểu tượng mũi tên trên đầu NPC (chỉ định hoặc dẫn đường).
+        /// </summary>
         [SerializeField] private GameObject _arrow;
-        [SerializeField]private BoxCollider2D _BoxCollider2D;
+
+        /// <summary>
+        /// Collider dùng để phát hiện va chạm hoặc click với NPC.
+        /// </summary>
+        [SerializeField] private BoxCollider2D _BoxCollider2D;
+
+        /// <summary>
+        /// RectTransform dùng để định vị các UI liên quan đến NPC (thanh máu, tên,...).
+        /// </summary>
         [SerializeField] private RectTransform _rec;
+
         #region Character
         public void Attack(Character target)
         {
 
         }
-     
+        /// <summary>
+        /// Xử lý sự kiện khi người chơi chọn NPC.
+        /// Nếu NPC đang được chọn và UI không mở:
+        ///     - Bật chế độ tự động và tấn công.
+        ///     - Nếu khoảng cách đủ gần (< 3), gửi lệnh mở menu NPC từ server.
+        /// Nếu chưa được chọn, kích hoạt sự kiện chọn mục tiêu.
+        /// </summary>
         public void Selectobject()
         {
             if (TargetController.Instance._targetNow == this && !UIManager.Instance.IsOpenUI)
@@ -58,22 +89,42 @@ namespace CharacterScript.NPC
         {
            
         }
+        /// <summary>
+        /// Khởi tạo NPC trên bản đồ:
+        /// - Gán `NpcAnimation` nếu chưa có.
+        /// - Đặt vị trí UI theo dữ liệu đã lưu.
+        /// - Load hoạt ảnh từ Addressables.
+        /// - Đặt vị trí thực tế của NPC trên bản đồ.
+        /// - Hiển thị tên NPC.
+        /// </summary>
         public override void Init()
         {
             base.Init();
-            if (_npcAnimation == null) { _npcAnimation = GetComponentInChildren<NpcAnimation>(); }
+
+            // Gán component animation nếu chưa có
+            if (_npcAnimation == null)
+            {
+                _npcAnimation = GetComponentInChildren<NpcAnimation>();
+            }
+
+            // Lấy vị trí UI nếu có dữ liệu đã lưu
             if (LoadData.GetNpcPosition(_npcData._npcId, out Vector2 npcPos))
             {
                 _rec.anchoredPosition = npcPos;
             }
-                _npcAnimation.OnLoad();
+
+            // Load dữ liệu hoạt ảnh từ Addressables
+            _npcAnimation.OnLoad();
+
+            // Đặt lại vị trí NPC trong world
             transform.position = Vector3.zero;
             transform.position = new Vector2(_npcData._x, _npcData._y);
-            transform.position = new Vector3(transform.position.x + 0.1f, transform.position.y, transform.position.z);
-           _namePlayer.text = _npcData._nameNpc;
-           
+            transform.position = new Vector3(transform.position.x + 0.1f, transform.position.y, transform.position.z); // Bù lệch nhỏ để hiển thị đúng
 
+            // Hiển thị tên
+            _namePlayer.text = _npcData._nameNpc;
         }
+
 
         protected override void OnDisable()
         {

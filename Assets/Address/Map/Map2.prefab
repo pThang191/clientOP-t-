@@ -658,7 +658,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &6982280184030481942
 Transform:
   m_ObjectHideFlags: 0
@@ -1521,7 +1521,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1065994185578604387}
-  - component: {fileID: 2686663426134553133}
+  - component: {fileID: 5064665508458731844}
   m_Layer: 6
   m_Name: GroundA
   m_TagString: GroundA
@@ -1544,8 +1544,8 @@ Transform:
   m_Children: []
   m_Father: {fileID: 5682948911200815218}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!60 &2686663426134553133
-PolygonCollider2D:
+--- !u!61 &5064665508458731844
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1574,11 +1574,11 @@ PolygonCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -5.1477127, y: 4.250763}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1588,29 +1588,8 @@ PolygonCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: -0.18027592, y: 0.038529992}
-      - {x: -5.3767247, y: 0.31182718}
-      - {x: -5.094947, y: 4.216311}
-      - {x: -9.786605, y: 4.2021837}
-      - {x: -13.04983, y: -3.681653}
-      - {x: -3.901918, y: -3.6594326}
-      - {x: 8.339637, y: -3.65316}
-      - {x: 9.438727, y: -3.637101}
-      - {x: 10.6163225, y: -3.6152346}
-      - {x: 17.360386, y: -3.8626382}
-      - {x: 17.408043, y: -2.6586351}
-      - {x: 17.767681, y: 4.1301737}
-      - {x: 15.376366, y: 4.164724}
-      - {x: 14.331844, y: 0.33699715}
-      - {x: 12.882865, y: 0.14698243}
-      - {x: 8.323223, y: 0.35566747}
-      - {x: 6.8978376, y: 1.4476533}
-      - {x: 8.012222, y: 4.257638}
-      - {x: 4.063782, y: 4.092861}
-      - {x: 2.6937208, y: 0.06864959}
-  m_UseDelaunayMesh: 0
+  m_Size: {x: 45.30152, y: 21.356861}
+  m_EdgeRadius: 0
 --- !u!1 &3967087886820222055
 GameObject:
   m_ObjectHideFlags: 0
