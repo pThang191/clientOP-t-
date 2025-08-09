@@ -913,7 +913,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8809307662965127931}
-  - component: {fileID: 7101349238690910812}
+  - component: {fileID: 6904325566868192023}
   m_Layer: 6
   m_Name: BoxA
   m_TagString: GroundA
@@ -936,8 +936,8 @@ Transform:
   m_Children: []
   m_Father: {fileID: 741385682230412418}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!61 &7101349238690910812
-BoxCollider2D:
+--- !u!60 &6904325566868192023
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -970,7 +970,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 5.4309216, y: 8.80389}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -980,8 +980,27 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 67.076935, y: 37.431114}
-  m_EdgeRadius: 0
+  m_Points:
+    m_Paths:
+    - - {x: 32.59675, y: -3.2691917}
+      - {x: 26.542706, y: 7.980739}
+      - {x: 17.428951, y: 7.655311}
+      - {x: 15.312106, y: 8.04248}
+      - {x: 11.106431, y: 7.6370783}
+      - {x: 7.7553754, y: 7.548068}
+      - {x: 5.9652653, y: 7.795938}
+      - {x: 4.0337343, y: 6.793654}
+      - {x: 2.81771, y: 6.7445784}
+      - {x: 2.0347397, y: 7.4249754}
+      - {x: -2.640745, y: 7.609015}
+      - {x: -4.5431256, y: 7.160978}
+      - {x: -5.4428444, y: 6.8798532}
+      - {x: -6.7307673, y: 7.616687}
+      - {x: -21.485603, y: 7.3820276}
+      - {x: -22.034975, y: -2.6343098}
+      - {x: -1.4086287, y: -2.8624718}
+      - {x: 2.148905, y: -2.657084}
+  m_UseDelaunayMesh: 0
 --- !u!1 &1153241122626059848
 GameObject:
   m_ObjectHideFlags: 0
@@ -2000,7 +2019,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &3268461007396714160
 Transform:
   m_ObjectHideFlags: 0
@@ -2068,7 +2087,8 @@ PolygonCollider2D:
       - {x: -23.689024, y: -10.059514}
       - {x: 33.533474, y: -8.707832}
       - {x: 25.802217, y: 28.131775}
-      - {x: 31.385717, y: -5.6951237}
+      - {x: 26.895746, y: 10.797405}
+      - {x: 31.89908, y: -5.9803257}
       - {x: -23.27905, y: -6.319774}
       - {x: -22.363445, y: 2.4411573}
       - {x: -21.650158, y: 10.709576}
