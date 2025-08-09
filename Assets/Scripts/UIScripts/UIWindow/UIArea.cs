@@ -137,7 +137,9 @@ namespace UIScripts.UIWindow
 
                     neo.Button.onClick.AddListener(() =>
                     {
-                       _nameArea.text  += $"\nDân số: <color={color}>{current}/{max}</color>, Khu Vực Hiện Tại: {GameData.Instance._titleMapData._zoneID}";
+                        _nameArea.text=string.Empty;
+                        _nameArea.text = GameData.Instance._titleMapData._mapName;
+                        _nameArea.text  += $"\nDân số: <color={color}>{current}/{max}</color>, Khu Vực Hiện Tại: {GameData.Instance._titleMapData._zoneID}";
                         UIManager.Instance.SelectUI(neo.rectTransform);
                         _areSelect = neo.id;
                         _use.gameObject.SetActive(true);
