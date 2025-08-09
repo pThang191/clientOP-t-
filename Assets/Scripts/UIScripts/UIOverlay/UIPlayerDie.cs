@@ -1,4 +1,4 @@
-using DG.Tweening;
+﻿using DG.Tweening;
 using System;
 using System.Collections.Generic;
 using System.Drawing;
@@ -10,12 +10,53 @@ namespace UIScripts.UIOverlay
 {
     public class UIPlayerDie : UIBase
     {
+        /// <summary>
+        /// Nút chính dùng làm trigger hoặc nút trung tâm trong nhóm.
+        /// </summary>
         public Button _MainButton;
+
+        /// <summary>
+        /// Danh sách các nút lựa chọn (các nút con hoặc nút phụ thuộc) trong nhóm.
+        /// </summary>
         public List<Button> _select;
+
+        /// <summary>
+        /// Kích thước (chiều rộng và chiều cao) dùng để tính toán di chuyển hoặc bố trí các nút.
+        /// </summary>
         public Vector2 size;
+
+        /// <summary>
+        /// Khoảng thời gian trì hoãn giữa các hiệu ứng di chuyển của từng nút trong chuỗi.
+        /// </summary>
         private readonly float delayBetween = 0.05f;
+
+        /// <summary>
+        /// Thời gian di chuyển của mỗi nút khi chạy hiệu ứng (tính bằng giây).
+        /// </summary>
         private readonly float moveDuration = 0.1f;
+
+        /// <summary>
+        /// Loại hiệu ứng easing được sử dụng cho tween di chuyển các nút.
+        /// </summary>
         public Ease easeType;
+
+
+        /// <summary>
+        /// Hiển thị danh sách các nút lựa chọn (_select) với hiệu ứng di chuyển và thiết lập điều hướng giữa các nút.
+        /// </summary>
+        /// <remarks>
+        /// - Ẩn nút chính <c>_MainButton</c> khi danh sách được mở ra.
+        /// - Tính tổng chiều rộng toàn bộ nút cộng khoảng cách giữa các nút (10 đơn vị).
+        /// - Tính vị trí bắt đầu <c>startX</c> để căn giữa toàn bộ danh sách.
+        /// - Với từng nút trong <c>_select</c>:
+        ///   <list type="number">
+        ///     <item><description>Thiết lập <c>Navigation.Mode.Explicit</c> để cho phép di chuyển giữa các nút bằng phím mũi tên trái/phải.</description></item>
+        ///     <item><description>Gán nút bên trái và bên phải theo vòng tròn (ví dụ, nút cuối kết nối với nút đầu).</description></item>
+        ///     <item><description>Đặt vị trí ban đầu ngoài màn hình (ở phía dưới), căn theo trục x tính được.</description></item>
+        ///     <item><description>Tạo tween di chuyển nút lên vị trí đích (y = -420) với thời gian <c>moveDuration</c>, hiệu ứng easing <c>easeType</c> và độ trễ lần lượt <c>i * delayBetween</c>.</description></item>
+        ///     <item><description>Khi tween của nút cuối cùng hoàn thành, tự động set nút đầu tiên trong danh sách thành nút đang được chọn.</description></item>
+        ///   </list>
+        /// </remarks>
         public void ShowList()
         {
             _MainButton.gameObject.SetActive(false);
@@ -48,6 +89,15 @@ namespace UIScripts.UIOverlay
                 }
             }                        
         }
+        /// <summary>
+        /// Ẩn danh sách các nút lựa chọn (_select) bằng hiệu ứng di chuyển xuống dưới màn hình,
+        /// sau đó hiển thị lại nút chính (_MainButton).
+        /// </summary>
+        /// <remarks>
+        /// - Lặp qua từng nút trong danh sách <c>_select</c> và tạo tween di chuyển nút xuống vị trí ngoài màn hình.
+        /// - Mỗi tween được trì hoãn lần lượt theo chỉ số để tạo hiệu ứng nối tiếp.
+        /// - Khi tween của nút cuối cùng hoàn thành, nút chính sẽ được bật lại và lựa chọn UI được đặt về null.
+        /// </remarks>
         public void ShowMainButton()
         {
             for (int i = 0; i < _select.Count; i++)

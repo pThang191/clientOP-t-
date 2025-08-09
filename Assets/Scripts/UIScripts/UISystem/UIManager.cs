@@ -17,18 +17,52 @@ using UnityEngine.UI;
 
 namespace UIScripts.SystemUI
 {
+    /// <summary>
+    /// Các tab chính trong giao diện cửa sổ người chơi.
+    /// </summary>
     public enum WindowTab
     {
+        /// <summary>
+        /// Tab hành trang (Inventory).
+        /// </summary>
         Inventory,
-        InfoPlayer,
-        Equipment,
-        Skill,
-        Potential,
-        Mission,
-        TailedBeast,
-        Pet
 
+        /// <summary>
+        /// Tab thông tin nhân vật (InfoPlayer).
+        /// </summary>
+        InfoPlayer,
+
+        /// <summary>
+        /// Tab trang bị (Equipment).
+        /// </summary>
+        Equipment,
+
+        /// <summary>
+        /// Tab kỹ năng (Skill).
+        /// </summary>
+        Skill,
+
+        /// <summary>
+        /// Tab tiềm năng (Potential).
+        /// </summary>
+        Potential,
+
+        /// <summary>
+        /// Tab nhiệm vụ (Mission).
+        /// </summary>
+        Mission,
+
+        /// <summary>
+        /// Tab Cửu Vĩ Hồ (TailedBeast).
+        /// </summary>
+        TailedBeast,
+
+        /// <summary>
+        /// Tab thú nuôi (Pet).
+        /// </summary>
+        Pet
     }
+
     public class UIManager : MonoBehaviour
     {
         #region Singleton
@@ -57,31 +91,96 @@ namespace UIScripts.SystemUI
 
         #region Inspector Variables
 
+        /// <summary>
+        /// CanvasScaler điều chỉnh tỉ lệ giao diện phù hợp với màn hình.
+        /// </summary>
         [TitleGroup("References")]
-        [SerializeField, Required] private CanvasScaler _CanvasScaler;
-        [SerializeField, Required] private RectTransform _SelectUI;
-        [SerializeField, Required] public UIPlayerHUD _UIPlayerHUD;
-        [SerializeField, Required] private CanvasGroup _CanvasGroupUIPlayerHUD;
-        [SerializeField, Required] public UIInventory _UIInventory;
-        [SerializeField, Required] private ItemSlot _pre;
-        [SerializeField, Required] private ItemBase _item;
-        [SerializeField, Required] public ItemSlot ItemSlottarget;
+        [SerializeField, Required]
+        private CanvasScaler _CanvasScaler;
 
+        /// <summary>
+        /// RectTransform của UI đang được chọn hoặc highlight.
+        /// </summary>
+        [SerializeField, Required]
+        private RectTransform _SelectUI;
+
+        /// <summary>
+        /// Thành phần UI hiển thị HUD (Head-Up Display) của người chơi.
+        /// </summary>
+        [SerializeField, Required]
+        public UIPlayerHUD _UIPlayerHUD;
+
+        /// <summary>
+        /// CanvasGroup dùng để điều khiển khả năng hiển thị và tương tác của HUD người chơi.
+        /// </summary>
+        [SerializeField, Required]
+        private CanvasGroup _CanvasGroupUIPlayerHUD;
+
+        /// <summary>
+        /// Thành phần UI quản lý hành trang (Inventory).
+        /// </summary>
+        [SerializeField, Required]
+        public UIInventory _UIInventory;
+
+        /// <summary>
+        /// Prefab của một ô vật phẩm (ItemSlot) dùng để tạo mới trong UI.
+        /// </summary>
+        [SerializeField, Required]
+        private ItemSlot _pre;
+
+        /// <summary>
+        /// Đối tượng dữ liệu cơ bản cho vật phẩm (ItemBase).
+        /// </summary>
+        [SerializeField, Required]
+        private ItemBase _item;
+
+        /// <summary>
+        /// Ô vật phẩm mục tiêu đang được chọn hoặc thao tác.
+        /// </summary>
+        [SerializeField, Required]
+        public ItemSlot ItemSlottarget;
+
+
+        /// <summary>
+        /// Danh sách các cửa sổ UI được thiết lập sẵn trong Inspector.
+        /// </summary>
         [TitleGroup("Window Setup")]
         [InlineEditor]
-        [SerializeField] private List<UIBase> _windowsList = new List<UIBase>();
+        [SerializeField]
+        private List<UIBase> _windowsList = new List<UIBase>();
 
+        /// <summary>
+        /// Từ điển ánh xạ <see cref="WindowType"/> đến cửa sổ UI (<see cref="UIBase"/>) đang được quản lý trong runtime.
+        /// </summary>
         [TitleGroup("Runtime Window Dictionary")]
         [ShowInInspector, ReadOnly, DictionaryDrawerSettings(KeyLabel = "WindowType", ValueLabel = "Window")]
         private Dictionary<WindowType, UIBase> _windows = new Dictionary<WindowType, UIBase>();
 
+        /// <summary>
+        /// Từ điển ánh xạ <see cref="WindowType"/> đến các cửa sổ dạng tab trong runtime.
+        /// </summary>
         [ShowInInspector, ReadOnly, DictionaryDrawerSettings(KeyLabel = "WindowType", ValueLabel = "Window")]
         private Dictionary<WindowType, UIBase> _windowTab = new Dictionary<WindowType, UIBase>();
 
+        /// <summary>
+        /// Cửa sổ UI hiện tại đang được mở và hiển thị cho người dùng.
+        /// </summary>
         [TitleGroup("Runtime State")]
-        [ShowInInspector, ReadOnly] public UIBase _UiWindowCurrent;
-        [ShowInInspector, ReadOnly] public UIBase _popUpCurrent;
-        [ShowInInspector, ReadOnly] public bool IsOpenUI;
+        [ShowInInspector, ReadOnly]
+        public UIBase _UiWindowCurrent;
+
+        /// <summary>
+        /// Cửa sổ popup hiện tại đang hiển thị (nổi trên các cửa sổ chính).
+        /// </summary>
+        [ShowInInspector, ReadOnly]
+        public UIBase _popUpCurrent;
+
+        /// <summary>
+        /// Cờ xác định trạng thái có bất kỳ cửa sổ UI nào đang mở hay không.
+        /// </summary>
+        [ShowInInspector, ReadOnly]
+        public bool IsOpenUI;
+
         public bool isInitComplete;
 
         #endregion
@@ -262,7 +361,23 @@ namespace UIScripts.SystemUI
         #endregion
 
         #region Selection UI Indicator
-
+        /// <summary>
+        /// Đặt và hiển thị vùng chọn (highlight) trên một đối tượng UI cụ thể.
+        /// </summary>
+        /// <param name="rectTransform">
+        /// RectTransform của đối tượng UI cần được chọn.
+        /// Nếu truyền <c>null</c>, vùng chọn sẽ bị ẩn.
+        /// </param>
+        /// <remarks>
+        /// - Nếu <paramref name="rectTransform"/> không null:
+        ///   - Hiển thị đối tượng vùng chọn <c>_SelectUI</c>.
+        ///   - Đặt cha của vùng chọn thành <paramref name="rectTransform"/>.
+        ///   - Reset vị trí, tỉ lệ và kích thước vùng chọn trùng với đối tượng được chọn.
+        /// - Nếu <paramref name="rectTransform"/> là null:
+        ///   - Ẩn vùng chọn <c>_SelectUI</c>.
+        ///   - Đặt cha của vùng chọn về <c>_UIInventory</c> (mặc định).
+        ///   - Reset vị trí và tỉ lệ vùng chọn về mặc định.
+        /// </remarks>
         public void SelectUI(RectTransform rectTransform)
         {
             if (rectTransform != null)
@@ -286,20 +401,35 @@ namespace UIScripts.SystemUI
 
         #region Utility Helpers
 
+        /// <summary>
+        /// Tách chuỗi đầu vào thành danh sách các dòng, dựa trên ký tự xuống dòng '\n'.
+        /// </summary>
+        /// <param name="input">Chuỗi cần tách thành các dòng.</param>
+        /// <returns>Danh sách các chuỗi, mỗi chuỗi là một dòng trong văn bản gốc.</returns>
         public List<string> SplitByNewline(string input)
         {
             return input.Split(new[] { '\n' }, StringSplitOptions.None).ToList();
         }
 
+        /// <summary>
+        /// Lấy tỉ lệ độ phân giải tham chiếu của CanvasScaler hiện tại.
+        /// </summary>
+        /// <returns>Vector2 chứa độ phân giải tham chiếu (referenceResolution) của Canvas.</returns>
         public Vector2 GetResCanvaScale()
         {
             return _CanvasScaler.referenceResolution;
         }
 
+
         #endregion
 
         #region Navigation Setup
 
+        /// <summary>
+        /// Thiết lập điều hướng bàn phím (navigation) cho danh sách các nút <see cref="ItemSlot"/> theo dạng lưới.
+        /// Mỗi nút sẽ được cấu hình điều hướng trái, phải, lên và xuống một cách tường minh (Explicit).
+        /// </summary>
+        /// <param name="itemSlots">Danh sách các <see cref="ItemSlot"/> chứa các nút cần thiết lập điều hướng.</param>
         public void SetNavigation(List<ItemSlot> itemSlots)
         {
             for (int k = 0; k < itemSlots.Count; k++)
@@ -307,18 +437,22 @@ namespace UIScripts.SystemUI
                 var navigation = itemSlots[k].Button.navigation;
                 navigation.mode = Navigation.Mode.Explicit;
 
+                // Điều hướng sang trái và phải (xoay vòng)
                 navigation.selectOnLeft = itemSlots[(k - 1 + itemSlots.Count) % itemSlots.Count].Button;
                 navigation.selectOnRight = itemSlots[(k + 1) % itemSlots.Count].Button;
 
+                // Điều hướng lên (theo hàng)
                 int upIndex = k - 5;
                 navigation.selectOnUp = upIndex >= 0 ? itemSlots[upIndex].Button : null;
 
+                // Điều hướng xuống (theo hàng)
                 int downIndex = k + 5;
                 navigation.selectOnDown = downIndex < itemSlots.Count ? itemSlots[downIndex].Button : null;
 
                 itemSlots[k].Button.navigation = navigation;
             }
         }
+
 
         #endregion
 

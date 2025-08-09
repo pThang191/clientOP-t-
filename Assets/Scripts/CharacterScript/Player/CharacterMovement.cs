@@ -411,6 +411,10 @@ namespace CharacterScript.Player
             if (collision.gameObject.CompareTag("GroundD"))
             {
                 InputController.Instance.isAuto = false;
+                isFall = false;
+                isJumping = false;
+                isDoubleJumping = false;
+                jumpCount = 0;
             }
         }
 
