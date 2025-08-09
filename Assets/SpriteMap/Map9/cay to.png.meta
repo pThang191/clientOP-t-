@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 355f6b14e5e9d63469d67bf248a502c2
+guid: 89d0af94b2896884b825af73b5749fff
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6211391270562997750
-    second: san nha (3)_0
+      213: -1674583644459510371
+    second: cay to_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: san nha (3)_0
+      name: cay to_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 1840
-        height: 1972
+        y: 6
+        width: 1316
+        height: 1582
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a0a512d7c84bcc9a0800000000000000
-      internalID: -6211391270562997750
+      spriteID: d95df453c0fa2c8e0800000000000000
+      internalID: -1674583644459510371
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      san nha (3)_0: -6211391270562997750
+      cay to_0: -1674583644459510371
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
