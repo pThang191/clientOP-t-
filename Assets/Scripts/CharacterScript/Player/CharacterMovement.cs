@@ -211,6 +211,7 @@ namespace CharacterScript.Player
         {
             isFall = false;
             isJumping = false;
+            isDoubleJumping = false;
         }
 
         /// <summary>

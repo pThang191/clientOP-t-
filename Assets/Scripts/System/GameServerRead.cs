@@ -1368,7 +1368,7 @@ public partial class GameServer
                         {
                             Skill skillAdd = new Skill();
                             skillAdd._Id = message.readShort();
-                            skillAdd._isMagicSkill = message.readBool();
+                            skillAdd._isDemonSkill = message.readBool();
                             skillAdd._Type = message.readByte();
                             skillAdd._DamageInfo = message.readUTF();
                             skillAdd._Description = message.readUTF();
@@ -1378,8 +1378,7 @@ public partial class GameServer
                             skillAdd._manaUse = message.readShort();
                             skillAdd._coolDown = message.readInt();
                             skillAdd._MoreInfo = message.readUTF();
-                            skillAdd._Damage = message.readInt();
-                            skillAdd._DamageElement = message.readInt();
+                            skillAdd._Damage = message.readInt();                         
                             skillAdd._dx = message.readFloat();
                             skillAdd._dy = message.readFloat();
                             skillAdd._maxPoint = message.readByte();

@@ -62,6 +62,7 @@ namespace CharacterScript.Player
         /// ID kỹ năng hiện đang được thi triển (nếu có).
         /// </summary>
         public int _skillid;
+        public int _ps;
 
         #endregion
 
@@ -148,9 +149,13 @@ namespace CharacterScript.Player
         }
 
         #endregion
-
-        #region PlayAnimation
-
+        public void SetPlaySkill(int idskill, int ps=-1)
+        {
+            _skillid = idskill;
+            _ps = ps;
+            PlayAnimation(PlayerAnimationState.PlayerSkill);
+        }
+        #region PlayAnimation      
         /// <summary>
         /// Phát animation tương ứng với trạng thái của nhân vật.
         /// Có thể phát lặp hoặc một lần, tùy vào tham số truyền vào.
@@ -175,7 +180,7 @@ namespace CharacterScript.Player
                         break;
 
                     case PlayerAnimationState.PlayerSkill:
-                        animationName = GetSkill(_skillid); // Trả về tên animation kỹ năng
+                        animationName = GetSkill(_skillid,_ps); // Trả về tên animation kỹ năng
                         break;
 
                     default:
@@ -214,9 +219,17 @@ namespace CharacterScript.Player
         /// Ví dụ: "PlayerSkill_3"
         /// </summary>
         /// <param name="id">ID kỹ năng.</param>
-        public string GetSkill(int id)
+        public string GetSkill(int id, int ps=-1)
         {
-            return $"{PlayerAnimationState.PlayerSkill}_{_skillid}";
+            if (ps != -1)
+            {
+                return $"{PlayerAnimationState.PlayerSkill}_{_skillid}_{ps}";
+            }
+            else
+            {
+                return $"{PlayerAnimationState.PlayerSkill}_{_skillid}";
+
+            }
         }
 
         /// <summary>

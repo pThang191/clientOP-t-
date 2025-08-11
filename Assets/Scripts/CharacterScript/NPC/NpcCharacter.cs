@@ -3,10 +3,12 @@ using CharacterScript.Interface;
 using Cysharp.Threading.Tasks;
 using Sirenix.OdinInspector;
 using Spine.Unity;
+using System.Threading;
 using TMPro;
 using UIScripts.SystemUI;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace CharacterScript.NPC
 {
@@ -44,11 +46,77 @@ namespace CharacterScript.NPC
         /// </summary>
         [SerializeField] private RectTransform _rec;
 
+        /// <summary>
+        /// Text dùng để hiển thị popup thông báo (ví dụ: nhận sát thương, hồi máu...).
+        /// </summary>
+        public TextMeshProUGUI popupText;
+
+        /// <summary>
+        /// Thời gian hiển thị popup (theo giây).
+        /// </summary>
+        public float displayDuration = 3f;
+
+        /// <summary>
+        /// Transform chứa text popup.
+        /// </summary>
+        public RectTransform popup;
+
+        /// <summary>
+        /// Nền của popup, dùng để hiển thị đằng sau text.
+        /// </summary>
+        public RectTransform backgroundpopup;
+
+        /// <summary>
+        /// Token dùng để huỷ hiển thị popup nếu bị ghi đè hoặc kết thúc sớm.
+        /// </summary>
+        private CancellationTokenSource cts;
         #region Character
         public void Attack(Character target)
         {
 
         }
+
+        /// <summary>
+        /// Hiển thị popup văn bản trên nhân vật (ví dụ: sát thương, hồi máu...).
+        /// Thời gian hiển thị sẽ tự động biến mất sau `displayDuration`.
+        /// </summary>
+        /// <param name="text">Nội dung văn bản cần hiển thị.</param>
+        public void ShowText(string text)
+        {
+            popupText.text = text;
+            popup.gameObject.SetActive(true);
+
+            // Cập nhật layout để căn lại popup
+            LayoutRebuilder.ForceRebuildLayoutImmediate(popupText.rectTransform);
+            LayoutRebuilder.ForceRebuildLayoutImmediate(backgroundpopup);
+            LayoutRebuilder.ForceRebuildLayoutImmediate(popup);
+
+            // Hủy token cũ nếu đang chạy popup cũ
+            cts?.Cancel();
+            cts = new CancellationTokenSource();
+
+            // Bắt đầu đếm ngược để ẩn popup
+            HideLaterAsync(cts.Token).Forget();
+        }
+
+        /// <summary>
+        /// Ẩn popup sau một khoảng thời gian chờ (dựa trên `displayDuration`).
+        /// Có thể bị huỷ nếu có token cancel.
+        /// </summary>
+        /// <param name="token">Token để huỷ hiển thị nếu cần.</param>
+        private async UniTaskVoid HideLaterAsync(CancellationToken token)
+        {
+            try
+            {
+                await UniTask.Delay((int)(displayDuration * 1000), cancellationToken: token);
+                popup.gameObject.SetActive(false);
+            }
+            catch
+            {
+                // Bị hủy thì không làm gì cả
+            }
+        }
+
         /// <summary>
         /// Xử lý sự kiện khi người chơi chọn NPC.
         /// Nếu NPC đang được chọn và UI không mở:

@@ -337,8 +337,7 @@ namespace UIScripts.UIOverlay
             if (sb == null) return;
 
             string fullText = sb.ToString();
-            int index = fullText.IndexOf('\n');
-
+            int index = fullText.IndexOf('\n');          
             _nameItem.text = index >= 0 ? fullText[..index] : fullText;
             _descriptionItem.text = index >= 0 ? fullText[(index + 1)..] : "";
 
@@ -450,7 +449,7 @@ namespace UIScripts.UIOverlay
 
             var sb = _sb;
             int level = item.FindLevelItem();
-            sb.AppendLine(ColorWrap(item._template._name + (level > 0 ? $" +{level}" : ""), ReadColor.Red));
+            sb.AppendLine($"  {ColorWrap(item._template._name + (level > 0 ? $" +{level}" : ""), ReadColor.Red)}");
             sb.AppendLine($"Mô Tả: {ColorWrap(item._template._description, ReadColor.Black)}");
 
             string levelColor = GameData.Instance._DataMain._level < item._template._level
@@ -497,23 +496,24 @@ namespace UIScripts.UIOverlay
             if (skill == null || skill._SkillId == -1) return null;
 
             var sb = _sb;
-            sb.AppendLine(ColorWrap(skill._Name, ReadColor.Gold));
-            sb.AppendLine(ColorWrap(skill._Description, ReadColor.Gold));
-            sb.AppendLine($"Cấp Hiện Tại: {ColorWrap(skill._Point.ToString(), ReadColor.Gold)}");
-
+            sb.AppendLine($"  {ColorWrap(skill._Name, ReadColor.Gold)}");
+            sb.AppendLine($"  {ColorWrap(skill._Description, ReadColor.Gold)}");
+            if (!skill._isActive)
+            {
+                sb.AppendLine($"{ColorWrap(" Chưa Kích Hoạt", ReadColor.Red)}");
+            }
+            sb.AppendLine($" Cấp Hiện Tại: {ColorWrap(skill._Point.ToString(), ReadColor.Gold)}");
             sb.AppendLine(skill._Type == 0
-                ? $"Mana Tiêu Hao: {ColorWrap(skill._manaUse.ToString(), ReadColor.Gold)}"
-                : $"Mana Tiêu Hao: {ColorWrap(skill._manaUse.ToString(), ReadColor.Gold)} %");
+                ? $" Mana Tiêu Hao: {ColorWrap(skill._manaUse.ToString(), ReadColor.Gold)}"
+                : $" Mana Tiêu Hao: {ColorWrap(skill._manaUse.ToString(), ReadColor.Gold)} %");
 
-            sb.AppendLine($"Thời Gian Hồi Chiêu: {ColorWrap((skill._coolDown / 1000f).ToString("0.00"), ReadColor.Gold)} giây");
-            sb.AppendLine($"Tấn Công + {ColorWrap(skill._Damage.ToString(), ReadColor.Gold)} %");
-            sb.AppendLine($"Tấn Công Hệ + {ColorWrap(skill._DamageElement.ToString(), ReadColor.Gold)} %");
-            sb.AppendLine($"Phạm Vi Ảnh Hưởng: {ColorWrap(skill._dy.ToString(), ReadColor.Gold)}");
-            sb.AppendLine($"Cấp Tối Đa: {ColorWrap(skill._maxPoint.ToString(), ReadColor.Gold)}");
-
+            sb.AppendLine($" Thời Gian Hồi Chiêu: {ColorWrap((skill._coolDown / 1000f).ToString("0.0"), ReadColor.Gold)} giây");
+            sb.AppendLine($" Tấn Công + {ColorWrap(skill._Damage.ToString(), ReadColor.Gold)} %");
+           // sb.AppendLine($"Tấn Công Hệ + {ColorWrap(skill._DamageElement.ToString(), ReadColor.Gold)} %");
+            sb.AppendLine($" Phạm Vi Ảnh Hưởng: {ColorWrap(skill._dy.ToString(), ReadColor.Gold)}");
+            sb.AppendLine($" Cấp Tối Đa: {ColorWrap(skill._maxPoint.ToString(), ReadColor.Gold)}");
             return sb;
         }
-
         #endregion
 
     }

@@ -6,7 +6,7 @@ public class Skill
     public short _Id=-1;
     public short _SkillId;
     public bool _isActive;
-    public bool _isMagicSkill;
+    public bool _isDemonSkill;
     public int _Point;
     public int _maxPoint;
     public int _Type;

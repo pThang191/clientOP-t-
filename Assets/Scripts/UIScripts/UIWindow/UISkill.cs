@@ -69,11 +69,16 @@ namespace UIScripts.UIWindow
         #region Skill Logic
         private void SetAllSkill(List<Skill> skills)
         {
+            UIManager.Instance.SelectUI(null);         
+            for (int i = 0; i < skills.Count; i++)
+            {
+                _listSkillBase[i]._Skill = skills[i];
+            }
             int indexz = 0;
             int indexc = 0;
-            for(int i=0; i < skills.Count; i++)
+            /*for(int i=0; i < skills.Count; i++)
             {
-                switch (skills[i]._isMagicSkill)
+                switch (skills[i]._isDemonSkill)
                 {
                     case true:
                         _listSkillMagic[indexz]._Skill = skills[i];
@@ -85,7 +90,7 @@ namespace UIScripts.UIWindow
                         break;
 
                 }
-            }        
+            }        */
         }
         public void UpdePointSkill()
         {
@@ -97,27 +102,11 @@ namespace UIScripts.UIWindow
         {
             UIManager.Instance.SelectUI(null);
             var skillList = GameData.Instance._DataMain._Skills;
-
-            foreach (var skill in skillList)
+            for(int i = 0; i < skillList.Count; i++)
             {
-                foreach (var baseSlot in _listSkillBase)
-                {
-                    if (baseSlot._Skill._Id == skill._Id)
-                    {
-                        baseSlot._Skill = skill;
-                        break; // dừng vì đã cập nhật
-                    }
-                }
-
-                foreach (var magicSlot in _listSkillMagic)
-                {
-                    if (magicSlot._Skill._Id == skill._Id)
-                    {
-                        magicSlot._Skill = skill;
-                        break;
-                    }
-                }
+                _listSkillBase[i]._Skill = skillList[i];
             }
+            
 
 
 
