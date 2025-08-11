@@ -102,7 +102,7 @@ namespace UIScripts.Items
         {
            //SeletecMe();
         }
-        public async void SeletecMe()
+        public  void SeletecMe()
         {
             if(typeItemSlot is not TypeItemSlot.Shop && typeItemSlot is not TypeItemSlot.Upgrade)
             {
@@ -221,7 +221,7 @@ namespace UIScripts.Items
                     break;
                 case TypeItemSlot.Skill:
                     
-                    if (_Skill._Id >-1 && ItemBase.gameObject.activeInHierarchy)
+                    if (_Skill._Id >-1 )
                     {
                         uIManager.Get<UIInfoMe>(WindowType.UI_MenuMe).UISkill._currentItemSelect = _Skill;
                         if (_Skill._isActive)

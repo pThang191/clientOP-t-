@@ -448,6 +448,8 @@ public partial class GameController : MonoBehaviour
             character._npcData = npcData;
             character.Init();
             _npcCharacters.Add(character);
+            MainLog.Log($"Thông Báo \nNPC: {npcData._nameNpc} \nvới id:{npcData._npcId}", $"\nVừa Spawn tại vị trí: ({npcData._x},{npcData._y})", ReadColor.Silver);
+
         }
         catch (Exception ex)
         {
@@ -476,6 +478,8 @@ public partial class GameController : MonoBehaviour
             character._enemyData = mobData;
             character.Init();
             _enemyCharacters.Add(character);
+            MainLog.Log($"Thông Báo \nEnemy: {mobData._nameEnemy} \nvới id:{mobData._idEnemy}", $"\nVừa Spawn tại vị trí: ({mobData._xEnemy},{mobData._yEnemy})", ReadColor.Silver);
+
         }
         catch (Exception ex)
         {
@@ -508,11 +512,12 @@ public partial class GameController : MonoBehaviour
             player._Animation.ChangeSorting(-1);
             newo.transform.position = new Vector2(charData._x, charData._y);
             _characterPlayers.Add(player);
+            MainLog.Log($"Người Chơi \nPlayer: {charData._namePlayer} \nvới id:{charData._playerId}", $"\nVừa Vào Map tại vị trí: ({charData._x},{charData._y})", ReadColor.Silver);
         }
         catch (Exception ex)
         {
             string errorDetail = $"Exception: {ex.GetType().Name}\nMessage: {ex.Message}\nStackTrace:\n{ex.StackTrace}";
-            MainLog.LogError($"Xảy ra lỗi khi Player {charData._namePlayer} vào map", $"\n{errorDetail}", ReadColor.Silver);
+            MainLog.LogError($"Xảy ra lỗi khi \nPlayer: {charData._namePlayer} \nvới id:{charData._playerId} vào map", $"\n{errorDetail}", ReadColor.Silver);
         }
     }
 
