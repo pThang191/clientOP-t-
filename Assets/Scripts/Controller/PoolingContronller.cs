@@ -24,7 +24,6 @@ public class PoolingContronller : Singleton<PoolingContronller>
         }
 
         GameObject obj;
-
         if (poolDictionary[prefab].Count > 0)
         {
             obj = poolDictionary[prefab].Dequeue();
@@ -35,10 +34,8 @@ public class PoolingContronller : Singleton<PoolingContronller>
             obj.AddComponent<PooledObject>().originalPrefab = prefab;         
             obj.transform.SetParent(poolParentDictionary[prefab]);
         }
-
         obj.transform.position = position;      
         obj.SetActive(true);
-
         return obj;
     }
 
@@ -55,7 +52,6 @@ public class PoolingContronller : Singleton<PoolingContronller>
             Destroy(obj);
             return;
         }
-
         obj.SetActive(false);      
         obj.transform.SetParent(poolParentDictionary[pooledObj.originalPrefab]);
         poolDictionary[pooledObj.originalPrefab].Enqueue(obj);
