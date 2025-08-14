@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   textureLoadingMode: 0
   onDemandTextureLoader: {fileID: 0}
-  atlasFile: {fileID: 4900000, guid: 32bfdc542a5bc384fa4296f622d50bcc, type: 3}
+  atlasFile: {fileID: 4900000, guid: 51aa7ddb4002fcf448c4551ce62e6301, type: 3}
   materials:
-  - {fileID: 2100000, guid: 41ed69f29f7975749b30b5f8cda385f3, type: 2}
+  - {fileID: 2100000, guid: 5d16175f5921f1a46b76926368407588, type: 2}

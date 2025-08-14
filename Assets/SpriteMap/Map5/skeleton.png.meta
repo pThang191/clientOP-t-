@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: fdd348fd9896b434cbf12c0693e09a31
+guid: 6a284afea34eaa94b8fd47a729f8dbf0
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -32,57 +32,6 @@ TextureImporter:
   - first:
       213: -1242360182464875364
     second: skeleton_9
-  - first:
-      213: 3372163455729612445
-    second: skeleton_10
-  - first:
-      213: 8555756170139209410
-    second: skeleton_11
-  - first:
-      213: 8832801181025377327
-    second: skeleton_12
-  - first:
-      213: 7505759885031975168
-    second: skeleton_13
-  - first:
-      213: -2150753145709587267
-    second: skeleton_14
-  - first:
-      213: 5456910102184981033
-    second: skeleton_15
-  - first:
-      213: 1588906343046635383
-    second: skeleton_16
-  - first:
-      213: 297061580493148339
-    second: skeleton_17
-  - first:
-      213: 5311655696396966444
-    second: skeleton_18
-  - first:
-      213: 1968703191191527569
-    second: skeleton_19
-  - first:
-      213: -3039514967756492387
-    second: skeleton_20
-  - first:
-      213: -7870290827472346260
-    second: skeleton_21
-  - first:
-      213: 5585826539395855827
-    second: skeleton_22
-  - first:
-      213: 9023424851208666732
-    second: skeleton_23
-  - first:
-      213: -9148355584588180166
-    second: skeleton_24
-  - first:
-      213: 2304387584798695426
-    second: skeleton_25
-  - first:
-      213: 3026965393873998555
-    second: skeleton_26
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -120,13 +69,13 @@ TextureImporter:
     mipBias: 0
     wrapU: 1
     wrapV: 1
-    wrapW: 1
+    wrapW: 0
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -150,7 +99,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 16384
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 0
@@ -163,12 +112,12 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 16384
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: 29
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 100
-    crunchedCompression: 1
+    crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
     ignorePlatformSupport: 0
@@ -181,7 +130,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
