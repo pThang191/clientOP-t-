@@ -958,9 +958,10 @@ public partial class GameServer
         {
             short idskill = (short)message.readInt();
             short skillid = (short)message.readInt();
+            int countp=message.readByte();
             int charidDung = message.readInt();//id sử dụng
             byte countMob = message.readByte();
-            Debug.Log("78:mob" + idskill + "___" + skillid + "___" + charidDung);
+            Debug.Log("78:mob" + idskill + "___" + skillid + "___" + charidDung+"___"+ countp);
             Debug.Log("78:mob" + countMob);
             if (countMob > 0)
             {
@@ -971,6 +972,8 @@ public partial class GameServer
                     MainLog.Log("Indexquai:", $"{indexMob}", ReadColor.Blue);
                     bytes.Add(indexMob);
                 }
+                CharacterPlayer characterPlayer = GameController.Instance.FindPlayerInMap(charidDung);
+                characterPlayer._Animation.SetPlaySkill(idskill, countp);
                 AttackEnemy(idskill, bytes);
             }
             byte countPlayer = message.readByte();
@@ -983,7 +986,7 @@ public partial class GameServer
                     int idchartrung = message.readInt();
                     AttackPlayer(idskill, idchartrung);
                 }
-
+               
             }
             byte countBoss = message.readByte();
             Debug.Log("78:Boss" + countBoss);
@@ -994,7 +997,7 @@ public partial class GameServer
                     int idchartrung = message.readInt();
                 }
             }
-
+           
         }
         catch (Exception ex)
         {

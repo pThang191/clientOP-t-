@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: NV nam gop (1)_Atlas
+  m_EditorClassIdentifier: 
+  textureLoadingMode: 0
+  onDemandTextureLoader: {fileID: 0}
+  atlasFile: {fileID: 4900000, guid: a022fbbeeda154d48a2d56041bad2f99, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 7835b99c3bd065b4baee2ba912bea448, type: 2}
+  - {fileID: 2100000, guid: dd98a5c7e5491f845adf7227ad6ba49a, type: 2}
+  - {fileID: 2100000, guid: 4e2220a03c5ac3c4bbd9c05ca95eb466, type: 2}
+  - {fileID: 2100000, guid: 84a771dcd55b6374881e914a0dbe272b, type: 2}
+  - {fileID: 2100000, guid: 4d812149b44d40d4f9a370d072c9c926, type: 2}

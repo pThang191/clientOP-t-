@@ -78,12 +78,16 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -9.918255, y: 3.056485}
+    - - {x: 7.4313173, y: 2.6372433}
+      - {x: 7.4053364, y: 2.9637697}
+      - {x: 6.4010983, y: 2.9512239}
+      - {x: 6.065942, y: 2.6884582}
+      - {x: -9.918255, y: 2.7473493}
       - {x: -9.948178, y: 0.09479979}
       - {x: -10.132146, y: -3.772306}
       - {x: 3.136474, y: -3.7689915}
       - {x: 30.455908, y: -3.8080266}
-      - {x: 30.713707, y: 3.2549565}
+      - {x: 30.456093, y: 2.6624467}
   m_UseDelaunayMesh: 0
 --- !u!1 &236241477126677014
 GameObject:
@@ -282,9 +286,10 @@ GameObject:
   - component: {fileID: 7546338345043734012}
   - component: {fileID: 2860315494026906818}
   - component: {fileID: 9172804763830845882}
+  - component: {fileID: 179617654486584893}
   m_Layer: 6
   m_Name: "Groun\u0111"
-  m_TagString: Untagged
+  m_TagString: GroundD
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -350,11 +355,15 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -8.262057, y: 2.6905072}
+    - - {x: -7.2717147, y: 2.5971773}
+      - {x: -8.248005, y: 2.7888718}
+      - {x: -8.886604, y: 2.629005}
       - {x: -9.5464525, y: 2.2376242}
-      - {x: -6.8498054, y: 1.5719792}
-      - {x: -6.2456737, y: 1.9529388}
-      - {x: -6.715751, y: 2.6423936}
+      - {x: -9.302554, y: 1.798579}
+      - {x: -8.459456, y: 1.5453415}
+      - {x: -6.723336, y: 1.4876665}
+      - {x: -6.0770483, y: 2.0513036}
+      - {x: -6.589282, y: 2.6564457}
   m_UseDelaunayMesh: 0
 --- !u!60 &2191270280883102934
 PolygonCollider2D:
@@ -509,11 +518,11 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 7.3337336, y: -2.3496637}
-      - {x: 5.469133, y: -2.2539833}
-      - {x: 3.3962843, y: -3.4735227}
+    - - {x: 7.3618374, y: -2.209143}
+      - {x: 4.2465997, y: -2.3101916}
+      - {x: 2.9887733, y: -3.8388777}
       - {x: 9.672479, y: -3.9556706}
-      - {x: 10.010374, y: -3.167528}
+      - {x: 10.024426, y: -3.0551112}
   m_UseDelaunayMesh: 0
 --- !u!61 &2860315494026906818
 BoxCollider2D:
@@ -607,6 +616,58 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.69953156, y: 24.737242}
   m_EdgeRadius: 0
+--- !u!60 &179617654486584893
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 496584078090227824}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 6.511736, y: 3.129234}
+      - {x: 5.540006, y: 2.128169}
+      - {x: 6.29605, y: 1.7956773}
+      - {x: 7.4302754, y: 1.940383}
+      - {x: 7.5454807, y: 2.9137115}
+  m_UseDelaunayMesh: 0
 --- !u!1 &744927647070656898
 GameObject:
   m_ObjectHideFlags: 0

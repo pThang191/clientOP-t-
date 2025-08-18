@@ -84,7 +84,39 @@ namespace CharacterScript.Player
 
         #endregion
 
+        private void Update()
+        {
+            if (Input.GetKeyDown(KeyCode.Alpha1))
+            {
+                _isSkill = true;
+                SetPlaySkill(13, 1);
+            }
+            if (Input.GetKeyDown(KeyCode.Alpha2))
+            {
+                _isSkill = true;
+                SetPlaySkill(13, 2);
+            }
+            if (Input.GetKeyDown(KeyCode.Alpha3))
+            {
+                _isSkill = true;
+                SetPlaySkill(13, 3);
+            }
+            if (Input.GetKeyDown(KeyCode.Alpha4))
+            {
+                _isSkill = true;
+                SetPlaySkill(13, 4);
+            }
+            if (Input.GetKeyDown(KeyCode.Alpha5))
+            {
+                _isSkill = true;
+                SetPlaySkill(13, 5);
+            }
 
+        }
+        private void Start()
+        {
+           
+        }
 
         /// <summary>
         /// Gọi khi đối tượng bị hủy. Hủy đăng ký sự kiện Spine để tránh lỗi rò rỉ bộ nhớ.
@@ -105,7 +137,9 @@ namespace CharacterScript.Player
         {
             _skeletonAnimation = GetComponent<SkeletonAnimation>();
             _renderer = GetComponent<Renderer>();
-
+            _skeletonAnimation.AnimationState.Event += HandleSpineEvent;
+            _skeletonAnimation.AnimationState.Complete += HandleSpineComplete;
+            _skeletonAnimation.AnimationState.Start += HandleSpineStart;
             // Có thể gọi thêm hàm đổi skin ở đây nếu cần
             // ChangeSkinFull(3, 2, 1);
         }
@@ -143,14 +177,15 @@ namespace CharacterScript.Player
         /// Gọi hàm `ActionSkill` với ID sự kiện từ Spine.
         /// </summary>
         private void HandleSpineEvent(TrackEntry trackEntry, Spine.Event e)
-        {
-            if (e.Data.Name == "EventActive")
+        {             
+            if (e.Data.Name == "EventAction")
                 _characterPlayer._ActionSkill.ActionSkill(e.Int);
         }
 
         #endregion
         public void SetPlaySkill(int idskill, int ps=-1)
         {
+            _isSkill = true;
             _skillid = idskill;
             _ps = ps;
             PlayAnimation(PlayerAnimationState.PlayerSkill);
@@ -171,20 +206,12 @@ namespace CharacterScript.Player
                 // Xác định tên animation dựa trên trạng thái
                 switch (playerAnimationState)
                 {
-                    case PlayerAnimationState.PlayerJump:
-                        animationName = "Default/" + playerAnimationState.ToString() + "2";
-                        break;
-
-                    case PlayerAnimationState.PlayerIdle:
-                        animationName = "Default/" + playerAnimationState.ToString();
-                        break;
-
                     case PlayerAnimationState.PlayerSkill:
                         animationName = GetSkill(_skillid,_ps); // Trả về tên animation kỹ năng
                         break;
 
                     default:
-                        animationName = "Default/" + playerAnimationState.ToString() + "2";
+                        animationName = $"Base/Base{_characterPlayer._CharData._class}/{playerAnimationState.ToString()}";
                         break;
                 }
 
@@ -216,20 +243,15 @@ namespace CharacterScript.Player
         #endregion
         /// <summary>
         /// Trả về tên animation kỹ năng dựa trên ID kỹ năng.
-        /// Ví dụ: "PlayerSkill_3"
         /// </summary>
         /// <param name="id">ID kỹ năng.</param>
         public string GetSkill(int id, int ps=-1)
         {
             if (ps != -1)
             {
-                return $"{PlayerAnimationState.PlayerSkill}_{_skillid}_{ps}";
+                return $"Skill/{PlayerAnimationState.PlayerSkill}{id}/{ps}";
             }
-            else
-            {
-                return $"{PlayerAnimationState.PlayerSkill}_{_skillid}";
-
-            }
+            return string.Empty;
         }
 
         /// <summary>

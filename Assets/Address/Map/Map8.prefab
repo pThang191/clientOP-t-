@@ -1517,8 +1517,8 @@ PolygonCollider2D:
       - {x: 18.528915, y: 6.569674}
       - {x: 6.4573584, y: 7.527607}
       - {x: 3.984643, y: 7.5032377}
-      - {x: 2.1928515, y: 8.160696}
-      - {x: -5.621489, y: 7.613562}
+      - {x: 2.9068432, y: 7.6252027}
+      - {x: -5.4916725, y: 7.8894224}
       - {x: -7.285962, y: 7.8928223}
       - {x: -10.311323, y: 7.4049783}
       - {x: -13.443377, y: 6.5668893}
@@ -1528,7 +1528,7 @@ PolygonCollider2D:
       - {x: -23.20361, y: 7.419168}
       - {x: -26.42425, y: 7.800215}
       - {x: -32.968037, y: 8.136717}
-      - {x: -33.115376, y: -4.010793}
+      - {x: -33.264053, y: -5.4232116}
       - {x: -19.59414, y: -4.853809}
       - {x: -9.471256, y: -5.0488725}
       - {x: 1.8761697, y: -4.9977403}
@@ -1633,6 +1633,7 @@ GameObject:
   - component: {fileID: 4891707535048660323}
   - component: {fileID: 2093825635209602452}
   - component: {fileID: 955118227101190257}
+  - component: {fileID: 7249855857540708398}
   m_Layer: 0
   m_Name: BoxD
   m_TagString: Untagged
@@ -1747,6 +1748,58 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.2715454, y: 47.161674}
   m_EdgeRadius: 0
+--- !u!60 &7249855857540708398
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6927043656269156559}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 35.578114, y: -4.772608}
+      - {x: -33.525055, y: -4.403315}
+      - {x: -11.838479, y: -19.363827}
+      - {x: 8.893271, y: -21.072048}
+      - {x: 23.629158, y: -17.597847}
+  m_UseDelaunayMesh: 0
 --- !u!1 &7787044262983710337
 GameObject:
   m_ObjectHideFlags: 0

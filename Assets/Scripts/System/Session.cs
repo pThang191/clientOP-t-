@@ -64,6 +64,9 @@ public class Session : ISession {
         try {
             client = new TcpClient();
             client.Connect("192.168.1.13", 14446);
+            //client.Connect("47.236.96.124", 14445);
+            //client.Connect("172.23.143.234", 14445);
+
 
             if (client.Connected) {
                 networkStream = client.GetStream();
