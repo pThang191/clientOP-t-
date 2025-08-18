@@ -1,0 +1,627 @@
+NV nam gop (1).png
+size:2048,988
+filter:Linear,Linear
+pma:true
+Buff/Light Y
+bounds:157,88,148,196
+rotate:90
+Buff/Light ground
+bounds:1802,423,219,95
+Buff/Wave back 2
+bounds:1399,798,202,49
+offsets:4,3,210,56
+Buff/wave back
+bounds:1022,954,109,27
+offsets:2,2,113,31
+Buff/wave front
+bounds:1141,953,113,28
+offsets:1,1,115,34
+Buff/wave front 2
+bounds:5,761,217,52
+offsets:3,3,223,67
+Cang chan L
+bounds:835,957,24,46
+rotate:90
+Cang chan L2
+bounds:964,955,26,48
+rotate:90
+Cang chan L3
+bounds:891,957,24,63
+offsets:0,5,24,68
+rotate:90
+Cang chan R
+bounds:5,923,31,47
+rotate:90
+Cang chan R2
+bounds:297,919,32,48
+rotate:90
+Cang chan R3
+bounds:163,823,42,59
+offsets:0,7,44,68
+rotate:90
+Cang tay L
+bounds:355,919,32,36
+rotate:90
+Cang tay R
+bounds:639,959,22,37
+rotate:90
+Canh tay R
+bounds:1264,953,28,42
+rotate:90
+DBJ 1
+bounds:263,593,136,80
+DBJ 2
+bounds:491,237,208,117
+DBJ 3
+bounds:5,263,168,114
+DBJ 4
+bounds:409,583,242,82
+Dui L
+bounds:874,914,33,60
+rotate:90
+Dui L2
+bounds:401,919,32,50
+offsets:0,0,32,55
+rotate:90
+Dui R
+bounds:866,866,38,50
+rotate:90
+Dui R2
+bounds:1816,905,36,51
+rotate:90
+Dush 1
+bounds:1676,156,326,135
+offsets:2,2,331,139
+F 12 smile
+bounds:361,961,20,44
+rotate:90
+F 12 smile 2
+bounds:307,961,20,44
+rotate:90
+F 34
+bounds:5,601,77,118
+rotate:90
+F 34 2
+bounds:1628,856,50,40
+F 34 3
+bounds:926,864,52,38
+F 34 hit
+bounds:1611,796,50,68
+rotate:90
+F 34 hit 2
+bounds:354,817,55,45
+F Ded 1
+bounds:92,688,63,67
+rotate:90
+F ded 2
+bounds:502,677,66,68
+rotate:90
+F hit 1
+bounds:1122,736,61,60
+offsets:0,0,61,66
+F idle
+bounds:56,875,51,37
+F idle 2
+bounds:1080,862,49,38
+F smile 34
+bounds:133,594,79,120
+offsets:4,4,87,128
+rotate:90
+Feet L
+bounds:62,922,59,31
+Feet L1
+bounds:1850,854,55,41
+Feet L2
+bounds:1480,907,45,35
+Feet L3
+bounds:1570,951,30,57
+rotate:90
+Feet L4
+bounds:1139,862,63,38
+Feet L6
+bounds:410,872,37,57
+rotate:90
+Feet L7
+bounds:1688,856,40,45
+rotate:90
+Feet R
+bounds:419,816,60,45
+Feet R 2
+bounds:477,871,37,58
+rotate:90
+Feet R idle
+bounds:1743,856,40,46
+rotate:90
+Feet R sau
+bounds:1877,905,45,36
+Feet R under
+bounds:1637,951,30,59
+rotate:90
+Feet R under 2
+bounds:1968,853,63,41
+Feet R3
+bounds:507,918,59,32
+Feet R4
+bounds:232,821,57,42
+H 12 nhan
+bounds:1997,950,31,40
+rotate:90
+Hand L
+bounds:1487,952,29,33
+rotate:90
+Hand L10
+bounds:1400,859,39,39
+Hand L2
+bounds:461,919,32,36
+rotate:90
+Hand L3
+bounds:944,912,36,33
+Hand L4
+bounds:1449,858,57,39
+Hand L5
+bounds:1434,908,36,35
+Hand L6
+bounds:5,876,37,41
+rotate:90
+Hand L7
+bounds:1915,854,43,41
+Hand L8
+bounds:576,918,36,32
+Hand L9
+bounds:1627,906,35,37
+rotate:90
+Hand R1
+bounds:1316,953,30,28
+Hand R10
+bounds:1932,905,36,44
+rotate:90
+Hand R2
+bounds:990,911,33,36
+rotate:90
+Hand R3
+bounds:1530,952,29,30
+rotate:90
+Hand R4
+bounds:1516,858,53,39
+Hand R5
+bounds:622,917,36,32
+Hand R6
+bounds:1579,857,39,39
+Hand R7
+bounds:1799,855,41,40
+Hand R8
+bounds:668,916,32,34
+rotate:90
+Hand R9
+bounds:1036,911,36,33
+Head 12
+bounds:937,463,94,103
+rotate:90
+Head 34
+bounds:5,502,89,104
+rotate:90
+Head ngua
+bounds:962,567,95,87
+Layer 10
+bounds:580,675,64,100
+rotate:90
+Layer 11
+bounds:1674,906,53,35
+Layer 11 copy
+bounds:1082,910,56,33
+offsets:0,1,56,34
+Layer 11 flip
+bounds:545,871,55,37
+Layer 20
+bounds:772,811,48,47
+offsets:0,0,108,47
+Layer 21
+bounds:686,958,23,23
+Layer 22
+bounds:1356,953,28,28
+Layer 23
+bounds:1394,953,28,28
+Layer 24
+bounds:167,962,19,19
+Layer 25
+bounds:30,965,16,16
+Layer 26
+bounds:415,961,20,20
+Layer 27
+bounds:83,963,18,18
+Layer 28
+bounds:517,960,21,21
+Layer 29
+bounds:5,966,15,15
+Layer 30
+bounds:111,963,18,18
+Layer 31
+bounds:139,963,18,18
+Layer 32
+bounds:548,960,21,21
+Layer 33
+bounds:56,964,17,17
+Layer 45-2
+bounds:883,740,118,57
+Layer 51
+bounds:1011,739,57,101
+rotate:90
+Layer 54
+bounds:232,755,54,95
+rotate:90
+Layer 56
+bounds:1986,904,53,36
+VFX Skill ID 07/Blow -3
+bounds:776,667,66,87
+rotate:90
+VFX Skill ID 07/Cloud
+bounds:698,63,348,147
+VFX Skill ID 07/Cloud-1
+bounds:319,371,227,104
+VFX Skill ID 07/Cloud3
+bounds:1056,36,378,148
+VFX Skill ID 07/Ground -2
+bounds:196,962,101,19
+VFX Skill ID 07/Ground_
+bounds:1362,650,401,70
+VFX Skill ID 07/Wave front
+bounds:1206,561,470,79
+offsets:0,0,471,79
+VFX Skill ID 07/Wave front -2
+bounds:1264,909,160,34
+VFX Skill ID 07/Wave front-1
+bounds:169,683,323,60
+VFX Skill ID 07/Wave front2
+bounds:1365,730,425,55
+VFX Skill ID 07/blow -2
+bounds:1241,339,122,109
+VFX Skill ID 07/boom 1
+bounds:1689,796,50,52
+rotate:90
+VFX Skill ID 07/boom 2
+bounds:827,472,93,100
+rotate:90
+VFX Skill ID 07/boom a
+bounds:1751,795,50,51
+rotate:90
+VFX Skill ID 07/boom b
+bounds:119,495,89,90
+rotate:90
+VFX Skill ID 07/boom c
+bounds:1504,164,162,139
+VFX Skill ID 07/ground -1
+bounds:489,815,273,44
+VFX Skill ID 07/shock back -1
+bounds:560,473,257,92
+offsets:0,0,257,93
+VFX Skill ID 07/shock back -2
+bounds:1086,806,142,46
+VFX Skill ID 07/shock back2
+bounds:833,352,398,96
+VFX Skill ID 07/shock front -1
+bounds:117,875,134,36
+VFX Skill ID 07/shock front -2
+bounds:445,961,62,20
+VFX Skill ID 07/shock front2
+bounds:337,753,236,52
+VFX Skill ID 07/shock front_
+bounds:556,364,267,98
+VFX Skill ID 07/wave back
+bounds:709,220,476,122
+offsets:0,27,476,149
+VFX Skill ID 07/wave back -1
+bounds:661,575,291,80
+VFX Skill ID 07/wave back -2
+bounds:610,869,158,37
+VFX Skill ID 07/wave back2
+bounds:1050,458,428,93
+offsets:0,31,428,124
+VFX Skill ID 08/Canh tay R2
+bounds:5,824,41,44
+rotate:90
+VFX Skill ID 08/Feet L copy
+bounds:1953,784,59,81
+rotate:90
+VFX Skill ID 08/Feet R copy
+bounds:1928,712,62,81
+rotate:90
+VFX Skill ID 08/Smoke A
+bounds:1373,331,109,141
+rotate:90
+VFX Skill ID 08/Smoke A2
+bounds:1652,432,103,140
+rotate:90
+VFX Skill ID 08/Smoke A3
+bounds:219,491,92,140
+rotate:90
+VFX Skill ID 08/SmokeB
+bounds:1340,194,127,154
+rotate:90
+VFX Skill ID 08/SmokeB2
+bounds:1524,313,109,156
+rotate:90
+VFX Skill ID 08/SmokeB3
+bounds:1686,545,84,154
+rotate:90
+VFX Skill ID 08/Vai L2
+bounds:299,819,44,45
+rotate:90
+VFX Skill ID 08/bonk
+bounds:1488,450,101,154
+offsets:0,1,101,155
+rotate:90
+VFX Skill ID 08/bonk2
+bounds:1224,652,74,128
+rotate:90
+VFX Skill ID 08/bonk3
+bounds:1800,724,60,118
+rotate:90
+VFX Skill ID 08/hand Speed
+bounds:131,921,79,31
+VFX Skill ID 08/hand Speed2
+bounds:220,921,67,31
+offsets:0,0,88,31
+VFX Skill ID 08/hand Speed3
+bounds:712,916,74,32
+VFX Skill ID 08/hand Speed4
+bounds:778,868,78,37
+VFX Skill ID 08/hand Speed5
+bounds:988,864,82,37
+VFX Skill ID 08/hand Speed6
+bounds:1535,907,82,34
+VFX Skill ID 08/hand Speed7
+bounds:690,668,76,65
+offsets:0,0,91,65
+VFX Skill ID 08/hand Speed8
+bounds:1737,906,69,35
+VFX Skill ID 08/hand Speed9
+bounds:796,915,68,32
+VFX Skill ID 08/speedLeg
+bounds:1773,639,75,139
+rotate:90
+VFX Skill ID 08/speedLeg2
+bounds:1067,563,88,129
+rotate:90
+VFX Skill ID 08/speedLeg3
+bounds:1850,528,88,136
+rotate:90
+VFX Skill ID 09/boom
+bounds:1195,203,126,135
+rotate:90
+VFX Skill ID 09/boom copy
+bounds:1922,626,118,76
+VFX Skill ID 09/boom copy 2
+bounds:5,689,62,77
+rotate:90
+VFX Skill ID 09/ground crack 1
+bounds:1148,910,106,33
+VFX Skill ID 09/ground crack 2
+bounds:830,809,122,45
+VFX Skill ID 09/ground crack_
+bounds:579,960,50,21
+offsets:39,1,98,22
+VFX Skill ID 09/ground_
+bounds:962,807,114,45
+offsets:1,0,116,45
+VFX Skill ID 09/smoke back
+bounds:1812,794,131,50
+offsets:0,0,132,50
+VFX Skill ID 09/smoke back -1
+bounds:719,958,106,23
+VFX Skill ID 09/smoke back copy 2
+bounds:1706,951,140,30
+VFX Skill ID 09/smoke back copy 3
+bounds:1856,951,131,30
+VFX Skill ID 09/smoke front copy
+bounds:369,485,181,88
+VFX Skill ID 09/smoke front copy -1
+bounds:261,873,139,36
+VFX Skill ID 09/smoke front copy 2
+bounds:583,749,180,52
+offsets:0,5,180,57
+VFX Skill ID 09/smoke front copy 3
+bounds:1212,862,178,37
+VFX impact L1
+bounds:1238,805,47,151
+offsets:519,292,1280,720
+rotate:90
+VFX impact L1.2
+bounds:1193,736,59,162
+offsets:514,286,1280,720
+rotate:90
+VFX impact L2
+bounds:363,76,151,325
+offsets:451,198,1280,720
+rotate:90
+VFX skill ID 10/blink2
+bounds:1690,301,112,294
+rotate:90
+VFX skill ID 10/blink_
+bounds:183,246,115,298
+rotate:90
+VFX skill ID 10/galaxy16
+bounds:5,387,304,94
+Vai L
+bounds:1432,953,28,45
+rotate:90
+flash
+bounds:5,114,139,142
+offsets:13,5,153,150
+rotate:90
+ghost
+bounds:1107,661,65,107
+offsets:5,5,75,117
+rotate:90
+ghost 2
+bounds:873,665,65,107
+offsets:5,5,75,117
+rotate:90
+ghost 3
+bounds:990,664,65,107
+offsets:5,5,75,117
+rotate:90
+nguc 34 flip
+bounds:59,824,41,94
+offsets:0,0,57,94
+rotate:90
+nguc CD
+bounds:773,743,56,100
+offsets:0,0,58,100
+rotate:90
+speed@0.5x
+bounds:1444,5,594,141
+offsets:26,2,622,145
+
+NV nam gop (1)_2.png
+size:2048,840
+filter:Linear,Linear
+pma:true
+Buff/Light W
+bounds:1875,662,170,168
+rotate:90
+Buff/Light blur
+bounds:1465,240,211,306
+rotate:90
+Buff/Up L
+bounds:959,667,205,165
+Buff/Up S
+bounds:1174,667,201,165
+Dush 3
+bounds:332,30,297,233
+offsets:2,1,301,236
+VFX Skill ID 07/Cloud2
+bounds:445,671,504,161
+VFX Skill ID 07/blow3
+bounds:5,47,217,317
+rotate:90
+VFX Skill ID 07/boom 3
+bounds:5,494,174,178
+rotate:90
+VFX Skill ID 07/shock back
+bounds:5,678,430,154
+VFX Skill ID 08/punch2
+bounds:639,29,397,217
+offsets:0,0,397,218
+VFX Skill ID 08/punch3
+bounds:1409,5,407,223
+offsets:0,0,408,223
+VFX Skill ID 08/punch4
+bounds:674,256,483,202
+VFX Skill ID 08/punch5
+bounds:5,274,345,198
+VFX Straight punch
+bounds:1385,667,480,165
+offsets:523,279,1280,720
+VFX hook
+bounds:193,482,563,179
+offsets:492,285,1280,720
+VFX impact H
+bounds:1559,461,191,459
+offsets:391,134,1280,720
+rotate:90
+VFX impact L3
+bounds:1113,468,189,436
+offsets:435,156,1280,720
+rotate:90
+VFX skill ID 10/galaxy13
+bounds:1046,21,353,217
+vf_smokesw-1
+bounds:766,472,337,185
+vf_smokesw-2
+bounds:360,273,304,199
+vf_smokesw-3
+bounds:1167,248,288,210
+vf_smokesw-4
+bounds:1781,238,232,213
+
+NV nam gop (1)_3.png
+size:2000,824
+filter:Linear,Linear
+pma:true
+Dush 2
+bounds:350,581,319,235
+offsets:1,2,322,239
+VFX Skill ID 07/blow -1
+bounds:5,326,264,250
+VFX Skill ID 08/punch1
+bounds:1102,576,546,240
+VFX Skill ID 08/punch6
+bounds:279,325,510,245
+offsets:22,16,570,262
+VFX Skill ID 08/punch7
+bounds:799,318,482,248
+VFX Skill ID 08/punch8
+bounds:679,580,413,236
+VFX impact H2
+bounds:1095,5,295,708
+offsets:288,9,1280,720
+rotate:90
+VFX skill ID 10/galaxy
+bounds:1658,574,334,242
+VFX skill ID 10/galaxy11
+bounds:651,34,274,434
+rotate:90
+VFX skill ID 10/galaxy12
+bounds:1616,310,338,254
+VFX skill ID 10/galaxy14
+bounds:5,586,335,230
+VFX skill ID 10/galaxy15
+bounds:372,50,265,269
+rotate:90
+VFX skill ID 10/galaxy2
+bounds:1291,315,315,251
+VFX skill ID 10/galaxy3
+bounds:5,54,357,261
+
+NV nam gop (1)_4.png
+size:2020,732
+filter:Linear,Linear
+pma:true
+VFX Skill ID 07/Twist
+bounds:800,407,317,332
+rotate:90
+VFX Skill ID 07/Twist 2
+bounds:1142,384,355,340
+VFX Skill ID 07/blow2
+bounds:370,55,393,351
+VFX Skill ID 07/trail
+bounds:773,42,358,355
+VFX Skill ID 07/trail 2
+bounds:1141,13,369,361
+VFX overhand
+bounds:371,416,419,308
+offsets:476,260,1280,720
+VFX skill ID 10/galaxy10
+bounds:1520,5,369,462
+rotate:90
+VFX skill ID 10/galaxy4
+bounds:5,422,356,302
+VFX skill ID 10/galaxy5
+bounds:5,62,355,350
+VFX upper cut
+bounds:1507,384,340,507
+offsets:443,109,1280,720
+rotate:90
+
+NV nam gop (1)_5.png
+size:1524,860
+filter:Linear,Linear
+pma:true
+VFX Skill ID 07/blow
+bounds:5,400,455,458
+rotate:90
+VFX impact H3
+bounds:473,492,363,663
+offsets:269,37,1280,720
+rotate:90
+VFX skill ID 10/galaxy6
+bounds:5,20,370,432
+rotate:90
+VFX skill ID 10/galaxy7
+bounds:473,111,371,468
+rotate:90
+VFX skill ID 10/galaxy8
+bounds:1146,385,372,470
+VFX skill ID 10/galaxy9
+bounds:951,5,370,468
+rotate:90

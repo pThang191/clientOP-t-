@@ -182,7 +182,7 @@ namespace CharacterScript.Player
             if (_characterPlayer._isMain)
             {
                 // Nếu đang mở UI hoặc đang Auto → không xử lý
-                if (UIManager.Instance.IsOpenUI || InputController.Instance.isAuto) return;
+                if (UIManager.Instance.IsOpenUI || InputController.Instance.isAuto|| _characterPlayer._Animation._isSkill) return;
 
                 // Nếu đã chết → chuyển sang static để không bị rơi
                 if (_characterPlayer._CharData._isDie)
@@ -190,7 +190,6 @@ namespace CharacterScript.Player
                     rb.bodyType = RigidbodyType2D.Static;
                     return;
                 }
-
                 // Thực hiện điều khiển chuyển động chính
                 MainMove();
             }
@@ -231,7 +230,7 @@ namespace CharacterScript.Player
             if (_characterPlayer._isMain)
             {
                 // Nếu đang mở UI hoặc ở chế độ Auto → không xử lý
-                if (UIManager.Instance.IsOpenUI || InputController.Instance.isAuto) return;
+                if (UIManager.Instance.IsOpenUI || InputController.Instance.isAuto || _characterPlayer._Animation._isSkill) return;
 
                 // Nếu nhân vật đã chết → dừng xử lý vật lý
                 if (_characterPlayer._CharData._isDie)

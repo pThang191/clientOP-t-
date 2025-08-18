@@ -1,0 +1,63 @@
+gui phuc.png
+size:5712,1532
+filter:Linear,Linear
+pma:true
+Layer 157
+bounds:2971,880,2602,297
+Layer 158
+bounds:4767,400,214,250
+Layer 159
+bounds:5140,214,436,289
+rotate:90
+Layer 160
+bounds:2971,654,2602,222
+Layer 161
+bounds:1928,780,1039,747
+offsets:1,1,1041,749
+Layer 32
+bounds:4,447,1920,1080
+Layer 56
+bounds:1795,162,2602,207
+Layer 57
+bounds:2971,1181,2602,346
+offsets:0,14,2602,360
+Layer 59
+bounds:5577,80,1447,129
+offsets:0,0,1458,129
+rotate:90
+Layer 60
+bounds:2610,65,2526,93
+Layer 63
+bounds:4,4,2602,154
+offsets:0,0,2602,155
+ball
+bounds:4497,399,266,251
+goku_back
+bounds:4985,443,142,207
+offsets:1,1,144,209
+goku_front
+bounds:4497,236,159,205
+offsets:1,1,161,207
+rotate:90
+loading
+bounds:4767,226,170,258
+offsets:0,0,170,259
+rotate:90
+maysau
+bounds:2694,708,175,68
+offsets:98,0,273,68
+maytrc_1
+bounds:1928,662,265,114
+offsets:81,0,346,114
+maytrc_2
+bounds:5140,26,313,184
+offsets:0,0,440,290
+sao
+bounds:4,250,1787,193
+offsets:5,0,1792,193
+sao2
+bounds:1928,373,2565,277
+offsets:14,842,2602,1123
+tailclould
+bounds:2197,697,493,79
+offsets:3,7,496,88

@@ -226,7 +226,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a02381e3d03047c409c8d70ac35ca860, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
+  player: {fileID: 6430782054032887456}
 --- !u!1 &1256335197735794125
 GameObject:
   m_ObjectHideFlags: 0
@@ -570,6 +570,7 @@ MonoBehaviour:
   _defaultSkeletonDataAsset: {fileID: 0}
   _isSkill: 0
   _skillid: 0
+  _ps: 0
   _currentStatus: 
 --- !u!23 &393415213006654377
 MeshRenderer:
@@ -594,7 +595,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 5d4c054780296944892648002263dcb7, type: 2}
+  - {fileID: 2100000, guid: 7835b99c3bd065b4baee2ba912bea448, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -628,7 +629,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skeletonDataAsset: {fileID: 11400000, guid: 585c94e5ec23c5246a0a99cfe03bc262, type: 2}
+  skeletonDataAsset: {fileID: 11400000, guid: 07d5254408a4622469a4d6b38841b686, type: 2}
   initialSkinName: 
   fixPrefabOverrideViaMeshFilter: 2
   initialFlipX: 0
@@ -656,7 +657,7 @@ MonoBehaviour:
   physicsMovementRelativeTo: {fileID: 0}
   updateTiming: 1
   unscaledTime: 0
-  _animationName: Default/PlayerIdle
+  _animationName: Base/Base0/PlayerFall
   loop: 1
   timeScale: 1
 --- !u!33 &1714054303189559389
@@ -1634,7 +1635,7 @@ MonoBehaviour:
       _Id: 0
       _SkillId: 0
       _isActive: 0
-      _isMagicSkill: 0
+      _isDemonSkill: 0
       _Point: 0
       _maxPoint: 0
       _Type: 0

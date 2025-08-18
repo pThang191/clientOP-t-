@@ -21,7 +21,7 @@ namespace Data
         public int _eyes;//1-6
         public int _bag;        
         public int _level;
-        public int _class;
+        public int _class=0;
         public int _pk;
         public int _playerId;
         public string _namePlayer;

@@ -29,7 +29,15 @@ namespace CharacterScript.Player
         }
         private void ActionSkillPlayer(int id)
         {
-
+            switch (id)
+            {
+                case 13001:
+                   
+                    break;
+                case 13002:
+                    player._Animation._isSkill = false;
+                    break;
+            }
         }
         private void ActionSkillBoss(int id)
         {

@@ -31,10 +31,11 @@ namespace UIScripts.UIOverlay
             base.Open();
 
             _BackGround.sprite = _Sprite[pt];
-            if (pt < _Sprite.Count-1)
+            if (pt < _Sprite.Count - 1)
             {
                 pt++;
-            }else pt=0;           
+            }
+            else pt = 0;
         }
 
         public override void OpenMe()
