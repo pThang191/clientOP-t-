@@ -3,6 +3,8 @@ using UnityEngine;
 using UnityEngine.UI;
 using DG.Tweening;
 using CharacterScript.Player;
+using UIScripts.SystemUI;
+using UIScripts.UIHUD;
 
 
 namespace UIScripts.Items
@@ -28,17 +30,45 @@ namespace UIScripts.Items
 
             _use.onClick.AddListener(() =>
             {
-                if(characterSkillSystem is null)
+                if(pannelCoolDow.activeInHierarchy)return;
+                UISkillHUD uISkillHUD = UIManager.Instance.Get<UISkillHUD>(WindowType.UI_SkillHUD);
+                if (uISkillHUD._skillSlotCurent != this)
                 {
-                    characterSkillSystem = GameController.Instance._mainCharacter.GetComponentInChildren<CharacterSkillSystem>();
-                }
-                if (idSkill >0)
-                {
-                    if (characterSkillSystem is not null)
+                    uISkillHUD._skillSlotCurent = this;
+                    UIActionHUD uIActionHUD = UIManager.Instance.Get<UIActionHUD>(WindowType.UI_ActionHUD);
+                    if (uIActionHUD != null)
                     {
-                      characterSkillSystem.UseSkill(idSkill);
+                        uIActionHUD.CharacterSkillSystem.idskill = idSkill;
+                    }
+                    foreach (var data in uISkillHUD._skillSlots)
+                    {
+                        if (data == uISkillHUD._skillSlotCurent)
+                        {
+                            data.eff.gameObject.SetActive(true);
+                        }
+                        else
+                        {
+                            data.eff.gameObject.SetActive(false);
+                        }
+                    }
+
+                }
+                else
+                {
+                    if (characterSkillSystem is null)
+                    {
+                        characterSkillSystem = GameController.Instance._mainCharacter.GetComponentInChildren<CharacterSkillSystem>();
+                    }
+                    if (idSkill > 0)
+                    {
+                        if (characterSkillSystem is not null)
+                        {
+                            characterSkillSystem.UseSkill(idSkill);
+                        }
                     }
                 }
+               
+
             });
         }
 
@@ -49,14 +79,14 @@ namespace UIScripts.Items
 
             pannelCoolDow.SetActive(true);
             fillAmountl.fillAmount = 1f;
-            _time.text = time.ToString("0.0"); 
+            _time.text = time.ToString("0.0")+"s"; 
 
             float currentTime = time;
 
             cooldownTweener = DOTween.To(() => currentTime, x => {
                 currentTime = x;
                 fillAmountl.fillAmount = currentTime / time;
-                _time.text = currentTime.ToString("0.0"); 
+                _time.text = currentTime.ToString("0.0")+"s"; 
             }, 0f, time).OnComplete(() => {
                 pannelCoolDow.SetActive(false);
             }).SetEase(Ease.Linear);

@@ -2,6 +2,8 @@ using CharacterScript.Enemy;
 using Sirenix.OdinInspector;
 using System;
 using System.Collections.Generic;
+using UIScripts.SystemUI;
+using UIScripts.UIHUD;
 using UnityEngine;
 namespace CharacterScript.Player
 {
@@ -51,6 +53,18 @@ namespace CharacterScript.Player
                 UseSkill(idskill);
 
             }
+            if(InputController.HasInstance 
+                && UIManager.HasInstance 
+                && !UIManager.Instance.IsOpenUI  
+                &&  InputController.Instance.CheckInputKeyboard() > 0 
+                && InputController.Instance.CheckInputKeyboard()<6)
+            {
+                UISkillHUD uIActionHUD = UIManager.Instance.Get<UISkillHUD>(WindowType.UI_SkillHUD);
+                if (uIActionHUD != null)
+                {
+                    uIActionHUD._skillSlots[InputController.Instance.CheckInputKeyboard()-1]._use.onClick.Invoke();
+                }
+            }
         }
 
         public void SendSkill(List<byte> idskill)
@@ -62,9 +76,10 @@ namespace CharacterScript.Player
         public void UseSkill(int idSkill)
         {
             var skillToUse = GameData.Instance._DataMain._Skills.Find(s => s._Id == idSkill);
-            if (skillToUse._Id==10)
+            if (skillToUse._Id==18)
             {
-                GameServer.gI().SendEff(10);
+                GameServer.gI().SendEff((short)idSkill);
+                return;
             }
             if (skillToUse == null || TargetController.Instance._targetNow == null) return;
             /* long currentTime = CurrentTimeMillis();

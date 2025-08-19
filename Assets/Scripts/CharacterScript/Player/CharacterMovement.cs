@@ -195,7 +195,7 @@ namespace CharacterScript.Player
             }
             else
             {
-                if (UIManager.Instance.IsOpenUI) return;
+                if (UIManager.Instance.IsOpenUI|| _characterPlayer._Animation._isSkill) return;
 
                 // Logic di chuyển cho nhân vật phụ
                 OtherMove();

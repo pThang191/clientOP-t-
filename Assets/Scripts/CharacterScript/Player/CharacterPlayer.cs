@@ -189,7 +189,7 @@ namespace CharacterScript.Player
 
             // Cập nhật chuyển động
             _Movment.DoUpdate();
-
+            if (_Animation._isSkill) return;
             // Tính sorting order dựa trên vị trí Y (càng thấp càng ở trên)
             int sorting = Mathf.RoundToInt(-transform.position.y * 100);
             if (_Animation.GetSorting() != sorting)
@@ -372,11 +372,12 @@ namespace CharacterScript.Player
             if (id == _CharData._playerId)
             {
                 _Animation.PlayAnimation(PlayerAnimationState.PlayerDie);
-
+                _Animation._isSkill = false;
                 if (_isMain)
                 {
                     _Movment.rb.bodyType = RigidbodyType2D.Static;
                     _Movment.jumpPosition = transform.position;
+                   
                 }
             }
         }

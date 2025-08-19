@@ -227,6 +227,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 6430782054032887456}
+  _character: {fileID: 0}
+  typeTarget: 0
+  _bytes: 
 --- !u!1 &1256335197735794125
 GameObject:
   m_ObjectHideFlags: 0
@@ -1553,6 +1556,7 @@ MonoBehaviour:
     _expToUp: 0
     _hp: 0
     _mp: 0
+    _shield: 0
     _hpFull: 0
     _mpFull: 0
     _damageFull: 0

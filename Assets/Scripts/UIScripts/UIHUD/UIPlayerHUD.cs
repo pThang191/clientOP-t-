@@ -58,6 +58,7 @@ namespace UIScripts.UIHUD
         /// Thanh trượt phụ hoặc hiệu ứng (ví dụ: hiệu ứng giảm chậm) cho HP.
         /// </summary>
         [SerializeField] private Slider _sliderHP2;
+        [SerializeField] private Slider _slideShiled;
 
         /// <summary>
         /// Thanh trượt hiển thị lượng MP hiện tại.
@@ -740,14 +741,17 @@ namespace UIScripts.UIHUD
         /// </remarks>
         public void SetCoolDownSkill(int id)
         {
+           
             Skill skill = GameData.Instance._DataMain._Skills.FirstOrDefault(x => x._Id == id);
             if (skill != null)
             {
-                foreach (var data in _skillSlots)
+                foreach (var data in UIManager.Instance.Get<UISkillHUD>(WindowType.UI_SkillHUD)._skillSlots)
                 {
+                   
                     if (data.idSkill == id)
                     {
                         data.SetCoolDown(skill._coolDown);
+                       
                     }
                 }
             }
@@ -804,7 +808,8 @@ namespace UIScripts.UIHUD
         /// </remarks>
         private void UpDatePlayer()
         {
-            UpdateHP(GameData.Instance._DataMain._hp, GameData.Instance._DataMain._hpFull);
+            UpdateHP(GameData.Instance._DataMain._hp + GameData.Instance._DataMain._shield, GameData.Instance._DataMain._hpFull + GameData.Instance._DataMain._shield);
+            UpdateShied();         
             UpdateMP(GameData.Instance._DataMain._mp, GameData.Instance._DataMain._mpFull);
             UpdateEXP(GameData.Instance._DataMain._expCurent, GameData.Instance._DataMain._expToUp);
             UpdateCurrency(
@@ -812,6 +817,7 @@ namespace UIScripts.UIHUD
                 GameData.Instance._DataMain._mp,
                 GameData.Instance._DataMain._expCurent
             );
+          
         }
 
         /// <summary>
@@ -858,7 +864,19 @@ namespace UIScripts.UIHUD
                 textComponent.text = currentValue.ToString("N0", culture);
             }, newValue, 0.3f);
         }
-
+        public void UpdateShied()
+        {
+            if (GameData.Instance._DataMain._shield > 0)
+            {
+                _slideShiled.gameObject.SetActive(true);
+                _slideShiled.maxValue=GameData.Instance._DataMain._shield+GameData.Instance._DataMain._hpFull;
+                _slideShiled.value = GameData.Instance._DataMain._shield + GameData.Instance._DataMain._hp;
+            }
+            else
+            {
+                _slideShiled.gameObject.SetActive(false);
+            }
+        }
         /// <summary>
         /// Cập nhật giá trị thanh máu (HP) hiện tại và tối đa trên giao diện người chơi.
         /// </summary>

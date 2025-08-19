@@ -12,6 +12,7 @@ public class UISkillHUD : UIBase
 
     public List<SkillSlot> _skillSlots;
     public SkillSlot _skillSlotpre;
+    public SkillSlot _skillSlotCurent;
     public GameObject _contentSkill;
     //public List<SkillSlot> _skillSlots;
     #endregion

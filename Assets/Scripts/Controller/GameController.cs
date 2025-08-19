@@ -619,6 +619,11 @@ public partial class GameController : MonoBehaviour
             : _characterPlayers.FirstOrDefault(x => x._CharData._playerId == playerId);
     }
 
+    public EnemyCharacter FindEnemyInMap(int index)
+    {
+        return _enemyCharacters.FirstOrDefault(x => x._enemyData._indexEnemy == index);
+    }
+
     private void OnDestroy()
     {
         _gameEvent.Unsubscribe<CharData>(ListEventGame.Game_PlayerJoinMap.ToString(), PlayerJoinMap);

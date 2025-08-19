@@ -392,6 +392,16 @@ namespace CharacterScript.Enemy
         {
             base.DoFixedUpdate();
         }
+
+        public override float GetposX()
+        {
+            return base.GetposX();
+        }
+
+        public override float GetposY()
+        {
+            return base.GetposY();
+        }
         #endregion
 
     }

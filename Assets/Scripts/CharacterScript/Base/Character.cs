@@ -48,7 +48,12 @@ namespace CharacterScript.Base
            
            
         }
+        public virtual float GetposX()
+        {
+            return transform.position.x;
+        }
 
+        public virtual float GetposY() { return transform.position.y; } 
      
         
     }
