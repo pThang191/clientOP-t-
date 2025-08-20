@@ -45,6 +45,7 @@ namespace CharacterScript.Player
         /// Hệ thống kỹ năng hành động (kỹ năng chủ động sử dụng trong trận).
         /// </summary>
         public CharacterActionSkill _ActionSkill;
+        public CharacterAuto _characterAuto;
 
         #endregion
 
@@ -66,6 +67,8 @@ namespace CharacterScript.Player
         /// Xác định nhân vật này có phải là boss hay không.
         /// </summary>
         public bool _isBoss;
+
+        public bool _isBlock;
 
         #endregion
 
@@ -189,6 +192,7 @@ namespace CharacterScript.Player
 
             // Cập nhật chuyển động
             _Movment.DoUpdate();
+            _characterAuto.DoUpdate();
             if (_Animation._isSkill) return;
             // Tính sorting order dựa trên vị trí Y (càng thấp càng ở trên)
             int sorting = Mathf.RoundToInt(-transform.position.y * 100);
@@ -414,7 +418,7 @@ namespace CharacterScript.Player
                 PrefabManager.Instance.GetPrefab(KeyPrefab.TextPopUp.ToString()),
                 Vector2.zero
             );
-
+            if (!_Animation._isSkill) { _isBlock = true; }                     
             var ppx = pp.GetComponent<TextPopup>();
             ppx.SetPos(transform);
 

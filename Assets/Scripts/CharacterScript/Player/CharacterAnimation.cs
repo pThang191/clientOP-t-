@@ -137,6 +137,10 @@ namespace CharacterScript.Player
             {
                 _isSkill = false;
             }
+            if (animName == $"Base/Base{_characterPlayer._CharData._class}/{PlayerAnimationState.PlayerBlock.ToString()}")
+            {
+                _characterPlayer._isBlock=false;
+            }
         }
 
         /// <summary>

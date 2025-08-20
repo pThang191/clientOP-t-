@@ -984,6 +984,8 @@ public partial class GameServer
             int countp=message.readByte();
             int charidDung = message.readInt();//id sử dụng
             byte countMob = message.readByte();
+            CharacterPlayer characterPlayer1 = GameController.Instance.FindPlayerInMap(charidDung);
+            characterPlayer1._Animation._isSkill = true;
             Debug.Log("78:mob" + idskill + "___" + skillid + "___" + charidDung+"___"+ countp);
             Debug.Log("78:mob" + countMob);
             if (countMob > 0)
@@ -1013,6 +1015,7 @@ public partial class GameServer
                 _gameEvent.Trigger<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), characterTarger);
                         
             }
+           
             byte countPlayer = message.readByte();
             Debug.Log("78:player" + countPlayer);
             if (countPlayer > 0)
@@ -1041,7 +1044,7 @@ public partial class GameServer
                     int idchartrung = message.readInt();
                 }
             }
-           
+            
         }
         catch (Exception ex)
         {
@@ -1093,11 +1096,12 @@ public partial class GameServer
         try
         {
             byte countskill = message.readByte();
-            Debug.Log("timebar" + countskill);
+           
             for (int i = 0; i < countskill; i++)
             {
                 int num45 = message.readShort();
                 int num46 = message.readInt();
+                Debug.Log("timebar" + num45);
 
                 foreach (Skill skill in _gameData._DataMain._Skills)
                 {
@@ -1107,7 +1111,12 @@ public partial class GameServer
                         {
                             skill.lastTimeUseThisSkill = Main.Instance.currentTimeMillis() + num46;
                             skill._timeBar = num46;
-
+                            if(UIManager.HasInstance)
+                            foreach (var data in UIManager.Instance.Get<UISkillHUD>(WindowType.UI_SkillHUD)._skillSlots)
+                            {
+                              
+                                data.SetCoolDown(skill._timeBar);
+                            }
                         }
                     }
                 }
@@ -1176,8 +1185,7 @@ public partial class GameServer
                         _gameData._DataMain._class = message.readSByte();
                         _gameData._DataMain._namePlayer = message.readUTF();//character.Name
                         _gameData._DataMain._typePK = message.readByte();//character.InfoChar.TypePk                    
-                        int count0s = message.readByte();//countSkill
-                        Debug.Log("Skill" + count0s);
+                        int count0s = message.readByte();//countSkill                      
                         for (int i = 0; i < count0s; i++)
                         {
                             Skill skillchar = new Skill();
@@ -1186,10 +1194,11 @@ public partial class GameServer
                             skillchar._Point = message.readByte();
                             skillchar._Type = message.readSByte();
                             skillchar._DamageInfo = message.readUTF();
-                            skillchar._Description = message.readUTF();
-                            Debug.Log("Skill" + skillchar._Id);
+                            skillchar._Description = message.readUTF();                          
                             skillchar._Name = message.readUTF();
-                            skillchar._manaUse = message.readInt();
+                            skillchar._manaUse = message.readShort();
+                            skillchar._perHpUse = message.readShort();
+                            skillchar._perManaUse = message.readShort();
                             skillchar._coolDown = message.readInt();
                             skillchar._Damage = message.readInt();
                             skillchar._MoreInfo = message.readUTF();
@@ -1321,9 +1330,10 @@ public partial class GameServer
                         skillAdd._Description = message.readUTF();
                         skillAdd._Name = message.readUTF();
                         skillAdd._manaUse = message.readShort();
+                        skillAdd._perHpUse = message.readShort();
+                        skillAdd._perManaUse = message.readShort();
                         skillAdd._coolDown = message.readInt();
-                        skillAdd._Damage = message.readInt();
-                        skillAdd._DamageElement = message.readInt();
+                        skillAdd._Damage = message.readInt();                     
                         skillAdd._MoreInfo = message.readUTF();
                         skillAdd._dx = message.readFloat();
                         skillAdd._dy = message.readFloat();
@@ -1349,6 +1359,8 @@ public partial class GameServer
                         string description = message.readUTF();
                         string name = message.readUTF();
                         int manaUse = message.readShort();
+                        int perManaUse = message.readShort();
+                        int PerHPUse = message.readShort();
                         int coolDown = message.readInt();
                         float damage = message.readInt();
                         float damageElement = message.readInt();
@@ -1435,6 +1447,9 @@ public partial class GameServer
                             skillAdd._SkillId = message.readShort();
                             skillAdd._Point = message.readByte();
                             skillAdd._manaUse = message.readShort();
+                            skillAdd._perManaUse = message.readShort();
+                            skillAdd._perHpUse = message.readShort();
+                            skillAdd._perManaUse = message.readShort();
                             skillAdd._coolDown = message.readInt();
                             skillAdd._MoreInfo = message.readUTF();
                             skillAdd._Damage = message.readInt();                         

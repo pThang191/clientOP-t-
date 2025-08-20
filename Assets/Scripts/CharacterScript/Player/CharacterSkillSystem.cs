@@ -43,16 +43,7 @@ namespace CharacterScript.Player
         #endregion
         private void Update()
         {
-            if (Input.GetKeyDown(KeyCode.B))
-            {
-                GameServer.gI().SendSkillStack(idskill1);
-
-            }
-            if (Input.GetKeyDown(KeyCode.N))
-            {
-                UseSkill(idskill);
-
-            }
+            if (!_characterPlayer._isMain) return;
             if(InputController.HasInstance 
                 && UIManager.HasInstance 
                 && !UIManager.Instance.IsOpenUI  
@@ -76,35 +67,42 @@ namespace CharacterScript.Player
         public void UseSkill(int idSkill)
         {
             var skillToUse = GameData.Instance._DataMain._Skills.Find(s => s._Id == idSkill);
+           
             if (skillToUse._Id==18)
             {
                 GameServer.gI().SendEff((short)idSkill);
                 return;
             }
-            if (skillToUse == null || TargetController.Instance._targetNow == null) return;
-            /* long currentTime = CurrentTimeMillis();
-             if (skillToUse.lastTimeUseThisSkill > currentTime) return;
-             bool hasEnoughMana = skillToUse._Type switch
-             {
-                 0 => GameData.Instance._DataMain._mp >= skillToUse._manaUse,
-                 1 => GameData.Instance._DataMain._mp >= (GameData.Instance._DataMain._mpFull * skillToUse._manaUse / 100),
-                 _ => false
-             };
-             if (!hasEnoughMana) { return; }
-             if(!IsSkillInRange(skillToUse))return;*/
+            if (skillToUse == null || TargetController.Instance._targetNow == null||_characterPlayer._Animation._isSkill) return;
+            long currentTime = MSystem.currentTimeMillis();
+            if (skillToUse.lastTimeUseThisSkill > currentTime) return;
+            Debug.Log("chayquaskill:"+ skillToUse.lastTimeUseThisSkill+"___"+currentTime);
+            var main = GameData.Instance._DataMain;         
+            int needMP = 0;
+            if (skillToUse._manaUse > 0) needMP += skillToUse._manaUse;
+            if (skillToUse._perManaUse > 0) needMP += Mathf.CeilToInt(main._mpFull * (skillToUse._perManaUse / 100f));           
+            int needHP = 0;
+            if (skillToUse._perHpUse > 0) needHP += Mathf.CeilToInt(main._hpFull * (skillToUse._perHpUse / 100f));           
+            if (main._mp < needMP) return;
+            if (main._hp < needHP) return;           
+            if (!IsSkillInRange(skillToUse)) return;
+
             List<byte> bytes = new List<byte>();
             if (TargetController.Instance._targetNow is EnemyCharacter)
             {
                 bytes.Add((byte)TargetController.Instance._targetNow.GetComponent<EnemyCharacter>()._enemyData._indexEnemy);
                 GameServer.gI().SendEffOther(skillToUse._Id, 0, (byte)TargetController.Instance._targetNow.GetComponent<EnemyCharacter>()._enemyData._indexEnemy);
 
+                skillToUse.lastTimeUseThisSkill = MSystem.currentTimeMillis() + (long)skillToUse._coolDown;
             }
             if (TargetController.Instance._targetNow is CharacterPlayer)
             {
                 bytes.Add((byte)TargetController.Instance._targetNow.GetComponent<CharacterPlayer>()._CharData._playerId);
                 GameServer.gI().SendEffOther(skillToUse._Id, 1, TargetController.Instance._targetNow.GetComponent<CharacterPlayer>()._CharData._playerId);
-
+              
             }
+           
+           
 
 
         }

@@ -805,6 +805,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -1207,6 +1209,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -2221,6 +2225,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -3237,6 +3243,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -4143,6 +4151,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -5789,6 +5799,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -8442,6 +8454,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -12807,6 +12821,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -13120,6 +13136,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -16064,6 +16082,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -16810,6 +16830,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -19251,6 +19273,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -23674,6 +23698,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -24157,6 +24183,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -24631,6 +24659,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -26301,6 +26331,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -27210,6 +27242,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -27814,6 +27848,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -31722,6 +31758,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -36142,6 +36180,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -36790,6 +36830,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -37497,6 +37539,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -40104,6 +40148,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -42927,6 +42973,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -43359,6 +43407,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -45123,6 +45173,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -47714,6 +47766,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -49749,6 +49803,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -50808,6 +50864,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -53603,6 +53661,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -54927,6 +54987,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -55435,6 +55497,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -56967,6 +57031,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -61567,6 +61633,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -63348,6 +63416,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -63891,6 +63961,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -65787,6 +65859,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -66150,6 +66224,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -67043,6 +67119,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -70757,6 +70835,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -74922,6 +75002,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -76393,6 +76475,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -80481,6 +80565,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -81274,6 +81360,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -81846,6 +81934,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -86128,6 +86218,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -86818,6 +86910,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -90101,6 +90195,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -90626,6 +90722,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -90864,6 +90962,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -92099,6 +92199,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -93031,6 +93133,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -94688,6 +94792,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -96447,13 +96553,13 @@ MonoBehaviour:
   _canvasGroup: {fileID: 6273259432379695715}
   _BackGround: {fileID: 7587389481840061199}
   _Sprite:
-  - {fileID: 7282461348544508605, guid: 74ba5335e7f8ea64aa8499f42bd5fa51, type: 3}
-  - {fileID: 8344324037188607793, guid: 949496b43504ca043adadf8017819793, type: 3}
-  - {fileID: -7912298583207001778, guid: 5355db15e7fcc7c4c87723ea2b45f339, type: 3}
-  - {fileID: 5172034754928514665, guid: b57f054be9d9a394ea135a6504415966, type: 3}
-  - {fileID: 3874855250206449648, guid: a421bfa8981390d4e8c5b94820f8ca6d, type: 3}
-  - {fileID: 3395754330530781981, guid: 0d110aa89bfc74047bc16366e155ec8d, type: 3}
-  - {fileID: -3296064741118406875, guid: 98f43fa511d1a224b82284913de95756, type: 3}
+  - {fileID: 5770719741090970936, guid: aaa4c523ef8b3c54fb0b7f6b4e3da19a, type: 3}
+  - {fileID: 5770719741090970936, guid: aaa4c523ef8b3c54fb0b7f6b4e3da19a, type: 3}
+  - {fileID: 5770719741090970936, guid: aaa4c523ef8b3c54fb0b7f6b4e3da19a, type: 3}
+  - {fileID: 5770719741090970936, guid: aaa4c523ef8b3c54fb0b7f6b4e3da19a, type: 3}
+  - {fileID: 5770719741090970936, guid: aaa4c523ef8b3c54fb0b7f6b4e3da19a, type: 3}
+  - {fileID: 5770719741090970936, guid: aaa4c523ef8b3c54fb0b7f6b4e3da19a, type: 3}
+  - {fileID: 5770719741090970936, guid: aaa4c523ef8b3c54fb0b7f6b4e3da19a, type: 3}
   pt: 0
   _isLoading: 0
 --- !u!225 &6273259432379695715
@@ -99478,6 +99584,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -99899,6 +100007,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -103047,6 +103157,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -109979,6 +110091,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -112261,6 +112375,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -116270,6 +116386,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -117464,6 +117582,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -117808,6 +117928,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -118045,6 +118167,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -119969,6 +120093,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -122510,6 +122636,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -123125,6 +123253,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -124938,6 +125068,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -128359,6 +128491,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -128975,6 +129109,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -129168,6 +129304,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -130458,6 +130596,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -131575,6 +131715,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -137848,6 +137990,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -139572,6 +139716,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -141680,6 +141826,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -142911,6 +143059,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -147040,6 +147190,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -152483,6 +152635,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -152750,6 +152904,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -153946,6 +154102,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -156373,6 +156531,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -162251,6 +162411,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -165862,6 +166024,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -166516,6 +166680,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -167996,6 +168162,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -170794,6 +170962,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -171032,6 +171202,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -172499,6 +172671,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -173258,6 +173432,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -174211,6 +174387,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -174829,6 +175007,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 
@@ -175201,6 +175381,8 @@ MonoBehaviour:
     _dy: 0
     _maxFight: 0
     _manaUse: 0
+    _perManaUse: 0
+    _perHpUse: 0
     _options: []
     _paintCanNotUseSkill: 0
     _DamageInfo: 

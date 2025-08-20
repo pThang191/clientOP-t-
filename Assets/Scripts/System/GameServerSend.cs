@@ -117,6 +117,7 @@ public partial class GameServer
         Message message = null;
         try
         {
+            MainLog.LogError("", $"{idSkill}   {type}  {id}",ReadColor.Blue);
             message = new Message(78);
             message.writeShort(idSkill);
             message.writeByte(type);

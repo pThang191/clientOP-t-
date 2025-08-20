@@ -1,5 +1,6 @@
 ﻿using CharacterScript.Enemy;
 using CharacterScript.NPC;
+using System.Linq;
 using UnityEngine;
 namespace CharacterScript.Player
 {
@@ -11,21 +12,35 @@ namespace CharacterScript.Player
         private Vector2 currentDirection;
         public CharacterPlayer player;
         public CharacterMovement characterMovement=>player._Movment;
-        void Update()
+        InputController inputController => InputController.Instance;
+        public void DoUpdate()
         {
-            if (InputController.Instance.isAuto && player._isMain)
+            if(player._Animation._isSkill)return;
+            if (inputController.isAuto && player._isMain)
             {
-
-
-                if (InputController.Instance.isAttack)
+                if (inputController.GetMove() !=6) { inputController.isAuto = false; return; }
+                float distance = 0;
+                if (inputController.isAttack)
                 {
-                    target = TargetController.Instance._targetNow.transform.position;
+                    if (TargetController.Instance._targetNow != null)
+                    {
+                        target = TargetController.Instance._targetNow.transform.position;
+                        distance = GetdistanceSkill();
+                    }
+                    else
+                    {
+                        InputController.Instance.isAuto = false;
+                        InputController.Instance.isAttack = false;
+                    }
+                    
                 }
                 else
                 {
-                    target = InputController.Instance.clickPosition;
+                    distance = 0.5f;
+                    target = inputController.clickPosition;
                 }
-                if (Vector2.Distance(player.transform.position, target) > 0.01f)
+              
+                if (Vector2.Distance(player.transform.position, target) > distance)
                 {
                     if (target.x < player.transform.position.x)
                     {
@@ -44,24 +59,25 @@ namespace CharacterScript.Player
                 }
                 else
                 {
-                    player._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle);
-                    if (InputController.Instance.isAttack)
+                    player._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle,true);
+                    if (inputController.isAttack)
                     {
                         Debug.Log("Chay vao npc");
                         if (TargetController.Instance._targetNow is NpcCharacter  )
                         {
                            NpcCharacter npcCharacter= TargetController.Instance._targetNow as NpcCharacter;
                             npcCharacter.Selectobject();
-                          
+                            InputController.Instance.isAuto=false;
+                            InputController.Instance.isAttack = false;
                         }
-                        if(TargetController.Instance._targetNow is EnemyCharacter)
+                        if (TargetController.Instance._targetNow is EnemyCharacter)
                         {
                             EnemyCharacter enemyCharacter= TargetController .Instance._targetNow as EnemyCharacter;
                             enemyCharacter.Selectobject();
                         }
                     }
-                   InputController.Instance.isAuto=false;
-                   InputController.Instance.isAttack = false;
+                   //InputController.Instance.isAuto=false;
+                  //InputController.Instance.isAttack = false;
                 }
                 if (!characterMovement.IsGroundedDown() || !characterMovement.IsGroundedLeft() || !characterMovement.IsGroundedRight() || !characterMovement.IsGroundedUp())
                 {
@@ -70,6 +86,12 @@ namespace CharacterScript.Player
                 }
             }
            
+        }
+        public float GetdistanceSkill()
+        {
+
+            Skill skill = GameData.Instance._DataMain._Skills.FirstOrDefault(x => x._Id == GameController.Instance._mainCharacter._SkillSystem.idskill);
+            return skill._dx-0.5f;
         }
 
 

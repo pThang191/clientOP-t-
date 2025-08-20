@@ -230,6 +230,7 @@ MonoBehaviour:
   _character: {fileID: 0}
   typeTarget: 0
   _bytes: 
+  _position: {x: 0, y: 0}
 --- !u!1 &1256335197735794125
 GameObject:
   m_ObjectHideFlags: 0
@@ -660,7 +661,7 @@ MonoBehaviour:
   physicsMovementRelativeTo: {fileID: 0}
   updateTiming: 1
   unscaledTime: 0
-  _animationName: Base/Base0/PlayerFall
+  _animationName: Base/Base0/PlayerDie
   loop: 1
   timeScale: 1
 --- !u!33 &1714054303189559389
@@ -1652,6 +1653,8 @@ MonoBehaviour:
       _dy: 0
       _maxFight: 0
       _manaUse: 0
+      _perManaUse: 0
+      _perHpUse: 0
       _options: []
       _paintCanNotUseSkill: 0
       _DamageInfo: 
@@ -1677,9 +1680,11 @@ MonoBehaviour:
   _Animation: {fileID: 7505410492736198126}
   _SkillSystem: {fileID: 1273508444084409824}
   _ActionSkill: {fileID: 7960894916241283463}
+  _characterAuto: {fileID: 3980176356976497927}
   _isMain: 0
   _isAuto: 0
   _isBoss: 0
+  _isBlock: 0
   _Canvas: {fileID: 2387603188331711159}
   _arrow: {fileID: 5352909656176433204}
   _Select: {fileID: 2374289299745276674}

@@ -337,7 +337,7 @@ namespace UIScripts.UIOverlay
             if (sb == null) return;
 
             string fullText = sb.ToString();
-            int index = fullText.IndexOf('\n');          
+            int index = fullText.IndexOf('\n');
             _nameItem.text = index >= 0 ? fullText[..index] : fullText;
             _descriptionItem.text = index >= 0 ? fullText[(index + 1)..] : "";
 
@@ -503,13 +503,17 @@ namespace UIScripts.UIOverlay
                 sb.AppendLine($"{ColorWrap(" Chưa Kích Hoạt", ReadColor.Red)}");
             }
             sb.AppendLine($" Cấp Hiện Tại: {ColorWrap(skill._Point.ToString(), ReadColor.Gold)}");
-            sb.AppendLine(skill._Type == 0
-                ? $" Mana Tiêu Hao: {ColorWrap(skill._manaUse.ToString(), ReadColor.Gold)}"
-                : $" Mana Tiêu Hao: {ColorWrap(skill._manaUse.ToString(), ReadColor.Gold)} %");
+            sb.AppendLine(" Tiêu Hao:" +
+              (skill._manaUse > 0 ? $" {ColorWrap(skill._manaUse.ToString(), ReadColor.Gold)}" : "") +
+              (skill._perManaUse > 0 ?
+              (skill._manaUse > 0 ? " + " : " ") + $"{ColorWrap(skill._perManaUse.ToString(), ReadColor.Gold)}% MP" : "") +
+              (skill._perHpUse > 0 ?
+              (skill._manaUse > 0 || skill._perManaUse > 0 ? " + " : " ") + $"{ColorWrap(skill._perHpUse.ToString(), ReadColor.Red)}% HP" : "")
+            );
+
 
             sb.AppendLine($" Thời Gian Hồi Chiêu: {ColorWrap((skill._coolDown / 1000f).ToString("0.0"), ReadColor.Gold)} giây");
             sb.AppendLine($" Tấn Công + {ColorWrap(skill._Damage.ToString(), ReadColor.Gold)} %");
-           // sb.AppendLine($"Tấn Công Hệ + {ColorWrap(skill._DamageElement.ToString(), ReadColor.Gold)} %");
             sb.AppendLine($" Phạm Vi Ảnh Hưởng: {ColorWrap(skill._dy.ToString(), ReadColor.Gold)}");
             sb.AppendLine($" Cấp Tối Đa: {ColorWrap(skill._maxPoint.ToString(), ReadColor.Gold)}");
             return sb;
