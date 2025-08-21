@@ -12,10 +12,12 @@ using Spine.Unity;
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Xml.Serialization;
 using TMPro;
+using UIScripts.Items;
 using UIScripts.SystemUI;
 using UnityEngine;
 using UnityEngine.UI;
@@ -81,7 +83,7 @@ namespace CharacterScript.Enemy
         /// RectTransform của UI thanh máu (để xoay theo camera nếu cần).
         /// </summary>
         public RectTransform _rec;
-
+        UISkillHUD uIActionHUD => UIManager.Instance.Get<UISkillHUD>(WindowType.UI_SkillHUD);
         #endregion
 
         #region Character method
@@ -110,9 +112,26 @@ namespace CharacterScript.Enemy
                 InputController.Instance.isAuto = true;
                 InputController.Instance.isAttack = true;
                 InputController.Instance.isDoubleEnter = true;
-            }
+                if (_enemyData._hpEnemy > 0)
+                {
+                    Debug.Log("chayquaskill");
+                    CharacterSkillSystem characterSkillSystem = GameController.Instance._mainCharacter._SkillSystem;
+                    if (characterSkillSystem != null)
+                    {
 
+                        characterSkillSystem.UseSkill(GameController.Instance._mainCharacter._SkillSystem.idskill);
+                    }
+                  
+                }
+                else
+                {
+                    InputController.Instance.isAuto = false;
+                }
+
+              
+            }
             GameEvent.Instance.Trigger<Character>(ListEventGame.Game_SelectTarget.ToString(), this);
+
         }
 
 
@@ -391,6 +410,16 @@ namespace CharacterScript.Enemy
         public override void DoFixedUpdate()
         {
             base.DoFixedUpdate();
+        }
+
+        public override float GetposX()
+        {
+            return base.GetposX();
+        }
+
+        public override float GetposY()
+        {
+            return base.GetposY();
         }
         #endregion
 

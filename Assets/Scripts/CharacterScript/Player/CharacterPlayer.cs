@@ -45,6 +45,7 @@ namespace CharacterScript.Player
         /// Hệ thống kỹ năng hành động (kỹ năng chủ động sử dụng trong trận).
         /// </summary>
         public CharacterActionSkill _ActionSkill;
+        public CharacterAuto _characterAuto;
 
         #endregion
 
@@ -66,6 +67,8 @@ namespace CharacterScript.Player
         /// Xác định nhân vật này có phải là boss hay không.
         /// </summary>
         public bool _isBoss;
+
+        public bool _isBlock;
 
         #endregion
 
@@ -177,6 +180,7 @@ namespace CharacterScript.Player
         public override void DoFixedUpdate()
         {
             base.DoFixedUpdate();
+            _Movment.DoFixedUpdate();
         }
 
         /// <summary>
@@ -189,7 +193,8 @@ namespace CharacterScript.Player
 
             // Cập nhật chuyển động
             _Movment.DoUpdate();
-
+            _characterAuto.DoUpdate();
+            if (_Animation._isSkill) return;
             // Tính sorting order dựa trên vị trí Y (càng thấp càng ở trên)
             int sorting = Mathf.RoundToInt(-transform.position.y * 100);
             if (_Animation.GetSorting() != sorting)
@@ -233,9 +238,14 @@ namespace CharacterScript.Player
             {
                 UISelectOther uIManager = UIManager.Instance.Get<UISelectOther>(WindowType.UI_SelectOther);
 
-                if (TargetController.Instance._targetNow != null && TargetController.Instance._targetNow is CharacterPlayer characterPlayer)
+                if (TargetController.Instance._targetNow != null  )
                 {
-                    uIManager.idplayer = characterPlayer._CharData._playerId;
+                    if(TargetController.Instance._targetNow is CharacterPlayer)
+                    {
+                        CharacterPlayer characterPlayer = TargetController.Instance._targetNow.GetComponent<CharacterPlayer>();
+                        uIManager.idplayer = characterPlayer._CharData._playerId;
+                    }
+                   
                 }
 
                 uIManager.OpenMe();
@@ -372,11 +382,12 @@ namespace CharacterScript.Player
             if (id == _CharData._playerId)
             {
                 _Animation.PlayAnimation(PlayerAnimationState.PlayerDie);
-
+                _Animation._isSkill = false;
                 if (_isMain)
                 {
                     _Movment.rb.bodyType = RigidbodyType2D.Static;
                     _Movment.jumpPosition = transform.position;
+                   
                 }
             }
         }
@@ -413,7 +424,7 @@ namespace CharacterScript.Player
                 PrefabManager.Instance.GetPrefab(KeyPrefab.TextPopUp.ToString()),
                 Vector2.zero
             );
-
+            if (!_Animation._isSkill) { _isBlock = true; }                     
             var ppx = pp.GetComponent<TextPopup>();
             ppx.SetPos(transform);
 

@@ -65,10 +65,10 @@ namespace CharacterScript.Enemy
         /// </summary>
         public void OnsetMove()
         {
-            _pointMove[0] = transform.position + new Vector3(1, 0, 0);  // Điểm phải
-            _pointMove[1] = transform.position - new Vector3(1, 0, 0);  // Điểm trái
-            _pointMove[2] = transform.position + new Vector3(0, 1, 0);  // Điểm trên
-            _pointMove[3] = transform.position - new Vector3(0, 1, 0);  // Điểm dưới
+            _pointMove[0] = transform.position + new Vector3(0.5f, 0, 0);  // Điểm phải
+            _pointMove[1] = transform.position - new Vector3(0.5f, 0, 0);  // Điểm trái
+            _pointMove[2] = transform.position + new Vector3(0, 0.5f, 0);  // Điểm trên
+            _pointMove[3] = transform.position - new Vector3(0, 0.5f, 0);  // Điểm dưới
 
             _EnemyRotate.transform.localScale = Vector3.one;            // Reset hướng xoay
             _isRight = false;                                           // Đánh dấu quay trái

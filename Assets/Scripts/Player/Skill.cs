@@ -19,6 +19,8 @@ public class Skill
     public float _dy;
     public int _maxFight;
     public int _manaUse;
+    public int _perManaUse;
+    public int _perHpUse;
     public SkillOption[] _options;
     public bool _paintCanNotUseSkill;
     public string _DamageInfo;

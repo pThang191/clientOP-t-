@@ -33,6 +33,7 @@ namespace Data
         public long _expToUp;
         public long _hp;
         public long _mp;
+        public long _shield;
         public long _hpFull;
         public long _mpFull;
         public long _damageFull;

@@ -83,40 +83,7 @@ namespace CharacterScript.Player
         private string animationName = string.Empty;
 
         #endregion
-
-        private void Update()
-        {
-            if (Input.GetKeyDown(KeyCode.Alpha1))
-            {
-                _isSkill = true;
-                SetPlaySkill(13, 1);
-            }
-            if (Input.GetKeyDown(KeyCode.Alpha2))
-            {
-                _isSkill = true;
-                SetPlaySkill(13, 2);
-            }
-            if (Input.GetKeyDown(KeyCode.Alpha3))
-            {
-                _isSkill = true;
-                SetPlaySkill(13, 3);
-            }
-            if (Input.GetKeyDown(KeyCode.Alpha4))
-            {
-                _isSkill = true;
-                SetPlaySkill(13, 4);
-            }
-            if (Input.GetKeyDown(KeyCode.Alpha5))
-            {
-                _isSkill = true;
-                SetPlaySkill(13, 5);
-            }
-
-        }
-        private void Start()
-        {
-           
-        }
+     
 
         /// <summary>
         /// Gọi khi đối tượng bị hủy. Hủy đăng ký sự kiện Spine để tránh lỗi rò rỉ bộ nhớ.
@@ -169,6 +136,10 @@ namespace CharacterScript.Player
             if (animName == GetSkill(_skillid))
             {
                 _isSkill = false;
+            }
+            if (animName == $"Base/Base{_characterPlayer._CharData._class}/{PlayerAnimationState.PlayerBlock.ToString()}")
+            {
+                _characterPlayer._isBlock=false;
             }
         }
 

@@ -1,4 +1,5 @@
-﻿using System.Text;
+﻿using Data;
+using System.Text;
 using TMPro;
 using UIScripts.Items;
 using UIScripts.SystemUI;
@@ -46,7 +47,9 @@ namespace UIScripts.UIOverlay
         /// <summary>
         /// Xác nhận xóa điểm kỹ năng (skill point).
         /// </summary>
-        CleanPointSkill
+        CleanPointSkill,
+
+        InviteTradeItem
     }
 
     public class UIConfirm : UIBase
@@ -92,7 +95,27 @@ namespace UIScripts.UIOverlay
         /// Text mô tả trong hộp thoại xác nhận thứ hai.
         /// </summary>
         public TextMeshProUGUI _des1;
+        [Header("Confirm3")]
 
+        /// <summary>
+        /// Panel phụ (hộp thoại xác nhận thứ hai), dùng trong các trường hợp cần xác nhận đặc biệt.
+        /// </summary>
+        public GameObject _Panel3;
+
+        /// <summary>
+        /// Nút xác nhận trong hộp thoại thứ hai.
+        /// </summary>
+        public Button _Confirm3;
+
+        /// <summary>
+        /// Nút đóng trong hộp thoại thứ hai.
+        /// </summary>
+        public Button _Close3;
+
+        /// <summary>
+        /// Text mô tả trong hộp thoại xác nhận thứ hai.
+        /// </summary>
+        public TextMeshProUGUI _des3;
         public override void Init()
         {
             base.Init();
@@ -149,14 +172,7 @@ namespace UIScripts.UIOverlay
                     });
                   
                     break;
-                case TypeConfirm.LogOut:
-                    _Confirm.onClick.AddListener(() =>
-                    {
-                        SceneManager.LoadScene(2);
-                        CloseMe();
-                    });
-
-                    break;
+                            
                 case TypeConfirm.Nothing:
                     _Confirm.onClick.AddListener(() =>
                     {
@@ -165,20 +181,8 @@ namespace UIScripts.UIOverlay
                     });
 
                     break;
-                case TypeConfirm.CleanPoint:
-                    _Confirm.onClick.AddListener(() =>
-                    {
-                        GameServer.gI().SendCleanPoint();
-                        CloseMe();
-                    });
-                    break;
-                case TypeConfirm.CleanPointSkill:
-                    _Confirm.onClick.AddListener(() =>
-                    {
-                        GameServer.gI().SendCleanPointSKill();
-                        CloseMe();
-                    });
-                    break;
+                
+               
             }
         }
         /// <summary>
@@ -232,10 +236,36 @@ namespace UIScripts.UIOverlay
                     });
                     
                     break;
+                case 2:
+                    break;
 
             }
             OpenMe();
             Invoke("CloseMe", 10);
+        }
+
+        public void SetConfirm3(int idplayer)
+        {
+           
+            CharData charData=GameData.Instance.FindPlayerInMap(idplayer);
+            if (charData != null)
+            {
+                _des3.text =$"Người Chơi{charData._namePlayer} muốn giao dịch với bạn!";
+                _Panel3.SetActive(true);
+                _Confirm3.onClick.AddListener(() =>
+                {
+                    GameServer.gI().TradeItem(1,idplayer);
+                    CloseMe();
+                });
+                _Close3.onClick.AddListener(() =>
+                {
+
+                    CloseMe();
+                });
+                OpenMe();
+            }
+          
+
         }
         public override void OnPointerClick(PointerEventData pointerEventData)
         {
@@ -281,6 +311,7 @@ namespace UIScripts.UIOverlay
             gameObject.SetActive(false);
             _Panel.SetActive(false);
             _Panel1.SetActive(false);
+            _Panel3.SetActive(false);
         }
 
         public override void CloseMe()

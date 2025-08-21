@@ -15,6 +15,8 @@ using Cysharp.Threading.Tasks;
 using Data;
 using CharacterScript.Player;
 using TMPro;
+using NUnit.Framework.Interfaces;
+
 
 
 
@@ -207,7 +209,10 @@ public partial class GameServer
                 }
                 break;
             case 25://Quaihoimau
-                EnemyHealth(message);
+                {
+                    EnemyHealth(message);
+                }
+               
                 break;
             case 26://itemmap
                 {
@@ -489,7 +494,7 @@ public partial class GameServer
                 break;
             case 82:
                 {
-
+                    EnemyEff(message);
                 }
                 break;
             case 83:
@@ -501,6 +506,24 @@ public partial class GameServer
 
         }
     }
+    #region
+    private void EnemyEff(Message message)
+    {
+        try
+        {
+            message.readByte();
+            byte index = message.readByte();
+            bool isdontmove = message.readBool();
+            byte status = message.readByte();
+            MainLog.Log("EnemyEff: ", $"{index}___{isdontmove}____{status}", ReadColor.Blue);
+        } catch (Exception ex)
+        {
+            MainLog.LogError($"Xuất Hiện lỗi {message.Command}", ex.ToString(), ReadColor.Yellow);
+        }
+      
+
+    }
+    #endregion
     #region
     private void GetItemUpgrade(Message message)
     {
@@ -958,35 +981,60 @@ public partial class GameServer
         {
             short idskill = (short)message.readInt();
             short skillid = (short)message.readInt();
+            int target=message.readByte();
             int countp=message.readByte();
             int charidDung = message.readInt();//id sử dụng
             byte countMob = message.readByte();
+            CharacterPlayer characterPlayer1 = GameController.Instance.FindPlayerInMap(charidDung);
+            characterPlayer1._Animation._isSkill = true;
             Debug.Log("78:mob" + idskill + "___" + skillid + "___" + charidDung+"___"+ countp);
             Debug.Log("78:mob" + countMob);
             if (countMob > 0)
             {
                 List<byte> bytes = new List<byte>();
+                List<MobData> _ListMob = new List<MobData>();
                 for (int i = 0; i < countMob; i++)
                 {
                     byte indexMob = message.readByte();
                     MainLog.Log("Indexquai:", $"{indexMob}", ReadColor.Blue);
                     bytes.Add(indexMob);
+                    MobData mobData1 = GameData.Instance.FindMobInMap(indexMob);
+                    if (mobData1 != null)
+                    {
+                        _ListMob.Add(mobData1);
+                    }
                 }
-                CharacterPlayer characterPlayer = GameController.Instance.FindPlayerInMap(charidDung);
-                characterPlayer._Animation.SetPlaySkill(idskill, countp);
-                AttackEnemy(idskill, bytes);
+                CharacterTarger characterTarger = new CharacterTarger()
+                {
+                    _idSkill = idskill,
+                    _charid = charidDung,
+                    _skillid = skillid,
+                    _mobDatas = _ListMob,
+                    _charDatas = null,
+                    countp = countp
+                };
+                _gameEvent.Trigger<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), characterTarger);
+                        
             }
+           
             byte countPlayer = message.readByte();
             Debug.Log("78:player" + countPlayer);
             if (countPlayer > 0)
             {
+                CharacterPlayer characterPlayer = GameController.Instance.FindPlayerInMap(charidDung);
+                characterPlayer._Animation.SetPlaySkill(idskill, countp);
                 List<int> ints = new List<int>();
                 for (int i = 0; i < countPlayer; i++)
                 {
                     int idchartrung = message.readInt();
-                    AttackPlayer(idskill, idchartrung);
+                    if (idskill is 13)
+                    {
+
+                        AttackPlayer(idskill, idchartrung);
+                    }
                 }
                
+
             }
             byte countBoss = message.readByte();
             Debug.Log("78:Boss" + countBoss);
@@ -997,7 +1045,7 @@ public partial class GameServer
                     int idchartrung = message.readInt();
                 }
             }
-           
+            
         }
         catch (Exception ex)
         {
@@ -1015,6 +1063,16 @@ public partial class GameServer
         int charidDung = message.readInt();//id sử dụng
         short b8 = (sbyte)message.readShort();
         MainLog.Log($"Nhan Eff {b8}", $"   {type}   {charidDung}", ReadColor.Yellow);
+        CharacterTarger characterTarger = new CharacterTarger()
+        {
+            _idSkill = b8,
+            _charid = charidDung,
+            _skillid = b8,
+            _mobDatas = null,
+            _charDatas = null,
+            countp = b8
+        };
+        _gameEvent.Trigger<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), characterTarger);
 
     }
     public void GetEffect(Message message)
@@ -1039,11 +1097,12 @@ public partial class GameServer
         try
         {
             byte countskill = message.readByte();
-            Debug.Log("timebar" + countskill);
+           
             for (int i = 0; i < countskill; i++)
             {
                 int num45 = message.readShort();
                 int num46 = message.readInt();
+                Debug.Log("timebar" + num45);
 
                 foreach (Skill skill in _gameData._DataMain._Skills)
                 {
@@ -1053,7 +1112,12 @@ public partial class GameServer
                         {
                             skill.lastTimeUseThisSkill = Main.Instance.currentTimeMillis() + num46;
                             skill._timeBar = num46;
-
+                            if(UIManager.HasInstance)
+                            foreach (var data in UIManager.Instance.Get<UISkillHUD>(WindowType.UI_SkillHUD)._skillSlots)
+                            {
+                              
+                                data.SetCoolDown(skill._timeBar);
+                            }
                         }
                     }
                 }
@@ -1122,8 +1186,7 @@ public partial class GameServer
                         _gameData._DataMain._class = message.readSByte();
                         _gameData._DataMain._namePlayer = message.readUTF();//character.Name
                         _gameData._DataMain._typePK = message.readByte();//character.InfoChar.TypePk                    
-                        int count0s = message.readByte();//countSkill
-                        Debug.Log("Skill" + count0s);
+                        int count0s = message.readByte();//countSkill                      
                         for (int i = 0; i < count0s; i++)
                         {
                             Skill skillchar = new Skill();
@@ -1132,10 +1195,11 @@ public partial class GameServer
                             skillchar._Point = message.readByte();
                             skillchar._Type = message.readSByte();
                             skillchar._DamageInfo = message.readUTF();
-                            skillchar._Description = message.readUTF();
-                            Debug.Log("Skill" + skillchar._Id);
+                            skillchar._Description = message.readUTF();                          
                             skillchar._Name = message.readUTF();
-                            skillchar._manaUse = message.readInt();
+                            skillchar._manaUse = message.readShort();
+                            skillchar._perHpUse = message.readShort();
+                            skillchar._perManaUse = message.readShort();
                             skillchar._coolDown = message.readInt();
                             skillchar._Damage = message.readInt();
                             skillchar._MoreInfo = message.readUTF();
@@ -1177,9 +1241,11 @@ public partial class GameServer
                     {
                         int idplayer = message.readInt();
                         int chp = message.readInt();
+                        int shield = message.readInt();
                         if (idplayer == _gameData._DataMain._playerId)
                         {
                             _gameData._DataMain._hp = chp;
+                            _gameData._DataMain._shield = shield;
                             _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
                         }
 
@@ -1265,9 +1331,10 @@ public partial class GameServer
                         skillAdd._Description = message.readUTF();
                         skillAdd._Name = message.readUTF();
                         skillAdd._manaUse = message.readShort();
+                        skillAdd._perHpUse = message.readShort();
+                        skillAdd._perManaUse = message.readShort();
                         skillAdd._coolDown = message.readInt();
-                        skillAdd._Damage = message.readInt();
-                        skillAdd._DamageElement = message.readInt();
+                        skillAdd._Damage = message.readInt();                     
                         skillAdd._MoreInfo = message.readUTF();
                         skillAdd._dx = message.readFloat();
                         skillAdd._dy = message.readFloat();
@@ -1293,6 +1360,8 @@ public partial class GameServer
                         string description = message.readUTF();
                         string name = message.readUTF();
                         int manaUse = message.readShort();
+                        int perManaUse = message.readShort();
+                        int PerHPUse = message.readShort();
                         int coolDown = message.readInt();
                         float damage = message.readInt();
                         float damageElement = message.readInt();
@@ -1379,6 +1448,9 @@ public partial class GameServer
                             skillAdd._SkillId = message.readShort();
                             skillAdd._Point = message.readByte();
                             skillAdd._manaUse = message.readShort();
+                            skillAdd._perManaUse = message.readShort();
+                            skillAdd._perHpUse = message.readShort();
+                            skillAdd._perManaUse = message.readShort();
                             skillAdd._coolDown = message.readInt();
                             skillAdd._MoreInfo = message.readUTF();
                             skillAdd._Damage = message.readInt();                         
@@ -1523,16 +1595,7 @@ public partial class GameServer
                     mobData.Add(mobData1);
                 }
             }
-            CharacterTarger characterTarger = new CharacterTarger()
-            {
-                _idSkill = id,
-                _charid = charid,
-                _skillid = skillid,
-                _mobDatas = mobData,
-                _charDatas = null,
-
-            };
-            _gameEvent.Trigger<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), characterTarger);
+           
         }
         catch (Exception ex)
         {
@@ -1955,7 +2018,7 @@ public partial class GameServer
                 bool iscrit = message.readBool();//chimang          
                 long damage = message.readInt();// damage   int            
                 long hp = message.readInt();//hpcon  int
-                MainLog.LogError($"Nhận quái Index: ", $"{indexquai}", ReadColor.Yellow);
+                MainLog.LogError($"Nhận quái Index: ", $"{indexquai}____{damage}", ReadColor.Yellow);
                 EnemyTakeDamage enemyTakeDamage = new EnemyTakeDamage()
                 {
                     _index = indexquai,
@@ -2013,6 +2076,7 @@ public partial class GameServer
             int player = message.readInt();//idnguoichoi
             int dame = message.readInt();//dame    //int
             int hp = message.readInt();//hp        int
+            int shield = message.readInt();//hp        int
             if (player == _gameData._DataMain._playerId)
             {
                 _gameData._DataMain._hp -= dame;
@@ -2474,7 +2538,6 @@ public partial class GameServer
             }
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
-
     }
     #region Chest
     private void OpenChest(Message message)
@@ -2534,37 +2597,76 @@ public partial class GameServer
         try
         {
             int action = message.readSByte();
+            Debug.Log("55:" + action);
             switch (action)
             {
                 case 0:// loi moi
-
-                    int charid = message.readInt();
+                    {
+                        int charid = message.readInt();
+                        UIConfirm uIConfirm = _Uimanager.Get<UIConfirm>(WindowType.UI_Confirm);
+                        if (uIConfirm != null)
+                        {
+                            uIConfirm.SetConfirm3(charid);
+                        }
+                    }
+                   
                     break;
                 case 1:// hien UI giao dich 2 nguoi
-                    int charid1 = message.readInt();
+                    {
+                        int charid1 = message.readInt();
+                        CharData chardata1 = GameData.Instance.FindPlayerInMap(charid1);
+                        if (chardata1 != null)
+                        {
+                            _Uimanager.Get<UITradeIitem>(WindowType.UI_TradeItem).SetInfoOther(chardata1);
+                        }
+                    }
+                   
+                  
                     break;
                 case 2://vatj pham ko giao dich
-                    message.readShort();// index ui
-                    message.readShort();// Quantity
+                    {
+                        int type = message.readByte(); // 
+                        int indexUI = message.readShort();// index ui
+                        int quantity = message.readInt();// Quantity
+                        Debug.Log("55:2:" + type+"___"+quantity);
+                        if(type is 1)
+                        {
+                            _Uimanager.Get<UITradeIitem>(WindowType.UI_TradeItem).AddItemToTrade(indexUI, quantity);
+                        }
+                    }
+                   
                     break;
                 case 3://hien all vat pham
-                    message.readInt();//gold
-                    int count55 = message.readSByte();//so vat pham
-                    for (int i = 0; i < count55; i++)
                     {
-                        message.readShort();//id
-                        message.readUTF();//name
-                        message.readUTF();//des
-                        message.readInt();//quantity
-                        int countop = message.readSByte();//countOP
-                        for (int j = 0; j < countop; j++)
+                        int gold= message.readInt();//gold
+                        int count55 = message.readSByte();//so vat pham
+                        List<Item> listtrade = new List<Item>();
+                        for (int i = 0; i < count55; i++)
                         {
-                            message.readShort();//idop
-                            message.readUTF();//nameop
-                            message.readInt();//param
-                            message.readSByte();//color
-                        }
+                            Item items = new Item();
+                            items._itemId= message.readShort();//id
+                            items._template._name= message.readUTF();//name
+                            items._template._description= message.readUTF();//des
+                            items._quantity= message.readInt();//quantity
+                            int countop = message.readSByte();//countOP
+                            items._itemOption = new ItemOption[countop];
+                            for (int j = 0; j < countop; j++)
+                            {
+                                ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readSByte());
+                                items._itemOption[j] = itemOption;
+                            }
+                            listtrade.Add(items);
 
+                        }
+                        _Uimanager.Get<UITradeIitem>(WindowType.UI_TradeItem).ShowAllItemOther(listtrade, gold);
+                        
+                    }
+                   
+                    break;
+                case 7:
+                    if (_Uimanager.Get<UITradeIitem>(WindowType.UI_TradeItem).isOpen)
+                    {
+                        _Uimanager.Get<UITradeIitem>(WindowType.UI_TradeItem).CloseMe();
                     }
                     break;
                 default:

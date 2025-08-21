@@ -1,0 +1,537 @@
+fileFormatVersion: 2
+guid: 7a440ce7317e8da4d8973acfa880cb21
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4241038822589136028
+    second: gui phuc_0
+  - first:
+      213: 7363590735901006370
+    second: gui phuc_1
+  - first:
+      213: -3046688035117451140
+    second: gui phuc_2
+  - first:
+      213: 5528287697784643775
+    second: gui phuc_3
+  - first:
+      213: 689212725662546628
+    second: gui phuc_4
+  - first:
+      213: -4936761604393607506
+    second: gui phuc_5
+  - first:
+      213: 9223309172283557486
+    second: gui phuc_6
+  - first:
+      213: 1697768613326362079
+    second: gui phuc_7
+  - first:
+      213: -4114106229930524727
+    second: gui phuc_8
+  - first:
+      213: 3795542324851310351
+    second: gui phuc_9
+  - first:
+      213: 6216369452472656350
+    second: gui phuc_10
+  - first:
+      213: -6394497889869501211
+    second: gui phuc_11
+  - first:
+      213: -5372490427700655182
+    second: gui phuc_12
+  - first:
+      213: -983797550866046470
+    second: gui phuc_13
+  - first:
+      213: 849759576185176575
+    second: gui phuc_14
+  - first:
+      213: -7564476437588390396
+    second: gui phuc_15
+  - first:
+      213: 1091758286740358346
+    second: gui phuc_16
+  - first:
+      213: 6199698532622605195
+    second: gui phuc_17
+  - first:
+      213: -8497147714250196445
+    second: gui phuc_18
+  - first:
+      213: 3989216503410703185
+    second: gui phuc_19
+  - first:
+      213: 916926098307543354
+    second: gui phuc_20
+  - first:
+      213: 4251439839571090996
+    second: gui phuc_21
+  - first:
+      213: 1655459688098650463
+    second: gui phuc_22
+  - first:
+      213: -8362567080806053745
+    second: gui phuc_23
+  - first:
+      213: 819688146509364618
+    second: gui phuc_24
+  - first:
+      213: -6403524026843856780
+    second: gui phuc_25
+  - first:
+      213: 4861516336633094630
+    second: gui phuc_26
+  - first:
+      213: -5895073869038833192
+    second: gui phuc_27
+  - first:
+      213: -6206828864481998708
+    second: gui phuc_28
+  - first:
+      213: 2975678389679071770
+    second: gui phuc_29
+  - first:
+      213: -369935762346603248
+    second: gui phuc_30
+  - first:
+      213: -7240845538583460763
+    second: gui phuc_31
+  - first:
+      213: 3376980717226472618
+    second: gui phuc_32
+  - first:
+      213: -9141406183124836122
+    second: gui phuc_33
+  - first:
+      213: 5966840990456764247
+    second: gui phuc_34
+  - first:
+      213: 1833306259795542914
+    second: gui phuc_35
+  - first:
+      213: -2463641777885706129
+    second: gui phuc_36
+  - first:
+      213: 6688933819475721702
+    second: gui phuc_37
+  - first:
+      213: -589171872069537465
+    second: gui phuc_38
+  - first:
+      213: 4172260816205553279
+    second: gui phuc_39
+  - first:
+      213: 2744533657151805169
+    second: gui phuc_40
+  - first:
+      213: 4369150826989053816
+    second: gui phuc_41
+  - first:
+      213: -278163822875250429
+    second: gui phuc_42
+  - first:
+      213: 3574578987281965097
+    second: gui phuc_43
+  - first:
+      213: -1045503376937206687
+    second: gui phuc_44
+  - first:
+      213: -8303562886023980578
+    second: gui phuc_45
+  - first:
+      213: -667171463777725846
+    second: gui phuc_46
+  - first:
+      213: -7451653566724232373
+    second: gui phuc_47
+  - first:
+      213: -2353816471688399861
+    second: gui phuc_48
+  - first:
+      213: 8628600140702361016
+    second: gui phuc_49
+  - first:
+      213: 5898495855448752065
+    second: gui phuc_50
+  - first:
+      213: 6556704439519581576
+    second: gui phuc_51
+  - first:
+      213: 866097653269393663
+    second: gui phuc_52
+  - first:
+      213: -2531528855167599450
+    second: gui phuc_53
+  - first:
+      213: 6919295331193164318
+    second: gui phuc_54
+  - first:
+      213: -6489577982162440186
+    second: gui phuc_55
+  - first:
+      213: -1633029439300088576
+    second: gui phuc_56
+  - first:
+      213: -839097011548999263
+    second: gui phuc_57
+  - first:
+      213: -2632467123958097015
+    second: gui phuc_58
+  - first:
+      213: -6241768267184217109
+    second: gui phuc_59
+  - first:
+      213: 7176230335194258976
+    second: gui phuc_60
+  - first:
+      213: 8759255621193186403
+    second: gui phuc_61
+  - first:
+      213: 777840800409304174
+    second: gui phuc_62
+  - first:
+      213: 1323420636390195095
+    second: gui phuc_63
+  - first:
+      213: 218254519020813288
+    second: gui phuc_64
+  - first:
+      213: -537112804479864373
+    second: gui phuc_65
+  - first:
+      213: 3706401772975800506
+    second: gui phuc_66
+  - first:
+      213: 2804308682117277465
+    second: gui phuc_67
+  - first:
+      213: 1998370310557828386
+    second: gui phuc_68
+  - first:
+      213: -2729254052416409168
+    second: gui phuc_69
+  - first:
+      213: -5508719789734423263
+    second: gui phuc_70
+  - first:
+      213: -6879220276716344977
+    second: gui phuc_71
+  - first:
+      213: -2085482123298728946
+    second: gui phuc_72
+  - first:
+      213: 804183907265733828
+    second: gui phuc_73
+  - first:
+      213: 4859844545160040816
+    second: gui phuc_74
+  - first:
+      213: -8719282219197583191
+    second: gui phuc_75
+  - first:
+      213: 1781890673020430202
+    second: gui phuc_76
+  - first:
+      213: -7515187188657181128
+    second: gui phuc_77
+  - first:
+      213: -6533877013438339883
+    second: gui phuc_78
+  - first:
+      213: 6061910882841656094
+    second: gui phuc_79
+  - first:
+      213: -1961656670573550825
+    second: gui phuc_80
+  - first:
+      213: 7764361944955831644
+    second: gui phuc_81
+  - first:
+      213: 4671872329327308484
+    second: gui phuc_82
+  - first:
+      213: -5751401618804342881
+    second: gui phuc_83
+  - first:
+      213: 8293291451137614877
+    second: gui phuc_84
+  - first:
+      213: -2748403599795386355
+    second: gui phuc_85
+  - first:
+      213: -6262680178583822325
+    second: gui phuc_86
+  - first:
+      213: -2901086387607947043
+    second: gui phuc_87
+  - first:
+      213: 2424632880756876622
+    second: gui phuc_88
+  - first:
+      213: 1960284595261657169
+    second: gui phuc_89
+  - first:
+      213: 713759815469409263
+    second: gui phuc_90
+  - first:
+      213: -934258506691337963
+    second: gui phuc_91
+  - first:
+      213: -1198498733646994804
+    second: gui phuc_92
+  - first:
+      213: 3276146045929950573
+    second: gui phuc_93
+  - first:
+      213: 6931508662491386904
+    second: gui phuc_94
+  - first:
+      213: 8873224315502950759
+    second: gui phuc_95
+  - first:
+      213: -8160213378595184552
+    second: gui phuc_96
+  - first:
+      213: 3856429754980017939
+    second: gui phuc_97
+  - first:
+      213: 8755815221727879876
+    second: gui phuc_98
+  - first:
+      213: -6585756015302465178
+    second: gui phuc_99
+  - first:
+      213: -579517129086108195
+    second: gui phuc_100
+  - first:
+      213: 5349613979844766220
+    second: gui phuc_101
+  - first:
+      213: 8366425271063365792
+    second: gui phuc_102
+  - first:
+      213: -8811653232240588420
+    second: gui phuc_103
+  - first:
+      213: -5337381003265794836
+    second: gui phuc_104
+  - first:
+      213: 8402613458563035154
+    second: gui phuc_105
+  - first:
+      213: 2326262907182906835
+    second: gui phuc_106
+  - first:
+      213: -5224197566283596015
+    second: gui phuc_107
+  - first:
+      213: 996135194566818635
+    second: gui phuc_108
+  - first:
+      213: -4752777572587827150
+    second: gui phuc_109
+  - first:
+      213: 6372374625063353462
+    second: gui phuc_110
+  - first:
+      213: -939317220993559480
+    second: gui phuc_111
+  - first:
+      213: -7861098883606662721
+    second: gui phuc_112
+  - first:
+      213: -6664133265036844499
+    second: gui phuc_113
+  - first:
+      213: 5910719059137135439
+    second: gui phuc_114
+  - first:
+      213: -340509665203821154
+    second: gui phuc_115
+  - first:
+      213: 1157203325540980305
+    second: gui phuc_116
+  - first:
+      213: -5226906598252117963
+    second: gui phuc_117
+  - first:
+      213: 2634012807439497922
+    second: gui phuc_118
+  - first:
+      213: 6840589984947004685
+    second: gui phuc_119
+  - first:
+      213: 8514104690024828036
+    second: gui phuc_120
+  - first:
+      213: 3455257192573756716
+    second: gui phuc_121
+  - first:
+      213: -6894629754328396635
+    second: gui phuc_122
+  - first:
+      213: -3691475307028625944
+    second: gui phuc_123
+  - first:
+      213: 3094526351266514816
+    second: gui phuc_124
+  - first:
+      213: -2064698995977472230
+    second: gui phuc_125
+  - first:
+      213: 2549004350061255865
+    second: gui phuc_126
+  - first:
+      213: 8493814927500569561
+    second: gui phuc_127
+  - first:
+      213: 4042699040764208804
+    second: gui phuc_128
+  - first:
+      213: 7809550316733380822
+    second: gui phuc_129
+  - first:
+      213: -4392525367527334274
+    second: gui phuc_130
+  - first:
+      213: -6145642058447081703
+    second: gui phuc_131
+  - first:
+      213: 6414565509259814567
+    second: gui phuc_132
+  - first:
+      213: -4035707615968011946
+    second: gui phuc_133
+  - first:
+      213: -3709966426939151608
+    second: gui phuc_134
+  - first:
+      213: 4643339679253554393
+    second: gui phuc_135
+  - first:
+      213: 5205919151101030489
+    second: gui phuc_136
+  - first:
+      213: 6112071318749776320
+    second: gui phuc_137
+  - first:
+      213: -3407362493682401344
+    second: gui phuc_138
+  - first:
+      213: -4523592646087669693
+    second: gui phuc_139
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

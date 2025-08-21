@@ -1,10 +1,12 @@
-﻿using System.Collections.Generic;
+﻿using Data;
+using System.Collections.Generic;
 using System.Globalization;
 using System.Text;
 using TMPro;
 using UIScripts.Items;
 using UIScripts.SystemUI;
 using UIScripts.UIOverlay;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -12,187 +14,236 @@ namespace UIScripts.UIWindow
 {
     public class UITradeIitem : UIBase
     {
-        public TextMeshProUGUI _xu;
-        public TextMeshProUGUI _luong;
-        public TextMeshProUGUI _yen;
-        public TextMeshProUGUI _infoOther;
-        public TextMeshProUGUI _DesItem;
-        public Item _currentItemSelect;
-        public List<ItemSlot> _ListItemSlotTrade;
-        public List<ItemSlot> _ListItemSlotReceived;
-        public ItemSlot _itemSlotCurrent;
-        public ItemInventory _itemUpgradePre;
-        [Header("ItemTrade")]
-        public List<Item> _ListItemTrade;
-        public List<Item> _ListItemReceived;
-        public long _yenTrade;
-        public long _yenReceived;
-        public GameObject _contentInventory;
-        public List<TitleShop> _listTitle;
-        public TitleShop currentSelected;
-        public List<GameObject> _listFrame;
-        public TextMeshProUGUI _textYenToTrade;
-        public TextMeshProUGUI _textYenToReceived;
-        [Header("Button")]
-        public Button _use;
-        public Button _LockTrade;
-        public Button _Trade;
-        public Button _YenTrade;
-        CultureInfo vi = new CultureInfo("vi-VN");
+        [Header("Item")]
+        public ItemSlot itemSlotPre;
+        public List<ItemSlot> _listItemSlot;
+        public List<ItemSlot> _listItemSlotSend;     
+        public List<ItemSlot> _listItemSlotOther;     
+        public CharData _charDataOther;
+        public RectTransform _contenInventory;
+        public RectTransform _contenTradeMe;
+        public RectTransform _contenTradeOther;
+        [Header("Me")]
+        public Image _iconme;
+        public TextMeshProUGUI _textme;
+        public Button _inputGold;
+        public TextMeshProUGUI _textGold;
+        public long _goldMetrade;
+        public long _goldOthertrade;
+        public Button _lock;
+        public Button _Edit;
+        [Header("other")]
+        public Image _other;
+        public TextMeshProUGUI _otherText;
+        public Button _buttonMe;
+        public Button _buttonOther;
+        
+        public GameObject _panelme;
+        public GameObject _panelother;
+        public bool _isLock;
         public override void Init()
         {
             base.Init();
-            GameEvent.Instance.Subscribe(ListEvent.Currency.ToString(), UpdateCurrency);
-            GameEvent.Instance.Subscribe(ListEvent.UseItem.ToString(), ShowUseItem);
-            if (GameData.HasInstance)
-            {
-                _xu.text = "Lượng Khóa: " + GameData.Instance._DataMain._luongKhoa.ToString("N0", vi);
-                _luong.text = "Lượng: " + GameData.Instance._DataMain._luong.ToString("N0", vi);
-                _yen.text = "Yên: " + GameData.Instance._DataMain._yen.ToString("N0", vi);
-            }
-            OnTabClicked(_listTitle[0]);
-            _use.onClick.AddListener(() =>
-            {
-                ShowUseItem();
-            });
-            foreach (var item in _listTitle)
-            {
-                item.button.onClick.AddListener(() =>
-                {
-                    OnTabClicked(item);
-                }); 
-            }
 
-            _YenTrade.onClick.AddListener(() =>
+            _lock.onClick.AddListener(() =>
+            {
+                GameServer.gI().TradeItem(5, 0);
+                _isLock=true;
+                _lock.interactable=false;
+                _Edit.onClick.RemoveAllListeners();
+                TextMeshProUGUI textMeshProUGUI=_Edit.GetComponentInChildren<TextMeshProUGUI>();
+                textMeshProUGUI.text = "Hoàn Tất";
+                _Edit.onClick.AddListener(() => { GameServer.gI().TradeItem(6, 0); CloseMe(); });
+               
+            });
+
+            TextMeshProUGUI textMeshProUGUI = _Edit.GetComponentInChildren<TextMeshProUGUI>();
+            textMeshProUGUI.text = "Hủy";
+            _Edit.onClick.AddListener(() => {
+                GameServer.gI().TradeItem(3, 0);
+            });
+            _buttonMe.onClick.AddListener(() =>
+            {
+                int i = 0;
+                Active(i);
+            });
+            _buttonOther.onClick.AddListener(() =>
+            {
+                int i = 1;
+                Active(i);
+            });
+            Active(0);
+            _inputGold.onClick.AddListener(() =>
             {
                 UIInput uIInput = UIManager.Instance.Get<UIInput>(WindowType.UI_Input);
-                if (uIInput != null)
-                {
-                    uIInput.SetTypeInput(TypeInput.TradeItem,0, "Nhập Số Yên Giao Dịch");
-                    uIInput.OpenMe();
-                }
+                uIInput.SetTypeInput(TypeInput.TradeItem, 0, "Nhập số lượng giao dịch");
+                uIInput.OpenMe();
+
             });
+
         }
-        private void UpdateCurrency()
+        public void Active(int i)
         {
-            UIManager.Instance.UpdateCurrency(_xu, _yen, _luong);
+            switch (i)
+            {
+                case 0:
+                    _panelme.SetActive(true);
+                    _panelother.SetActive(false);
+                    _textGold.text=_goldMetrade.ToString();
+                    _lock.gameObject.SetActive(true);
+                    _Edit.gameObject.SetActive(true);
+                    break;
+                case 1:
+                    _panelme.SetActive(false);
+                    _panelother.SetActive(true);
+                    _textGold.text = _goldOthertrade.ToString();
+                    _lock.gameObject.SetActive(false);
+                    _Edit.gameObject.SetActive(false);
+                    break;
+            }
+        }
+        public void SetInfoOther(CharData charData)
+        {
+            Debug.Log("namemmm+" + charData._namePlayer);
+            _charDataOther = charData;
+            _otherText.text=charData._namePlayer;
+            _textme.text=GameData.Instance._DataMain._namePlayer;
+            GetItemTrade();
+            OpenMe();
+        }
+
+        public void GetItemTrade()
+        {
+            foreach(var data in GameData.Instance._DataMain._listItemBag)
+            {
+                if(data._template._type is 1 or 2 or 3)
+                {
+                    var slot = Instantiate(itemSlotPre, _contenInventory.transform);
+                    ItemSlotTradeItem itemSlotTradeItem=slot.GetComponent<ItemSlotTradeItem>();
+                    if (itemSlotTradeItem != null)
+                    {
+                        itemSlotTradeItem.type = 1;
+                    }
+                    var upgrade = slot.ItemBase.GetComponent<ItemInventory>();
+                    upgrade._rectTransform.localPosition = Vector3.zero;
+                    slot.Item = data;
+                    upgrade._quantity.text = $"{data._quantity}";
+                    upgrade._quantity.gameObject.SetActive(true);
+                    slot.gameObject.SetActive(true);
+                    upgrade.gameObject.SetActive(true);
+                    _listItemSlot.Add(slot);
+                    
+                }
+            }
+        }
+        public void RemoveItemTrade(Item item )
+        {
+            foreach(var data in _listItemSlot)
+            {
+                if(data.Item._indexUI == item._indexUI)
+                {
+                    data.Item._quantity += item._quantity;
+                    var upgrade1 = data.ItemBase.GetComponent<ItemInventory>();
+                    upgrade1._quantity.text = $"{data.Item._quantity}";
+                    data.ItemBase.gameObject.SetActive(true);
+                    _listItemSlotSend.Remove(data);
+                }
+            }
+        }
+        public void AddItemToTrade(int indexUI, int quantity)
+        {
+            foreach (var data in _listItemSlot)
+            {
+                if (data.Item._indexUI == indexUI)
+                {
+                    var slot = Instantiate(itemSlotPre, _contenTradeMe.transform);
+                    _listItemSlotSend.Add(slot);
+                    ItemSlotTradeItem itemSlotTradeItem = slot.GetComponent<ItemSlotTradeItem>();
+                    if (itemSlotTradeItem != null)
+                    {
+                        itemSlotTradeItem.type = 0;
+                    }
+                    var upgrade = slot.ItemBase.GetComponent<ItemInventory>();
+                    upgrade._rectTransform.localPosition = Vector3.zero;
+                    
+                    slot.Item._itemId=data.Item._itemId;
+                    slot.Item._quantity = quantity;
+                    slot.Item._template._description = data.Item._template._description;
+                    slot.Item._template._type = data.Item._template._type;
+                    slot.Item._template._typeBody = data.Item._template._typeBody;
+                    slot.Item._indexUI= data.Item._indexUI;
+                    slot.Item._itemOption = new ItemOption[data.Item._itemOption.Length];
+                    for (int i = 0; i < data.Item._itemOption.Length; i++)
+                    {
+                        ItemOption itemOption = new ItemOption(data.Item._itemOption[i]._optionTemplate.id,
+                            data.Item._itemOption[i]._optionTemplate.name,
+                            data.Item._itemOption[i]._param,
+                            data.Item._itemOption[i]._optionColor,
+                            data.Item._itemOption[i]._type);
+                        slot.Item._itemOption[i] = itemOption;                       
+                    }
+                    upgrade._quantity.text = $"{quantity}";
+                    upgrade._quantity.gameObject.SetActive(true);
+                    slot.gameObject.SetActive(true);
+                    upgrade.gameObject.SetActive(true);
+                   
+
+                    data.Item._quantity-=quantity;
+                    if (data.Item._quantity <= 0)
+                    {
+                        data.ItemBase.gameObject.SetActive(false);
+                    }
+                    else
+                    {
+                        var upgrade1 = data.ItemBase.GetComponent<ItemInventory>();                      
+                        upgrade1._quantity.text = $"{data.Item._quantity}";                      
+                    }
+                }
+            }
+        }
+        public void ShowAllItemOther(List<Item> items, long gold=-1)
+        {
+            _goldOthertrade=gold;
+            foreach (var item in items)
+            {
+                var slot = Instantiate(itemSlotPre, _contenTradeOther.transform);
+                ItemSlotTradeItem itemSlotTradeItem = slot.GetComponent<ItemSlotTradeItem>();
+                if (itemSlotTradeItem != null)
+                {
+                    itemSlotTradeItem.type = -1;
+                }
+                var upgrade = slot.ItemBase.GetComponent<ItemInventory>();
+                upgrade._rectTransform.localPosition = Vector3.zero;
+                slot.Item = item;
+                upgrade._quantity.text = $"{item._quantity}";
+                upgrade._quantity.gameObject.SetActive(true);
+                slot.gameObject.SetActive(true);
+                upgrade.gameObject.SetActive(true);
+                _listItemSlotOther.Add(slot);
+            }
+           
         }
         public override void OnPointerClick(PointerEventData pointerEventData)
         {
             base.OnPointerClick(pointerEventData);
-        }
-        void OnTabClicked(TitleShop clicked)
-        {
-            for (int i = 0; i < _listTitle.Count; i++)
-            {
-                if (_listTitle[i] == clicked)
-                {
-                    _listTitle[i]._icon.color = ReadColor.FromHex(ReadColor.Green);
-                    _listFrame[i].SetActive(true);
-                   
-                    _DesItem.text = "Chọn một vật phẩm để xem thông tin!";
-                    if (i == 0)
-                    {
-                        _use.gameObject.SetActive(true);
-                        _LockTrade.gameObject.SetActive(false);
-                        _Trade.gameObject.SetActive(false);
-                    }
-                    if (i == 2)
-                    {
-                        _use.gameObject.SetActive(false);
-                        _LockTrade.gameObject.SetActive(false);
-                        _Trade.gameObject.SetActive(false);
-                       
-                    }
-
-                    if (i == 1)
-                    {
-                        _use.gameObject.SetActive(true);
-                        _LockTrade.gameObject.SetActive(true);
-                        _Trade.gameObject.SetActive(true);                       
-                    }
-                   
-                }
-                else
-                {
-                    _listTitle[i]._icon.color = ReadColor.FromHex(ReadColor.White);
-                    _listFrame[i].SetActive(false);
-                }
-                
-            }
-            currentSelected = clicked;
-            if (_listFrame[0].activeInHierarchy || _listFrame[1].activeInHierarchy)
-            {
-                _infoOther.gameObject.SetActive(false);
-                _xu.gameObject.SetActive(true);
-                _yen.gameObject.SetActive(true);
-                _luong.gameObject.SetActive(true);
-            }
-            else
-            {
-                _infoOther.gameObject.SetActive(true);
-                _xu.gameObject.SetActive(false);
-                _yen.gameObject.SetActive(false);
-                _luong.gameObject.SetActive(false);
-            }
-        }
-
+        }      
         public void SetYenTrade(long yen)
         {
-            _yenTrade = yen;
-            _textYenToTrade.text = yen.ToString("N0", vi);
-        }
-        public void AddItemToTrade(Item item)
-        {
-            UIManager.Instance.SelectUI(null);
-            for (int i = 0; i < _ListItemSlotTrade.Count; i++)
+            GameServer.gI().TradeItem(2, 0,-1,(int)yen);
+            _goldMetrade=yen;
+            if (_panelme.activeInHierarchy)
             {
-                if (_ListItemSlotTrade[i].ItemBase == null)
-                {
-                    var newitem = Instantiate(_itemUpgradePre, _ListItemSlotTrade[i].transform);
-                    _ListItemSlotTrade[i].ItemBase = newitem;
-                    newitem._item = item;
-                    _ListItemSlotTrade[i].Item = item;
-                    newitem.OnInit();
-                    _ListItemTrade.Add(item);                  
-                    newitem._rectTransform.localPosition = Vector3.zero;
-                    newitem.gameObject.SetActive(true);
-                    GameData.Instance._DataMain._listItemBag.Remove(item);
-                    GameEvent.Instance.Trigger<Item>(ListEvent.RemoveItemInventory.ToString(), item);
-                    return;
-                }
-                _DesItem.text = null;
+                _textGold.text = yen.ToString();
             }
+            
         }
-        public void RemoveItemToTrade(Item item)
-        {
-            _DesItem.text = null;
-            UIManager.Instance.SelectUI(null);
-           
-            for (int i = 0; i < _ListItemSlotTrade.Count; i++)
-            {
-                if (_ListItemSlotTrade[i].ItemBase != null)
-                {
-                    if (_ListItemSlotTrade[i].Item._indexUI == item._indexUI)
-                    {
-                        ItemBase itemBase = _ListItemSlotTrade[i].ItemBase;
-                        _ListItemSlotTrade[i].ItemBase = null;
-                        _ListItemTrade.Remove(item);                       
-                        Destroy(itemBase.gameObject);
-                        _ListItemSlotTrade[i].Item = new Item();
-                        GameEvent.Instance.Trigger<Item>(ListEvent.AddItemInventory.ToString(), item);
-                        return;
-                    }
-
-                }
-            }
-
-        }
+        
         public override void Open()
         {
             base.Open();
-            UIManager.Instance.SettranformUIInventory(_contentInventory);
-            OnTabClicked(_listTitle[0]);
+            _isLock=false;
+           // UIManager.Instance.SettranformUIInventory(_contentInventory);
+
         }
 
         public override void OpenMe()
@@ -201,33 +252,36 @@ namespace UIScripts.UIWindow
         }
         public override void Close()
         {
+            UIManager.Instance.SelectUI(null);
             base.Close();
-            UIManager.Instance.ReturnUiInventory();
+            //UIManager.Instance.ReturnUiInventory();
             gameObject.SetActive(false);
-            foreach (var item in _ListItemTrade)
+            _Edit.onClick.RemoveAllListeners();
+            TextMeshProUGUI textMeshProUGUI = _Edit.GetComponentInChildren<TextMeshProUGUI>();
+            textMeshProUGUI.text = "Hủy";
+            _Edit.onClick.AddListener(() => {
+                GameServer.gI().TradeItem(3, 0);
+            });
+            _lock.interactable = true;
+            foreach(var data in _listItemSlot)
             {
-                GameEvent.Instance.Trigger<Item>(ListEvent.AddItemInventory.ToString(), item);
+                Destroy(data.gameObject);
             }
-        }
-        public void SetItemReceived(List<Item> items)
-        {
-            for (int i=0;i< items.Count;i++)
+            foreach (var data in _listItemSlotOther)
             {
-                var newitem = Instantiate(_itemUpgradePre, _ListItemSlotReceived[i].transform);
-                _ListItemSlotTrade[i].ItemBase = newitem;
-                newitem._item = items[i];
-                _ListItemSlotTrade[i].Item = items[i];
-                newitem.OnInit();
-                _ListItemReceived.Add(items[i]);
-                newitem._rectTransform.localPosition = Vector3.zero;
-                newitem.gameObject.SetActive(true);
+                Destroy(data.gameObject);
             }
+            foreach (var data in _listItemSlotSend)
+            {
+                Destroy(data.gameObject);
+            }
+            _listItemSlot.Clear();
+            _listItemSlotOther.Clear();
+            _listItemSlotSend.Clear();
+           
         }
-        public  void SetYenReceived(long yen)
-        {
-            _yenReceived = yen;
-            _textYenToReceived.text = yen.ToString("N0", vi);
-        }
+       
+       
         public override void CloseMe()
         {
             base.CloseMe();
@@ -242,8 +296,7 @@ namespace UIScripts.UIWindow
         protected override void OnDestroy()
         {
             base.OnDestroy();
-            GameEvent.Instance.Unsubscribe(ListEvent.Currency.ToString(), UpdateCurrency);
-            GameEvent.Instance.Unsubscribe(ListEvent.UseItem.ToString(), ShowUseItem);
+           
         }
 
         protected override void OnDisable()
@@ -257,66 +310,11 @@ namespace UIScripts.UIWindow
         }
 
 
-        public void ShowUseItem()
-        {
-            if (!gameObject.activeInHierarchy) return;
-            _use.gameObject.SetActive(false);
-            UIShowItem uIShowItem = UIManager.Instance.Get<UIShowItem>(WindowType.UI_ShowItem);
-            if (uIShowItem != null)
-            {
-                if (_currentItemSelect != null)
-                {
-                    if (_listFrame[0].activeInHierarchy)
-                    {
-                        var bn = uIShowItem.CreateButtonconfirm();
-                        bn._des.text = "Giao Dịch";
-                        bn.button.onClick.AddListener(() =>
-                        {
-                            AddItemToTrade(_currentItemSelect);
-                            uIShowItem.CloseMe();
-
-                        });
-                    }
-                    if (_listFrame[1].activeInHierarchy)
-                    {
-                        var bn1 = uIShowItem.CreateButtonconfirm();
-                        bn1._des.text = "Bỏ Ra";
-                        bn1.button.onClick.AddListener(() =>
-                        {
-                            RemoveItemToTrade(_currentItemSelect);
-                            uIShowItem.CloseMe();
-
-                        });
-                    }
-
-                    _use.gameObject.SetActive(false);
-                    uIShowItem.OpenMe();
-                }
-                else
-                {
-                    _use.gameObject.SetActive(false);
-                }
-
-            }
-
-        }
-
+        
         public override void ShowInfoItem(StringBuilder sb, Item item, Skill skill = null, ItemSlot itemSlot = null)
         {
             base.ShowInfoItem(sb, item, skill, itemSlot);
-            _itemSlotCurrent = itemSlot;
-            if (sb != null)
-            {
-                _DesItem.text = sb.ToString();                
-                _use.gameObject.SetActive(true);
-                _currentItemSelect = item;
-            }
-            else
-            {
-                _DesItem.text = "Chọn một vật phẩm để xem thông tin!";
-                _use.gameObject.SetActive(false);
-                _currentItemSelect = null;
-            }
+           
         }
     }
 }

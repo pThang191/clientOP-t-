@@ -176,7 +176,14 @@ public partial class GameController : MonoBehaviour
     #endregion
     public void DoFixedUpdate()
     {
-
+        if (_mainCharacter != null)
+        {
+            _mainCharacter.DoFixedUpdate();
+        }
+        foreach (CharacterPlayer player in _characterPlayers)
+        {
+            player.DoFixedUpdate();
+        }
     }
 
     public void DoUpdate()
@@ -617,6 +624,11 @@ public partial class GameController : MonoBehaviour
         return (_mainCharacter != null && _gameData._DataMain._playerId == playerId)
             ? _mainCharacter
             : _characterPlayers.FirstOrDefault(x => x._CharData._playerId == playerId);
+    }
+
+    public EnemyCharacter FindEnemyInMap(int index)
+    {
+        return _enemyCharacters.FirstOrDefault(x => x._enemyData._indexEnemy == index);
     }
 
     private void OnDestroy()

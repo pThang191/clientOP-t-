@@ -50,7 +50,11 @@ namespace UIScripts
         /// <summary>
         /// Đầu vào trong cửa hàng (Shop).
         /// </summary>
-        Shop
+        Shop,
+        /// <summary>
+        /// Đầu vào giao dịch vật phẩm (Trade Item).
+        /// </summary>
+        TradeItem1,
     }
 
     public class UIInput : UIBase
@@ -207,7 +211,22 @@ namespace UIScripts
                         long value;
                         if (long.TryParse(field.text, out value))
                         {
+                            Debug.Log("Giao dich:" + value);
+                            UIManager.Instance.Get<UITradeIitem>(WindowType.UI_TradeItem).SetYenTrade(value);
+                        }
+                        else
+                        {
+                            UIManager.Instance.Get<UINoti>(WindowType.UI_Noti)._listString.Add("Dữ liệu không hợp lệ");
+                        }
+                    }
+                    break;
+                case TypeInput.TradeItem1:
+                    {
+                        int value;
+                        if (int.TryParse(field.text, out value))
+                        {
                             UIManager.Instance.Get<UITradeIitem>(WindowType.UI_Upgrade).SetYenTrade(value);
+                            GameServer.gI().TradeItem(2,0,(short)Item._indexUI, value);
                         }
                         else
                         {
