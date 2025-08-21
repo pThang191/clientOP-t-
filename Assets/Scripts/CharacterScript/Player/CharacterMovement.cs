@@ -173,34 +173,8 @@ namespace CharacterScript.Player
             rb.linearVelocity = Vector2.zero; // Reset vận tốc khi khởi tạo
         }
 
-        /// <summary>
-        /// Hàm FixedUpdate – xử lý logic vật lý theo khung hình cố định.
-        /// Điều hướng flow tùy theo nhân vật là chính (player) hay phụ (other player).
-        /// </summary>
-        private void FixedUpdate()
-        {
-            if (_characterPlayer._isMain)
-            {
-                // Nếu đang mở UI hoặc đang Auto → không xử lý
-                if (UIManager.Instance.IsOpenUI || InputController.Instance.isAuto|| _characterPlayer._Animation._isSkill) return;
-
-                // Nếu đã chết → chuyển sang static để không bị rơi
-                if (_characterPlayer._CharData._isDie)
-                {
-                    rb.bodyType = RigidbodyType2D.Static;
-                    return;
-                }
-                // Thực hiện điều khiển chuyển động chính
-                MainMove();
-            }
-            else
-            {
-                if (UIManager.Instance.IsOpenUI|| _characterPlayer._Animation._isSkill) return;
-
-                // Logic di chuyển cho nhân vật phụ
-                OtherMove();
-            }
-        }
+       
+      
 
         /// <summary>
         /// Hàm OnEnable – được gọi khi object được bật.
@@ -212,32 +186,45 @@ namespace CharacterScript.Player
             isJumping = false;
             isDoubleJumping = false;
         }
-
+        /// <summary>
+        /// Hàm FixedUpdate – xử lý logic vật lý theo khung hình cố định.
+        /// Điều hướng flow tùy theo nhân vật là chính (player) hay phụ (other player).
+        /// </summary>
+        public void DoFixedUpdate()
+        {
+            if (_characterPlayer._isMain)
+            {              
+                if (UIManager.Instance.IsOpenUI || InputController.Instance.isAuto || _characterPlayer._Animation._isSkill) return;               
+                if (_characterPlayer._CharData._isDie)
+                {
+                    rb.bodyType = RigidbodyType2D.Static;
+                    return;
+                }               
+                MainMove();
+            }
+            else
+            {
+                if (UIManager.Instance.IsOpenUI || _characterPlayer._Animation._isSkill) return;
+             
+                OtherMove();
+            }
+        }
         /// <summary>
         /// Hàm placeholder để xử lý update riêng (nếu muốn tách logic cụ thể).
         /// </summary>
         public void DoUpdate()
         {
             if (_characterPlayer._isMain)
-            {
-                // Nếu đang mở UI hoặc ở chế độ Auto → không xử lý
+            {              
                 if (UIManager.Instance.IsOpenUI || _characterPlayer._Animation._isSkill) return;
                 Sendata();
-                if (InputController.Instance.isAuto) return;
-                // Nếu nhân vật đã chết → dừng xử lý vật lý
+                if (InputController.Instance.isAuto) return;               
                 if (_characterPlayer._CharData._isDie)
                 {
                     rb.bodyType = RigidbodyType2D.Static;
                     return;
-                }
-
-                // Kiểm tra và xử lý nhảy
-                HandleJumpInput();
-
-                // Gửi dữ liệu vị trí (có thể là sync online)
-
-
-                // Kiểm tra rơi tự do nếu không còn tiếp đất
+                }             
+                HandleJumpInput();                       
                 if (Ground is null && !isJumping)
                 {
                     isFall = true;
@@ -247,9 +234,7 @@ namespace CharacterScript.Player
                 {
                     isFall = false;
                 }
-            }
-
-            // Kiểm tra tiếp đất mỗi frame
+            }         
             GroundCheck();
         }
 
@@ -855,7 +840,7 @@ namespace CharacterScript.Player
         /// </remarks>
         public async void Sendata()
         {
-            if (_characterPlayer._Animation._currentStatus == /*"base/" +*/ PlayerAnimationState.PlayerIdle.ToString())
+            if (_characterPlayer._Animation._currentStatus == $"Base/Base{_characterPlayer._CharData._class}/{PlayerAnimationState.PlayerIdle.ToString()}")
             {
                 if (canSendIdle)
                 {

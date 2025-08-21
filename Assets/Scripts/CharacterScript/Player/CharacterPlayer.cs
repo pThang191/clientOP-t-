@@ -180,6 +180,7 @@ namespace CharacterScript.Player
         public override void DoFixedUpdate()
         {
             base.DoFixedUpdate();
+            _Movment.DoFixedUpdate();
         }
 
         /// <summary>
@@ -237,9 +238,14 @@ namespace CharacterScript.Player
             {
                 UISelectOther uIManager = UIManager.Instance.Get<UISelectOther>(WindowType.UI_SelectOther);
 
-                if (TargetController.Instance._targetNow != null && TargetController.Instance._targetNow is CharacterPlayer characterPlayer)
+                if (TargetController.Instance._targetNow != null  )
                 {
-                    uIManager.idplayer = characterPlayer._CharData._playerId;
+                    if(TargetController.Instance._targetNow is CharacterPlayer)
+                    {
+                        CharacterPlayer characterPlayer = TargetController.Instance._targetNow.GetComponent<CharacterPlayer>();
+                        uIManager.idplayer = characterPlayer._CharData._playerId;
+                    }
+                   
                 }
 
                 uIManager.OpenMe();

@@ -912,7 +912,7 @@ public partial class GameServer
     /// <param name="playerID">ID người chơi liên quan (nếu cần)</param>
     /// <param name="index">Index vật phẩm (nếu cần)</param>
     /// <param name="num">Số lượng vật phẩm (nếu cần)</param>
-    public void TradeItem(sbyte action, int playerID, sbyte index, int num)
+    public void TradeItem(sbyte action, int playerID, short index=-1, int num=-1)
     {
         Message message = null;
         try
@@ -929,7 +929,6 @@ public partial class GameServer
                     message.writeInt(num);//quality
                     break;
                 case 3://huy
-
                     break;
                 case 4:// huy item luc giao dixh
                     message.writeShort(index);//indexui

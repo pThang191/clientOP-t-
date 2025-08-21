@@ -30,6 +30,11 @@ namespace UIScripts.UIWindow
         public override void Init()
         {
             base.Init();
+            Trade.onClick.AddListener(() =>
+            {
+                GameServer.gI().TradeItem(0, idplayer);
+                CloseMe();
+            });
         }
 
         public override void OnPointerClick(PointerEventData pointerEventData)
@@ -39,6 +44,7 @@ namespace UIScripts.UIWindow
 
         public override void Open()
         {
+            gameObject.SetActive(true);
             base.Open();
         }
 

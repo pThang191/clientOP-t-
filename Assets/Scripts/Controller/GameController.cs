@@ -176,7 +176,14 @@ public partial class GameController : MonoBehaviour
     #endregion
     public void DoFixedUpdate()
     {
-
+        if (_mainCharacter != null)
+        {
+            _mainCharacter.DoFixedUpdate();
+        }
+        foreach (CharacterPlayer player in _characterPlayers)
+        {
+            player.DoFixedUpdate();
+        }
     }
 
     public void DoUpdate()

@@ -15,6 +15,7 @@ using Cysharp.Threading.Tasks;
 using Data;
 using CharacterScript.Player;
 using TMPro;
+using NUnit.Framework.Interfaces;
 
 
 
@@ -2596,37 +2597,76 @@ public partial class GameServer
         try
         {
             int action = message.readSByte();
+            Debug.Log("55:" + action);
             switch (action)
             {
                 case 0:// loi moi
-
-                    int charid = message.readInt();
+                    {
+                        int charid = message.readInt();
+                        UIConfirm uIConfirm = _Uimanager.Get<UIConfirm>(WindowType.UI_Confirm);
+                        if (uIConfirm != null)
+                        {
+                            uIConfirm.SetConfirm3(charid);
+                        }
+                    }
+                   
                     break;
                 case 1:// hien UI giao dich 2 nguoi
-                    int charid1 = message.readInt();
+                    {
+                        int charid1 = message.readInt();
+                        CharData chardata1 = GameData.Instance.FindPlayerInMap(charid1);
+                        if (chardata1 != null)
+                        {
+                            _Uimanager.Get<UITradeIitem>(WindowType.UI_TradeItem).SetInfoOther(chardata1);
+                        }
+                    }
+                   
+                  
                     break;
                 case 2://vatj pham ko giao dich
-                    message.readShort();// index ui
-                    message.readShort();// Quantity
+                    {
+                        int type = message.readByte(); // 
+                        int indexUI = message.readShort();// index ui
+                        int quantity = message.readInt();// Quantity
+                        Debug.Log("55:2:" + type+"___"+quantity);
+                        if(type is 1)
+                        {
+                            _Uimanager.Get<UITradeIitem>(WindowType.UI_TradeItem).AddItemToTrade(indexUI, quantity);
+                        }
+                    }
+                   
                     break;
                 case 3://hien all vat pham
-                    message.readInt();//gold
-                    int count55 = message.readSByte();//so vat pham
-                    for (int i = 0; i < count55; i++)
                     {
-                        message.readShort();//id
-                        message.readUTF();//name
-                        message.readUTF();//des
-                        message.readInt();//quantity
-                        int countop = message.readSByte();//countOP
-                        for (int j = 0; j < countop; j++)
+                        int gold= message.readInt();//gold
+                        int count55 = message.readSByte();//so vat pham
+                        List<Item> listtrade = new List<Item>();
+                        for (int i = 0; i < count55; i++)
                         {
-                            message.readShort();//idop
-                            message.readUTF();//nameop
-                            message.readInt();//param
-                            message.readSByte();//color
-                        }
+                            Item items = new Item();
+                            items._itemId= message.readShort();//id
+                            items._template._name= message.readUTF();//name
+                            items._template._description= message.readUTF();//des
+                            items._quantity= message.readInt();//quantity
+                            int countop = message.readSByte();//countOP
+                            items._itemOption = new ItemOption[countop];
+                            for (int j = 0; j < countop; j++)
+                            {
+                                ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readSByte());
+                                items._itemOption[j] = itemOption;
+                            }
+                            listtrade.Add(items);
 
+                        }
+                        _Uimanager.Get<UITradeIitem>(WindowType.UI_TradeItem).ShowAllItemOther(listtrade, gold);
+                        
+                    }
+                   
+                    break;
+                case 7:
+                    if (_Uimanager.Get<UITradeIitem>(WindowType.UI_TradeItem).isOpen)
+                    {
+                        _Uimanager.Get<UITradeIitem>(WindowType.UI_TradeItem).CloseMe();
                     }
                     break;
                 default:

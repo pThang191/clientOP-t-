@@ -9,7 +9,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 namespace UIScripts.Items
 {
-   public enum TypeItemSlot { Inventory,Equiment,Upgrade,Skill,Shop}
+   public enum TypeItemSlot { Inventory,Equiment,Upgrade,Skill,Shop,TradeItem}
     public class ItemSlot : MonoBehaviour, IDropHandler, IPointerClickHandler, IDeselectHandler, ISelectHandler, IPointerExitHandler
     {
         public GameObject _vfx;
@@ -102,7 +102,7 @@ namespace UIScripts.Items
         {
            //SeletecMe();
         }
-        public  void SeletecMe()
+        public virtual void SeletecMe()
         {
             if(typeItemSlot is not TypeItemSlot.Shop && typeItemSlot is not TypeItemSlot.Upgrade)
             {
@@ -266,6 +266,7 @@ namespace UIScripts.Items
                       
                     }
                     break;
+               
             }
         }
 
