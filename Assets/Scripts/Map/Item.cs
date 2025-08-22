@@ -79,6 +79,19 @@ public class Item
         }
         return 0;
     }
-
+    public int FindPercent()
+    {
+        if (_itemOption != null && _itemOption.Length > 0)
+        {
+            foreach (var option in _itemOption)
+            {
+                if (option._optionTemplate.id == 29)
+                {
+                    return option._param;
+                }
+            }
+        }
+        return 0;
+    }
     
 }

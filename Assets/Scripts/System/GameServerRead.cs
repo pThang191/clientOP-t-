@@ -799,32 +799,33 @@ public partial class GameServer
     public void GetInfoOther(Message message)
     {
         CharData charData = new CharData();
-        charData._namePlayer = message.readUTF();
-        charData._originHP = message.readInt();//OriginalHp
-        charData._originMP = message.readInt();//OriginalMp
-        charData._originDamage = message.readInt();//OriginalDamage
-        charData._hpFull = message.readInt();//HpFull
-        charData._mpFull = message.readInt(); // MpFull               
-        charData._hp = message.readInt();//Hp
-        charData._mp = message.readInt();//Mp
-        charData._damageFull = message.readInt();//DamageFull
-        charData._defFull = message.readShort();//DefenceFull                 
-        charData._dodge = message.readShort();//DefenceFull                 
-        charData._Precision = message.readShort();//Precision                
-        charData._critFull = message.readShort();//CritFull
-        charData._level = message.readByte();
-        charData._exp = message.readInt();//Exp
-        charData._expCurent = message.readInt();
-        charData._expToUp = message.readInt();
-        charData._originDef = message.readShort();//OriginalDefence
-        charData._originCrit = message.readShort();//OriginalCrit
-        charData._mounthid = message.readShort();//MountId 
-        charData._Speed = message.readByte();
-        charData._hair = message.readByte();//hair
+        charData._namePlayer=message.readUTF();
+        charData._hpFull= message.readInt();
+        charData._mpFull= message.readInt();
+        charData._damageFull= message.readInt();
+        charData._defFull= message.readInt();
+        charData._critFull= message.readShort();
+        charData._DamagecritFull= message.readInt();
+        charData._dodge= message.readShort();
+        charData._penetration= message.readShort();
+        charData._hpPerS= message.readInt();
+        charData._mpPerS= message.readInt();
+        charData._penetration= message.readShort();
+        charData._CounterRate= message.readShort();
+        charData._CritDamageReduction= message.readShort();
+        charData._SkillDamageReduction= message.readShort();
+        charData._DamageToMonsters= message.readShort();     
+        charData._hp= message.readInt();
+        charData._mp= message.readInt();
+        charData._level= message.readByte();
+        charData._expCurent= message.readLong();
+        charData._expToUp= message.readLong();
+        charData._exp= message.readLong();
+        charData._mounthid = message.readShort();
         sbyte countAll = message.readSByte();//so do          
         for (int i = 0; i < countAll; i++)
         {
-            int x = message.readByte();
+            int x = message.readShort();
             if (x == -1)
             {
                 continue;
@@ -838,12 +839,12 @@ public partial class GameServer
                 items._template._description = message.readUTF();//des
                 items._template._type = message.readByte();//type
                 items._template.ConvertTypeBody(items._template._type);
-                items._element = message.readByte(); //0 là không có hệ, 1 là Phong, 2 là hỏa, 3 là thủy              
+                items._template._gender = message.readByte();
                 sbyte count1 = message.readSByte();//count
                 items._itemOption = new ItemOption[count1];
                 for (int j = 0; j < count1; j++)
                 {
-                    ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readSByte(), message.readSByte());
+                    ItemOption itemOption = new ItemOption(message.readShort(), message.readUTF(), message.readShort(), message.readSByte(), message.readSByte());
                     items._itemOption[j] = itemOption;
                 }
                 items._template._level = message.readByte();//level              
@@ -853,7 +854,7 @@ public partial class GameServer
 
 
         }
-        //_Uimanager.Get<UIInfoOther>(WindowType.InforOther).LoadInfoPlayer(charData);
+        _Uimanager.Get<UIInfoOther>(WindowType.UI_InfoOther).LoadInfoPlayer(charData);
         try
         {
 
@@ -893,7 +894,7 @@ public partial class GameServer
             case 2:
                 if (GameController.HasInstance)
                 {
-
+                    UIUpgarde uIUpgarde = _Uimanager.Get<UIUpgarde>(WindowType.UI_Upgrade);
                     _gameEvent.Trigger(ListEvent.Noti.ToString(), info);
                 }
                 break;
@@ -928,6 +929,11 @@ public partial class GameServer
                 uIUpgarde.Set(TypeUpgarade.FrameGemStone, title, type);
                 uIUpgarde.OpenMe();
                 break;
+            case 4:
+                uIUpgarde.Set(TypeUpgarade.FrameUpgrageDevilFruit, title, type);
+                uIUpgarde.OpenMe();
+                break;
+
 
         }
         uIUpgarde.OpenMe();
@@ -1543,6 +1549,7 @@ public partial class GameServer
                     items._template._description = message.readUTF();//des
                     items._template._type = message.readByte();//type
                     items._template.ConvertTypeBody(items._template._type);
+                    items._template._gender= message.readByte();
                     sbyte count1 = message.readSByte();//count
                     items._itemOption = new ItemOption[count1];
                     for (int j = 0; j < count1; j++)
@@ -1624,6 +1631,7 @@ public partial class GameServer
                 item._template._description = message.readUTF();//des                
                 item._template._type = message.readByte();//type ;
                 item._template.ConvertTypeBody(item._template._type);
+                item._template._gender = message.readByte();
                 byte count2 = message.readByte();//countop
                 item._itemOption = new ItemOption[count2];
                 for (int k = 0; k < count2; k++)
@@ -2430,7 +2438,8 @@ public partial class GameServer
                             break;
                     }
 
-                    item._isMuaNhieu = message.readBool();//muanhieu                 
+                    item._isMuaNhieu = message.readBool();//muanhieu
+                    item._template._gender = message.readByte();
                     int countItemOp = message.readByte();//countitemop
 
                     item._itemOption = new ItemOption[countItemOp];

@@ -8,7 +8,7 @@ public class ItemTemplate
     public byte _type;
     public sbyte _typeBody;
 
-    public sbyte _gender;
+    public byte _gender;
 
     public string _name;
 
@@ -63,7 +63,7 @@ public class ItemTemplate
        
     }
 
-    public ItemTemplate(short templateID, byte type, sbyte gender, string name, string description, sbyte level, int strRequire, short iconID, short part, bool isUpToUp)
+    public ItemTemplate(short templateID, byte type, byte gender, string name, string description, sbyte level, int strRequire, short iconID, short part, bool isUpToUp)
     {
         _id = templateID;
         this._type = type;

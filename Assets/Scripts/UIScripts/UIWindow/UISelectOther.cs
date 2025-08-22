@@ -35,6 +35,7 @@ namespace UIScripts.UIWindow
                 GameServer.gI().TradeItem(0, idplayer);
                 CloseMe();
             });
+            ShowInfo.onClick.AddListener(() => { GameServer.gI().GetInfoPlayerOther(idplayer); });
         }
 
         public override void OnPointerClick(PointerEventData pointerEventData)

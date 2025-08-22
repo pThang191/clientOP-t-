@@ -15,6 +15,12 @@ MonoBehaviour:
   m_GroupName: Map
   m_GUID: 097a61baaf30948458c42e109b6f5936
   m_SerializeEntries:
+  - m_GUID: 1ecd9371722539747ace77e2b092a514
+    m_Address: Map10
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 24278730715ac0b43854a5138cc933ea
     m_Address: Map8
     m_ReadOnly: 0

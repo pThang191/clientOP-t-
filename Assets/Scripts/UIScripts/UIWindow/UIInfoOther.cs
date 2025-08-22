@@ -22,33 +22,14 @@ namespace UIScripts.UIWindow
 
         [Title("📊 Thông Tin Hiển Thị")]
         [LabelText("Thông tin nhân vật")]
-        public TextMeshProUGUI _textInfo;
-
-        [LabelText("Khung vật phẩm khi click")]
-        public ItemBase _ItemEquipment;
-
-        [LabelText("Mô tả item đang chọn")]
-        public TextMeshProUGUI _DesItem;
-
+        public TextMeshProUGUI _textInfo;           
         [LabelText("Danh sách các slot trang bị")]
         [ListDrawerSettings(ShowIndexLabels = true)]
         public List<ItemSlot> _listItemEquipment;
 
         #endregion
 
-        #region Runtime Data
-
-        [Title("🗃️ Dữ Liệu Tạm Thời")]
-
-        [ReadOnly, ShowInInspector]
-        [LabelText("Item Đang Chọn")]
-        public Item _currentItemSelect;
-
-        [ReadOnly, ShowInInspector]
-        [LabelText("Slot Đang Chọn")]
-        public ItemSlot _itemSlotCurrent;
-
-        #endregion
+       
 
         #region Unity Lifecycle
 
@@ -104,18 +85,7 @@ namespace UIScripts.UIWindow
         {
             base.ShowInfoItem(sb, item, skill, itemSlot);
 
-            _itemSlotCurrent = itemSlot;
-
-            if (sb != null)
-            {
-                _DesItem.text = sb.ToString();
-                _currentItemSelect = item;
-            }
-            else
-            {
-                _DesItem.text = "Chọn một vật phẩm để xem thông tin!";
-                _currentItemSelect = null;
-            }
+            
         }
 
         #endregion
@@ -127,22 +97,17 @@ namespace UIScripts.UIWindow
         /// </summary>
         public void LoadInfoPlayer(CharData charData)
         {
-            // TODO: Có thể tái sử dụng UIInfoPlayer tạo text mô tả tổng thể
-
-            // Ví dụ đơn giản gán text sơ bộ (sau này sẽ format đầy đủ hơn):
-            _textInfo.text = $"Tên: {charData._namePlayer}\nLevel: {charData._level}\nLực chiến: {charData._level}";
-
-            // Load danh sách trang bị (nếu có):
-           /* if (charData._ListItemBody != null)
+            UIInfoMe uIInfoPlayer = UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe);
+            if (uIInfoPlayer != null)
             {
-                for (int i = 0; i < _listItemEquipment.Count; i++)
-                {
-                    if (i < charData._ListItemBody.Count)
-                        _listItemEquipment[i].OnItemInit(charData._ListItemBody[i]);
-                    else
-                        _listItemEquipment[i].ClearItem();
-                }
-            }*/
+                StringBuilder sb = new StringBuilder();
+                sb = uIInfoPlayer.uIInfoPlayer.ShowInfo(charData);
+                _textInfo.text = sb.ToString();
+                uIInfoPlayer.UIEquipment.LoadItemBody(charData, _listItemEquipment);
+            }
+            
+
+           
 
             OpenMe();
         }
