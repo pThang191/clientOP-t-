@@ -22,7 +22,8 @@ namespace UIScripts.UIWindow
         FrameUpgrageItem,
         FrameUpgrageStone,
         FramePunchingEquipment,
-        FrameGemStone
+        FrameGemStone,
+        FrameUpgrageDevilFruit
     }
     public class UIUpgarde : UIBase
     {
@@ -305,6 +306,12 @@ namespace UIScripts.UIWindow
         /// Danh sách item slot khác.
         /// </summary>
         public List<ItemSlot> _listItemSlototherShow;
+        [Header("FrameUpgrageDevilFruit")]
+        public ItemSlot _DevilFruit;
+        public ItemSlot _StoneDevil;
+        public TextMeshProUGUI _percentDevil;
+        public int _numberStoneDevilNeed;
+        public Slider _sliderDevil;
 
         // ---------------- Content cho UI --------------------
 
@@ -338,14 +345,15 @@ namespace UIScripts.UIWindow
         /// Khung đá bảo vệ bên phải.
         /// </summary>
         public GameObject _conten_ProtectionStone2;
-
+        public GameObject _conten_DevilFruit1;
+        public GameObject _conten_DevilFruit2;
         // -------------------- Data --------------------------
 
         /// <summary>
         /// Truy cập dữ liệu game hiện tại.
         /// </summary>
         public GameData gameData => GameData.Instance;
-
+        #region UpdateItemShow
         /// <summary>
         /// Cập nhật lại danh sách hiển thị item trong UI nâng cấp,
         /// gồm các item khả dụng và item khác.
@@ -436,6 +444,8 @@ namespace UIScripts.UIWindow
                             if (typeBody != -1) isUpgrade = true;
                             if (type == 16) isOther = true;
                             break;
+                        case TypeUpgarade.FrameUpgrageDevilFruit:
+                            break;
                     }
 
                     if (isUpgrade) _listitemUpGradeShow.Add(item);
@@ -459,6 +469,8 @@ namespace UIScripts.UIWindow
                         case TypeUpgarade.FrameGemStone:
                             container1 = _conten_ProtectionStone2;
                             container2 = _conten_ProtectionStone1;
+                            break;
+                        case TypeUpgarade.FrameUpgrageDevilFruit:
                             break;
                     }
 
@@ -510,8 +522,8 @@ namespace UIScripts.UIWindow
                 }
             }
         }
-
-
+        #endregion
+        #region Create Item To Conten
         /// <summary>
         /// Tạo danh sách hiển thị các item phù hợp với loại nâng cấp hiện tại.
         /// Bao gồm cả danh sách chính (nâng cấp) và phụ (nguyên liệu, đá...).
@@ -550,6 +562,16 @@ namespace UIScripts.UIWindow
                         if (type == 16)
                             _listitemOtherShow.Add(data);
                         break;
+                    case TypeUpgarade.FrameUpgrageDevilFruit:
+                        if (type is 19)
+                        {
+                            _listitemUpGradeShow.Add(data);
+                        }
+                        if (type is 21 or 22)
+                        {
+                            _listitemOtherShow.Add(data);
+                        }
+                        break;
                 }
             }
 
@@ -572,6 +594,10 @@ namespace UIScripts.UIWindow
                 case TypeUpgarade.FrameGemStone:
                     vbn = _conten_ProtectionStone2;
                     vbn2 = _conten_ProtectionStone1;
+                    break;
+                case TypeUpgarade.FrameUpgrageDevilFruit:
+                    vbn2 = _conten_DevilFruit1;
+                    vbn = _conten_DevilFruit2;
                     break;
             }
 
@@ -624,6 +650,8 @@ namespace UIScripts.UIWindow
                 }
             }
         }
+        #endregion
+        #region AddItemToUpgrade
         /// <summary>
         /// Xử lý khi người chơi chọn 1 item để nâng cấp.
         /// Gửi vào khung chính và xóa khỏi danh sách hiện.
@@ -645,14 +673,18 @@ namespace UIScripts.UIWindow
                     AddItemToPunchingEquipment(item); break;
                 case TypeUpgarade.FrameGemStone:
                     AddItemToGem(item); break;
+                case TypeUpgarade.FrameUpgrageDevilFruit:
+                    AddItemToStoneDevil(item);
+                    break;
             }
 
             // Loại bỏ khỏi danh sách hiển thị
             RemoveItem(item);
-        
+
             // UIManager.Instance.Get<UIInfoMe>(WindowType.UI_MenuMe).UIInventory.RemoveItem(item);
         }
-
+        #endregion
+        #region RemoveItem
         /// <summary>
         /// Ẩn một item khỏi giao diện hiển thị khi người chơi đã chọn để nâng cấp.
         /// Tắt UI tương ứng nếu tìm thấy.
@@ -686,7 +718,8 @@ namespace UIScripts.UIWindow
                 }
             }
         }
-
+        #endregion
+        #region AddItemToSlot
         /// <summary>
         /// Bật lại hiển thị của một item trong UI (khi item được trả lại sau khi gỡ nâng cấp).
         /// Cập nhật lại thông tin số lượng.
@@ -735,7 +768,8 @@ namespace UIScripts.UIWindow
                 }
             }
         }
-
+        #endregion
+        #region
         /// <summary>
         /// Tạo UI hiển thị nâng cấp cho item và gán vào slot truyền vào.
         /// Đồng thời thêm vào danh sách gửi và xóa khỏi túi.
@@ -765,12 +799,12 @@ namespace UIScripts.UIWindow
             // Gửi sự kiện để cập nhật UI khác
             GameEvent.Instance.Trigger<Item>(ListEvent.RemoveItemInventory.ToString(), item);
         }
-
+        #endregion
         //add Item to MainSlot
 
 
 
-
+        #region CheckTypeItem
         /// <summary>
         /// Kiểm tra xem một item có hợp lệ để thêm vào danh sách nâng cấp không,
         /// dựa trên `_typeSend` và số lượng đã thêm.
@@ -805,32 +839,15 @@ namespace UIScripts.UIWindow
 
                 case 4:
                     // Gắn đá: chỉ nhận type 18
-                    return type == 18;
+                    return type is 19 or 21 or 22;
 
-                case 5:
-                    // Gắn nhiều đá (type 18 hoặc có typeBody), giới hạn 14
-                    return (type == 18 || typeBody != -1) && count < 14;
 
-                case 6:
-                    if (!isCH)
-                    {
-                        // Ghép đá nâng cấp: chỉ nhận item có level > 0 (FindLevelItem)
-                        if (typeBody != -1 && count < 3 && item.FindLevelItem() > 0)
-                            return true;
-
-                        if (type == 23 && count < 3)
-                            return true;
-                    }
-                    return false;
-
-                case 7:
-                    // Chỉ nhận 1 item có typeBody
-                    return typeBody != -1 && count < 1;
             }
 
             return false;
         }
-
+        #endregion
+        #region RemoveItemSlot
         /// <summary>
         /// Gỡ item khỏi slot nâng cấp, trả lại item vào UI inventory.
         /// Ẩn UI slot, xóa khỏi danh sách gửi.
@@ -850,6 +867,7 @@ namespace UIScripts.UIWindow
             slot.Item = new Item(); // Reset slot
             HideInfoUpgradeItem();  // Ẩn thông tin hiển thị
         }
+        #endregion
         /// <summary>
         /// Cập nhật lại UI tiền tệ: lượng khóa, lượng thường, yên.
         /// </summary>
@@ -890,7 +908,7 @@ namespace UIScripts.UIWindow
                     break;
             }
         }
-
+        #region Set
         /// <summary>
         /// Cài đặt dữ liệu khởi tạo cho giao diện nâng cấp.
         /// Bao gồm: kiểu nâng cấp, tên shop hiển thị, loại nâng cấp (_typeSend), và mô tả shop.
@@ -931,6 +949,7 @@ namespace UIScripts.UIWindow
             // Gọi khởi tạo item hiển thị
             Create();
         }
+        #endregion
         /// <summary>
         /// Thêm dòng mới sau mỗi dấu chấm kết thúc câu.
         /// Đồng thời thêm dấu gạch đầu dòng trước mỗi câu.
@@ -954,6 +973,7 @@ namespace UIScripts.UIWindow
 
             return sb.ToString();
         }
+        #region UpdateItem
         /// <summary>
         /// Cập nhật lại item đang được sử dụng để nâng cấp.
         /// Kiểm tra xem item có còn tồn tại trong inventory không, nếu không thì xóa.
@@ -1031,29 +1051,56 @@ namespace UIScripts.UIWindow
                     break;
 
                 case TypeUpgarade.FrameGemStone:
-                    var mainGem = UIManager.Instance._UIInventory._itemSlotList[_itemGemStone.Item._indexUI].Item;
-                    if (mainGem._itemId > 0)
-                        UpdateGem(mainGem);
-                    else
                     {
-                        _ListItemSend.Remove(_itemGemStone.Item);
-                        _listItemBaseUpgrade.Remove(_itemGemStone.ItemBase);
-                        _itemGemStone.ItemBase.gameObject.SetActive(false);
-                    }
+                        var mainGem = UIManager.Instance._UIInventory._itemSlotList[_itemGemStone.Item._indexUI].Item;
+                        if (mainGem._itemId > 0)
+                            UpdateGem(mainGem);
+                        else
+                        {
+                            _ListItemSend.Remove(_itemGemStone.Item);
+                            _listItemBaseUpgrade.Remove(_itemGemStone.ItemBase);
+                            _itemGemStone.ItemBase.gameObject.SetActive(false);
+                        }
 
-                    var gem = UIManager.Instance._UIInventory._itemSlotList[_GemStone.Item._indexUI].Item;
-                    if (gem._itemId > 0)
-                        UpdateGem(gem);
-                    else
+                        var gem = UIManager.Instance._UIInventory._itemSlotList[_GemStone.Item._indexUI].Item;
+                        if (gem._itemId > 0)
+                            UpdateGem(gem);
+                        else
+                        {
+                            _ListItemSend.Remove(_GemStone.Item);
+                            _listItemBaseUpgrade.Remove(_GemStone.ItemBase);
+                            _GemStone.ItemBase.gameObject.SetActive(false);
+                        }
+                    }
+                   
+                    break;
+                case TypeUpgarade.FrameUpgrageDevilFruit:
                     {
-                        _ListItemSend.Remove(_GemStone.Item);
-                        _listItemBaseUpgrade.Remove(_GemStone.ItemBase);
-                        _GemStone.ItemBase.gameObject.SetActive(false);
+                        var mainGem = UIManager.Instance._UIInventory._itemSlotList[_DevilFruit.Item._indexUI].Item;
+                        if (mainGem._itemId > 0)
+                            UpdateDevil(mainGem);
+                        else
+                        {
+                            _ListItemSend.Remove(_DevilFruit.Item);
+                            _listItemBaseUpgrade.Remove(_DevilFruit.ItemBase);
+                            _DevilFruit.ItemBase.gameObject.SetActive(false);
+                        }
+
+                        var gem = UIManager.Instance._UIInventory._itemSlotList[_StoneDevil.Item._indexUI].Item;
+                        if (gem._itemId > 0)
+                            UpdateDevil(gem);
+                        else
+                        {
+                            _ListItemSend.Remove(_StoneDevil.Item);
+                            _listItemBaseUpgrade.Remove(_StoneDevil.ItemBase);
+                            _StoneDevil.ItemBase.gameObject.SetActive(false);
+                        }
                     }
                     break;
             }
         }
-
+        #endregion
+        #region GhepDa
         //ghepda
         /// <summary>
         /// Gán item đá mới vào slot _StoneNew và khởi tạo lại UI tương ứng.
@@ -1157,7 +1204,8 @@ namespace UIScripts.UIWindow
                 _quantityStone.text = $"{item._quantity}/{_QuantityStone}";
             }
         }
-
+        #endregion
+        #region Nâng Cấp Trang Bị
         //Nâng Cấp Trang Bị
         /// <summary>
         /// So sánh chỉ số trước và sau khi nâng cấp, hiển thị lên UI hai cột trái/phải.
@@ -1287,9 +1335,9 @@ namespace UIScripts.UIWindow
             newItemUI._item = item;
             newItemUI.OnInit();
             var itemUpgrade = newItemUI.GetComponent<ItemUpgrade>();
-            if (item._template._type>=1 && item._template._type <=6)
+            if (item._template._type >= 1 && item._template._type <= 6)
             {
-               
+
                 itemUpgrade._textInfo.text = $"{item._quantity}";
                 itemUpgrade._textInfo.gameObject.SetActive(true);
             }
@@ -1297,7 +1345,7 @@ namespace UIScripts.UIWindow
             {
                 itemUpgrade._textInfo.gameObject.SetActive(false);
             }
-           
+
 
             newItemUI.gameObject.SetActive(true);
             _ListItemSend.Add(item);
@@ -1337,7 +1385,8 @@ namespace UIScripts.UIWindow
             Update(_luckyStone);
             Update(_ProtectionStone);
         }
-
+        #endregion
+        #region Đục lỗ trang bị
         /// <summary>
         /// Hiển thị thông tin chi phí và tỉ lệ thành công khi đục lỗ trang bị.
         /// </summary>
@@ -1408,7 +1457,8 @@ namespace UIScripts.UIWindow
                 HideInfoPuching(); // Có thể ẩn hoặc cập nhật lại thông tin nếu cần
             }
         }
-
+        #endregion
+        #region Khảm Ngọc
         /// <summary>
         /// Gán item vào slot khảm ngọc.
         /// Nếu là ngọc (typeBody = -1) → gán vào `_GemStone`, còn lại là trang bị → gán vào `_itemGemStone`.
@@ -1509,7 +1559,120 @@ namespace UIScripts.UIWindow
                 }
             }
         }
+        #endregion
+        #region Nâng cấp Trái Ác Quỷ
+        public void AddItemToStoneDevil(Item item)
+        {
+            ItemBase newItemUI = null;
 
+            switch (item._template._type)
+            {
+                case 21 or 22: // Đây là viên ngọc
+                    if (_StoneDevil.ItemBase.gameObject.activeInHierarchy &&
+                        _StoneDevil.Item._indexUI != item._indexUI)
+                    {
+                        _ListItemSend.Remove(_StoneDevil.Item);
+                        _listItemBaseUpgrade.Remove(_StoneDevil.ItemBase);
+                        AddItemToSlot(_StoneDevil.Item);
+                    }
+
+                    newItemUI = _StoneDevil.ItemBase;
+                    _StoneDevil.Item = item;
+                    break;
+
+                default: // Đây là trang bị để khảm
+                    if (_DevilFruit.ItemBase.gameObject.activeInHierarchy &&
+                        _DevilFruit.Item._indexUI != item._indexUI)
+                    {
+                        if (_StoneDevil.ItemBase.gameObject.activeInHierarchy &&
+                       _StoneDevil.Item._indexUI != item._indexUI)
+                        {
+                            _ListItemSend.Remove(_StoneDevil.Item);
+                            _listItemBaseUpgrade.Remove(_StoneDevil.ItemBase);
+                            AddItemToSlot(_StoneDevil.Item);
+                        }
+
+                        newItemUI = _StoneDevil.ItemBase;
+                        _StoneDevil.Item = item;
+                       /* _ListItemSend.Remove(_DevilFruit.Item);
+                        _listItemBaseUpgrade.Remove(_DevilFruit.ItemBase);
+                        AddItemToSlot(_DevilFruit.Item);*/
+                    }
+                    else
+                    {
+                        SetPerCentDevil(item.FindPercent());
+                        newItemUI = _DevilFruit.ItemBase;
+                        _DevilFruit.Item = item;
+                    }
+                   
+                    break;
+            }
+           
+            newItemUI._item = item;
+            newItemUI.OnInit();
+
+            var itemUpgrade = newItemUI.GetComponent<ItemUpgrade>();
+            itemUpgrade._textInfo.text = $"{item._quantity}";
+            itemUpgrade._textInfo.gameObject.SetActive(true);
+
+            newItemUI.gameObject.SetActive(true);
+            _ListItemSend.Add(item);
+            _listItemBaseUpgrade.Add(newItemUI);
+        }
+
+        private void SetPerCentDevil(int per)
+        {
+            _sliderDevil.maxValue = 100;
+            _sliderDevil.value = per;
+            _percentDevil.text = $"{per} %";
+        }
+        public void UpdateDevil(Item item)
+        {
+            // Trang bị khảm
+            if (item._indexUI == _DevilFruit.Item._indexUI)
+            {
+                if (_DevilFruit.Item._itemId != item._itemId)
+                {
+                    _ListItemSend.Remove(item);
+                    _listItemBaseUpgrade.Remove(_DevilFruit.ItemBase);
+                    _DevilFruit.ItemBase.gameObject.SetActive(false);
+                   
+                }
+                else
+                {
+                    _ListItemSend.Remove(_DevilFruit.Item);
+                    _DevilFruit.Item = item;
+                    _DevilFruit.ItemBase._item = item;
+                    _ListItemSend.Add(item);
+
+                    var itemUpgrade = _DevilFruit.ItemBase.GetComponent<ItemUpgrade>();
+                    itemUpgrade._textInfo.text = $"{item._quantity}";
+                    SetPerCentDevil(item.FindPercent());
+                }
+            }
+
+            // Viên ngọc
+            if (item._indexUI == _StoneDevil.Item._indexUI)
+            {
+                if (_StoneDevil.Item._itemId != item._itemId)
+                {
+                    _ListItemSend.Remove(item);
+                    _listItemBaseUpgrade.Remove(_StoneDevil.ItemBase);
+                    _StoneDevil.ItemBase.gameObject.SetActive(false);
+                }
+                else
+                {
+                    _ListItemSend.Remove(_StoneDevil.Item);
+                    _StoneDevil.Item = item;
+                    _StoneDevil.ItemBase._item = item;
+                    _ListItemSend.Add(item);
+
+                    var itemUpgrade = _StoneDevil.ItemBase.GetComponent<ItemUpgrade>();
+                    itemUpgrade._textInfo.text = $"{item._quantity}";
+                }
+            }
+        }
+        #endregion
         /// <summary>
         /// Ẩn giao diện nâng cấp, reset toàn bộ dữ liệu liên quan.
         /// Bao gồm: 
@@ -1644,8 +1807,13 @@ namespace UIScripts.UIWindow
         {
 
         }
-        
 
+        public override void Init()
+        {
+            base.Init();
+            _sliderDevil.maxValue = 0;
+            _percentDevil.text=string.Empty;
+        }
     }
 }
 

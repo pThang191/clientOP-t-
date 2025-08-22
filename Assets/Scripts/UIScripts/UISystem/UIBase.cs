@@ -30,7 +30,7 @@ namespace UIScripts.SystemUI
         UI_Noti, UI_Shop, UI_PlayerDie, UI_Friend,
         UI_Mission, UI_Area, UI_Option, UI_MenuMe,UI_Clan,
         UI_InfoOther,UI_Pet,UI_TailedBeast, UI_TradeItem, UI_VFX,UI_WorldChat,
-        UI_Gift,UI_Rankking,UI_SelectOther
+        UI_Gift,UI_Rankking,UI_SelectOther, UI_AuctionHouse
     }
 
     /// <summary>

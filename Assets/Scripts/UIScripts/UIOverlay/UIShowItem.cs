@@ -412,12 +412,10 @@ namespace UIScripts.UIOverlay
         /// </summary>
         /// <param name="element">ID hệ (1: Hỏa, 2: Thủy, 3: Phong).</param>
         /// <returns>Chuỗi tên hệ đã được bọc màu.</returns>
-        string GetElementNameColored(int element) => element switch
+        string GetGender(int element) => element switch
         {
-            1 => "<color=#FF5500>Hỏa</color>",
-            2 => "<color=#3399FF>Thủy</color>",
-            3 => "<color=#00FFCC>Phong</color>",
-            _ => "Không có hệ"
+            1 => $"<color={ReadColor.Blue}>Nam</color>",
+            0 => $"<color={ReadColor.Orange}>Nữ</color>",                    
         };
 
         /// <summary>
@@ -450,6 +448,10 @@ namespace UIScripts.UIOverlay
             var sb = _sb;
             int level = item.FindLevelItem();
             sb.AppendLine($"  {ColorWrap(item._template._name + (level > 0 ? $" +{level}" : ""), ReadColor.Red)}");
+            if (item._template._gender != 3)
+            {
+                sb.AppendLine($"Trang bị: {ColorWrap(GetGender(item._template._gender), ReadColor.Pink)}");
+            }           
             sb.AppendLine($"Mô Tả: {ColorWrap(item._template._description, ReadColor.Black)}");
 
             string levelColor = GameData.Instance._DataMain._level < item._template._level
@@ -462,9 +464,8 @@ namespace UIScripts.UIOverlay
                 sb.AppendLine("Thuộc Tính:");
                 foreach (var option in item._itemOption)
                 {
-                    if (option?._optionTemplate == null || option._optionTemplate.id == 8 || option._optionTemplate.id == 22) continue;
-
-                    // Nếu là thuộc tính "đục lỗ"
+                    if (option?._optionTemplate == null || option._optionTemplate.id is 8  or 29 or 22) continue;
+                  
                     if (option._optionTemplate.id == 9)
                     {
                         puchingEff.SetActive(true);

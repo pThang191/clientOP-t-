@@ -48,7 +48,9 @@ namespace UIScripts.UIWindow
             _lock.onClick.AddListener(() =>
             {
                 GameServer.gI().TradeItem(5, 0);
-                _isLock=true;
+                TextMeshProUGUI textMeshProUGUI1 = _lock.GetComponentInChildren<TextMeshProUGUI>();
+                textMeshProUGUI1.text = "Đã Khóa";
+                _isLock =true;
                 _lock.interactable=false;
                 _Edit.onClick.RemoveAllListeners();
                 TextMeshProUGUI textMeshProUGUI=_Edit.GetComponentInChildren<TextMeshProUGUI>();
@@ -59,6 +61,8 @@ namespace UIScripts.UIWindow
 
             TextMeshProUGUI textMeshProUGUI = _Edit.GetComponentInChildren<TextMeshProUGUI>();
             textMeshProUGUI.text = "Hủy";
+            TextMeshProUGUI textMeshProUGUI1 = _lock.GetComponentInChildren<TextMeshProUGUI>();
+            textMeshProUGUI1.text = "Khóa";
             _Edit.onClick.AddListener(() => {
                 GameServer.gI().TradeItem(3, 0);
             });
