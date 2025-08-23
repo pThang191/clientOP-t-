@@ -1,0 +1,62 @@
+16.png
+size:296,172
+filter:Linear,Linear
+pma:true
+scale:0.5
+Layer 1
+bounds:205,89,36,50
+rotate:90
+Layer 1 copy
+bounds:179,28,36,50
+Layer 1 copy 2
+bounds:151,82,38,50
+rotate:90
+Layer 1 copy 3
+bounds:190,129,36,50
+rotate:90
+Layer 2
+bounds:4,5,73,17
+Layer 3
+bounds:244,138,44,27
+Layer 4
+bounds:219,29,23,16
+Leg_L
+bounds:280,73,8,18
+Leg_R
+bounds:280,51,8,18
+ao_back
+bounds:4,82,83,79
+rotate:90
+arm)L2
+bounds:202,12,45,12
+arm_R
+bounds:274,17,30,14
+rotate:90
+arm_l
+bounds:251,4,19,24
+body
+bounds:118,28,57,50
+daonho
+bounds:143,7,55,17
+daonhofx
+bounds:81,5,58,17
+dui_R
+bounds:251,32,19,26
+dui_l
+bounds:251,62,23,25
+rotate:90
+fx1
+bounds:4,26,110,52
+fx2
+bounds:87,124,99,41
+go
+bounds:219,70,15,25
+rotate:90
+hip
+bounds:87,82,60,38
+shoe_L
+bounds:259,95,30,17
+shoe_R
+bounds:259,116,31,18
+shoe_R2
+bounds:219,49,22,17

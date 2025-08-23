@@ -3,6 +3,7 @@ using System.Collections;
 using Sirenix.OdinInspector;
 using UIScripts.SystemUI;
 using DG.Tweening;
+using Unity.VisualScripting;
 
 namespace CharacterScript.Player
 {
@@ -46,7 +47,7 @@ namespace CharacterScript.Player
         /// <summary>
         /// Vị trí khi nhảy, dùng để ghi lại toạ độ lần cuối trước khi rời mặt đất.
         /// </summary>
-        public Vector3 jumpPosition = Vector2.zero;
+        public Vector3 jumpPosition = Vector3.zero;
 
         private InputController _inputController => InputController.Instance;
 
@@ -244,7 +245,37 @@ namespace CharacterScript.Player
         /// </summary>
         public void Update()
         {
-           
+            if (currentGround != null && _inputController.GetMove() == 5)
+            {
+                if (isJumping)              
+                {
+                   
+                    if (jumpCount < 1)
+                    {
+                       
+                        if (Input.GetKeyDown(KeyCode.Space))
+                        {
+                            isDoubleJumping = true;
+                            _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerDoubleJump);
+
+                            if (_inputController.GetMove() == 1 || _inputController.GetMove() == 2)
+                                HandleDirection(_inputController.GetMove() == 1 ? -1 : 1);
+
+                            rb.linearVelocity = Vector2.zero;
+                            rb.AddForce(Vector2.up * (jumpForce / 1.2f), ForceMode2D.Impulse);
+
+                            isJumping = true;
+                            rb.bodyType = RigidbodyType2D.Dynamic;
+                            rb.gravityScale = 3;
+
+                            float x = _parentAnimation.transform.localScale.x >= 0 ? 1f : -1f;
+                            GameServer.gI().OnSendCharMove(10, transform.position, (short)x);
+
+                            jumpCount++; 
+                        }
+                    }
+                }
+            }
         }
 
 
@@ -278,28 +309,18 @@ namespace CharacterScript.Player
                 {
                     case 3: // Lên trên
                         if (!IsGroundedUp()) return;
+
                         break;
 
                     case 4: // Xuống dưới
                         if (Ground is not null && Ground.CompareTag("GroundB")) return;
 
-                        if (Ground is not null && Ground.CompareTag("GroundC"))
-                        {
-                            if (!IsGroundedDown())
-                            {
-                                isJumping = false;
-                                rb.linearVelocity = Vector2.zero;
-                                rb.gravityScale = 3;
-                                if (currentGround.CompareTag("GroundC"))
-                                    isFall = true;
-                            }
-                        }
-
                         if (!IsGroundedDown()) return;
+
                         break;
 
                     case 1: // Trái
-                        if (currentGround.CompareTag("GroundA") || currentGround.CompareTag("GroundC"))
+                        if (currentGround is not null && currentGround.CompareTag("GroundA") || currentGround.CompareTag("GroundC"))
                         {
                             if (!IsGroundedLeft()) return;
                         }
@@ -307,11 +328,15 @@ namespace CharacterScript.Player
 
                     case 8 or 10: // Diagonal trái lên / phải lên
                         if (currentGround.CompareTag("GroundB")) return;
-                        if (!IsGroundedLeft() || !IsGroundedDown() || !IsGroundedUp()) return;
+                        if (currentGround is not null && currentGround.CompareTag("GroundA"))
+                        {
+                            if (!IsGroundedLeft() || !IsGroundedDown() || !IsGroundedUp()) return;
+                        }
+
                         break;
 
                     case 2: // Phải
-                        if (currentGround.CompareTag("GroundA") || currentGround.CompareTag("GroundC"))
+                        if (currentGround is not null && currentGround.CompareTag("GroundA") || currentGround.CompareTag("GroundC"))
                         {
                             if (!IsGroundedRight()) return;
                         }
@@ -319,7 +344,10 @@ namespace CharacterScript.Player
 
                     case 7 or 9: // Diagonal phải xuống / trái xuống
                         if (currentGround.CompareTag("GroundB")) return;
-                        if (!IsGroundedRight() || !IsGroundedDown() || !IsGroundedUp()) return;
+                        if (currentGround is not null && currentGround.CompareTag("GroundA"))
+                        {
+                            if (!IsGroundedRight() || !IsGroundedDown() || !IsGroundedUp()) return;
+                        }
                         break;
                 }
             }
@@ -403,7 +431,7 @@ namespace CharacterScript.Player
                 jumpCount = 0;
             }
         }
-
+        
 
         /// <summary>
         /// Được gọi khi collider dạng Trigger của nhân vật chạm vào một đối tượng khác.
@@ -420,7 +448,7 @@ namespace CharacterScript.Player
 
                 // Kiểm tra đang đứng trên GroundB hoặc GroundC thì mới xử lý
                 if (currentGround != null &&
-                    (currentGround.CompareTag("GroundB") || currentGround.CompareTag("GroundC")))
+                    (currentGround.CompareTag("GroundB") /*|| currentGround.CompareTag("GroundC")*/))
                 {
                     Debug.Log("vaoaa");
 
@@ -444,7 +472,7 @@ namespace CharacterScript.Player
             }
 
             // ===== Xử lý khi va vào GroundC (cầu thang / đường đi chéo) =====
-            if (collision.gameObject.CompareTag("GroundC") && !isJumping)
+           /* if (collision.gameObject.CompareTag("GroundC") && !isJumping)
             {
                 if (currentGround != null &&
                     (currentGround.CompareTag("GroundA") || currentGround.CompareTag("GroundB") || currentGround.CompareTag("GroundC")))
@@ -479,7 +507,7 @@ namespace CharacterScript.Player
 
                 // Reset số lần nhảy
                 jumpCount = 0;
-            }
+            }*/
         }
 
         /// <summary>
@@ -554,11 +582,9 @@ namespace CharacterScript.Player
         {
             // Nếu đang nhảy
             if (isJumping)
-            {
-                // Nếu có vị trí cần dừng nhảy (jumpPosition khác vô cực)
+            {             
                 if (jumpPosition != Vector3.positiveInfinity)
-                {
-                    // Nếu đang rơi xuống
+                {                   
                     if (rb.linearVelocityY < 0)
                     {
                         float currentY = RoundToStep(transform.position.y, 0.3f);
@@ -593,7 +619,7 @@ namespace CharacterScript.Player
                 if (!isJumping)
                 {
                     jumpPosition = currentGround.CompareTag("GroundB")
-                        ? Vector3.positiveInfinity
+                        ? new Vector3(-1000, -1000, -1000)
                         : transform.position;
 
                     _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerJump);
@@ -615,10 +641,9 @@ namespace CharacterScript.Player
                 }
                 else
                 {
-                    // Nếu chưa dùng nhảy đôi
+                    
                     if (jumpCount < 1)
-                    {
-                        // Chỉ nhảy đôi nếu nhấn đúng phím Space (tránh spam từ move input)
+                    {                      
                         if (Input.GetKeyDown(KeyCode.Space))
                         {
                             isDoubleJumping = true;
@@ -635,7 +660,7 @@ namespace CharacterScript.Player
                             rb.gravityScale = 3;
 
                             float x = _parentAnimation.transform.localScale.x >= 0 ? 1f : -1f;
-                            GameServer.gI().OnSendCharMove(5, transform.position, (short)x);
+                            GameServer.gI().OnSendCharMove(10, transform.position, (short)x);
 
                             jumpCount++; // Chỉ cho nhảy đôi 1 lần
                         }
@@ -769,6 +794,7 @@ namespace CharacterScript.Player
             if (!isJumping)
             {
                 Vector2 movement = direction * moveSpeed;
+
                 if (!isFall)
                 {
                     rb.MovePosition(rb.position + movement * Time.fixedDeltaTime);
@@ -795,7 +821,7 @@ namespace CharacterScript.Player
             }
             else
             {
-                if (_inputController.GetMove() == 1 || _inputController.GetMove() == 2)
+                if (_inputController.GetMove() is 1 or 2 or 7 or 8)
                 {
                     MoveHo(moveX);
                     
@@ -918,7 +944,6 @@ namespace CharacterScript.Player
 
         public bool IsGroundedUp()
         {
-
             Vector2 checkPos = (Vector2)col.bounds.center + Vector2.up * 0.3f;
             Collider2D hit = Physics2D.OverlapPoint(checkPos, groundLayer);
             return hit != null && (hit.CompareTag("GroundA") || hit.CompareTag("GroundC"));
