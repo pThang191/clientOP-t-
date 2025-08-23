@@ -1,0 +1,50 @@
+mob15 sham.png
+size:224,172
+filter:Linear,Linear
+pma:true
+scale:0.5
+Layer 1
+bounds:164,130,37,49
+rotate:90
+Layer 10
+bounds:185,39,28,19
+Layer 5
+bounds:108,58,28,14
+Layer 6
+bounds:108,138,36,29
+Layer 7
+bounds:161,99,27,36
+rotate:90
+Layer 8
+bounds:164,39,17,34
+Layer 9
+bounds:188,62,32,26
+arm_L
+bounds:164,5,30,25
+rotate:90
+arm_R
+bounds:129,98,28,36
+daonho
+bounds:129,77,55,17
+daonhofx
+bounds:108,76,58,17
+rotate:90
+deadface
+bounds:60,114,53,44
+rotate:90
+fx1
+bounds:4,57,110,52
+rotate:90
+fx2
+bounds:4,12,99,41
+hand_L
+bounds:140,57,20,16
+hand_L2
+bounds:193,4,17,31
+hand_R
+bounds:201,92,19,34
+head
+bounds:60,57,53,44
+rotate:90
+head_hit
+bounds:107,10,53,43
