@@ -1,0 +1,53 @@
+mob21.png
+size:180,172
+filter:Linear,Linear
+pma:true
+scale:0.5
+Layer 1
+bounds:4,148,84,20
+Layer 2
+bounds:96,97,44,18
+Layer 3
+bounds:88,54,35,29
+rotate:90
+Layer 41
+bounds:122,37,18,23
+Layer 41 copy 2
+bounds:88,37,30,13
+Leg_L
+bounds:85,4,25,29
+Leg_R
+bounds:144,35,16,33
+Leg_R2
+bounds:4,7,24,33
+rotate:90
+arm_L
+bounds:159,6,16,25
+arm_R
+bounds:138,6,17,25
+body
+bounds:55,93,37,51
+body2
+bounds:4,93,47,51
+dui_R
+bounds:114,4,20,29
+dui_l
+bounds:144,72,17,32
+rotate:90
+hand_L
+bounds:46,6,30,35
+rotate:90
+hand_R
+bounds:144,93,22,32
+rotate:90
+head
+bounds:46,40,38,49
+head2
+bounds:138,119,38,49
+head2 copy
+bounds:96,119,38,49
+headdead
+bounds:4,35,38,54
+hip
+bounds:121,64,29,19
+rotate:90

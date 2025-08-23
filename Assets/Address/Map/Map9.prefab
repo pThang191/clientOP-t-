@@ -1088,6 +1088,8 @@ GameObject:
   - component: {fileID: 1593196723690480076}
   - component: {fileID: 2278962886368186494}
   - component: {fileID: 5004341650154211860}
+  - component: {fileID: 4178111754098709133}
+  - component: {fileID: 8065044538035134258}
   m_Layer: 0
   m_Name: cay 1
   m_TagString: Untagged
@@ -1180,6 +1182,66 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   LayerIndex: 180
+--- !u!114 &4178111754098709133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1447341817150197945}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 677214e29cf632c4fb5a4c0e939ba3bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fadedAlpha: 0.6
+  normalAlpha: 1
+--- !u!61 &8065044538035134258
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1447341817150197945}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 1.2082472}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 5.36, y: 6.84}
+    newSize: {x: 5.36, y: 6.84}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 5.36, y: 4.423506}
+  m_EdgeRadius: 0
 --- !u!1 &1737399370357337509
 GameObject:
   m_ObjectHideFlags: 0
@@ -5034,6 +5096,8 @@ GameObject:
   - component: {fileID: 7540750695276964813}
   - component: {fileID: 8759855641014731865}
   - component: {fileID: 6255670283881394196}
+  - component: {fileID: 1256733285976866511}
+  - component: {fileID: 3556780075772380407}
   m_Layer: 0
   m_Name: khom cay nho 1
   m_TagString: Untagged
@@ -5124,6 +5188,66 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   LayerIndex: 100
+--- !u!61 &1256733285976866511
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5037269586032385365}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1.88, y: 2.76}
+    newSize: {x: 1.88, y: 2.76}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.88, y: 2.76}
+  m_EdgeRadius: 0
+--- !u!114 &3556780075772380407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5037269586032385365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 677214e29cf632c4fb5a4c0e939ba3bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fadedAlpha: 0.6
+  normalAlpha: 1
 --- !u!1 &5148473329237139333
 GameObject:
   m_ObjectHideFlags: 0
@@ -6300,6 +6424,7 @@ GameObject:
   - component: {fileID: 5666774373125148322}
   - component: {fileID: 1994886398324079430}
   - component: {fileID: 6846624701968427984}
+  - component: {fileID: 8674241848212400303}
   m_Layer: 6
   m_Name: GameObject (3)
   m_TagString: GroundD
@@ -6694,6 +6819,58 @@ PolygonCollider2D:
       - {x: 9.756774, y: -2.3612401}
       - {x: 9.486817, y: -0.5427838}
   m_UseDelaunayMesh: 0
+--- !u!60 &8674241848212400303
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6489698067014522517}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 12.000607, y: -5.8476067}
+      - {x: 11.187885, y: -6.123583}
+      - {x: 11.585739, y: -6.584524}
+      - {x: 12.726727, y: -6.6536922}
+      - {x: 13.089997, y: -6.0544147}
+  m_UseDelaunayMesh: 0
 --- !u!1 &6609572379797227519
 GameObject:
   m_ObjectHideFlags: 0
@@ -6893,6 +7070,8 @@ GameObject:
   - component: {fileID: 3533224286742382107}
   - component: {fileID: 6470936242739683308}
   - component: {fileID: 362811997352565234}
+  - component: {fileID: 1261395395052037922}
+  - component: {fileID: 6356801877787793985}
   m_Layer: 0
   m_Name: cay 2
   m_TagString: Untagged
@@ -6984,6 +7163,66 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   LayerIndex: 180
+--- !u!114 &1261395395052037922
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7177673907797316046}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 677214e29cf632c4fb5a4c0e939ba3bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fadedAlpha: 0.6
+  normalAlpha: 1
+--- !u!61 &6356801877787793985
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7177673907797316046}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.010797024, y: 1.2548172}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 5.36, y: 6.96}
+    newSize: {x: 5.36, y: 6.96}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 4.9065313, y: 4.4503655}
+  m_EdgeRadius: 0
 --- !u!1 &7280356642595557244
 GameObject:
   m_ObjectHideFlags: 0
@@ -8197,6 +8436,8 @@ GameObject:
   - component: {fileID: 932670917440925747}
   - component: {fileID: 7829897999374502809}
   - component: {fileID: 8082040760501939614}
+  - component: {fileID: 6343938604483786395}
+  - component: {fileID: 6384976132949178546}
   m_Layer: 0
   m_Name: cay 4
   m_TagString: Untagged
@@ -8286,7 +8527,67 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c709aadfa68f824c84f80707d0614c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  LayerIndex: 0
+  LayerIndex: 100
+--- !u!61 &6343938604483786395
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8273973398165019617}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.044116974, y: 0.89999676}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 5.36, y: 6.96}
+    newSize: {x: 5.36, y: 6.96}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 3.8953018, y: 4.2776585}
+  m_EdgeRadius: 0
+--- !u!114 &6384976132949178546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8273973398165019617}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 677214e29cf632c4fb5a4c0e939ba3bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fadedAlpha: 0.6
+  normalAlpha: 1
 --- !u!1 &8319535023520672424
 GameObject:
   m_ObjectHideFlags: 0

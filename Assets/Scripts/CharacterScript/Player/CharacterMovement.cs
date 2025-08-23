@@ -590,15 +590,13 @@ namespace CharacterScript.Player
                         float currentY = RoundToStep(transform.position.y, 0.3f);
                         float targetY = RoundToStep(jumpPosition.y, 0.3f);
 
-                        // Khi đã đến đúng vị trí cần dừng nhảy
+                       
                         if (currentY == targetY)
                         {
                             rb.gravityScale = 0;
                             isJumping = false;
                             isDoubleJumping = false;
-                            rb.linearVelocity = Vector2.zero;
-
-                            // Gắn cứng vị trí y
+                            rb.linearVelocity = Vector2.zero;                         
                             transform.position = new Vector3(transform.position.x, jumpPosition.y, transform.position.z);
                             jumpPosition = new Vector3(-1000, -1000, -1000); // Reset lại
                             jumpCount = 0;
@@ -607,7 +605,7 @@ namespace CharacterScript.Player
                 }
                 else
                 {
-                    // Nếu chưa có jumpPosition cụ thể thì cho nhảy tự do
+                  
                     rb.bodyType = RigidbodyType2D.Dynamic;
                     rb.gravityScale = 3;
                 }
