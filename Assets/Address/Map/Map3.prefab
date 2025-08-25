@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4687663241874298566}
   - component: {fileID: 8237549123153791421}
+  - component: {fileID: 1685962690336160049}
   m_Layer: 0
   m_Name: clould6
   m_TagString: Untagged
@@ -26,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 578022404436947884}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -5.62, y: -1.16, z: 0}
+  m_LocalPosition: {x: 20.71, y: -1.16, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -87,6 +88,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1685962690336160049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 578022404436947884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfde8a1cf1237ad49bfb02278dfc2947, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  start: {x: -19.45, y: 4, z: 0}
+  end: {x: 20.71, y: 4, z: 0}
+  time: 70
 --- !u!1 &833148721579863438
 GameObject:
   m_ObjectHideFlags: 0
@@ -358,6 +374,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1508307794984606194}
   - component: {fileID: 2635447712780160677}
+  - component: {fileID: 1426304316398384410}
   m_Layer: 0
   m_Name: clould4
   m_TagString: Untagged
@@ -374,7 +391,7 @@ Transform:
   m_GameObject: {fileID: 1428040420999418357}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -13.5, y: -2.91, z: 0}
+  m_LocalPosition: {x: 21.95, y: -3.57, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -435,6 +452,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1426304316398384410
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1428040420999418357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfde8a1cf1237ad49bfb02278dfc2947, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  start: {x: -20.21, y: 1, z: 0}
+  end: {x: 21.95, y: 1, z: 0}
+  time: 70
 --- !u!1 &1984643116952774723
 GameObject:
   m_ObjectHideFlags: 0
@@ -720,6 +752,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3740318893733969225}
   - component: {fileID: 6470576258062076588}
+  - component: {fileID: 8615045564408983382}
   m_Layer: 0
   m_Name: clould5
   m_TagString: Untagged
@@ -736,7 +769,7 @@ Transform:
   m_GameObject: {fileID: 2936843240527368893}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -4.97, y: -4.07, z: 0}
+  m_LocalPosition: {x: 22.96, y: -4.07, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -797,6 +830,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &8615045564408983382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2936843240527368893}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfde8a1cf1237ad49bfb02278dfc2947, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  start: {x: -22.78, y: 2, z: 0}
+  end: {x: 22.96, y: 2, z: 0}
+  time: 70
 --- !u!1 &4118285774026208508
 GameObject:
   m_ObjectHideFlags: 0
@@ -1065,6 +1113,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7520252810740106945}
   - component: {fileID: 7069037732332880782}
+  - component: {fileID: 6868337054424786122}
   m_Layer: 0
   m_Name: clould7
   m_TagString: Untagged
@@ -1081,7 +1130,7 @@ Transform:
   m_GameObject: {fileID: 6317715290860408896}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 10.92, y: -1.61, z: 0}
+  m_LocalPosition: {x: 19.52, y: -1.61, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1142,6 +1191,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &6868337054424786122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6317715290860408896}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfde8a1cf1237ad49bfb02278dfc2947, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  start: {x: -19.05, y: 4, z: 0}
+  end: {x: 19.52, y: 4, z: 0}
+  time: 70
 --- !u!1 &7926324660340985655
 GameObject:
   m_ObjectHideFlags: 0
@@ -1152,6 +1216,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7334359264781459021}
   - component: {fileID: 8807678298540466808}
+  - component: {fileID: 7623244143462424548}
   m_Layer: 0
   m_Name: clould2
   m_TagString: Untagged
@@ -1168,7 +1233,7 @@ Transform:
   m_GameObject: {fileID: 7926324660340985655}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.49, y: -2.26, z: 0}
+  m_LocalPosition: {x: 21.58, y: -3.16, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1229,6 +1294,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &7623244143462424548
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7926324660340985655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfde8a1cf1237ad49bfb02278dfc2947, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  start: {x: -21.67, y: 4.26, z: 0}
+  end: {x: 21.58, y: 4, z: 0}
+  time: 70
 --- !u!1 &8520831058920379545
 GameObject:
   m_ObjectHideFlags: 0
@@ -1326,6 +1406,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1658275869555964324}
   - component: {fileID: 6738899708394529351}
+  - component: {fileID: 7350788593718217238}
   m_Layer: 0
   m_Name: clould3
   m_TagString: Untagged
@@ -1342,7 +1423,7 @@ Transform:
   m_GameObject: {fileID: 8792968561088715242}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 14.28, y: -3.68, z: 0}
+  m_LocalPosition: {x: 20.66, y: -3.68, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1403,6 +1484,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &7350788593718217238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8792968561088715242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfde8a1cf1237ad49bfb02278dfc2947, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  start: {x: -19.58, y: 2, z: 0}
+  end: {x: 20.66, y: 2, z: 0}
+  time: 70
 --- !u!1 &8915148924951290934
 GameObject:
   m_ObjectHideFlags: 0

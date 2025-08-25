@@ -5,12 +5,6 @@ TextureImporter:
   - first:
       213: 1115216338975054472
     second: anh sang cua so 3_0
-  - first:
-      213: -1540316494462789609
-    second: anh sang cua so 3_1
-  - first:
-      213: 8331896064686681168
-    second: anh sang cua so 3_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -93,12 +87,12 @@ TextureImporter:
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 29
     textureCompression: 1
-    compressionQuality: 50
+    compressionQuality: 100
     crunchedCompression: 0
     allowsAlphaSplitting: 0
-    overridden: 0
+    overridden: 1
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
@@ -109,10 +103,10 @@ TextureImporter:
       name: anh sang cua so 3_0
       rect:
         serializedVersion: 2
-        x: 10
-        y: 0
-        width: 1380
-        height: 374
+        x: 208
+        y: 51
+        width: 985
+        height: 270
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -123,50 +117,6 @@ TextureImporter:
       bones: []
       spriteID: 88ad1540a5b0a7f00800000000000000
       internalID: 1115216338975054472
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: anh sang cua so 3_1
-      rect:
-        serializedVersion: 2
-        x: 1329
-        y: 82
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 718ded92f42bf9ae0800000000000000
-      internalID: -1540316494462789609
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: anh sang cua so 3_2
-      rect:
-        serializedVersion: 2
-        x: 1330
-        y: 89
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 05cef199357d0a370800000000000000
-      internalID: 8331896064686681168
       vertices: []
       indices: 
       edges: []
@@ -186,8 +136,6 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       anh sang cua so 3_0: 1115216338975054472
-      anh sang cua so 3_1: -1540316494462789609
-      anh sang cua so 3_2: 8331896064686681168
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

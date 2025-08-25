@@ -2025,8 +2025,7 @@ public partial class GameServer
                 int indexquai = message.readSByte();//indexquai
                 bool iscrit = message.readBool();//chimang          
                 long damage = message.readInt();// damage   int            
-                long hp = message.readInt();//hpcon  int
-                MainLog.LogError($"Nhận quái Index: ", $"{indexquai}____{damage}", ReadColor.Yellow);
+                long hp = message.readInt();//hpcon  int             
                 EnemyTakeDamage enemyTakeDamage = new EnemyTakeDamage()
                 {
                     _index = indexquai,
@@ -2335,8 +2334,7 @@ public partial class GameServer
         try
         {
             short num32 = message.readShort();//id
-            int num33 = message.readInt();//time
-            Debug.Log("hp" + num32 + "____" + num33);
+            int num33 = message.readInt();//time          
             _gameEvent.Trigger<int, int>(ListEvent.SetItemTIme.ToString(), num32, num33);
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
@@ -2380,8 +2378,7 @@ public partial class GameServer
         {
             int type2 = message.readSByte();
             int type1 = message.readSByte();
-            int itemSaleIndex = message.readShort();
-            Debug.Log("vvvvv" + itemSaleIndex + "____" + type1 + "___" + type2);
+            int itemSaleIndex = message.readShort();           
             string itemSaleInfo = message.readUTF();
             UIConfirm uIConfirm = _Uimanager.Get<UIConfirm>(WindowType.UI_Confirm);
             if (uIConfirm != null)

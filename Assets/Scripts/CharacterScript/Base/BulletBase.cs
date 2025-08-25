@@ -92,33 +92,25 @@ namespace CharacterScript.Base {
         /// </remarks>
         public virtual void UpdateBullet(float deltaTime)
         {
-            if (!IsActive) return;
-
-            // Nếu mục tiêu còn sống, cập nhật hướng bay "homing"
+            if (!IsActive) return;          
             if (Target != null && Target.gameObject.activeInHierarchy)
             {
                 Vector3 vector3 = new Vector3(Target.transform.position.x, Target.transform.position.y + 0.5f, Target.transform.position.z);
                 Vector3 targetDir = (vector3 - transform.position).normalized;
 
-                Direction = Vector3.Lerp(Direction, targetDir, 0.2f); // làm mượt hướng bay
+                Direction = Vector3.Lerp(Direction, targetDir, 0.2f); 
                 float angle = Mathf.Atan2(Direction.y, Direction.x) * Mathf.Rad2Deg;
-                transform.rotation = Quaternion.Euler(new Vector3(0, 0, angle)); // quay đạn theo hướng
+                transform.rotation = Quaternion.Euler(new Vector3(0, 0, angle)); 
             }
-
-            // Di chuyển đạn
+           
             transform.position += Direction * Speed * deltaTime;
-
-            // Tăng thời gian tồn tại
-            _timer += deltaTime;
-
-            // Hết thời gian sống
+          
+            _timer += deltaTime;          
             if (_timer >= LifeTime)
             {
                 Deactivate();
                 return;
-            }
-
-            // Kiểm tra va chạm với mục tiêu
+            }        
             CheckHitTarget();
         }
 

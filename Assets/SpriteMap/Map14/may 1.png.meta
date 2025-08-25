@@ -17,6 +17,9 @@ TextureImporter:
   - first:
       213: -5361789583533748272
     second: may 1_4
+  - first:
+      213: -7779359148917192940
+    second: may 1_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -99,12 +102,12 @@ TextureImporter:
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 29
     textureCompression: 1
-    compressionQuality: 50
+    compressionQuality: 100
     crunchedCompression: 0
     allowsAlphaSplitting: 0
-    overridden: 0
+    overridden: 1
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
@@ -115,10 +118,10 @@ TextureImporter:
       name: may 1_0
       rect:
         serializedVersion: 2
-        x: 474
-        y: 176
-        width: 410
-        height: 268
+        x: 341
+        y: 127
+        width: 297
+        height: 193
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -137,10 +140,10 @@ TextureImporter:
       name: may 1_1
       rect:
         serializedVersion: 2
-        x: 1728
-        y: 384
-        width: 15
-        height: 23
+        x: 1246
+        y: 277
+        width: 10
+        height: 16
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -159,10 +162,10 @@ TextureImporter:
       name: may 1_2
       rect:
         serializedVersion: 2
-        x: 1730
-        y: 372
-        width: 25
-        height: 35
+        x: 1248
+        y: 270
+        width: 15
+        height: 24
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -181,10 +184,10 @@ TextureImporter:
       name: may 1_3
       rect:
         serializedVersion: 2
-        x: 1742
-        y: 370
-        width: 22
-        height: 33
+        x: 1252
+        y: 266
+        width: 20
+        height: 25
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -203,10 +206,10 @@ TextureImporter:
       name: may 1_4
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 564
-        height: 313
+        x: 1256
+        y: 276
+        width: 10
+        height: 16
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -217,6 +220,28 @@ TextureImporter:
       bones: []
       spriteID: 0dfc41128c81795b0800000000000000
       internalID: -5361789583533748272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: may 1_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 407
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4170b94221a2a0490800000000000000
+      internalID: -7779359148917192940
       vertices: []
       indices: 
       edges: []
@@ -240,6 +265,7 @@ TextureImporter:
       may 1_2: -5597496854730668325
       may 1_3: 1243103359875413986
       may 1_4: -5361789583533748272
+      may 1_5: -7779359148917192940
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -114,7 +114,6 @@ namespace CharacterScript.Enemy
                 InputController.Instance.isDoubleEnter = true;
                 if (_enemyData._hpEnemy > 0)
                 {
-                    Debug.Log("chayquaskill");
                     CharacterSkillSystem characterSkillSystem = GameController.Instance._mainCharacter._SkillSystem;
                     if (characterSkillSystem != null)
                     {

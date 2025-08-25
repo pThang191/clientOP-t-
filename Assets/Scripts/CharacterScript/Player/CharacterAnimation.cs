@@ -22,7 +22,7 @@ namespace CharacterScript.Player
         /// Renderer tương ứng với nhân vật – dùng để thay đổi sorting layer, visibility...
         /// </summary>
         public Renderer _renderer;
-
+        public bool isChange;
         #endregion
 
         #region Components
@@ -109,6 +109,7 @@ namespace CharacterScript.Player
             _skeletonAnimation.AnimationState.Start += HandleSpineStart;
             // Có thể gọi thêm hàm đổi skin ở đây nếu cần
             // ChangeSkinFull(3, 2, 1);
+            isChange=true;
         }
 
         #region Event
@@ -243,7 +244,10 @@ namespace CharacterScript.Player
         {
             _renderer.sortingOrder = x;
         }
-        
+        public void ChangeLayer(string x)
+        {
+            _renderer.sortingLayerName = x;
+        }
         /// <summary>
         /// Trả về tên base skin mặc định (thường dùng để khởi tạo lại setup pose).
         /// </summary>
@@ -257,6 +261,10 @@ namespace CharacterScript.Player
         public int GetSorting()
         {
             return _renderer.sortingOrder;
+        }
+        public string GetLayer()
+        {
+            return _renderer.sortingLayerName;
         }
         /// <summary>
         /// Trả về tên skin dựa trên class và vũ khí của nhân vật.

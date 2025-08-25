@@ -90,12 +90,12 @@ TextureImporter:
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 29
     textureCompression: 1
-    compressionQuality: 50
+    compressionQuality: 100
     crunchedCompression: 0
     allowsAlphaSplitting: 0
-    overridden: 0
+    overridden: 1
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
@@ -106,10 +106,10 @@ TextureImporter:
       name: may 2_0
       rect:
         serializedVersion: 2
-        x: 1
-        y: 92
-        width: 1209
-        height: 388
+        x: 0
+        y: 67
+        width: 875
+        height: 281
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,10 +128,10 @@ TextureImporter:
       name: may 2_1
       rect:
         serializedVersion: 2
-        x: 1072
-        y: 0
-        width: 384
-        height: 174
+        x: 774
+        y: 1
+        width: 278
+        height: 126
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

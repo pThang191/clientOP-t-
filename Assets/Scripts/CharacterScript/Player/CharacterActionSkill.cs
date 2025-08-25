@@ -75,8 +75,8 @@ namespace CharacterScript.Player
                        
                         if (_character != null)
                         {
-                            TargetMob();
                             _position= new Vector2(player.GetposX(), player.GetposY());
+                            TargetMob();
                             player.transform.position = new Vector2(_character.GetposX(), _character.GetposY() + 1f);
                             player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
                             GameServer.gI().AttackEnemy((short)characterTarger._idSkill, bytes);
