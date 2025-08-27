@@ -308,14 +308,14 @@ namespace CharacterScript.Player
                 switch (_inputController.GetMove())
                 {
                     case 3: // Lên trên
-                        //if (!IsGroundedUp()) return;
+                        if (!IsGroundedUp()) return;
 
                         break;
 
                     case 4: // Xuống dưới
                         if (Ground is not null && Ground.CompareTag("GroundB")) return;
 
-                       // if (!IsGroundedDown()) return;
+                        if (!IsGroundedDown()) return;
 
                         break;
 
@@ -516,20 +516,14 @@ namespace CharacterScript.Player
         /// </summary>
         /// <param name="collision">Collider của đối tượng va chạm.</param>
         private void OnTriggerStay2D(Collider2D collision)
-        {
-            // Nếu đang đứng trên nền GroundA
+        {        
             if (collision.gameObject.CompareTag("GroundA"))
-            {
-                // Nếu trước đó bị rơi, nhưng bây giờ đã chạm đất thì reset trạng thái rơi
+            {                
                 if (isFall)
                 {
-                    isFall = false;
-
-                    // Dừng mọi chuyển động theo trục Y để không trượt hoặc bật lên
+                    isFall = false;                
                     rb.linearVelocity = new Vector2(0, 0f);
-                }
-
-                // Nếu không trong trạng thái nhảy, thì tắt trọng lực để đứng yên
+                }             
                 if (!isJumping)
                 {
                     rb.gravityScale = 0;
@@ -544,16 +538,10 @@ namespace CharacterScript.Player
         /// <returns>Trả về true nếu đối tượng đang đứng trên GroundD, ngược lại false.</returns>
         public bool IsClickOnGroundD()
         {
-            // Chuyển vị trí hiện tại từ tọa độ local sang tọa độ thế giới (world space)
-            Vector3 worldPos = Camera.main.ScreenToWorldPoint(transform.position);
-
-            // Tạo vị trí 2D để kiểm tra va chạm
-            Vector2 checkPos = new Vector2(worldPos.x, worldPos.y);
-
-            // Kiểm tra xem có Collider2D nào nằm tại vị trí checkPos
-            Collider2D col = Physics2D.OverlapPoint(checkPos);
-
-            // Nếu có collider và tag của nó là "GroundD" thì trả về true
+          
+            Vector3 worldPos = Camera.main.ScreenToWorldPoint(transform.position);           
+            Vector2 checkPos = new Vector2(worldPos.x, worldPos.y);          
+            Collider2D col = Physics2D.OverlapPoint(checkPos);           
             return col != null && col.CompareTag("GroundD");
         }
 
@@ -744,44 +732,55 @@ namespace CharacterScript.Player
                     if (isJumping) { moveX = -1; }
                     else
                     {
+                        if (currentGround.CompareTag("GroundB"))
+                        {
+                            moveX = -0.3f; moveY = 0;
+                          
+                        }
                         if (IsGroundedLeft())
                         {
-                            moveX = -1; moveY = 0;
+                            moveX = -0.3f; moveY = 0;
                         }
                         else
                         {
                             if (IsGroundedDown())
                             {
-                                moveX = 0; moveY = -1;
+                                moveX = -0.1f; moveY = -0.2f;
                             }
                             else
                             {
                                 if (IsGroundedUp())
                                 {
-                                    moveX = 0; moveY = 1;
+                                    moveX = -0.1f; moveY = 0.2f;
                                 }
                             }
                         }
                     }
                     break;
                 case 2:
+
                     if (isJumping) { moveX = 1; } else
                     {
+                        if (currentGround.CompareTag("GroundB"))
+                        {
+                            moveX = 0.3f; moveY = 0;
+                          
+                        }
                         if (IsGroundedRight())
                         {
-                            moveX = 1; moveY = 0;
+                            moveX = 0.3f; moveY = 0;
                         }
                         else
                         {
                             if (IsGroundedDown())
                             {
-                                moveX = 0; moveY = -1;
+                                moveX = 0.1f; moveY = -0.2f;
                             }
                             else
                             {
                                 if (IsGroundedUp())
                                 {
-                                    moveX = 0; moveY = 1;
+                                    moveX = 0.1f; moveY = 0.2f;
                                 }
                             }
                         }
@@ -792,46 +791,13 @@ namespace CharacterScript.Player
                    
                     break;
                 case 4:
-                    if (IsGroundedDown())
-                    {
-                        moveY = -1; moveX = 0;
-                    }
-                    else
-                    {
-                        if (IsGroundedRight())
-                        {
-                            moveY = 0; moveX = 1;
-                        }
-                        else
-                        {
-                            if (IsGroundedLeft())
-                            {
-                                moveY = 0; moveX = -1;
-                            }
-                        }
-                    }
+                    moveY = -1; moveX = 0;
                     break;
                 case 5: return;
                 case 3:
-                    if (IsGroundedUp())
-                    {
-                        moveY = 1;moveX = 0;
-                    }
-                    else
-                    {
-                        if (IsGroundedRight())
-                        {
-                            moveY = 0; moveX = 1;
-                        }
-                        else
-                        {
-                            if (IsGroundedLeft())
-                            {
-                                moveY = 0; moveX = -1;
-                            }
-                        }
-                    }
-                    
+                    moveY = 1; moveX = 0;
+
+
                     break;
                 case 6: moveY = 0; break;
                 case 7: moveX = 1; moveY = 1; break;

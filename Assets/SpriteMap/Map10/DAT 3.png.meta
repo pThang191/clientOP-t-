@@ -1,19 +1,31 @@
 fileFormatVersion: 2
-guid: 53ec72968d0bd3c45bfee62fad2af44b
+guid: 7376eeb55b4e1b143bd19dc535a62c3d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7628950828483683846
-    second: DAT 1_tile_001_2048x2048_x2048_y0_0
+      213: -8924328522010867053
+    second: DAT 3_0
   - first:
-      213: -8820358670417118555
-    second: DAT 1_tile_001_2048x2048_x2048_y0_1
+      213: 7413062938411136782
+    second: DAT 3_1
   - first:
-      213: 2180878850932880483
-    second: DAT 1_tile_001_2048x2048_x2048_y0_2
+      213: -6836067833399553115
+    second: DAT 3_2
   - first:
-      213: 1716253750535236087
-    second: DAT 1_tile_001_2048x2048_x2048_y0_3
+      213: -2124221962065360752
+    second: DAT 3_3
+  - first:
+      213: -1244381728647089497
+    second: DAT 3_4
+  - first:
+      213: 3475954066721891116
+    second: DAT 3_5
+  - first:
+      213: 7193879418458225547
+    second: DAT 3_6
+  - first:
+      213: -6166482003697676945
+    second: DAT 3_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -57,7 +69,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 1
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -94,12 +106,12 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
     compressionQuality: 100
-    crunchedCompression: 1
+    crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
     ignorePlatformSupport: 0
@@ -109,13 +121,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DAT 1_tile_001_2048x2048_x2048_y0_0
+      name: DAT 3_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 153
-        width: 2048
-        height: 1895
+        y: 0
+        width: 5820
+        height: 3456
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -124,20 +136,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: af9de4334a5802690800000000000000
-      internalID: -7628950828483683846
+      spriteID: 39ac7aa0e7a662480800000000000000
+      internalID: -8924328522010867053
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DAT 1_tile_001_2048x2048_x2048_y0_1
+      name: DAT 3_1
       rect:
         serializedVersion: 2
-        x: 3
-        y: 107
-        width: 15
-        height: 18
+        x: 5655
+        y: 2519
+        width: 67
+        height: 43
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -146,20 +158,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5aa3042858ac79580800000000000000
-      internalID: -8820358670417118555
+      spriteID: e07fb95677d70e660800000000000000
+      internalID: 7413062938411136782
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DAT 1_tile_001_2048x2048_x2048_y0_2
+      name: DAT 3_2
       rect:
         serializedVersion: 2
-        x: 33
-        y: 125
-        width: 55
-        height: 22
+        x: 5731
+        y: 1155
+        width: 6
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -168,20 +180,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 364340892c9044e10800000000000000
-      internalID: 2180878850932880483
+      spriteID: 5a3deb946886121a0800000000000000
+      internalID: -6836067833399553115
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DAT 1_tile_001_2048x2048_x2048_y0_3
+      name: DAT 3_3
       rect:
         serializedVersion: 2
-        x: 0
-        y: 2
-        width: 30
-        height: 64
+        x: 5737
+        y: 1153
+        width: 9
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -190,8 +202,96 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7f9a51961bb51d710800000000000000
-      internalID: 1716253750535236087
+      spriteID: 098c20f416f3582e0800000000000000
+      internalID: -2124221962065360752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DAT 3_4
+      rect:
+        serializedVersion: 2
+        x: 5499
+        y: 54
+        width: 313
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2f00b29611bbee0800000000000000
+      internalID: -1244381728647089497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DAT 3_5
+      rect:
+        serializedVersion: 2
+        x: 5804
+        y: 138
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23688aaec11d3030800000000000000
+      internalID: 3475954066721891116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DAT 3_6
+      rect:
+        serializedVersion: 2
+        x: 5640
+        y: 16
+        width: 82
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b323e573bc5d360800000000000000
+      internalID: 7193879418458225547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DAT 3_7
+      rect:
+        serializedVersion: 2
+        x: 5799
+        y: 51
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6dc2cff9414c6aa0800000000000000
+      internalID: -6166482003697676945
       vertices: []
       indices: 
       edges: []
@@ -210,10 +310,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      DAT 1_tile_001_2048x2048_x2048_y0_0: -7628950828483683846
-      DAT 1_tile_001_2048x2048_x2048_y0_1: -8820358670417118555
-      DAT 1_tile_001_2048x2048_x2048_y0_2: 2180878850932880483
-      DAT 1_tile_001_2048x2048_x2048_y0_3: 1716253750535236087
+      DAT 3_0: -8924328522010867053
+      DAT 3_1: 7413062938411136782
+      DAT 3_2: -6836067833399553115
+      DAT 3_3: -2124221962065360752
+      DAT 3_4: -1244381728647089497
+      DAT 3_5: 3475954066721891116
+      DAT 3_6: 7193879418458225547
+      DAT 3_7: -6166482003697676945
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

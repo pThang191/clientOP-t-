@@ -2025,7 +2025,7 @@ GameObject:
   - component: {fileID: 819695340357742099}
   m_Layer: 6
   m_Name: Square (7)
-  m_TagString: GroundE
+  m_TagString: GroundB
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
@@ -3228,7 +3228,7 @@ GameObject:
   - component: {fileID: 8995205290876540249}
   m_Layer: 6
   m_Name: Square (8)
-  m_TagString: GroundE
+  m_TagString: GroundB
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
@@ -4433,7 +4433,7 @@ GameObject:
   - component: {fileID: 7769673245981324751}
   m_Layer: 6
   m_Name: Square (6)
-  m_TagString: GroundE
+  m_TagString: GroundB
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647

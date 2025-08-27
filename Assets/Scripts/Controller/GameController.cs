@@ -358,11 +358,10 @@ public partial class GameController : MonoBehaviour
                 LoadMainPlayer();
                 _boxMap2.LoadData();
             }
-
-            // Đợi camera di chuyển đến vị trí target
+           
             await UIDelaySystem.WaitUntil(() => CameraFollow.Instance.transform.position == CameraFollow.Instance.transformTarget, this);
             await UIDelaySystem.Delay(1, this);
-            // Tắt UI loading khi hoàn tất
+           
             _uiManager.Get<UILoading>(WindowType.UI_Loading).CloseMe();
         }
         catch (Exception ex)

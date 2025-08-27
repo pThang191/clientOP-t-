@@ -40,7 +40,7 @@ PlayerSettings:
     width: 1
     height: 1
   m_SplashScreenLogos:
-  - logo: {fileID: 21300000, guid: 18ba8e47391cb384c87214c602e671e6, type: 3}
+  - logo: {fileID: 3829624267663162259, guid: 60c58d90e0d276e4d83162145351d27f, type: 3}
     duration: 2
   - logo: {fileID: 3981945787822771038, guid: c18d2ff91e7cba84a824766e3af7f8cf, type: 3}
     duration: 2
