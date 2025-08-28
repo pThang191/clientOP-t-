@@ -796,8 +796,6 @@ namespace CharacterScript.Player
                 case 5: return;
                 case 3:
                     moveY = 1; moveX = 0;
-
-
                     break;
                 case 6: moveY = 0; break;
                 case 7: moveX = 1; moveY = 1; break;

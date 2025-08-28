@@ -343,13 +343,9 @@ public partial class GameController : MonoBehaviour
             }
 
             // Lấy ID bản đồ hiện tại
-            _idMap = GameData.Instance._titleMapData._mapID;
-
-            // Load prefab bản đồ mới từ Addressables
+            _idMap = GameData.Instance._titleMapData._mapID;           
             handleMapCurrent = Addressables.LoadAssetAsync<GameObject>($"Map{_idMap}");
-            var sprite = await handleMapCurrent.Value;
-
-            // Instantiate map mới vào _MainDataGame
+            var sprite = await handleMapCurrent.Value;    
             GameObject map = Instantiate(sprite, _MainDataGame.transform);
             _mapCurrent = map;
 
