@@ -343,13 +343,9 @@ public partial class GameController : MonoBehaviour
             }
 
             // Lấy ID bản đồ hiện tại
-            _idMap = GameData.Instance._titleMapData._mapID;
-
-            // Load prefab bản đồ mới từ Addressables
+            _idMap = GameData.Instance._titleMapData._mapID;           
             handleMapCurrent = Addressables.LoadAssetAsync<GameObject>($"Map{_idMap}");
-            var sprite = await handleMapCurrent.Value;
-
-            // Instantiate map mới vào _MainDataGame
+            var sprite = await handleMapCurrent.Value;    
             GameObject map = Instantiate(sprite, _MainDataGame.transform);
             _mapCurrent = map;
 
@@ -358,11 +354,10 @@ public partial class GameController : MonoBehaviour
                 LoadMainPlayer();
                 _boxMap2.LoadData();
             }
-
-            // Đợi camera di chuyển đến vị trí target
+           
             await UIDelaySystem.WaitUntil(() => CameraFollow.Instance.transform.position == CameraFollow.Instance.transformTarget, this);
-
-            // Tắt UI loading khi hoàn tất
+            await UIDelaySystem.Delay(1, this);
+           
             _uiManager.Get<UILoading>(WindowType.UI_Loading).CloseMe();
         }
         catch (Exception ex)

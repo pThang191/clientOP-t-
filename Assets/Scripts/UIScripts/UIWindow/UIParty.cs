@@ -40,7 +40,7 @@ namespace UIScripts.UIWindow
             {
                 base.Init();
 
-                _CreateParty.onClick.AddListener(() =>
+               /* _CreateParty.onClick.AddListener(() =>
                 {
                     GameServer.gI().SendParty(1);
                     GameServer.gI().GetInfoPartyMe();
@@ -54,7 +54,7 @@ namespace UIScripts.UIWindow
                         uiMessage.OnTabClicked(uiMessage._listTitle[2]); // Tab Party
                         uiMessage.OpenMe();
                     }
-                });
+                });*/
             }
             catch (Exception ex)
             {

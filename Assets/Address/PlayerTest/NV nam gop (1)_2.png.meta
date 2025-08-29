@@ -1,0 +1,258 @@
+fileFormatVersion: 2
+guid: 6e71370e6cf55324cb03a6854c64e9ea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5809449645964035510
+    second: NV nam gop (1)_2_0
+  - first:
+      213: 5452147070201656187
+    second: NV nam gop (1)_2_1
+  - first:
+      213: -236116290227856824
+    second: NV nam gop (1)_2_2
+  - first:
+      213: 6214329607033103275
+    second: NV nam gop (1)_2_3
+  - first:
+      213: -518171234612724720
+    second: NV nam gop (1)_2_4
+  - first:
+      213: 1493763900879267891
+    second: NV nam gop (1)_2_5
+  - first:
+      213: -6965290028114218508
+    second: NV nam gop (1)_2_6
+  - first:
+      213: -1752175819820318777
+    second: NV nam gop (1)_2_7
+  - first:
+      213: -7120055619665123434
+    second: NV nam gop (1)_2_8
+  - first:
+      213: 8064065656299912419
+    second: NV nam gop (1)_2_9
+  - first:
+      213: 6733939510005340809
+    second: NV nam gop (1)_2_10
+  - first:
+      213: -8064812077323262431
+    second: NV nam gop (1)_2_11
+  - first:
+      213: 8546583718959280264
+    second: NV nam gop (1)_2_12
+  - first:
+      213: -9127502697774976318
+    second: NV nam gop (1)_2_13
+  - first:
+      213: -8050829387103489715
+    second: NV nam gop (1)_2_14
+  - first:
+      213: -4763308161965167533
+    second: NV nam gop (1)_2_15
+  - first:
+      213: 7574076396485172694
+    second: NV nam gop (1)_2_16
+  - first:
+      213: 5052655375106936783
+    second: NV nam gop (1)_2_17
+  - first:
+      213: -1653457458890785988
+    second: NV nam gop (1)_2_18
+  - first:
+      213: 1989709399220686238
+    second: NV nam gop (1)_2_19
+  - first:
+      213: 3874001169772544019
+    second: NV nam gop (1)_2_20
+  - first:
+      213: -8488704191378320713
+    second: NV nam gop (1)_2_21
+  - first:
+      213: 6427036341742397555
+    second: NV nam gop (1)_2_22
+  - first:
+      213: -8686267163062344532
+    second: NV nam gop (1)_2_23
+  - first:
+      213: -6588695220913601293
+    second: NV nam gop (1)_2_24
+  - first:
+      213: 109416547471417527
+    second: NV nam gop (1)_2_25
+  - first:
+      213: 5647454426715117091
+    second: NV nam gop (1)_2_26
+  - first:
+      213: 405314058336750909
+    second: NV nam gop (1)_2_27
+  - first:
+      213: 2868679155370653281
+    second: NV nam gop (1)_2_28
+  - first:
+      213: 3949745283907204314
+    second: NV nam gop (1)_2_29
+  - first:
+      213: 8848736999510795962
+    second: NV nam gop (1)_2_30
+  - first:
+      213: 7515430617083859218
+    second: NV nam gop (1)_2_31
+  - first:
+      213: 2627544128083475567
+    second: NV nam gop (1)_2_32
+  - first:
+      213: 1374353740971142773
+    second: NV nam gop (1)_2_33
+  - first:
+      213: 4941466124119226090
+    second: NV nam gop (1)_2_34
+  - first:
+      213: -8760988804270887619
+    second: NV nam gop (1)_2_35
+  - first:
+      213: -4580240994840989333
+    second: NV nam gop (1)_2_36
+  - first:
+      213: -2460878166291792349
+    second: NV nam gop (1)_2_37
+  - first:
+      213: 3651703846436654599
+    second: NV nam gop (1)_2_38
+  - first:
+      213: -9211191386044487483
+    second: NV nam gop (1)_2_39
+  - first:
+      213: -7882757144265624356
+    second: NV nam gop (1)_2_40
+  - first:
+      213: 2845990577217999365
+    second: NV nam gop (1)_2_41
+  - first:
+      213: 8886598646941083349
+    second: NV nam gop (1)_2_42
+  - first:
+      213: -3877403021189803870
+    second: NV nam gop (1)_2_43
+  - first:
+      213: 396007529403558608
+    second: NV nam gop (1)_2_44
+  - first:
+      213: -4070190272645988687
+    second: NV nam gop (1)_2_45
+  - first:
+      213: 2730494130620094140
+    second: NV nam gop (1)_2_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -9,6 +9,7 @@ TagManager:
   - GroundC
   - GroundD
   - GroundE
+  - BoxY
   layers:
   - Default
   - TransparentFX

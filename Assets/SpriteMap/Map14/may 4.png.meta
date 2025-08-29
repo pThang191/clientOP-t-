@@ -96,12 +96,12 @@ TextureImporter:
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 29
     textureCompression: 1
-    compressionQuality: 50
+    compressionQuality: 100
     crunchedCompression: 0
     allowsAlphaSplitting: 0
-    overridden: 0
+    overridden: 1
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
@@ -112,10 +112,10 @@ TextureImporter:
       name: may 4_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 6
-        width: 438
-        height: 155
+        x: 213
+        y: 54
+        width: 316
+        height: 112
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -134,10 +134,10 @@ TextureImporter:
       name: may 4_1
       rect:
         serializedVersion: 2
-        x: 401
-        y: 41
-        width: 519
-        height: 236
+        x: 503
+        y: 79
+        width: 373
+        height: 170
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -156,10 +156,10 @@ TextureImporter:
       name: may 4_2
       rect:
         serializedVersion: 2
-        x: 774
-        y: 120
-        width: 750
-        height: 234
+        x: 771
+        y: 136
+        width: 540
+        height: 168
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -178,10 +178,10 @@ TextureImporter:
       name: may 4_3
       rect:
         serializedVersion: 2
-        x: 834
-        y: 1
-        width: 248
-        height: 48
+        x: 814
+        y: 50
+        width: 178
+        height: 35
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

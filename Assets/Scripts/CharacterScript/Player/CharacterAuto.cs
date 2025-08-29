@@ -91,7 +91,7 @@ namespace CharacterScript.Player
         {
 
             Skill skill = GameData.Instance._DataMain._Skills.FirstOrDefault(x => x._Id == GameController.Instance._mainCharacter._SkillSystem.idskill);
-            return skill._dx-0.5f;
+            return skill._dx-0.1f;
         }
 
 

@@ -194,8 +194,8 @@ namespace CharacterScript.Player
             // Cập nhật chuyển động
             _Movment.DoUpdate();
             _characterAuto.DoUpdate();
-            if (_Animation._isSkill) return;
-            // Tính sorting order dựa trên vị trí Y (càng thấp càng ở trên)
+            if (_Animation._isSkill || !_Animation.isChange || _Animation.GetLayer() == "Front4") return;
+            // Tính sorting order dựa trên vị trí Y (càng thấp càng ở trên)        
             int sorting = Mathf.RoundToInt(-transform.position.y * 100);
             if (_Animation.GetSorting() != sorting)
             {
@@ -204,7 +204,7 @@ namespace CharacterScript.Player
             }
         }
 
-
+       
         /// <summary>
         /// Hàm khởi tạo nhân vật khi được spawn vào bản đồ.
         /// Thực hiện:

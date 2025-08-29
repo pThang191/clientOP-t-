@@ -22,7 +22,7 @@ namespace CharacterScript.Player
         /// Renderer tương ứng với nhân vật – dùng để thay đổi sorting layer, visibility...
         /// </summary>
         public Renderer _renderer;
-
+        public bool isChange;
         #endregion
 
         #region Components
@@ -108,7 +108,8 @@ namespace CharacterScript.Player
             _skeletonAnimation.AnimationState.Complete += HandleSpineComplete;
             _skeletonAnimation.AnimationState.Start += HandleSpineStart;
             // Có thể gọi thêm hàm đổi skin ở đây nếu cần
-            // ChangeSkinFull(3, 2, 1);
+            //ChangeSkinFull(2,2,1,2,2,2);
+            isChange=true;
         }
 
         #region Event
@@ -243,7 +244,10 @@ namespace CharacterScript.Player
         {
             _renderer.sortingOrder = x;
         }
-        
+        public void ChangeLayer(string x)
+        {
+            _renderer.sortingLayerName = x;
+        }
         /// <summary>
         /// Trả về tên base skin mặc định (thường dùng để khởi tạo lại setup pose).
         /// </summary>
@@ -257,6 +261,10 @@ namespace CharacterScript.Player
         public int GetSorting()
         {
             return _renderer.sortingOrder;
+        }
+        public string GetLayer()
+        {
+            return _renderer.sortingLayerName;
         }
         /// <summary>
         /// Trả về tên skin dựa trên class và vũ khí của nhân vật.
@@ -373,6 +381,11 @@ namespace CharacterScript.Player
 
         #region LoadSkinFull
 
+       
+        private static void AddIfValid(List<string> list, string group, int idx)
+        {
+            if (idx > -1) list.Add($"{group}/{idx}");
+        }
         /// <summary>
         /// Thay đổi toàn bộ skin của nhân vật bằng cách kết hợp nhiều skin thành phần:
         /// - Form (dạng cơ thể)
@@ -381,34 +394,28 @@ namespace CharacterScript.Player
         /// - Balo (nếu có)
         /// - Phụ kiện bổ sung (danh sách tùy ý)
         /// </summary>
-        /// <param name="formIndex">Chỉ số form (hình dáng cơ thể).</param>
-        /// <param name="weaponIndex">Chỉ số loại vũ khí.</param>
-        /// <param name="weaponLevel">Cấp độ vũ khí (để chọn skin theo level).</param>
-        /// <param name="packbackIndex">Chỉ số balo (nếu < 0 thì không có balo).</param>
-        /// <param name="extraAccessories">Danh sách phụ kiện bổ sung, ví dụ: "hat_1", "glasses_2"…</param>
-        /// <param name="includeDefault">Có thêm skin mặc định không (ví dụ: base).</param>
-        public void ChangeSkinFull(int formIndex, int weaponIndex, int weaponLevel, int packbackIndex = -1, List<string> extraAccessories = null, bool includeDefault = true)
+      
+        public void ChangeSkinFull(
+            int HeadGear = -1, int Hair = -1, int Face = -1, int Head = -1,
+            int UpBody = -1, int LowBody = -1, int Vfx = -1, int Weapon = -1,
+            int Aura = -1, int PackBack = -1, bool includeDefault = false)
         {
-            List<string> skinList = new List<string>();
+            var skinList = new List<string>(10);
 
-            // Thêm các phần skin chính
-            skinList.Add($"form/Form{formIndex}");
-            skinList.Add("base");
-            skinList.Add($"weapon/weapon{weaponIndex}/Skin{weaponLevel}");
+            AddIfValid(skinList, "HeadGear", HeadGear);
+            AddIfValid(skinList, "Hair", Hair);
+            AddIfValid(skinList, "Face", Face);
+            AddIfValid(skinList, "Head", Head);
+            AddIfValid(skinList, "UpBody", UpBody);
+            AddIfValid(skinList, "LowBody", LowBody);
+            AddIfValid(skinList, "Vfx", Vfx);
+            AddIfValid(skinList, "Weapon", Weapon);
+            AddIfValid(skinList, "Aura", Aura);
+            AddIfValid(skinList, "PackBack", PackBack);
 
-            // Balo nếu có
-            if (packbackIndex >= 0)
-            {
-                skinList.Add($"packback_{packbackIndex}");
-            }
-
-            // Phụ kiện mở rộng nếu có
-            if (extraAccessories != null)
-            {
-                skinList.AddRange(extraAccessories);
-            }
-
-            // Gọi hàm kết hợp skin
+            // Nếu không có gì > -1, skinList sẽ rỗng:
+            // - includeDefault = true: giữ default + không thay gì
+            // - includeDefault = false: clear hết skin (tùy ChangeMultipleSkins bạn xử lý)
             ChangeMultipleSkins(skinList, includeDefault);
         }
 
@@ -423,13 +430,13 @@ namespace CharacterScript.Player
             if (_skeletonAnimation == null || _skeletonAnimation.skeleton == null)
                 return;
 
-            Spine.Skeleton skeleton = _skeletonAnimation.skeleton;
-            Spine.Skin combinedSkin = new Spine.Skin("CombinedSkin");
+            Skeleton skeleton = _skeletonAnimation.skeleton;
+            Skin combinedSkin = new Skin("CombinedSkin");
 
             // Thêm skin mặc định nếu được yêu cầu
             if (includeDefault)
             {
-                Spine.Skin defaultSkin = skeleton.Data.FindSkin(LoadBase());
+                Skin defaultSkin = skeleton.Data.FindSkin(LoadBase());
                 if (defaultSkin != null)
                 {
                     combinedSkin.AddSkin(defaultSkin);
@@ -439,7 +446,7 @@ namespace CharacterScript.Player
             // Kết hợp tất cả skin trong danh sách
             foreach (string skinName in skinNames)
             {
-                Spine.Skin partSkin = skeleton.Data.FindSkin(skinName);
+                Skin partSkin = skeleton.Data.FindSkin(skinName);
                 if (partSkin != null)
                 {
                     combinedSkin.AddSkin(partSkin);
