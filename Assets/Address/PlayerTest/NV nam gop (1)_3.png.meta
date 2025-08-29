@@ -1,0 +1,342 @@
+fileFormatVersion: 2
+guid: c3274cc7287e21244bcb89280556c540
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3939919360864115150
+    second: NV nam gop (1)_3_0
+  - first:
+      213: 3016401475357366406
+    second: NV nam gop (1)_3_1
+  - first:
+      213: 1786572064105575497
+    second: NV nam gop (1)_3_2
+  - first:
+      213: -1737234046027604449
+    second: NV nam gop (1)_3_3
+  - first:
+      213: -5020833570429623142
+    second: NV nam gop (1)_3_4
+  - first:
+      213: -2550745222713218447
+    second: NV nam gop (1)_3_5
+  - first:
+      213: 8947237482409935682
+    second: NV nam gop (1)_3_6
+  - first:
+      213: 6507311564383902646
+    second: NV nam gop (1)_3_7
+  - first:
+      213: -4664814522248974023
+    second: NV nam gop (1)_3_8
+  - first:
+      213: -6466580069287936522
+    second: NV nam gop (1)_3_9
+  - first:
+      213: 1720196566660369982
+    second: NV nam gop (1)_3_10
+  - first:
+      213: 6087500445789750815
+    second: NV nam gop (1)_3_11
+  - first:
+      213: 901526415309233283
+    second: NV nam gop (1)_3_12
+  - first:
+      213: -8772396006148504403
+    second: NV nam gop (1)_3_13
+  - first:
+      213: 7118941375394652365
+    second: NV nam gop (1)_3_14
+  - first:
+      213: 5232230622041985192
+    second: NV nam gop (1)_3_15
+  - first:
+      213: 3950004160618836748
+    second: NV nam gop (1)_3_16
+  - first:
+      213: -3415930003992530842
+    second: NV nam gop (1)_3_17
+  - first:
+      213: -215920904987601092
+    second: NV nam gop (1)_3_18
+  - first:
+      213: 8932984896872340028
+    second: NV nam gop (1)_3_19
+  - first:
+      213: 7106181323372362675
+    second: NV nam gop (1)_3_20
+  - first:
+      213: 8506258096871917307
+    second: NV nam gop (1)_3_21
+  - first:
+      213: 8348690546185723205
+    second: NV nam gop (1)_3_22
+  - first:
+      213: -5659291373713916246
+    second: NV nam gop (1)_3_23
+  - first:
+      213: -9018677652012192956
+    second: NV nam gop (1)_3_24
+  - first:
+      213: -3744174488777525039
+    second: NV nam gop (1)_3_25
+  - first:
+      213: -8763677509865247669
+    second: NV nam gop (1)_3_26
+  - first:
+      213: 4904434197190597339
+    second: NV nam gop (1)_3_27
+  - first:
+      213: 651917578882865669
+    second: NV nam gop (1)_3_28
+  - first:
+      213: 3847925123646922234
+    second: NV nam gop (1)_3_29
+  - first:
+      213: -7179088720239596051
+    second: NV nam gop (1)_3_30
+  - first:
+      213: 4402267999930415051
+    second: NV nam gop (1)_3_31
+  - first:
+      213: 563831630595908024
+    second: NV nam gop (1)_3_32
+  - first:
+      213: -7622821062731181768
+    second: NV nam gop (1)_3_33
+  - first:
+      213: 8451551264362687182
+    second: NV nam gop (1)_3_34
+  - first:
+      213: 6151288474381252812
+    second: NV nam gop (1)_3_35
+  - first:
+      213: -9013019215203768474
+    second: NV nam gop (1)_3_36
+  - first:
+      213: -5645221878001469925
+    second: NV nam gop (1)_3_37
+  - first:
+      213: -3723671762231650270
+    second: NV nam gop (1)_3_38
+  - first:
+      213: -7288369918357080715
+    second: NV nam gop (1)_3_39
+  - first:
+      213: 6430111950318516583
+    second: NV nam gop (1)_3_40
+  - first:
+      213: -7050173371226011288
+    second: NV nam gop (1)_3_41
+  - first:
+      213: -8273439693807254381
+    second: NV nam gop (1)_3_42
+  - first:
+      213: 8869392703547263222
+    second: NV nam gop (1)_3_43
+  - first:
+      213: -1929654886900788569
+    second: NV nam gop (1)_3_44
+  - first:
+      213: 6982353823213560286
+    second: NV nam gop (1)_3_45
+  - first:
+      213: 8629283528536573865
+    second: NV nam gop (1)_3_46
+  - first:
+      213: -4597373044332435560
+    second: NV nam gop (1)_3_47
+  - first:
+      213: -9076708619613807981
+    second: NV nam gop (1)_3_48
+  - first:
+      213: 3241392726843147722
+    second: NV nam gop (1)_3_49
+  - first:
+      213: -2231132645302372954
+    second: NV nam gop (1)_3_50
+  - first:
+      213: -8063795172476184780
+    second: NV nam gop (1)_3_51
+  - first:
+      213: -3312694041553226203
+    second: NV nam gop (1)_3_52
+  - first:
+      213: 7035141285363503091
+    second: NV nam gop (1)_3_53
+  - first:
+      213: 2883181122626249448
+    second: NV nam gop (1)_3_54
+  - first:
+      213: 2816303806960461005
+    second: NV nam gop (1)_3_55
+  - first:
+      213: -4244652683363209173
+    second: NV nam gop (1)_3_56
+  - first:
+      213: 205963667425601113
+    second: NV nam gop (1)_3_57
+  - first:
+      213: -8174166775532811901
+    second: NV nam gop (1)_3_58
+  - first:
+      213: -186780131667659609
+    second: NV nam gop (1)_3_59
+  - first:
+      213: -1309108449383470624
+    second: NV nam gop (1)_3_60
+  - first:
+      213: 3355485071514123741
+    second: NV nam gop (1)_3_61
+  - first:
+      213: 6703793648150329079
+    second: NV nam gop (1)_3_62
+  - first:
+      213: 5859113577004010166
+    second: NV nam gop (1)_3_63
+  - first:
+      213: -7543890764786678615
+    second: NV nam gop (1)_3_64
+  - first:
+      213: 3560666367289608507
+    second: NV nam gop (1)_3_65
+  - first:
+      213: -3775682573005805864
+    second: NV nam gop (1)_3_66
+  - first:
+      213: 5953528234227199205
+    second: NV nam gop (1)_3_67
+  - first:
+      213: -5900489173239282358
+    second: NV nam gop (1)_3_68
+  - first:
+      213: -4407724135316298875
+    second: NV nam gop (1)_3_69
+  - first:
+      213: -4112180056765207236
+    second: NV nam gop (1)_3_70
+  - first:
+      213: -8213305994502900268
+    second: NV nam gop (1)_3_71
+  - first:
+      213: 7313770089614009333
+    second: NV nam gop (1)_3_72
+  - first:
+      213: -5400102368657215993
+    second: NV nam gop (1)_3_73
+  - first:
+      213: 7716145420330457244
+    second: NV nam gop (1)_3_74
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
