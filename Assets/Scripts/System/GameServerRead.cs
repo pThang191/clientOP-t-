@@ -1922,7 +1922,6 @@ public partial class GameServer
         charData._playerId = message.readInt();        // id player
         charData._hair = message.readByte(); // face 
         charData._face = message.readByte(); // hair 
-
         charData._clan = new Clan();
         charData._clan._ID = message.readShort();      // clanId
 
@@ -1943,15 +1942,10 @@ public partial class GameServer
             charData._namePlayer = message.readUTF();         // name
             charData._clan._name = message.readUTF();         // clan name or text
         }
-
         charData._hp = message.readInt();
         charData._hpFull = message.readInt();
         charData._mp = message.readInt();
-        charData._mpFull = message.readInt();
-
-        // Nếu có thêm damage hoặc precision, thêm vào đây
-        // charData._damageFull = message.readInt();
-        // charData._Precision = message.readShort();
+        charData._mpFull = message.readInt();       
         charData._x = message.readFloat();
         charData._y = message.readFloat();
         charData._mounthid = message.readShort(); 

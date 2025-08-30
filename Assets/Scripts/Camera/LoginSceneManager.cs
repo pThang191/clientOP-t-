@@ -307,6 +307,21 @@ public class LoginSceneManager : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Tab))
             SwitchInputField();
+        if(Input.GetKeyDown(KeyCode.Return)|| Input.GetKeyDown(KeyCode.KeypadEnter))
+        {
+            if (LoginMain.activeInHierarchy)
+            {
+                StartGame();
+            }
+            if (CreateCharacter.activeInHierarchy)
+            {
+                btn_Create.onClick.Invoke();
+            }
+            if (ChangeAccCount.activeInHierarchy)
+            {
+                Login();
+            }
+        }
     }
 
     /// <summary>
@@ -541,6 +556,7 @@ public class LoginSceneManager : MonoBehaviour
         CreateCharacter.SetActive(true);
         LoginMain.SetActive(false);
         ChangeAccCount.SetActive(false);
+        SwitchTabHair();
     }
 
 

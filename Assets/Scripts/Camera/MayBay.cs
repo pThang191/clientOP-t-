@@ -51,7 +51,7 @@ public class MayBay : MonoBehaviour
     /// </summary>
     protected void OnEnable()
     {
-        int x = Random.Range(0, 2);
+        int x = 0;
         if (x == 0) { IsMoveRight = false; } else { IsMoveRight = true; }
         if (!IsMoveRight)
         {
