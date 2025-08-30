@@ -78,7 +78,8 @@ namespace Data
         public List<int> _listFriend = new List<int>();
         public List<Item> _listItemBag = new List<Item>();
         public List<Item> _listItemBox = new List<Item>();
-        public List<Item> _ListItemBody = new List<Item>();      
+        public List<Item> _ListItemBody = new List<Item>(); 
+        public List<int> _listItemBodyMe = new List<int>();
         public CharData()
         {
 

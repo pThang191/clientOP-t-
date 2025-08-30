@@ -503,10 +503,26 @@ public partial class GameServer
                     GetItemUpgrade(message);
                 }
                 break;
+            case 84:
+                { 
+                    UpdateItemBodyOther(message);
+                }
+                break;
 
         }
     }
-    #region
+    #region UPdateItemBodyOther
+    private void UpdateItemBodyOther(Message message)
+    {
+        int idplayer=message.readInt();
+        int count=message.readByte();
+        for(int i = 0; i < count; i++)
+        {
+            int itemid=message.readShort();
+        }
+    }
+    #endregion
+    #region EnemyEff
     private void EnemyEff(Message message)
     {
         try
@@ -1936,13 +1952,16 @@ public partial class GameServer
         // Nếu có thêm damage hoặc precision, thêm vào đây
         // charData._damageFull = message.readInt();
         // charData._Precision = message.readShort();
-
         charData._x = message.readFloat();
         charData._y = message.readFloat();
-        charData._mounthid = message.readShort(); // Mount id
-                                                  // Nếu có thêm speed thì đọc tiếp:
-                                                  // charData._Speed = message.readByte();
-                                                  //byte
+        charData._mounthid = message.readShort(); 
+        charData._Speed = message.readByte();
+        int count=message.readByte();
+        for (int i = 0; i < count; i++)
+        {
+            int iditem=message.readShort();
+            charData._listItemBodyMe.Add(iditem);
+        }
         _gameData._CharacterInMap.Add(charData);
         if (GameController.HasInstance)
             _gameEvent.Trigger<CharData>(ListEventGame.Game_PlayerJoinMap.ToString(), charData);
