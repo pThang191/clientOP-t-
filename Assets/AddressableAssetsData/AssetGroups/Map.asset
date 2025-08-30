@@ -93,6 +93,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f9a71838e2a591847b983fe3064ecbc7
+    m_Address: Map16
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 4607e2c116cf47246befaebdff8078db, type: 2}
   m_SchemaSet:
