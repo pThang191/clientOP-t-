@@ -200,7 +200,7 @@ Transform:
   m_GameObject: {fileID: 687983023988188627}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 19.7467, y: 0, z: 0}
+  m_LocalPosition: {x: 20.0418, y: 0, z: 0}
   m_LocalScale: {x: 0.5455, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -255,7 +255,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 40, y: 14.68}
+  m_Size: {x: 146.2867, y: 14.68}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1013,12 +1013,13 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 2.1768436, y: 6.4674225}
-      - {x: -19.719044, y: 5.949286}
+    - - {x: 4.093441, y: 4.9897227}
+      - {x: 2.348395, y: 5.0164633}
+      - {x: -19.782772, y: 4.802157}
       - {x: -19.622517, y: -2.6821156}
       - {x: 16.230688, y: -3.8970983}
       - {x: 59.156403, y: -3.1276264}
-      - {x: 59.67522, y: 6.383931}
+      - {x: 59.93014, y: 4.854425}
   m_UseDelaunayMesh: 0
 --- !u!1 &4113188502431799941
 GameObject:

@@ -18,18 +18,22 @@ namespace UIScripts.UIWindow
 
         [TitleGroup("Prefab Reference")]
         [SerializeField, Required] private ItemSlotParty _itemSlotParty;
+        [SerializeField, Required] private List<ItemSlotMemBerParty> _itemSlotMemberParty;
 
         [TitleGroup("UI Reference")]
         [SerializeField, Required] private GameObject _content;
         [SerializeField, Required] private TextMeshProUGUI _TextNoti;
         [SerializeField, Required] private Button _CreateParty;
         [SerializeField, Required] private Button _Chat;
+        [SerializeField, Required] private Button _Find;
+        [SerializeField, Required] private Button _Edit;
+        [SerializeField, Required] private GameObject _panel1;
+        [SerializeField, Required] private GameObject _panel2;     
 
         [TitleGroup("Runtime Data")]
         [ShowInInspector, ReadOnly] private List<Party> parties = new();
         [ShowInInspector, ReadOnly] private List<PartyMember> _partyMembers = new();
-        [ShowInInspector, ReadOnly] private List<ItemSlotParty> itemSlots = new();
-
+        [ShowInInspector, ReadOnly] private List<ItemSlotParty> itemSlots = new();       
         #endregion
 
         #region Init
@@ -40,13 +44,15 @@ namespace UIScripts.UIWindow
             {
                 base.Init();
 
-               /* _CreateParty.onClick.AddListener(() =>
+                _CreateParty.onClick.AddListener(() =>
                 {
                     GameServer.gI().SendParty(1);
                     GameServer.gI().GetInfoPartyMe();
                 });
-
-                _Chat.onClick.AddListener(() =>
+                _Edit.onClick.AddListener(() => { 
+                    //GameServer.gI().SendParty
+                });
+               /* _Chat.onClick.AddListener(() =>
                 {
                     var uiMessage = UIManager.Instance.Get<UIMessage>(WindowType.UI_Message);
                     if (uiMessage != null)
@@ -70,43 +76,35 @@ namespace UIScripts.UIWindow
         public void Set(List<Party> partyList)
         {
             UIManager.Instance.SelectUI(null);
-            _TextNoti.text = string.Empty;
-            _CreateParty.gameObject.SetActive(false);
-
+            //_TextNoti.text = string.Empty;           
             ClearList(itemSlots);
             parties = partyList;
 
             if (parties.Count < 1)
             {
-                _TextNoti.text = "Hiện Không có tổ đội nào";
+                //_TextNoti.text = "Hiện Không có tổ đội nào";
             }
 
             foreach (var party in parties)
             {
                 var slot = Instantiate(_itemSlotParty, _content.transform);
                 slot._party = party;
-                slot._des.text = $"{party._partyName} - {party._partyLeaderName} ({party._partyMemCount}/{party._partyMaxMemCount})";
+                slot._nameParty.text= party._partyLeaderName;
+                slot._CaptainParty.text=party._partyLeaderName;
+                slot._MemberParty.text=$"{party._partyMemCount}/{party._partyMaxMemCount}";
                 slot.gameObject.SetActive(true);
+                slot._JoinParty.onClick.AddListener(() =>
+                {
+                    int x = party._partyID;
+                    GameServer.gI().JoinParty(x);
+                });
                 itemSlots.Add(slot);
 
-                slot.Button.onClick.AddListener(() =>
-                {
-                    var popup = UIManager.Instance.Get<UIShowItem>(WindowType.UI_ShowItem);
-                    if (popup != null)
-                    {
-                        var btnJoin = popup.CreateButtonconfirm();
-                        btnJoin._des.text = "Xin Vào Tổ Đội";
-                        btnJoin.button.onClick.AddListener(() =>
-                        {
-                            popup.CloseMe();
-                            GameServer.gI().JoinParty(slot._party._partyID);
-                        });
-                        popup.OpenMe();
-                    }
-                });
+                
             }
 
-            _CreateParty.gameObject.SetActive(true);
+            _panel1.gameObject.SetActive(true);
+            _panel2.gameObject.SetActive(false);
             OpenMe();
         }
 
@@ -117,28 +115,28 @@ namespace UIScripts.UIWindow
         public void SetMember(List<PartyMember> partyMembers)
         {
             UIManager.Instance.SelectUI(null);
-            ClearList(itemSlots);
-            _partyMembers = partyMembers;
+            /* ClearList(itemSlots);
+             _partyMembers = partyMembers;
 
-            _TextNoti.text = string.Empty;
-            _CreateParty.gameObject.SetActive(false);
+             //_TextNoti.text = string.Empty;
+             _CreateParty.gameObject.SetActive(false);
 
-            foreach (var member in _partyMembers)
-            {
-                var slot = Instantiate(_itemSlotParty, _content.transform);
-                slot._partyMember = member;
-                slot._des.text = $"{member._partyMemberName} - Trình Độ Cấp: {member._partyMemberLevel} ({member.GetRole()})";
-                slot.gameObject.SetActive(true);
-                itemSlots.Add(slot);
+             foreach (var member in _partyMembers)
+             {
+                 var slot = Instantiate(_itemSlotParty, _content.transform);
+                 slot._partyMember = member;            
+                 slot.gameObject.SetActive(true);
+                 itemSlots.Add(slot);
 
-                slot.Button.onClick.AddListener(() =>
-                {
-                    OnShow(member);
-                });
-            }
+                 slot.Button.onClick.AddListener(() =>
+                 {
+                     OnShow(member);
+                 });
+             }
 
-            _Chat.gameObject.SetActive(true);
-            OpenMe();
+             _Chat.gameObject.SetActive(true);*/
+            _panel2.gameObject.SetActive(true);
+            _panel1.gameObject.SetActive(false);
         }
 
         private void OnShow(PartyMember member)

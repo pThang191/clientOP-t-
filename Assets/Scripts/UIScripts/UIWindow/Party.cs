@@ -7,6 +7,7 @@ public class Party
     public string _partyName;
     public string _partyLeaderName;   
     public short _partyLeaderHair;  
+    public short _partyLeaderFace;  
     public byte _partyMemCount;
     public byte _partyMaxMemCount;
 }

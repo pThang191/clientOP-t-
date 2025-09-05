@@ -488,7 +488,14 @@ namespace UIScripts.UIHUD
 
             _buttonTopUp.onClick.AddListener(() =>
             {
-                // Chưa xử lý hành động
+                if (GameData.Instance._DataMain._roleInParty != -1)
+                {
+                    GameServer.gI().GetInfoPartyMe();
+                }
+                else
+                {
+                    GameServer.gI().SendParty(0);
+                }
             });
 
             _buttonArea.onClick.AddListener(() =>

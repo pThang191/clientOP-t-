@@ -1,0 +1,21 @@
+NPC18 Piiman.png
+size:148,84
+filter:Linear,Linear
+pma:true
+scale:0.5
+40
+bounds:106,35,38,43
+Layer 41
+bounds:55,28,47,50
+Layer 41 copy
+bounds:4,28,47,50
+Layer 43
+bounds:89,4,20,18
+rotate:90
+Layer 44
+bounds:111,5,13,26
+Layer 45
+bounds:128,11,15,20
+hanbd
+bounds:4,6,18,81
+rotate:90
