@@ -49,7 +49,7 @@ namespace UIScripts.UIWindow
         /// GameObject chứa danh sách tiêu đề của cửa hàng (dùng trong scroll).
         /// </summary>
         public GameObject _contenTitleShop;
-
+        public GameObject _titleNomalShop;
         /// <summary>
         /// View tổng thể của UI cửa hàng (có thể dùng để bật/tắt).
         /// </summary>
@@ -295,36 +295,30 @@ namespace UIScripts.UIWindow
         {
             for (int i = 0; i < shops.Count; i++)
             {
-                var shop = shops[i];
-
-                // Tạo tiêu đề (tab) cho từng cửa hàng
+                var shop = shops[i];              
                 var title = Instantiate(_shopTitlePre, _contenTitleShop.transform);
                 title._nameaShop.text = shop.Name;
                 title.gameObject.SetActive(true);
                 _listButtonShop.Add(title);
-
-                // Tạo vùng nội dung cho shop tương ứng
+             
                 var content = Instantiate(_contenShopPre, _viewPort.transform);
                 _listContent.Add(content);
-
-                // Tạo các ô vật phẩm
+              
                 List<ItemSlot> itemSlots = new();
                 foreach (var item in shop.Items)
                 {
                     CreateItemSlot(item, content.transform, itemSlots);
                 }
 
-                // Có thể set navigation nếu cần
-                // UIManager.Instance.SetNavigation(itemSlots);
+               
             }
+            bool value = _listButtonShop.Count == 1 ? false : true;
+            _titleNomalShop.SetActive(value);
+            OpenMe();
 
-            OpenMe(); // Hiển thị UI
-
-            // Gán sự kiện chuyển tab
+           
             foreach (var btn in _listButtonShop)
-                btn.button.onClick.AddListener(() => OnTabClicked(btn));
-
-            // Mặc định chọn tab đầu tiên
+                btn.button.onClick.AddListener(() => OnTabClicked(btn));           
             OnTabClicked(_listButtonShop[0]);
         }
 

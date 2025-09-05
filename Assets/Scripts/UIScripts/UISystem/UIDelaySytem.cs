@@ -42,7 +42,7 @@ namespace UIScripts.SystemUI
         public static async UniTask Fade(CanvasGroup canvasGroup, float toAlpha, float duration, MonoBehaviour context)
         {
             var tween = canvasGroup.DOFade(toAlpha, duration);
-            await tween.AsyncWaitForCompletion(); // ✅ đúng cách
+            await tween.AsyncWaitForCompletion(); 
         }
         /// <summary>
         /// Chờ đến khi điều kiện trả về true.

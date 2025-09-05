@@ -9,7 +9,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 namespace UIScripts.Items
 {
-   public enum TypeItemSlot { Inventory,Equiment,Upgrade,Skill,Shop,TradeItem}
+   public enum TypeItemSlot { Inventory,Equiment,Upgrade,Skill,Shop,TradeItem,Party,MemberParty}
     public class ItemSlot : MonoBehaviour, IDropHandler, IPointerClickHandler, IDeselectHandler, ISelectHandler, IPointerExitHandler
     {
         public GameObject _vfx;

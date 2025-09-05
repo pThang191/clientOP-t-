@@ -220,20 +220,15 @@ namespace CharacterScript.Player
 
             _name.text = _CharData._namePlayer;
             _name.gameObject.SetActive(!_isMain);
-
-            // Đăng ký sự kiện tấn công
-            GameEvent.Instance.Subscribe<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), _ActionSkill.Attack);
-
-            // Đăng ký sự kiện chết
-            GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerDie.ToString(), PlayerDie);
-
-            // Đăng ký sự kiện sống lại
+          
+            GameEvent.Instance.Subscribe<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), _ActionSkill.Attack);         
+            GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerDie.ToString(), PlayerDie);          
             GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerLive.ToString(), PlayerLive);
 
             _Animation.Init();
             _SkillSystem.Init();
 
-            // Gán sự kiện khi người chơi chọn nhân vật khác
+           
             _Select.onClick.AddListener(() =>
             {
                 UISelectOther uIManager = UIManager.Instance.Get<UISelectOther>(WindowType.UI_SelectOther);
@@ -244,12 +239,13 @@ namespace CharacterScript.Player
                     {
                         CharacterPlayer characterPlayer = TargetController.Instance._targetNow.GetComponent<CharacterPlayer>();
                         uIManager.idplayer = characterPlayer._CharData._playerId;
+                        uIManager.OpenMe();
+                        _Select.gameObject.SetActive(false);
                     }
                    
                 }
 
-                uIManager.OpenMe();
-                _Select.gameObject.SetActive(false);
+               
             });
         }
 

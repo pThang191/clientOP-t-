@@ -263,6 +263,8 @@ namespace UIScripts.UIWindow
             _Edit.onClick.RemoveAllListeners();
             TextMeshProUGUI textMeshProUGUI = _Edit.GetComponentInChildren<TextMeshProUGUI>();
             textMeshProUGUI.text = "Hủy";
+            TextMeshProUGUI textMeshProUGUI1 = _lock.GetComponentInChildren<TextMeshProUGUI>();
+            textMeshProUGUI1.text = "Khóa";
             _Edit.onClick.AddListener(() => {
                 GameServer.gI().TradeItem(3, 0);
             });

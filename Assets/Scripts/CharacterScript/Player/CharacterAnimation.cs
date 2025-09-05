@@ -108,7 +108,7 @@ namespace CharacterScript.Player
             _skeletonAnimation.AnimationState.Complete += HandleSpineComplete;
             _skeletonAnimation.AnimationState.Start += HandleSpineStart;
             // Có thể gọi thêm hàm đổi skin ở đây nếu cần
-            //ChangeSkinFull(2,2,1,2,2,2);
+            ChangeSkinFull(-1,-1,-1,-1,-1,-1,-1,1,-1,-1);
             isChange=true;
         }
 
@@ -384,7 +384,13 @@ namespace CharacterScript.Player
        
         private static void AddIfValid(List<string> list, string group, int idx)
         {
-            if (idx > -1) list.Add($"{group}/{idx}");
+            if (idx > -1) {
+                list.Add($"{group}/{idx}");
+            }
+            else
+            {
+                list.Add($"{group}/Base");
+            }
         }
         /// <summary>
         /// Thay đổi toàn bộ skin của nhân vật bằng cách kết hợp nhiều skin thành phần:

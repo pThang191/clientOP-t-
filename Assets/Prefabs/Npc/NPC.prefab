@@ -161,7 +161,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 91a324ab864966c46a2ad88c8e8ce0e1, type: 2}
+  - {fileID: 2100000, guid: d10df07f597a00e4c846cf98db9fbf23, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -195,7 +195,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skeletonDataAsset: {fileID: 11400000, guid: c8cfe20ca27464049bf664a77d4e43ae, type: 2}
+  skeletonDataAsset: {fileID: 11400000, guid: 4b3b1159411edc642baef181687f1fc8, type: 2}
   initialSkinName: 
   fixPrefabOverrideViaMeshFilter: 2
   initialFlipX: 0
@@ -273,7 +273,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 741.3}
+  m_AnchoredPosition: {x: 0, y: 825}
   m_SizeDelta: {x: 500, y: 0}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!222 &8347361775628058003
@@ -793,8 +793,36 @@ MonoBehaviour:
   character: {fileID: 0}
   spriteRenderer: {fileID: 0}
   player: {fileID: 0}
-  offsetY: -0.1
   characterPlayer: {fileID: 0}
+  offsetY: -0.1
+  maxScale: 1
+  minScale: 0.6
+  maxDistance: 2.5
+  scaleCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  scaleSmoothTime: 0.05
 --- !u!1 &5259639552857122207
 GameObject:
   m_ObjectHideFlags: 0

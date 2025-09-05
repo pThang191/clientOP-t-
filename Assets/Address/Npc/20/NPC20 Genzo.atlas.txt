@@ -1,0 +1,28 @@
+NPC20 Genzo.png
+size:108,164
+filter:Linear,Linear
+pma:true
+scale:0.5
+Layer 2
+bounds:84,48,21,17
+rotate:90
+Layer 2 copy
+bounds:59,49,21,20
+Layer 2 copy 2
+bounds:74,135,24,23
+armr
+bounds:74,114,17,28
+offsets:1,0,18,28
+rotate:90
+body
+bounds:59,73,37,41
+rotate:90
+handR
+bounds:59,30,18,15
+head
+bounds:4,59,51,51
+head2
+bounds:4,4,51,51
+leg
+bounds:4,114,44,66
+rotate:90

@@ -1,0 +1,56 @@
+29.png
+size:420,92
+filter:Linear,Linear
+pma:true
+scale:0.5
+Layer 10
+bounds:268,65,23,69
+rotate:90
+Leg_L
+bounds:74,4,13,26
+rotate:90
+Leg_R
+bounds:104,4,13,26
+rotate:90
+arm_L
+bounds:347,29,34,35
+arm_R
+bounds:385,27,26,37
+body
+bounds:4,12,66,76
+dui_L
+bounds:347,6,19,32
+rotate:90
+dui_R
+bounds:383,4,19,32
+rotate:90
+feet_L1
+bounds:163,7,26,13
+feet_L2
+bounds:223,7,20,13
+feet_R1
+bounds:193,7,26,13
+feet_R2
+bounds:247,7,20,13
+hand_L
+bounds:341,68,20,51
+rotate:90
+hand_R
+bounds:134,4,25,16
+hanndhand_R
+bounds:396,68,20,20
+hanndhand_R copy
+bounds:308,4,18,17
+head
+bounds:172,24,44,64
+head hdead
+bounds:74,21,45,67
+head hit
+bounds:123,24,45,64
+head2
+bounds:220,24,44,64
+sao1
+bounds:308,25,36,35
+rotate:90
+sao2
+bounds:268,24,36,37

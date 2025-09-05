@@ -634,7 +634,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skeletonDataAsset: {fileID: 11400000, guid: 07d5254408a4622469a4d6b38841b686, type: 2}
+  skeletonDataAsset: {fileID: 11400000, guid: 8c34c97fda8ac674399153e0be98f84a, type: 2}
   initialSkinName: 
   fixPrefabOverrideViaMeshFilter: 2
   initialFlipX: 0
@@ -1747,12 +1747,14 @@ MonoBehaviour:
       _partyName: 
       _partyLeaderName: 
       _partyLeaderHair: 0
+      _partyLeaderFace: 0
       _partyMemCount: 0
       _partyMaxMemCount: 0
     _listFriend: 
     _listItemBag: []
     _listItemBox: []
     _ListItemBody: []
+    _listItemBodyMe: 
   _Movment: {fileID: 4508393153088270710}
   _Animation: {fileID: 7505410492736198126}
   _SkillSystem: {fileID: 1273508444084409824}

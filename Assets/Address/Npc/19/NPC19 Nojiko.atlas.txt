@@ -1,0 +1,23 @@
+NPC19 Nojiko.png
+size:176,88
+filter:Linear,Linear
+pma:true
+scale:0.5
+Layer 15
+bounds:136,15,26,30
+backhair
+bounds:63,6,35,31
+body
+bounds:136,49,35,34
+rotate:90
+head
+bounds:57,41,49,43
+head copy
+bounds:4,41,49,43
+hip
+bounds:102,5,26,16
+legL
+bounds:4,4,33,55
+rotate:90
+legR
+bounds:110,25,22,59

@@ -7,7 +7,10 @@ namespace UIScripts.Items
     public class ItemSlotParty : ItemSlot
     {
         public Image _IconParty;
-        public TextMeshProUGUI _des;
+        public TextMeshProUGUI _nameParty;
+        public TextMeshProUGUI _CaptainParty;
+        public TextMeshProUGUI _MemberParty;
+        public Button _JoinParty;
         public PartyMember _partyMember;
         public Party _party=new Party();
         public override void OnDeselect(BaseEventData eventData)

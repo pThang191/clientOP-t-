@@ -736,6 +736,15 @@ public partial class GameServer
             partyMember._partyMemberGender = message.readByte();//Gender
             partyMember._partyMemberLevel = message.readByte();//level
             partyMember._partyMemberHair = message.readByte();//hair
+            partyMember._partyMemberHair = message.readByte();//face
+            int count=message.readByte();
+            List<int> ints = new List<int>();
+            for(int j = 0; j < count; j++)
+            {
+                int c=message.readShort();
+                ints.Add(c);
+            }
+            partyMember._itemUse = ints;
             if (partyMember._partyMemberId == _gameData._DataMain._playerId)
             {
                 _gameData._DataMain._roleInParty = partyMember._partyMemberRole;
@@ -765,7 +774,8 @@ public partial class GameServer
                         p._partyMemCount = message.readByte();//số thành viên
                         p._partyMaxMemCount = message.readByte();//maxthanhvien
                         p._partyLeaderID = message.readInt();//iddoitruong                                           
-                        p._partyLeaderHair = message.readByte();//hair
+                       /* p._partyLeaderHair = message.readByte();//hair
+                        p._partyLeaderFace = message.readByte();//hair*/
                         players.Add(p);
                     }
                     _Uimanager.Get<UIParty>(WindowType.UI_Party).Set(players);
