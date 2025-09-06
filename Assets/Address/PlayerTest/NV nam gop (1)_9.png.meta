@@ -11,174 +11,12 @@ TextureImporter:
   - first:
       213: 977689234184802772
     second: NV nam gop (1)_9_2
-  - first:
-      213: 3113612589813080625
-    second: NV nam gop (1)_9_3
-  - first:
-      213: 6456614370239676392
-    second: NV nam gop (1)_9_4
-  - first:
-      213: -3209238211421605953
-    second: NV nam gop (1)_9_5
-  - first:
-      213: -1952111411250100457
-    second: NV nam gop (1)_9_6
-  - first:
-      213: -3373689432664725727
-    second: NV nam gop (1)_9_7
-  - first:
-      213: 8613859149497340332
-    second: NV nam gop (1)_9_8
-  - first:
-      213: 1215518019728449792
-    second: NV nam gop (1)_9_9
-  - first:
-      213: 476936343272223873
-    second: NV nam gop (1)_9_10
-  - first:
-      213: -7145865566961802076
-    second: NV nam gop (1)_9_11
-  - first:
-      213: -7042649173547421109
-    second: NV nam gop (1)_9_12
-  - first:
-      213: -2779377767444253501
-    second: NV nam gop (1)_9_13
-  - first:
-      213: -4157507447580881886
-    second: NV nam gop (1)_9_14
-  - first:
-      213: -6914170619471775358
-    second: NV nam gop (1)_9_15
-  - first:
-      213: -2708330822840920552
-    second: NV nam gop (1)_9_16
-  - first:
-      213: -5743758929984471187
-    second: NV nam gop (1)_9_17
-  - first:
-      213: -6114066931026555406
-    second: NV nam gop (1)_9_18
-  - first:
-      213: -209318711102687449
-    second: NV nam gop (1)_9_19
-  - first:
-      213: 2504810642431420461
-    second: NV nam gop (1)_9_20
-  - first:
-      213: -1053959092810366470
-    second: NV nam gop (1)_9_21
-  - first:
-      213: -3691347413212308081
-    second: NV nam gop (1)_9_22
-  - first:
-      213: -4458527174736498558
-    second: NV nam gop (1)_9_23
-  - first:
-      213: -3639412102292510369
-    second: NV nam gop (1)_9_24
-  - first:
-      213: -8792825011707135600
-    second: NV nam gop (1)_9_25
-  - first:
-      213: -1554845429962680121
-    second: NV nam gop (1)_9_26
-  - first:
-      213: -6094696346014751050
-    second: NV nam gop (1)_9_27
-  - first:
-      213: -3498280257737916450
-    second: NV nam gop (1)_9_28
-  - first:
-      213: -6085115842828954696
-    second: NV nam gop (1)_9_29
-  - first:
-      213: 6519563729927246462
-    second: NV nam gop (1)_9_30
-  - first:
-      213: -3623105127543162894
-    second: NV nam gop (1)_9_31
-  - first:
-      213: -8496666523073233389
-    second: NV nam gop (1)_9_32
-  - first:
-      213: -4505756143671967828
-    second: NV nam gop (1)_9_33
-  - first:
-      213: -7421146230368327841
-    second: NV nam gop (1)_9_34
-  - first:
-      213: -3314473057313770266
-    second: NV nam gop (1)_9_35
-  - first:
-      213: -1745793519695779884
-    second: NV nam gop (1)_9_36
-  - first:
-      213: 1228793295985078476
-    second: NV nam gop (1)_9_37
-  - first:
-      213: -2355390603238897277
-    second: NV nam gop (1)_9_38
-  - first:
-      213: -5660245601975167249
-    second: NV nam gop (1)_9_39
-  - first:
-      213: -8838047459621812023
-    second: NV nam gop (1)_9_40
-  - first:
-      213: -4271210239686491901
-    second: NV nam gop (1)_9_41
-  - first:
-      213: 2556111185438568417
-    second: NV nam gop (1)_9_42
-  - first:
-      213: -8123898240307691672
-    second: NV nam gop (1)_9_43
-  - first:
-      213: -2333986702020777752
-    second: NV nam gop (1)_9_44
-  - first:
-      213: -8442496247891115306
-    second: NV nam gop (1)_9_45
-  - first:
-      213: -7131651967110061770
-    second: NV nam gop (1)_9_46
-  - first:
-      213: 896826890184623164
-    second: NV nam gop (1)_9_47
-  - first:
-      213: -2726764304103738849
-    second: NV nam gop (1)_9_48
-  - first:
-      213: 4462161423654329679
-    second: NV nam gop (1)_9_49
-  - first:
-      213: -8241727490710735086
-    second: NV nam gop (1)_9_50
-  - first:
-      213: -1721055713637335869
-    second: NV nam gop (1)_9_51
-  - first:
-      213: -2587201981177987560
-    second: NV nam gop (1)_9_52
-  - first:
-      213: -9042481060812489590
-    second: NV nam gop (1)_9_53
-  - first:
-      213: -485277224877445630
-    second: NV nam gop (1)_9_54
-  - first:
-      213: -6210962401376326222
-    second: NV nam gop (1)_9_55
-  - first:
-      213: 1376758148094666064
-    second: NV nam gop (1)_9_56
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
-    sRGBTexture: 0
+    sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
     borderMipMap: 0
@@ -208,13 +46,13 @@ TextureImporter:
     filterMode: 1
     aniso: 1
     mipBias: 0
-    wrapU: 0
-    wrapV: 0
+    wrapU: 1
+    wrapV: 1
     wrapW: 0
-  nPOTScale: 1
+  nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 0
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -223,9 +61,9 @@ TextureImporter:
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
-  alphaIsTransparency: 0
+  alphaIsTransparency: 1
   spriteTessellationDetail: -1
-  textureType: 0
+  textureType: 8
   textureShape: 1
   singleChannelComponent: 0
   flipbookRows: 1
@@ -250,20 +88,20 @@ TextureImporter:
     overridden: 0
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 1
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 29
     textureCompression: 0
-    compressionQuality: 50
+    compressionQuality: 100
     crunchedCompression: 0
     allowsAlphaSplitting: 0
-    overridden: 0
+    overridden: 1
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 1
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites: []

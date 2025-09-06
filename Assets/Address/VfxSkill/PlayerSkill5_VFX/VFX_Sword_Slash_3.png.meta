@@ -1,70 +1,10 @@
 fileFormatVersion: 2
-guid: 0ee2a3906913eb943948eea846a7ac3d
+guid: b45e4dcd0e5db3b4195e167e6099fafa
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4143284182128291030
-    second: NV nam gop (1)_11_0
-  - first:
-      213: -7569633801571714982
-    second: NV nam gop (1)_11_1
-  - first:
-      213: -8800256389733651086
-    second: NV nam gop (1)_11_2
-  - first:
-      213: 752885596634665796
-    second: NV nam gop (1)_11_3
-  - first:
-      213: 9064810139970279106
-    second: NV nam gop (1)_11_4
-  - first:
-      213: 1251557346099444210
-    second: NV nam gop (1)_11_5
-  - first:
-      213: -2228914855230068390
-    second: NV nam gop (1)_11_6
-  - first:
-      213: -6504533988867271074
-    second: NV nam gop (1)_11_7
-  - first:
-      213: -942152017837884373
-    second: NV nam gop (1)_11_8
-  - first:
-      213: 1235102397013444949
-    second: NV nam gop (1)_11_9
-  - first:
-      213: -5164180809138238258
-    second: NV nam gop (1)_11_10
-  - first:
-      213: 2136316204837892124
-    second: NV nam gop (1)_11_11
-  - first:
-      213: 4510459195249797257
-    second: NV nam gop (1)_11_12
-  - first:
-      213: -4398541860089619856
-    second: NV nam gop (1)_11_13
-  - first:
-      213: -8255164480053003552
-    second: NV nam gop (1)_11_14
-  - first:
-      213: -8809317554015039440
-    second: NV nam gop (1)_11_15
-  - first:
-      213: 575492767723707623
-    second: NV nam gop (1)_11_16
-  - first:
-      213: -3818877603008161906
-    second: NV nam gop (1)_11_17
-  - first:
-      213: 6421581483492082001
-    second: NV nam gop (1)_11_18
-  - first:
-      213: -549819934247180750
-    second: NV nam gop (1)_11_19
-  - first:
-      213: -6392539529133746433
-    second: NV nam gop (1)_11_20
+      213: 3270665289927418027
+    second: VFX_Sword_Slash_3_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:

@@ -1,0 +1,255 @@
+fileFormatVersion: 2
+guid: 77b4baeda4b42b54792d20e4cec24129
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6605120414756103104
+    second: mob36 Santomaru_0
+  - first:
+      213: 8727507489335345410
+    second: mob36 Santomaru_1
+  - first:
+      213: 2813359066435313295
+    second: mob36 Santomaru_2
+  - first:
+      213: -658628440185030390
+    second: mob36 Santomaru_3
+  - first:
+      213: -3930852564209667724
+    second: mob36 Santomaru_4
+  - first:
+      213: -7907756808605205728
+    second: mob36 Santomaru_5
+  - first:
+      213: 7653348136085141395
+    second: mob36 Santomaru_6
+  - first:
+      213: -4964908521404636477
+    second: mob36 Santomaru_7
+  - first:
+      213: -2626284655673643812
+    second: mob36 Santomaru_8
+  - first:
+      213: 6036109339918112185
+    second: mob36 Santomaru_9
+  - first:
+      213: -251526092478582440
+    second: mob36 Santomaru_10
+  - first:
+      213: 4320165726416309060
+    second: mob36 Santomaru_11
+  - first:
+      213: -5654947749213105411
+    second: mob36 Santomaru_12
+  - first:
+      213: -8184727744494241287
+    second: mob36 Santomaru_13
+  - first:
+      213: 3148799715368750480
+    second: mob36 Santomaru_14
+  - first:
+      213: -4506954230174873553
+    second: mob36 Santomaru_15
+  - first:
+      213: -8577593355821907373
+    second: mob36 Santomaru_16
+  - first:
+      213: -7965218520514793136
+    second: mob36 Santomaru_17
+  - first:
+      213: -435921843820334934
+    second: mob36 Santomaru_18
+  - first:
+      213: 7777712975547728225
+    second: mob36 Santomaru_19
+  - first:
+      213: -1276506592268398854
+    second: mob36 Santomaru_20
+  - first:
+      213: -4974575251950207048
+    second: mob36 Santomaru_21
+  - first:
+      213: -4997641127233141535
+    second: mob36 Santomaru_22
+  - first:
+      213: 4426164097009258981
+    second: mob36 Santomaru_23
+  - first:
+      213: 838205776216923487
+    second: mob36 Santomaru_24
+  - first:
+      213: 6608527941802680990
+    second: mob36 Santomaru_25
+  - first:
+      213: 4939089487285142533
+    second: mob36 Santomaru_26
+  - first:
+      213: 6291379648704209658
+    second: mob36 Santomaru_27
+  - first:
+      213: 2894199561549166484
+    second: mob36 Santomaru_28
+  - first:
+      213: -1434998084569596975
+    second: mob36 Santomaru_29
+  - first:
+      213: 431308637090647656
+    second: mob36 Santomaru_30
+  - first:
+      213: -5171795620979203000
+    second: mob36 Santomaru_31
+  - first:
+      213: 5907503584129797950
+    second: mob36 Santomaru_32
+  - first:
+      213: 1301777168978237959
+    second: mob36 Santomaru_33
+  - first:
+      213: -7420072494371478425
+    second: mob36 Santomaru_34
+  - first:
+      213: 6723898293339028164
+    second: mob36 Santomaru_35
+  - first:
+      213: -7806750076225310976
+    second: mob36 Santomaru_36
+  - first:
+      213: 6084168966864192287
+    second: mob36 Santomaru_37
+  - first:
+      213: 8506040433311718800
+    second: mob36 Santomaru_38
+  - first:
+      213: 2925743840015932139
+    second: mob36 Santomaru_39
+  - first:
+      213: 3033126551870707122
+    second: mob36 Santomaru_40
+  - first:
+      213: -3843771812566354630
+    second: mob36 Santomaru_41
+  - first:
+      213: 3458142733962017663
+    second: mob36 Santomaru_42
+  - first:
+      213: -5367855878082414632
+    second: mob36 Santomaru_43
+  - first:
+      213: 2660758617530017593
+    second: mob36 Santomaru_44
+  - first:
+      213: -2211470171608465438
+    second: mob36 Santomaru_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

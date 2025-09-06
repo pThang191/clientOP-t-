@@ -723,7 +723,7 @@ public partial class GameServer
         {
             _Uimanager.Get<UIParty>(WindowType.UI_Party).CloseMe();
             _gameData._DataMain._roleInParty = -1;
-            _Uimanager.Get<UIMessage>(WindowType.UI_Party)._ListMessPartyChat.Clear();
+            _Uimanager.Get<UIMessage>(WindowType.UI_Message)._ListMessPartyChat.Clear();
             return;
         }
         int partyMemberCount = message.readInt();
@@ -1016,11 +1016,12 @@ public partial class GameServer
             int target=message.readByte();
             int countp=message.readByte();
             int charidDung = message.readInt();//id sử dụng
+            byte action=message.readByte();
             byte countMob = message.readByte();
             CharacterPlayer characterPlayer1 = GameController.Instance.FindPlayerInMap(charidDung);
             characterPlayer1._Animation._isSkill = true;
-            Debug.Log("78:mob" + idskill + "___" + skillid + "___" + charidDung+"___"+ countp);
-            Debug.Log("78:mob" + countMob);
+            Debug.Log("78:mob" + idskill + "___" + skillid + "___" + charidDung+"___"+ countp+"___"+action);
+            Debug.Log("78:action" + action);
             if (countMob > 0)
             {
                 List<byte> bytes = new List<byte>();
@@ -1045,8 +1046,16 @@ public partial class GameServer
                     _charDatas = null,
                     countp = countp
                 };
-                _gameEvent.Trigger<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), characterTarger);
-                        
+                if(action is 0)
+                {
+                    _gameEvent.Trigger<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), characterTarger);
+                }
+                else
+                {
+                    AttackEnemy(idskill, bytes);
+                    SendEffOther((short)idskill, 0, bytes[0], 1);                  
+                }
+
             }
            
             byte countPlayer = message.readByte();

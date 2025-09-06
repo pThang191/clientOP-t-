@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: VFX_Sword_Slash_Atlas
+  m_EditorClassIdentifier: 
+  textureLoadingMode: 0
+  onDemandTextureLoader: {fileID: 0}
+  atlasFile: {fileID: 4900000, guid: 4d231249199503b4582a91c11c3e5a49, type: 3}
+  materials:
+  - {fileID: 2100000, guid: f676f2848be924246b778d3ecbbd18fa, type: 2}
+  - {fileID: 2100000, guid: 0f61bbf2f92496f49805920e2da6f63f, type: 2}
+  - {fileID: 2100000, guid: 5137b0d33f6d89443898ea2dc28958db, type: 2}

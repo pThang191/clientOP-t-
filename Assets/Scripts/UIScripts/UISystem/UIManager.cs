@@ -230,42 +230,7 @@ namespace UIScripts.SystemUI
         }
 
         [Button("Rebuild Inventory (Dev)")]
-        public void CreateItemInventory(GameObject _conten, List<ItemSlot> _itemSlotList)
-        {
-            if (gameData._DataMain._bagLenght != -1)
-            {
-                for (int i = 0; i < gameData._DataMain._bagLenght; i++)
-                {
-                    var newItem = Instantiate(_pre, _conten.transform);
-                    newItem.gameObject.SetActive(true);
-                    _itemSlotList.Add(newItem);
-                }
-                SetNavigation(_itemSlotList);
-            }
-
-            foreach (var bagItem in _itemSlotList)
-            {
-                var newItem = Instantiate(_item, bagItem.transform);
-                newItem._rectTransform.localPosition = Vector3.zero;
-                bagItem.ItemBase = newItem;
-            }
-        }
-        public void CreateSlotList(GameObject _conten, List<ItemSlot> _itemSlotList)
-        {
-            if (gameData._DataMain._bagLenght != -1)
-            {
-                for (int i = _itemSlotList.Count; i < gameData._DataMain._bagLenght; i++)
-                {
-                    var newItem = Instantiate(_pre, _conten.transform);
-                    newItem.gameObject.SetActive(true);
-                    _itemSlotList.Add(newItem);
-                    var newItem1 = Instantiate(_item, newItem.transform);
-                    newItem1._rectTransform.localPosition = Vector3.zero;
-                    newItem.ItemBase = newItem1;
-                }
-                SetNavigation(_itemSlotList);
-            }
-        }
+       
         public void CreateItem(Item item,List<ItemSlot> _itemSlotList, List<ItemBase> items = null)
         {
             var newItem = Instantiate(_item,  _itemSlotList[item._indexUI].transform);

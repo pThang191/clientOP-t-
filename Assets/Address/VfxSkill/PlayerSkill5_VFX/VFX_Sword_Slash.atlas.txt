@@ -1,0 +1,23 @@
+VFX_Sword_Slash.png
+size:1492,700
+filter:Linear,Linear
+pma:true
+Layer 11
+bounds:5,5,1480,690
+offsets:9,9,1498,708
+
+VFX_Sword_Slash_2.png
+size:1392,728
+filter:Linear,Linear
+pma:true
+Layer 12
+bounds:5,5,1381,716
+offsets:10,9,1400,734
+
+VFX_Sword_Slash_3.png
+size:1532,728
+filter:Linear,Linear
+pma:true
+Layer 10
+bounds:5,5,1521,718
+offsets:9,9,1542,736

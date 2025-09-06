@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BulletPlayer
+  m_EditorClassIdentifier: 
+  m_GroupName: BulletPlayer
+  m_GUID: 29e97ffffc5e72f4582dab2f8bcd1393
+  m_SerializeEntries:
+  - m_GUID: 884174c04523ba9479639b1fd4386251
+    m_Address: BulletSkill5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 985428f8545ef56418ae3bdf05b4ebd6
+    m_Address: BulletSkill4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c74f73a8e84e4f44a8689c6224b9876c
+    m_Address: BulletSkill3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 4607e2c116cf47246befaebdff8078db, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: da1e00e30b3ed0d4797297d861a338c9, type: 2}
+    - {fileID: 11400000, guid: 689603befbd144f4a8dfb38cdf1bdde1, type: 2}

@@ -61,8 +61,7 @@ namespace CharacterScript.Player
                 {
                     player._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle,true);
                     if (inputController.isAttack)
-                    {
-                        Debug.Log("Chay vao npc");
+                    {                     
                         if (TargetController.Instance._targetNow is NpcCharacter  )
                         {
                            NpcCharacter npcCharacter= TargetController.Instance._targetNow as NpcCharacter;
