@@ -26,8 +26,7 @@ namespace UIScripts.UIWindow
         public ItemSlot _pre;
 
         /// <summary>Prefab cho ItemBase (hình ảnh vật phẩm hiển thị trong slot).</summary>
-        [Required]
-        public ItemBase _item;
+       
 
         /// <summary>Danh sách các slot chứa item trên UI.</summary>
         [Title("Danh sách UI Slot")]
@@ -113,7 +112,7 @@ namespace UIScripts.UIWindow
                     _luongKhoa.text = $"Locked Berry: {GameData.Instance._DataMain._luongKhoa.ToString("N0", vi)}";
                     _luong.text = $"Berry: {GameData.Instance._DataMain._luong.ToString("N0", vi)}";
                     _yen.text = $"Gold: {GameData.Instance._DataMain._yen.ToString("N0", vi)}";
-                    uiManager.CreateItemInventory(_conten, _itemSlotList);
+                    CreateItemInventory();
                     UpdateInventory();
                 }
             }
@@ -123,7 +122,34 @@ namespace UIScripts.UIWindow
                 MainLog.LogError($"Xảy ra lỗi khi khởi tạo UIInventory", $"\n{errorDetail}", ReadColor.Silver);
             }
         }
+        public void CreateItemInventory()
+        {
+            if (gameData._DataMain._bagLenght != -1)
+            {
+                for (int i = 0; i < gameData._DataMain._bagLenght; i++)
+                {
+                    var newItem = Instantiate(_pre, _conten.transform);
+                    newItem.gameObject.SetActive(true);
+                    _itemSlotList.Add(newItem);
+                }
+                uiManager.SetNavigation(_itemSlotList);
+            }
 
+           
+        }
+        public void CreateSlotList()
+        {
+            if (gameData._DataMain._bagLenght != -1)
+            {
+                for (int i = _itemSlotList.Count; i < gameData._DataMain._bagLenght; i++)
+                {
+                    var newItem = Instantiate(_pre, _conten.transform);
+                    newItem.gameObject.SetActive(true);
+                    _itemSlotList.Add(newItem);                  
+                }
+                uiManager.SetNavigation(_itemSlotList);
+            }
+        }
         /// <summary>Cập nhật hiển thị số dư tiền tệ trên UI khi có thay đổi.</summary>
         private void UpdateCurrency()
         {
@@ -150,7 +176,7 @@ namespace UIScripts.UIWindow
             uiManager.SelectUI(null);
             if(_itemSlotList.Count< gameData._DataMain._bagLenght)
             {
-                uiManager.CreateSlotList(_conten, _itemSlotList);
+                CreateSlotList();
             }
             CleanAllData();
             for (int i=0;i< gameData._DataMain._listItemBag.Count;i++)

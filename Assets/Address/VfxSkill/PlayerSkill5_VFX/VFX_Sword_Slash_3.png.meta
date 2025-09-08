@@ -1,25 +1,10 @@
 fileFormatVersion: 2
-guid: 87b397d8f65914a4cad895c96bb7ea38
+guid: b45e4dcd0e5db3b4195e167e6099fafa
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3546603881295400391
-    second: NV nam gop (1)_12_0
-  - first:
-      213: -4951371319183708144
-    second: NV nam gop (1)_12_1
-  - first:
-      213: 1479563789332200892
-    second: NV nam gop (1)_12_2
-  - first:
-      213: -5253232495933240071
-    second: NV nam gop (1)_12_3
-  - first:
-      213: -2691491197952069638
-    second: NV nam gop (1)_12_4
-  - first:
-      213: 6900159504623344597
-    second: NV nam gop (1)_12_5
+      213: 3270665289927418027
+    second: VFX_Sword_Slash_3_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:

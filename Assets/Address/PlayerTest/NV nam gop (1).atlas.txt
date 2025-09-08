@@ -1,997 +1,941 @@
 NV nam gop (1).png
-size:2044,1020
+size:2048,1020
 filter:Linear,Linear
 pma:true
 Buff/Light ground
-bounds:1552,15,219,95
+bounds:477,197,219,95
 Buff/Wave back 2
-bounds:5,6,202,49
+bounds:1222,610,202,49
 offsets:4,3,210,56
-Buff/wave front 2
-bounds:385,6,217,52
-offsets:3,3,223,67
-Set 0/Belt 10
-bounds:895,74,54,15
-Set 0/Belt 51
-bounds:959,75,55,14
-Set 0/Belt 54
-bounds:722,74,55,15
-Set 0/Belt CD
-bounds:441,70,53,19
-Set 0/Belt flip
-bounds:1024,75,54,14
-Set 0/Cang chan L
-bounds:325,65,24,46
-rotate:90
-Set 0/Cang chan L3
-bounds:121,65,24,63
-offsets:0,5,24,68
-rotate:90
-Set 0/Cang tay R
-bounds:1088,67,22,37
-rotate:90
-Set 0/F 12 smile
-bounds:841,69,20,44
-rotate:90
-Set 0/F 12 smile 2
-bounds:787,69,20,44
-rotate:90
-Set 0/F 34 hit
-bounds:1468,6,50,68
-rotate:90
-Set 0/Hand LSword3
-bounds:963,6,146,49
-Set 0/Hand LSword6
-bounds:1781,15,95,123
-rotate:90
-Set 0/Layer 21
-bounds:1300,66,23,23
-Set 0/Layer 24
-bounds:1271,70,19,19
-Set 0/Layer 25
-bounds:1969,73,16,16
-Set 0/Layer 26
-bounds:1241,69,20,20
-Set 0/Layer 27
-bounds:1333,71,18,18
-Set 0/Layer 28
-bounds:1179,68,21,21
-Set 0/Layer 30
-bounds:1361,71,18,18
-Set 0/Layer 31
-bounds:1914,71,18,18
-Set 0/Layer 32
-bounds:1210,68,21,21
-Set 0/Layer 33
-bounds:1942,72,17,17
-Set 0/Sword
-bounds:2018,214,189,19
-rotate:90
-Set 0/Sword 1
-bounds:217,7,158,48
-Set 0/Sword 2
-bounds:1389,66,153,44
-Set 0/Sword Cover
-bounds:2018,65,139,18
-rotate:90
-Set 0/Sword cam
-bounds:802,5,50,151
-rotate:90
-Set 0/VFX impact L1
-bounds:1119,10,47,151
-offsets:519,292,1280,720
-rotate:90
-Set 1/F 12 smile
-bounds:614,68,21,44
-rotate:90
-Set 1/F 12 smile 2
-bounds:504,68,21,45
-rotate:90
-Set 2/Belt 54
-bounds:262,65,53,24
-offsets:0,9,53,33
-Set 2/Belt flip
-bounds:194,65,58,24
-offsets:0,18,58,42
-Set 2/Cang tay R
-bounds:1135,67,22,34
-rotate:90
-Set 2/F 12 smile
-bounds:668,68,21,44
-rotate:90
-Set 2/F 12 smile 2
-bounds:559,68,21,45
-rotate:90
-VFX Skill ID 09/ground crack 2
-bounds:1914,10,122,45
-VFX Skill ID 09/ground crack_
-bounds:381,68,50,21
-offsets:39,1,98,22
-VFX Skill ID 09/smoke back -1
-bounds:5,66,106,23
-VFX Skill ID 09/smoke front copy 2
-bounds:612,6,180,52
-offsets:0,5,180,57
-VFX Skill ID 09/smoke front copy 3
-bounds:1280,18,178,37
-VFX Sword/Layer 10
-bounds:5,120,1899,895
-offsets:0,0,1903,895
-VFX skill ID 10/blink2
-bounds:1914,413,112,294
-VFX skill ID 10/blink_
-bounds:1914,717,115,298
-VFX skill ID 10/galaxy16
-bounds:1914,99,304,94
-rotate:90
-
-NV nam gop (1)_2.png
-size:2048,1016
-filter:Linear,Linear
-pma:true
-Buff/Light Y
-bounds:1362,75,148,196
-rotate:90
 Buff/wave back
-bounds:200,981,109,27
+bounds:5,961,109,27
 offsets:2,2,113,31
 Buff/wave front
-bounds:319,980,113,28
+bounds:124,959,113,28
 offsets:1,1,115,34
+Buff/wave front 2
+bounds:433,561,217,52
+offsets:3,3,223,67
+Set 0/Belt 10
+bounds:134,997,54,15
+Set 0/Belt 51
+bounds:5,998,55,14
+Set 0/Belt 54
+bounds:198,997,55,15
+Set 0/Belt CD
+bounds:574,993,53,19
+Set 0/Belt flip
+bounds:70,998,54,14
+Set 0/Cang chan L
+bounds:1583,988,24,46
+rotate:90
 Set 0/Cang chan L2
-bounds:95,982,26,48
+bounds:1908,986,26,48
+rotate:90
+Set 0/Cang chan L3
+bounds:1639,988,24,63
+offsets:0,5,24,68
 rotate:90
 Set 0/Cang chan R
-bounds:1988,977,31,47
+bounds:1462,948,31,47
 rotate:90
 Set 0/Cang chan R2
-bounds:833,937,32,48
+bounds:461,914,32,48
 rotate:90
 Set 0/Cang chan R3
-bounds:1175,700,42,59
+bounds:1230,670,42,59
 offsets:0,7,44,68
 rotate:90
 Set 0/Cang tay L
-bounds:891,937,32,36
+bounds:685,912,32,36
+rotate:90
+Set 0/Cang tay R
+bounds:1343,990,22,37
 rotate:90
 Set 0/Canh tay R
-bounds:442,980,28,42
+bounds:285,957,28,42
 rotate:90
 Set 0/DBJ 1
-bounds:1676,460,136,80
+bounds:1395,373,136,80
 Set 0/DBJ 2
-bounds:1445,233,208,117
+bounds:1829,117,208,117
 Set 0/DBJ 3
-bounds:1267,245,168,114
+bounds:1651,132,168,114
 Set 0/DBJ 4
-bounds:5,415,242,82
+bounds:1795,354,242,82
 Set 0/Dui L
-bounds:532,896,33,56
+bounds:443,871,33,56
 rotate:90
 Set 0/Dui L2
-bounds:937,937,32,49
+bounds:731,912,32,49
 offsets:0,0,32,54
 rotate:90
 Set 0/Dui R
-bounds:1636,799,38,50
+bounds:1629,769,38,50
 rotate:90
 Set 0/Dui R2
-bounds:1344,847,36,54
+bounds:1248,819,36,54
 rotate:90
-Set 0/Dush 1
-bounds:806,112,326,135
-offsets:2,2,331,139
+Set 0/F 12 dead
+bounds:690,618,50,65
+rotate:90
+Set 0/F 12 smile
+bounds:919,992,20,44
+rotate:90
+Set 0/F 12 smile 2
+bounds:865,992,20,44
+rotate:90
 Set 0/F 34
-bounds:1418,468,77,118
+bounds:1137,383,77,118
 rotate:90
 Set 0/F 34 2
-bounds:1690,749,50,40
+bounds:1740,716,50,40
 Set 0/F 34 3
-bounds:1876,798,52,38
-Set 0/F 34 hit 2
-bounds:1764,694,55,45
-Set 0/F Ded 1
-bounds:1344,560,63,67
+bounds:1689,767,52,38
+Set 0/F 34 hit
+bounds:1082,614,50,68
 rotate:90
+Set 0/F 34 hit 2
+bounds:1982,658,55,45
+Set 0/F Ded 1
+bounds:986,477,63,67
 Set 0/F ded 2
-bounds:494,500,66,68
+bounds:106,425,66,68
 rotate:90
 Set 0/F hit 1
-bounds:108,582,61,60
+bounds:1968,588,61,60
 offsets:0,0,61,66
 Set 0/F idle
-bounds:400,806,51,37
+bounds:367,780,51,37
 Set 0/F idle 2
-bounds:1938,797,49,38
+bounds:1751,766,49,38
 Set 0/F smile 34
-bounds:1546,465,79,120
+bounds:1265,380,79,120
 offsets:4,4,87,128
 rotate:90
 Set 0/Feet L
-bounds:5,942,59,31
+bounds:1719,947,59,31
 Set 0/Feet L1
-bounds:334,707,55,41
+bounds:279,684,55,41
 Set 0/Feet L2
-bounds:525,851,45,35
+bounds:153,831,45,35
 Set 0/Feet L3
-bounds:1274,978,30,57
+bounds:1039,951,30,57
 rotate:90
 Set 0/Feet L4
-bounds:59,760,63,38
+bounds:1923,763,63,38
 Set 0/Feet L6
-bounds:761,802,37,57
+bounds:577,778,37,57
 rotate:90
 Set 0/Feet L7
-bounds:1750,749,40,45
+bounds:1800,716,40,45
 rotate:90
 Set 0/Feet R
-bounds:1829,693,60,45
+bounds:5,634,60,45
 Set 0/Feet R 2
-bounds:828,802,37,58
+bounds:793,776,37,58
 rotate:90
 Set 0/Feet R idle
-bounds:1805,749,40,46
+bounds:1855,714,40,46
 rotate:90
 Set 0/Feet R sau
-bounds:1408,847,45,36
+bounds:884,822,45,36
 Set 0/Feet R under
-bounds:1341,978,30,59
+bounds:1106,951,30,59
 rotate:90
 Set 0/Feet R under 2
-bounds:399,706,63,41
+bounds:507,680,63,41
 Set 0/Feet R3
-bounds:996,937,59,32
+bounds:790,912,59,32
 Set 0/Feet R4
-bounds:1244,699,57,42
+bounds:1299,669,57,42
 Set 0/H 12 nhan
-bounds:74,941,31,40
+bounds:1519,948,31,40
 rotate:90
 Set 0/Hand L
-bounds:835,979,29,33
+bounds:530,955,29,33
 rotate:90
 Set 0/Hand L10
-bounds:554,756,39,39
+bounds:416,731,39,39
 Set 0/Hand L2
-bounds:1065,937,32,36
+bounds:859,911,32,36
 rotate:90
 Set 0/Hand L3
-bounds:598,896,36,33
+bounds:189,876,36,33
 Set 0/Hand L4
-bounds:603,756,57,39
+bounds:716,729,57,39
 Set 0/Hand L5
-bounds:479,852,36,35
+bounds:383,827,36,35
 Set 0/Hand L6
-bounds:461,805,37,41
+bounds:1770,814,37,41
 rotate:90
 Set 0/Hand L7
-bounds:472,706,43,41
+bounds:344,681,43,41
 Set 0/Hand L8
-bounds:1111,937,36,32
+bounds:905,911,36,32
 Set 0/Hand L9
-bounds:580,851,35,37
+bounds:429,826,35,37
 rotate:90
 Set 0/Hand LSword
-bounds:5,180,149,127
+bounds:762,53,149,127
 Set 0/Hand LSword2
-bounds:1027,478,253,75
+bounds:874,392,253,75
+Set 0/Hand LSword3
+bounds:1651,603,146,49
 Set 0/Hand LSword4
-bounds:1402,369,89,133
+bounds:1237,281,89,133
 rotate:90
 Set 0/Hand LSword5
-bounds:187,649,139,48
+bounds:765,616,139,48
+Set 0/Hand LSword6
+bounds:344,206,95,123
+rotate:90
 Set 0/Hand LSword7_
-bounds:878,979,170,29
+bounds:643,954,170,29
 Set 0/Hand R1
-bounds:494,980,30,28
+bounds:2013,984,30,28
 Set 0/Hand R10
-bounds:1463,847,36,44
+bounds:1358,817,36,44
 rotate:90
 Set 0/Hand R2
-bounds:644,896,33,36
+bounds:397,872,33,36
 rotate:90
 Set 0/Hand R3
-bounds:1058,979,29,30
+bounds:823,954,29,30
 rotate:90
 Set 0/Hand R4
-bounds:670,756,53,39
+bounds:465,731,53,39
 Set 0/Hand R5
-bounds:1157,937,36,32
+bounds:951,910,36,32
 Set 0/Hand R6
-bounds:733,753,39,39
+bounds:783,727,39,39
 Set 0/Hand R7
-bounds:1861,748,41,40
+bounds:1911,713,41,40
 Set 0/Hand R8
-bounds:1203,937,32,34
+bounds:997,909,32,34
 rotate:90
 Set 0/Hand R9
-bounds:690,896,36,33
+bounds:509,871,36,33
 Set 0/Hand RSword
-bounds:736,896,33,34
+bounds:555,871,33,34
 offsets:85,0,118,34
 rotate:90
 Set 0/Hand RSword2
-bounds:1410,978,31,30
+bounds:1175,951,31,30
 offsets:8,0,39,30
 Set 0/Head 12
-bounds:306,303,94,103
+bounds:5,228,94,103
 rotate:90
 Set 0/Head 34
-bounds:1545,366,89,104
+bounds:738,298,89,104
 rotate:90
 Set 0/Head ngua
-bounds:802,386,95,87
+bounds:259,322,95,87
 Set 0/Hip 10
-bounds:627,851,54,35
+bounds:476,826,54,35
 Set 0/Hip 51
-bounds:782,753,54,39
+bounds:832,726,54,39
 Set 0/Hip 54
-bounds:1517,847,51,36
+bounds:1412,817,51,36
 Set 0/Hip CD
-bounds:1820,625,57,112
+bounds:1627,536,57,112
 offsets:0,0,61,112
 rotate:90
 Set 0/Hip flip
-bounds:1578,847,52,36
+bounds:1473,817,52,36
 offsets:0,0,52,80
 Set 0/Layer 10
-bounds:908,569,61,90
+bounds:781,483,61,90
 offsets:0,26,61,116
 rotate:90
 Set 0/Layer 20
-bounds:129,652,48,47
+bounds:471,623,48,47
 offsets:0,0,108,47
+Set 0/Layer 21
+bounds:1434,989,23,23
 Set 0/Layer 22
-bounds:534,980,28,28
+bounds:247,959,28,28
 Set 0/Layer 23
-bounds:572,980,28,28
+bounds:337,956,28,28
+Set 0/Layer 24
+bounds:637,993,19,19
+Set 0/Layer 25
+bounds:288,996,16,16
+Set 0/Layer 26
+bounds:973,992,20,20
+Set 0/Layer 27
+bounds:341,994,18,18
+Set 0/Layer 28
+bounds:1003,991,21,21
 Set 0/Layer 29
-bounds:5,993,15,15
+bounds:263,997,15,15
+Set 0/Layer 30
+bounds:369,994,18,18
+Set 0/Layer 31
+bounds:397,994,18,18
+Set 0/Layer 32
+bounds:1034,991,21,21
+Set 0/Layer 33
+bounds:314,995,17,17
 Set 0/Layer 45-2
-bounds:179,582,118,57
+bounds:1749,532,118,57
 Set 0/Layer 51
-bounds:1368,633,56,91
+bounds:1175,544,56,91
 rotate:90
 Set 0/Layer 54
-bounds:1263,635,54,95
+bounds:660,554,54,95
+rotate:90
+Set 0/Sword
+bounds:666,993,189,19
+Set 0/Sword 1
+bounds:914,616,158,48
+Set 0/Sword 2
+bounds:1691,662,153,44
+Set 0/Sword Cover
+bounds:425,994,139,18
+Set 0/Sword cam
+bounds:1807,599,50,151
+rotate:90
+Set 0/VFX impact L1
+bounds:529,623,47,151
+offsets:519,292,1280,720
 rotate:90
 Set 0/VFX impact L1.2
-bounds:409,576,59,162
+bounds:409,492,59,162
 offsets:514,286,1280,720
 rotate:90
 Set 0/Vai L
-bounds:610,980,28,45
+bounds:375,956,28,45
 rotate:90
 Set 0/flash
-bounds:328,153,139,142
+bounds:1085,19,139,142
 offsets:13,5,153,150
 rotate:90
 Set 0/ghost
-bounds:83,507,65,107
+bounds:1685,457,65,107
 offsets:5,5,75,117
 rotate:90
 Set 0/ghost 2
-bounds:1804,550,65,107
+bounds:1451,463,65,107
 offsets:5,5,75,117
 rotate:90
 Set 0/ghost 3
-bounds:1921,549,65,107
+bounds:1568,461,65,107
 offsets:5,5,75,117
 rotate:90
 Set 0/nguc 34 flip
-bounds:1942,624,57,90
+bounds:1949,521,57,90
 offsets:0,7,57,97
 rotate:90
 Set 0/nguc CD
-bounds:849,640,52,94
+bounds:329,564,52,94
 rotate:90
 Set 1/Belt 10
-bounds:124,941,50,31
+bounds:1842,946,50,31
 Set 1/Belt 51
-bounds:1640,847,55,36
+bounds:1535,817,55,36
 offsets:1,13,56,49
 Set 1/Belt 54
-bounds:184,940,61,31
+bounds:1902,945,61,31
 offsets:0,1,61,32
 Set 1/Belt CD
-bounds:826,894,52,33
+bounds:599,870,52,33
 offsets:0,6,58,39
 Set 1/Belt flip
-bounds:888,894,53,33
+bounds:661,869,53,33
 offsets:0,14,53,47
 Set 1/Cang chan L
-bounds:1247,936,32,46
+bounds:1041,909,32,46
 rotate:90
 Set 1/Cang chan L2
-bounds:255,940,31,44
+bounds:1788,947,31,44
 rotate:90
 Set 1/Cang chan L3
-bounds:1303,936,32,61
+bounds:1097,909,32,61
 rotate:90
 Set 1/Cang chan R
-bounds:951,894,33,46
+bounds:724,869,33,46
 rotate:90
 Set 1/Cang chan R2
-bounds:1745,892,34,44
+bounds:1263,865,34,44
 rotate:90
 Set 1/Cang chan R3
-bounds:896,802,37,59
+bounds:861,775,37,59
 rotate:90
 Set 1/Cang tay L
-bounds:309,939,31,33
+bounds:1973,943,31,33
 rotate:90
 Set 1/Cang tay R
-bounds:153,982,26,37
+bounds:1966,986,26,37
 rotate:90
 Set 1/Canh tay R
-bounds:1451,978,30,43
+bounds:1216,951,30,43
 rotate:90
 Set 1/Dui L
-bounds:1799,892,34,58
+bounds:1709,861,34,58
 rotate:90
 Set 1/Dui L2
-bounds:352,939,31,46
+bounds:5,920,31,46
 rotate:90
 Set 1/Dui R
-bounds:132,760,38,51
+bounds:1810,766,38,51
 rotate:90
 Set 1/Dui R2
-bounds:1912,747,40,56
+bounds:1962,713,40,56
 offsets:0,0,40,58
 rotate:90
+Set 1/F 12 smile
+bounds:1120,991,21,44
+rotate:90
+Set 1/F 12 smile 2
+bounds:1065,991,21,45
+rotate:90
 Set 1/F 34
-bounds:1822,456,83,117
+bounds:1541,368,83,117
 rotate:90
 Set 1/F 34 2
-bounds:525,705,50,41
+bounds:580,680,50,41
 Set 1/F 34 3
-bounds:193,759,52,38
+bounds:5,739,52,38
 Set 1/F 34 hit
-bounds:398,646,50,68
+bounds:1434,609,50,68
 rotate:90
 Set 1/F 34 hit 2
-bounds:1506,697,55,44
+bounds:1561,667,55,44
 Set 1/F Ded 1
-bounds:1726,553,65,68
-rotate:90
+bounds:1802,454,65,68
 Set 1/F ded 2
-bounds:650,491,80,72
+bounds:369,410,80,72
 Set 1/F hit 1
-bounds:1113,564,62,62
+bounds:1877,527,62,62
 offsets:0,0,62,67
 Set 1/F idle
-bounds:255,759,51,38
+bounds:67,739,51,38
 Set 1/F idle 2
-bounds:846,753,49,39
+bounds:896,725,49,39
 Set 1/F smile 34
-bounds:257,410,83,117
+bounds:1668,364,83,117
 rotate:90
 Set 1/Feet L
-bounds:408,939,58,31
+bounds:252,916,58,31
 Set 1/Feet L1
-bounds:905,753,53,39
+bounds:955,725,53,39
 Set 1/Feet L2
-bounds:1374,936,45,32
+bounds:1168,909,45,32
 Set 1/Feet L3
-bounds:1504,978,30,59
+bounds:1269,951,30,59
 rotate:90
 Set 1/Feet L4
-bounds:585,705,63,41
+bounds:640,680,63,41
 Set 1/Feet L6
-bounds:965,802,37,58
+bounds:930,774,37,58
 rotate:90
 Set 1/Feet L7
-bounds:1978,747,40,45
+bounds:5,689,40,45
 rotate:90
 Set 1/Feet R
-bounds:1899,692,60,45
+bounds:75,632,60,45
 Set 1/Feet R 2
-bounds:1033,802,37,58
+bounds:998,774,37,58
 rotate:90
 Set 1/Feet R idle
-bounds:56,710,40,45
+bounds:60,689,40,45
 rotate:90
 Set 1/Feet R sau
-bounds:1705,846,45,36
+bounds:1600,817,45,36
 Set 1/Feet R under
-bounds:1573,978,30,59
+bounds:1338,950,30,59
 rotate:90
 Set 1/Feet R under 2
-bounds:658,705,63,41
+bounds:892,674,63,41
 Set 1/Feet R3
-bounds:1429,936,59,32
+bounds:1223,909,59,32
 Set 1/Feet R4
-bounds:968,753,55,39
+bounds:1018,725,55,39
 offsets:0,0,55,41
 Set 1/H 12 nhan
-bounds:476,939,31,40
+bounds:61,920,31,40
 rotate:90
 Set 1/Hand L
-bounds:1098,979,29,33
+bounds:863,953,29,33
 rotate:90
 Set 1/Hand L10
-bounds:1292,800,42,38
+bounds:1871,764,42,38
 Set 1/Hand L2
-bounds:1498,936,32,36
+bounds:1292,909,32,36
 rotate:90
 Set 1/Hand L3
-bounds:1544,936,36,32
+bounds:1338,908,36,32
 Set 1/Hand L4
-bounds:1033,753,56,39
+bounds:1083,725,56,39
 Set 1/Hand L5
-bounds:1867,892,35,34
+bounds:1317,864,35,34
 Set 1/Hand L6
-bounds:1101,802,37,41
+bounds:1876,812,37,41
 rotate:90
 Set 1/Hand L7
-bounds:731,702,44,41
+bounds:713,678,44,41
 Set 1/Hand L8
-bounds:691,851,38,35
+bounds:540,826,38,35
 Set 1/Hand L9
-bounds:1912,892,34,36
+bounds:1362,863,34,36
 rotate:90
 Set 1/Hand R1
-bounds:1141,979,31,29
+bounds:906,953,31,29
 Set 1/Hand R10
-bounds:1760,846,36,44
+bounds:1655,817,36,44
 rotate:90
 Set 1/Hand R2
-bounds:780,896,33,36
+bounds:780,869,33,36
 rotate:90
 Set 1/Hand R3
-bounds:1182,979,29,30
+bounds:947,953,29,30
 rotate:90
 Set 1/Hand R4
-bounds:1150,752,53,39
+bounds:1149,725,53,39
 Set 1/Hand R5
-bounds:665,980,36,28
+bounds:430,956,36,28
 Set 1/Hand R6
-bounds:1152,801,39,37
+bounds:528,779,39,37
 Set 1/Hand R7
-bounds:1099,753,41,39
+bounds:1212,723,41,39
 Set 1/Hand R8
-bounds:1590,936,34,32
+bounds:1384,907,34,32
 Set 1/Hand R9
-bounds:1007,894,36,33
+bounds:826,868,36,33
 Set 1/Head 12
-bounds:419,302,94,103
+bounds:118,226,94,103
 rotate:90
 Set 1/Head 34
-bounds:1659,360,90,104
+bounds:1380,273,90,104
 rotate:90
 Set 1/Head ngua
-bounds:907,386,95,87
+bounds:528,302,95,87
 Set 1/Hip 10
-bounds:739,851,54,35
+bounds:588,825,54,35
 Set 1/Hip 51
-bounds:1213,752,54,39
+bounds:1263,722,54,39
 Set 1/Hip 54
-bounds:1814,846,51,36
+bounds:1709,815,51,36
 Set 1/Hip CD
-bounds:1469,631,56,112
+bounds:1276,544,56,112
 offsets:0,0,61,112
 rotate:90
 Set 1/Hip flip
-bounds:953,640,52,80
+bounds:239,567,52,80
 rotate:90
 Set 1/Khan 12
-bounds:1150,636,103,53
+bounds:1062,549,103,53
 Set 1/Khan 34
-bounds:1043,639,97,52
+bounds:765,554,97,52
 Set 1/Khan ngua
-bounds:581,575,87,59
+bounds:210,498,87,59
 Set 1/Layer 10
-bounds:1421,558,63,91
+bounds:1146,471,63,91
 offsets:0,26,63,117
 rotate:90
 Set 1/Layer 51
-bounds:678,573,59,92
+bounds:307,495,59,92
 offsets:0,23,59,115
 rotate:90
 Set 1/Layer 54
-bounds:1008,568,61,95
+bounds:881,483,61,95
 rotate:90
 Set 1/VFX Skill ID 08/hand Speed
-bounds:1634,936,92,32
+bounds:1428,906,92,32
 Set 1/VFX Skill ID 08/hand Speed2
-bounds:1053,894,86,33
+bounds:982,866,86,33
 Set 1/VFX Skill ID 08/hand Speed3
-bounds:1736,936,86,32
+bounds:1530,906,86,32
 Set 1/VFX Skill ID 08/hand Speed4
-bounds:1958,891,81,34
+bounds:1928,857,81,34
 Set 1/VFX Skill ID 08/hand Speed5
-bounds:1201,801,81,37
+bounds:1066,774,81,37
 Set 1/VFX Skill ID 08/hand Speed6
-bounds:1943,845,86,36
+bounds:1927,811,86,36
 Set 1/VFX Skill ID 08/hand Speed7
-bounds:109,854,92,34
+bounds:51,833,92,34
 Set 1/VFX Skill ID 08/hand Speed8
-bounds:803,849,95,35
+bounds:652,824,95,35
 Set 1/VFX Skill ID 08/hand Speed9
-bounds:1832,936,83,32
+bounds:1626,906,83,32
 Set 1/Vai L
-bounds:711,980,28,44
+bounds:476,956,28,44
 rotate:90
 Set 1/nguc 34 flip
-bounds:307,578,58,92
+bounds:108,501,58,92
 offsets:0,22,58,114
 rotate:90
 Set 1/nguc CD
-bounds:1591,629,56,97
+bounds:1398,543,56,97
 offsets:0,11,57,108
 rotate:90
 Set 2/Belt 10
-bounds:30,983,55,25
+bounds:1843,987,55,25
 offsets:0,9,55,34
 Set 2/Belt 51
-bounds:1971,935,56,32
+bounds:1719,905,56,32
 offsets:0,8,56,40
+Set 2/Belt 54
+bounds:1712,988,53,24
+offsets:0,9,53,33
 Set 2/Belt CD
-bounds:765,980,60,28
+bounds:573,955,60,28
 offsets:0,8,63,36
+Set 2/Belt flip
+bounds:1775,988,58,24
+offsets:0,18,58,42
 Set 2/Cang chan L
-bounds:316,759,38,47
+bounds:1996,763,38,47
 rotate:90
 Set 2/Cang chan L2
-bounds:373,758,38,48
+bounds:128,737,38,48
 rotate:90
 Set 2/Cang chan L3
-bounds:1875,846,36,58
+bounds:5,787,36,58
 offsets:1,0,38,58
 rotate:90
 Set 2/Cang chan R
-bounds:1277,751,39,47
+bounds:1327,721,39,47
 rotate:90
 Set 2/Cang chan R2
-bounds:1334,751,39,47
+bounds:1384,721,39,47
 rotate:90
 Set 2/Cang chan R3
-bounds:106,808,36,56
+bounds:73,787,36,56
 rotate:90
 Set 2/Cang tay L
-bounds:1925,936,32,36
+bounds:1785,905,32,36
+rotate:90
+Set 2/Cang tay R
+bounds:1390,990,22,34
 rotate:90
 Set 2/Canh tay R
-bounds:1222,979,29,42
+bounds:987,952,29,42
 rotate:90
 Set 2/Dui L
-bounds:1149,894,33,57
+bounds:872,868,33,57
 offsets:0,0,33,59
 rotate:90
 Set 2/Dui L2
-bounds:5,856,34,48
+bounds:1823,860,34,48
 offsets:0,0,42,48
 rotate:90
 Set 2/Dui R
-bounds:111,710,40,47
+bounds:115,687,40,47
 rotate:90
 Set 2/Dui R2
-bounds:1391,751,39,54
+bounds:1441,721,39,54
+rotate:90
+Set 2/F 12 smile
+bounds:1229,991,21,44
+rotate:90
+Set 2/F 12 smile 2
+bounds:1174,991,21,45
 rotate:90
 Set 2/F 34
-bounds:384,407,83,117
+bounds:5,332,83,117
 rotate:90
 Set 2/F 34 2
-bounds:785,702,50,41
+bounds:767,676,50,41
 Set 2/F 34 3
-bounds:431,757,52,38
+bounds:186,736,52,38
 Set 2/F 34 hit
-bounds:476,645,50,68
+bounds:1512,607,50,68
 rotate:90
 Set 2/F 34 hit 2
-bounds:1626,695,55,44
+bounds:1626,664,55,44
 Set 2/F Ded 1
-bounds:5,513,65,68
+bounds:1877,446,65,68
 rotate:90
 Set 2/F ded 2
-bounds:572,499,66,68
+bounds:291,419,66,68
 rotate:90
 Set 2/F hit 1
-bounds:1185,564,62,62
+bounds:581,489,62,62
 offsets:0,0,62,67
 Set 2/F idle
-bounds:493,757,51,38
+bounds:248,735,51,38
 Set 2/F idle 2
-bounds:1455,751,49,39
+bounds:1505,721,49,39
 Set 2/F smile 34
-bounds:511,406,83,117
+bounds:132,330,83,117
 rotate:90
 Set 2/Feet L
-bounds:5,900,59,32
+bounds:1831,904,59,32
 Set 2/Feet L1
-bounds:845,702,55,41
+bounds:827,675,55,41
 Set 2/Feet L2
-bounds:908,849,45,35
+bounds:757,824,45,35
 Set 2/Feet L3
-bounds:963,849,35,62
+bounds:812,823,35,62
 rotate:90
 Set 2/Feet L4
-bounds:1311,699,63,42
+bounds:1366,669,63,42
 Set 2/Feet L6
-bounds:1344,800,37,57
+bounds:1157,774,37,57
 rotate:90
 Set 2/Feet L7
-bounds:1384,699,42,45
+bounds:1439,669,42,45
 rotate:90
 Set 2/Feet R
-bounds:1969,691,60,46
+bounds:145,630,60,46
 Set 2/Feet R 2
-bounds:1411,800,37,58
+bounds:1224,772,37,58
 rotate:90
 Set 2/Feet R idle
-bounds:168,709,40,46
+bounds:172,686,40,46
 rotate:90
 Set 2/Feet R sau
-bounds:5,810,45,36
+bounds:1821,814,45,36
 Set 2/Feet R under
-bounds:1035,849,35,64
+bounds:939,821,35,64
 rotate:90
 Set 2/Feet R under 2
-bounds:1691,695,63,44
+bounds:1909,659,63,44
 Set 2/Feet R3
-bounds:74,899,59,32
+bounds:1900,903,59,32
 Set 2/Feet R4
-bounds:1439,699,57,42
+bounds:1494,669,57,42
 Set 2/H 12 nhan
-bounds:526,939,31,40
+bounds:320,915,31,40
 rotate:90
 Set 2/Hand L
-bounds:1216,893,33,33
+bounds:939,867,33,33
 Set 2/Hand L10
-bounds:910,702,41,43
+bounds:965,674,41,43
 rotate:90
 Set 2/Hand L2
-bounds:576,939,31,36
+bounds:370,915,31,36
 rotate:90
 Set 2/Hand L3
-bounds:63,855,36,34
+bounds:1777,861,36,34
 Set 2/Hand L4
-bounds:1479,800,56,37
+bounds:1292,771,56,37
 Set 2/Hand L5
-bounds:211,854,37,34
+bounds:1881,859,37,34
 Set 2/Hand L6
-bounds:1997,797,38,43
+bounds:309,735,38,43
 rotate:90
 Set 2/Hand L7
-bounds:963,702,42,41
+bounds:1018,674,42,41
 Set 2/Hand L8
-bounds:258,853,36,34
+bounds:5,834,36,34
 Set 2/Hand L9
-bounds:60,809,36,36
+bounds:1312,818,36,36
 Set 2/Hand R1
-bounds:622,939,35,31
+bounds:416,915,35,31
 Set 2/Hand R10
-bounds:5,762,38,44
+bounds:362,732,38,44
 rotate:90
 Set 2/Hand R2
-bounds:1259,893,33,39
+bounds:1078,866,33,39
 rotate:90
 Set 2/Hand R3
-bounds:143,898,33,32
+bounds:1969,901,33,32
 Set 2/Hand R4
-bounds:1514,751,53,39
+bounds:1564,721,53,39
 Set 2/Hand R5
-bounds:186,898,36,32
+bounds:5,878,36,32
 Set 2/Hand R6
-bounds:1577,751,39,39
+bounds:1627,720,39,39
 Set 2/Hand R7
-bounds:5,712,41,40
+bounds:228,685,41,40
 Set 2/Hand R8
-bounds:232,898,32,34
+bounds:51,878,32,34
 rotate:90
 Set 2/Hand R9
-bounds:1308,893,37,33
+bounds:1127,866,37,33
 Set 2/Head 12
-bounds:532,293,94,103
+bounds:231,218,94,103
+rotate:90
 Set 2/Head 34
-bounds:1773,356,90,104
+bounds:1494,268,90,104
 rotate:90
 Set 2/Head ngua
-bounds:1012,381,95,87
+bounds:633,302,95,87
 Set 2/Hip 10
-bounds:1109,849,54,35
+bounds:1013,821,54,35
 Set 2/Hip 51
-bounds:1626,750,54,39
+bounds:1676,718,54,39
 Set 2/Hip 54
-bounds:172,808,51,36
+bounds:139,785,51,36
 Set 2/Hip CD
-bounds:1698,628,56,112
+bounds:1505,538,56,112
 offsets:0,0,61,112
 rotate:90
 Set 2/Hip flip
-bounds:233,807,52,36
+bounds:200,784,52,36
 offsets:0,0,52,80
 Set 2/Khan 12
-bounds:224,709,100,40
+bounds:397,681,100,40
 Set 2/Khan 34
-bounds:1015,702,96,41
+bounds:1070,674,96,41
 Set 2/Khan ngua
-bounds:615,644,83,51
+bounds:5,571,83,51
 Set 2/Layer 10
-bounds:200,507,65,91
+bounds:5,427,65,91
 offsets:0,26,65,117
 rotate:90
 Set 2/Layer 51
-bounds:1522,555,64,92
+bounds:1247,470,64,92
 offsets:0,20,64,112
 rotate:90
 Set 2/Layer 54
-bounds:5,588,57,93
+bounds:5,502,57,93
 offsets:0,16,57,109
 rotate:90
 Set 2/VFX Skill ID 08/hand Speed
-bounds:276,897,84,32
+bounds:95,877,84,32
 Set 2/VFX Skill ID 08/hand Speed2
-bounds:1355,893,79,33
+bounds:1174,866,79,33
 Set 2/VFX Skill ID 08/hand Speed3
-bounds:1444,893,81,33
+bounds:1408,863,81,33
 Set 2/VFX Skill ID 08/hand Speed4
-bounds:1173,848,82,35
+bounds:1077,821,82,35
 Set 2/VFX Skill ID 08/hand Speed5
-bounds:1545,800,81,37
+bounds:1358,770,81,37
 Set 2/VFX Skill ID 08/hand Speed6
-bounds:1535,893,84,33
+bounds:1499,863,84,33
 Set 2/VFX Skill ID 08/hand Speed7
-bounds:295,807,95,36
+bounds:262,783,95,36
 Set 2/VFX Skill ID 08/hand Speed8
-bounds:512,805,90,36
+bounds:428,780,90,36
 Set 2/VFX Skill ID 08/hand Speed9
-bounds:304,853,73,34
+bounds:208,830,73,34
 Set 2/Vai L
-bounds:1642,978,30,45
+bounds:1407,949,30,45
 rotate:90
 Set 2/nguc 34 flip
-bounds:1624,554,64,92
+bounds:1349,469,64,92
 offsets:0,23,64,115
 rotate:90
 Set 2/nguc CD
-bounds:301,503,65,97
+bounds:184,423,65,97
 offsets:0,15,65,112
 rotate:90
-VFX Skill ID 03/Inner10
-bounds:480,140,143,144
-rotate:90
-VFX Skill ID 03/Inner4
-bounds:5,5,189,151
-VFX Skill ID 03/Inner6
-bounds:1568,63,148,158
-rotate:90
-VFX Skill ID 03/Inner7
-bounds:1142,93,210,142
-VFX Skill ID 03/Inner8
-bounds:1736,54,190,148
-VFX Skill ID 03/Midle2
-bounds:1663,221,125,209
-rotate:90
 VFX Skill ID 07/boom 1
-bounds:336,647,50,52
+bounds:1160,612,50,52
 rotate:90
 VFX Skill ID 07/boom 2
-bounds:196,307,93,100
-rotate:90
+bounds:1949,244,93,100
 VFX Skill ID 07/boom a
-bounds:554,645,50,51
+bounds:1590,604,50,51
 rotate:90
 VFX Skill ID 07/boom b
-bounds:1949,450,89,90
+bounds:1137,284,89,90
 rotate:90
 VFX Skill ID 07/boom c
-bounds:634,124,162,139
+bounds:1237,5,162,139
 VFX Skill ID 08/Canh tay R2
-bounds:1121,701,41,44
+bounds:1176,672,41,44
 rotate:90
 VFX Skill ID 08/Smoke A
-bounds:950,262,109,141
+bounds:1334,154,109,141
 rotate:90
 VFX Skill ID 08/Smoke A2
-bounds:800,273,103,140
+bounds:1184,168,103,140
 rotate:90
 VFX Skill ID 08/Smoke A3
-bounds:1887,348,92,140
+bounds:1608,262,92,140
 rotate:90
 VFX Skill ID 08/SmokeB
-bounds:164,166,127,154
+bounds:921,36,127,154
 rotate:90
 VFX Skill ID 08/SmokeB2
-bounds:1101,257,109,156
+bounds:1485,143,109,156
 rotate:90
 VFX Skill ID 08/SmokeB3
-bounds:638,392,84,154
+bounds:364,311,84,154
 rotate:90
 VFX Skill ID 08/Vai L2
-bounds:1571,697,44,45
+bounds:1854,660,44,45
 rotate:90
 VFX Skill ID 08/bonk
-bounds:636,281,101,154
+bounds:1020,173,101,154
 offsets:0,1,101,155
 rotate:90
 VFX Skill ID 08/bonk2
-bounds:740,486,74,128
+bounds:459,405,74,128
 rotate:90
 VFX Skill ID 08/bonk3
-bounds:780,570,60,118
+bounds:653,484,60,118
 rotate:90
 VFX Skill ID 08/hand Speed
-bounds:667,939,79,31
+bounds:519,914,79,31
 VFX Skill ID 08/hand Speed2
-bounds:756,939,67,31
+bounds:608,913,67,31
 offsets:0,0,88,31
 VFX Skill ID 08/hand Speed3
-bounds:370,897,74,32
+bounds:235,874,74,32
 VFX Skill ID 08/hand Speed4
-bounds:1696,799,78,37
+bounds:1449,770,78,37
 VFX Skill ID 08/hand Speed5
-bounds:1784,799,82,37
+bounds:1537,770,82,37
 VFX Skill ID 08/hand Speed6
-bounds:387,853,82,34
+bounds:291,829,82,34
 VFX Skill ID 08/hand Speed7
-bounds:408,501,76,65
+bounds:1955,446,76,65
 offsets:0,0,91,65
 VFX Skill ID 08/hand Speed8
-bounds:1265,848,69,35
+bounds:1169,821,69,35
 VFX Skill ID 08/hand Speed9
-bounds:454,897,68,32
+bounds:319,873,68,32
 VFX Skill ID 08/speedLeg
-bounds:878,483,75,139
+bounds:597,399,75,139
 rotate:90
 VFX Skill ID 08/speedLeg2
-bounds:1117,380,88,129
+bounds:852,294,88,129
 rotate:90
 VFX Skill ID 08/speedLeg3
-bounds:1256,376,88,136
+bounds:991,294,88,136
 rotate:90
 VFX Skill ID 09/boom
-bounds:1882,212,126,135
+bounds:617,54,126,135
 rotate:90
 VFX Skill ID 09/boom copy
-bounds:1290,474,118,76
+bounds:746,397,118,76
 VFX Skill ID 09/boom copy 2
-bounds:1257,563,62,77
+bounds:1059,477,62,77
 rotate:90
 VFX Skill ID 09/ground crack 1
-bounds:1629,893,106,33
+bounds:1593,863,106,33
+VFX Skill ID 09/ground crack 2
+bounds:339,626,122,45
+VFX Skill ID 09/ground crack_
+bounds:1283,991,50,21
+offsets:39,1,98,22
 VFX Skill ID 09/ground_
-bounds:5,655,114,45
+bounds:215,629,114,45
 offsets:1,0,116,45
 VFX Skill ID 09/smoke back
-bounds:708,642,131,50
+bounds:98,569,131,50
 offsets:0,0,132,50
+VFX Skill ID 09/smoke back -1
+bounds:1467,989,106,23
 VFX Skill ID 09/smoke back copy 2
-bounds:1697,978,140,30
+bounds:1569,948,140,30
 VFX Skill ID 09/smoke back copy 3
-bounds:1847,978,131,30
+bounds:111,919,131,30
 VFX Skill ID 09/smoke front copy
-bounds:5,317,181,88
+bounds:1758,256,181,88
 VFX Skill ID 09/smoke front copy -1
-bounds:612,805,139,36
-
-NV nam gop (1)_3.png
-size:2048,908
-filter:Linear,Linear
-pma:true
-Set 0/VFX hook
-bounds:1863,340,563,179
-offsets:492,285,1280,720
+bounds:644,778,139,36
+VFX Skill ID 09/smoke front copy 2
+bounds:872,554,180,52
+offsets:0,5,180,57
+VFX Skill ID 09/smoke front copy 3
+bounds:528,731,178,37
+VFX skill ID 10/blink2
+bounds:5,96,112,294
 rotate:90
-Set 0/VFX impact L2
-bounds:1863,5,151,325
-offsets:451,198,1280,720
-VFX Sword/Layer 11
-bounds:5,43,1848,860
+VFX skill ID 10/blink_
+bounds:309,72,115,298
+rotate:90
+VFX skill ID 10/galaxy16
+bounds:706,190,304,94
 
-NV nam gop (1)_4.png
-size:2044,964
-filter:Linear,Linear
-pma:true
-Set 0/Dush 3
-bounds:1740,5,297,233
-offsets:2,1,301,236
-Set 0/VFX impact H2
-bounds:1740,248,295,708
-offsets:288,9,1280,720
-VFX Sword/Layer 12
-bounds:5,63,1725,893
-
-NV nam gop (1)_5.png
+NV nam gop (1)_2.png
 size:2048,936
 filter:Linear,Linear
 pma:true
@@ -999,8 +943,6 @@ Set 0/speed@0.5x
 bounds:1880,335,594,141
 offsets:26,2,622,145
 rotate:90
-VFX Skill ID 03/Midle
-bounds:1704,353,160,156
 VFX Sword/Layer 1
 bounds:5,215,1689,294
 offsets:0,0,1689,296
@@ -1012,236 +954,208 @@ bounds:5,519,1865,410
 VFX skill ID 10/galaxy15
 bounds:1778,56,265,269
 
-NV nam gop (1)_6.png
-size:2020,1020
+NV nam gop (1)_3.png
+size:2024,844
 filter:Linear,Linear
 pma:true
 Buff/Light W
-bounds:1129,846,170,168
+bounds:1798,669,170,168
+Buff/Light Y
+bounds:341,689,148,196
+rotate:90
 Buff/Light blur
-bounds:247,23,211,306
+bounds:1465,247,211,306
 rotate:90
 Buff/Up L
-bounds:213,849,205,165
+bounds:882,672,205,165
 Buff/Up S
-bounds:428,849,201,165
+bounds:1097,672,201,165
+Set 0/Dush 1
+bounds:5,702,326,135
+offsets:2,2,331,139
 Set 0/VFX Straight punch
-bounds:639,849,480,165
+bounds:1308,672,480,165
 offsets:523,279,1280,720
+Set 0/VFX hook
+bounds:193,497,563,179
+offsets:492,285,1280,720
 Set 0/VFX impact H
-bounds:451,456,191,459
+bounds:1559,468,191,459
 offsets:391,134,1280,720
 rotate:90
+Set 0/VFX impact L2
+bounds:547,686,151,325
+offsets:451,198,1280,720
+rotate:90
 Set 0/VFX impact L3
-bounds:5,467,189,436
+bounds:1113,473,189,436
 offsets:435,156,1280,720
 rotate:90
 Set 0/vf_smokesw-1
-bounds:1013,650,337,185
+bounds:766,477,337,185
 Set 0/vf_smokesw-2
-bounds:5,258,304,199
+bounds:360,288,304,199
 Set 0/vf_smokesw-3
-bounds:1727,206,288,210
+bounds:1167,253,288,210
 Set 0/vf_smokesw-4
-bounds:5,35,232,213
-VFX Skill ID 03/Inner
-bounds:1762,637,219,195
-VFX Skill ID 03/Inner2
-bounds:402,666,209,173
-VFX Skill ID 03/Inner3
-bounds:821,657,182,182
-offsets:3,0,190,182
-VFX Skill ID 03/Inner5
-bounds:621,658,181,190
-rotate:90
-VFX Skill ID 03/Inner9
-bounds:1360,645,193,187
-VFX Skill ID 03/Midle10
-bounds:1492,842,172,181
-offsets:2,0,174,181
-rotate:90
-VFX Skill ID 03/Midle3
-bounds:1309,845,173,169
-VFX Skill ID 03/Midle4
-bounds:568,243,203,206
-offsets:0,2,203,208
-rotate:90
-VFX Skill ID 03/Midle5
-bounds:784,228,219,205
-VFX Skill ID 03/Midle6
-bounds:1683,842,204,172
-VFX Skill ID 03/Midle7
-bounds:5,859,155,198
-rotate:90
-VFX Skill ID 03/Midle8
-bounds:1563,645,187,189
-rotate:90
-VFX Skill ID 03/Midle9
-bounds:193,667,172,199
-rotate:90
-VFX Skill ID 03/Outer10
-bounds:1761,426,224,201
-VFX Skill ID 03/Outer2
-bounds:563,5,237,213
-VFX Skill ID 03/Outer4
-bounds:1506,215,211,211
-VFX Skill ID 03/Outer5
-bounds:920,443,227,197
-VFX Skill ID 03/Outer7
-bounds:1512,436,239,199
-VFX Skill ID 03/Outer8
-bounds:319,244,239,202
+bounds:1781,245,232,213
 VFX Skill ID 07/boom 3
-bounds:5,675,174,178
+bounds:5,518,174,178
 rotate:90
+VFX Skill ID 08/punch2
+bounds:440,34,397,217
+offsets:0,0,397,218
+VFX Skill ID 08/punch3
+bounds:1210,14,407,223
+offsets:0,0,408,223
 VFX Skill ID 08/punch4
-bounds:1013,225,483,202
+bounds:674,261,483,202
 VFX Skill ID 08/punch5
-bounds:1157,437,345,198
+bounds:5,289,345,198
+VFX Sword/Slash5@0.5x
+bounds:5,65,425,213
+offsets:9,5,434,218
+VFX skill ID 10/galaxy13
+bounds:847,26,353,217
+VFX skill ID 10/galaxy14
+bounds:1627,5,335,230
 
-NV nam gop (1)_7.png
-size:2016,992
-filter:Linear,Linear
-pma:true
-VFX Sword/Layer 2
-bounds:536,606,1370,378
-offsets:0,0,1371,378
-VFX Sword/Layer 4
-bounds:5,161,521,823
-VFX Sword/Layer 9
-bounds:846,10,1164,586
-offsets:0,0,1165,588
-VFX Sword/Slash3@0.5x
-bounds:536,5,300,591
-
-NV nam gop (1)_8.png
-size:2028,1012
-filter:Linear,Linear
-pma:true
-VFX Skill ID 08/punch1
-bounds:5,10,546,240
-VFX Skill ID 08/punch6
-bounds:561,5,510,245
-offsets:22,16,570,262
-VFX Skill ID 08/punch7
-bounds:1081,19,482,248
-VFX Skill ID 08/punch8
-bounds:1573,31,413,236
-VFX Sword/Layer 15
-bounds:1060,277,729,673
-rotate:90
-VFX Sword/Layer 3
-bounds:5,260,1045,746
-VFX Sword/Slash4@0.5x
-bounds:1743,434,572,279
-rotate:90
-
-NV nam gop (1)_9.png
-size:2048,808
+NV nam gop (1)_4.png
+size:2048,928
 filter:Linear,Linear
 pma:true
 Set 0/Dush 2
-bounds:785,343,319,235
+bounds:312,687,319,235
 offsets:1,2,322,239
-Set 0/VFX overhand
-bounds:1182,5,419,308
-offsets:476,260,1280,720
-VFX Skill ID 03/Outer
-bounds:1155,585,239,216
-VFX Skill ID 03/Outer3
-bounds:5,588,221,213
-VFX Skill ID 03/Outer6
-bounds:236,588,228,213
-VFX Skill ID 03/Outer9
-bounds:474,588,236,213
-VFX Skill ID 08/punch2
-bounds:1404,584,397,217
-offsets:0,0,397,218
-VFX Skill ID 08/punch3
-bounds:368,355,407,223
-offsets:0,0,408,223
-VFX Sword/Slash5@0.5x
-bounds:720,588,425,213
-offsets:9,5,434,218
+Set 0/Dush 3
+bounds:5,689,297,233
+offsets:2,1,301,236
+VFX Skill ID 08/punch1
+bounds:1064,682,546,240
+VFX Skill ID 08/punch6
+bounds:5,432,510,245
+offsets:22,16,570,262
+VFX Skill ID 08/punch7
+bounds:525,428,482,248
+VFX Skill ID 08/punch8
+bounds:641,686,413,236
+VFX Sword/Slash3@0.5x
+bounds:1398,5,300,591
+rotate:90
+VFX Sword/Slash4@0.5x
+bounds:816,127,572,279
 VFX skill ID 10/galaxy
-bounds:1114,332,334,242
+bounds:1620,680,334,242
 VFX skill ID 10/galaxy11
-bounds:372,59,274,434
+bounds:372,144,274,434
 rotate:90
 VFX skill ID 10/galaxy12
-bounds:1783,118,338,254
-rotate:90
-VFX skill ID 10/galaxy13
-bounds:5,361,353,217
-VFX skill ID 10/galaxy14
-bounds:1811,466,335,230
-rotate:90
+bounds:1342,416,338,254
 VFX skill ID 10/galaxy2
-bounds:1458,323,315,251
+bounds:1017,421,315,251
 VFX skill ID 10/galaxy3
-bounds:5,84,357,261
-VFX skill ID 10/galaxy4
-bounds:816,20,356,302
-
-NV nam gop (1)_10.png
-size:1764,720
-filter:Linear,Linear
-pma:true
-VFX Sword/Layer 13
-bounds:1066,41,691,673
-VFX Sword/Layer 14
-bounds:388,19,695,668
+bounds:5,161,357,261
+VFX skill ID 10/galaxy5
+bounds:1690,315,355,350
 rotate:90
-VFX Sword/Layer 7
-bounds:5,5,373,709
-offsets:0,0,373,710
 
-NV nam gop (1)_11.png
-size:2012,920
+NV nam gop (1)_5.png
+size:2032,732
 filter:Linear,Linear
 pma:true
+Set 0/VFX impact H2
+bounds:5,429,295,708
+offsets:288,9,1280,720
+rotate:90
 Set 0/VFX impact H3
-bounds:477,187,363,663
+bounds:752,43,363,663
 offsets:269,37,1280,720
 rotate:90
+Set 0/VFX overhand
+bounds:1089,416,419,308
+offsets:476,260,1280,720
 Set 0/VFX upper cut
-bounds:5,575,340,507
+bounds:1518,384,340,507
 offsets:443,109,1280,720
 rotate:90
 VFX Skill ID 07/trail
-bounds:887,560,358,355
+bounds:5,64,358,355
 VFX Skill ID 07/trail 2
-bounds:1255,554,369,361
+bounds:373,51,369,361
 VFX skill ID 10/galaxy10
-bounds:5,196,369,462
+bounds:1425,5,369,462
 rotate:90
-VFX skill ID 10/galaxy5
-bounds:522,565,355,350
-VFX skill ID 10/galaxy6
-bounds:1634,483,370,432
-VFX skill ID 10/galaxy7
-bounds:1628,5,371,468
-VFX skill ID 10/galaxy9
-bounds:1150,174,370,468
-rotate:90
+VFX skill ID 10/galaxy4
+bounds:723,422,356,302
 
-NV nam gop (1)_12.png
-size:1696,976
+NV nam gop (1)_6.png
+size:1796,756
+filter:Linear,Linear
+pma:true
+VFX Sword/Layer 15
+bounds:1060,78,729,673
+VFX Sword/Layer 3
+bounds:5,5,1045,746
+
+NV nam gop (1)_7.png
+size:1880,904
 filter:Linear,Linear
 pma:true
 VFX Sword/Layer 5
-bounds:602,5,396,558
+bounds:724,119,396,558
 offsets:0,3,396,561
 rotate:90
 VFX Sword/Layer 6
-bounds:1181,411,509,560
+bounds:1292,5,509,560
 offsets:359,58,868,618
-VFX Sword/Slash1@0.5x
-bounds:602,411,569,560
-offsets:0,0,570,560
-VFX Sword/Slash2@0.5x
-bounds:5,387,587,584
-offsets:0,0,591,589
-VFX skill ID 10/galaxy8
-bounds:5,5,372,470
 rotate:90
+VFX Sword/Layer 7
+bounds:5,143,373,709
+offsets:0,0,373,710
+rotate:90
+VFX skill ID 10/galaxy6
+bounds:5,526,370,432
+rotate:90
+VFX skill ID 10/galaxy7
+bounds:925,525,371,468
+rotate:90
+VFX skill ID 10/galaxy8
+bounds:1403,524,372,470
+rotate:90
+VFX skill ID 10/galaxy9
+bounds:447,526,370,468
+rotate:90
+
+NV nam gop (1)_8.png
+size:1876,684
+filter:Linear,Linear
+pma:true
+VFX Sword/Layer 13
+bounds:5,5,691,673
+VFX Sword/Layer 9
+bounds:706,92,1164,586
+offsets:0,0,1165,588
+
+NV nam gop (1)_9.png
+size:1872,680
+filter:Linear,Linear
+pma:true
+VFX Sword/Layer 14
+bounds:5,5,695,668
+VFX Sword/Slash1@0.5x
+bounds:1307,104,569,560
+offsets:0,0,570,560
+rotate:90
+VFX Sword/Slash2@0.5x
+bounds:710,89,587,584
+offsets:0,0,591,589
+
+NV nam gop (1)_10.png
+size:1912,836
+filter:Linear,Linear
+pma:true
+VFX Sword/Layer 2
+bounds:5,450,1370,378
+offsets:0,0,1371,378
+VFX Sword/Layer 4
+bounds:1385,5,521,823

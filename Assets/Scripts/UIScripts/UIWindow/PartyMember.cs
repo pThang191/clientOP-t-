@@ -4,7 +4,7 @@ using System;
 using System.Collections.Generic;
 public class PartyMember
 {
-    public int _partyMemberId;
+    public int _partyMemberId=-1;
     public string _partyMemberName;
     public int _partyMemberGender;
     public int _partyMemberHair;

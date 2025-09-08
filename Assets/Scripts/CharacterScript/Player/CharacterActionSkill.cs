@@ -1,10 +1,12 @@
 ﻿using CharacterScript.Base;
 using CharacterScript.Enemy;
+using Cysharp.Threading.Tasks;
 using Data;
 using DG.Tweening;
 using System.Collections.Generic;
 using UIScripts.SystemUI;
 using UnityEngine;
+using UnityEngine.AddressableAssets;
 using UnityEngine.UIElements;
 using static UnityEngine.GraphicsBuffer;
 namespace CharacterScript.Player
@@ -18,6 +20,8 @@ namespace CharacterScript.Player
         public List<byte> _bytes=new List<byte>();   
         public Vector2 _position;
         Tween moveTween;
+        [Header("SKillid4")]
+        [SerializeField] private Transform posSkill4;
         private void TargetMob()
         {
             if (_character != null)
@@ -56,7 +60,7 @@ namespace CharacterScript.Player
                 _bytes= bytes;            
                 switch (characterTarger._idSkill)
                 {
-                    case 13:
+                    case 13 or 1:
                        
                         if (_character != null)
                         {
@@ -71,6 +75,14 @@ namespace CharacterScript.Player
                         }
 
                         break;
+                    case 2 or 3 or 4 or 5:
+                        if (_character != null)
+                        {
+                            player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
+                            
+                        }
+                            break;
+                    
                     case 14:
                        
                         if (_character != null)
@@ -127,43 +139,156 @@ namespace CharacterScript.Player
         {
             switch (id)
             {
-                case 13001  or 15001 or 16001 or 17001:
-                    TargetMob();
-                    break;
-                case 14002:
-                    player._Animation.PlayAnimation(PlayerAnimationState.PlayerFall);
-                    moveTween = player.transform.DOMove(_position, 0.2f)
-                                .SetEase(Ease.Linear);
-                    await UIDelaySystem.WaitUntil(
-                    () => ((Vector2)player.transform.position - _position).sqrMagnitude <= 0.01f * 0.01f, 
-                    () => { player._Animation._isSkill = false; },this);
-
-                    break;
-                case 13002 or 15003 or 16002 or 17004 or 18001:                 
-                    player._Animation._isSkill = false;
-                    break;
-                case 15002:
-                    if (player._isMain) GameServer.gI().AttackEnemy((short)_characterTarger._idSkill, _bytes);
-                    break;
-                case 17002:
-                    player._Animation.SetPlaySkill(_characterTarger._idSkill, 2);                  
-                    if (_character != null)
+                case 13001 or 15001 or 16001 or 17001 or 1000 or 2001:
                     {
-                        player.transform.position = new Vector2(_character.GetposX(), _character.GetposY() + 2f);
-                        
+                        TargetMob();
+                    }
+                    
+                    break;
+                case 3001:
+                    {
+                        TargetMob();
+                        float x = 0;
+                        if (player.GetposX() < _character.GetposX())
+                        {
+
+                            x = _character.GetposX() - 0.5f;
+                        }
+                        else
+                        {
+                            x = _character.GetposX() + 0.5f;
+                        }
+                    
+                        GameObject game = await AddressablesManager.Instance.LoadAssetAsync<GameObject>($"BulletSkill3");
+                        var bullet = Instantiate(game, GameController.Instance._MainDataGame.transform);
+                        moveTween = player.transform.DOMove(new Vector2(x, _character.GetposY()), 0.2f)
+                                    .SetEase(Ease.Linear).OnComplete( async () => {                                      
+                                        GameServer.gI().SendEffOther((short)_characterTarger._idSkill
+                                                                , 0
+                                                                , (byte)_characterTarger._mobDatas[0]._indexEnemy
+                                                                , 1);
+                                        await UIDelaySystem.Delay(1.2f, this);
+                                        bullet.transform.position = posSkill4.transform.position;
+                                        Destroy(bullet, 1f);
+                                      
+                                        if (player._isMain)
+                                        {
+                                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                                            GameServer.gI().SendEffOther((short)_characterTarger._idSkill
+                                                , 0
+                                                , (byte)_characterTarger._mobDatas[0]._indexEnemy
+                                                ,1);
+                                        }
+                                    });
                     }
                     break;
-                case 17003:                   
-                    if (_character != null)
+                case 4001:
                     {
-                        player.transform.position = new Vector2(_character.GetposX(), _character.GetposY());
+                        TargetMob();
+                        GameObject game=await AddressablesManager.Instance.LoadAssetAsync<GameObject>($"BulletSkill4");
+                        var bullet = Instantiate(game, GameController.Instance._MainDataGame.transform);
+                        bullet.transform.position = posSkill4.transform.position;
+                        Destroy(bullet,5f);
+                        if (player._isMain)
+                        {
+                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                            //UIDelaySystem.Repeat(0.5f,GameServer.gI().)
+                        }
+                    }
+                    break;
+                case 5001:
+                    {
+                        TargetMob();
+                        GameObject game = await AddressablesManager.Instance.LoadAssetAsync<GameObject>($"BulletSkill5");
+                        var bullet = Instantiate(game, GameController.Instance._MainDataGame.transform);
+                        bullet.transform.position = posSkill4.transform.position;
+                        Destroy(bullet, 5f);
+                        if (player._isMain)
+                        {
+                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                        }
+                    }
+                    break;
+                case 2002:
+                    {
+                        player._Animation.SetPlaySkill(_characterTarger._idSkill, 2);
+                        float x = 0;
+                        if (player.GetposX() < _character.GetposX())
+                        {
+
+                            x = _character.GetposX() - 0.5f;
+                        }
+                        else
+                        {
+                            x = _character.GetposX() + 0.5f;
+                        }
+                        moveTween = player.transform.DOMove(new Vector2(x, _character.GetposY()), 0.1f)
+                                    .SetEase(Ease.Linear).OnComplete(() => { TargetMob(); });
+                    }
+                   
+
+                    break;
+                case 2003:
+                    {
                         player._Animation.SetPlaySkill(_characterTarger._idSkill, 3);
-                        if (player._isMain) {
+                        if (player._isMain)
+                        {
                             GameServer.gI().AttackEnemy((short)_characterTarger._idSkill, _bytes);
                             UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
                         }
-                        
-                    }                  
+                    }
+                    
+                    break;
+                case 14002:
+                    {
+                        player._Animation.PlayAnimation(PlayerAnimationState.PlayerFall);
+                        moveTween = player.transform.DOMove(_position, 0.2f)
+                                    .SetEase(Ease.Linear);
+                        await UIDelaySystem.WaitUntil(
+                        () => ((Vector2)player.transform.position - _position).sqrMagnitude <= 0.01f * 0.01f,
+                        () => { player._Animation._isSkill = false; }, this);
+                    }
+                   
+
+                    break;
+                case 13002 or 15003 or 16002 or 17004 or 18001 or 1001 or 2004 or 3002 or 4002 or 5002:
+                    {
+                        player._Animation._isSkill = false;
+                    }
+                   
+                    break;
+                case 15002:
+                    {
+                        if (player._isMain) GameServer.gI().AttackEnemy((short)_characterTarger._idSkill, _bytes);
+
+                    }
+                    break;
+                case 17002:
+                    {
+                        player._Animation.SetPlaySkill(_characterTarger._idSkill, 2);
+                        if (_character != null)
+                        {
+                            player.transform.position = new Vector2(_character.GetposX(), _character.GetposY() + 2f);
+
+                        }
+                    }
+                   
+                    break;
+                case 17003:
+                    {
+                        if (_character != null)
+                        {
+                            player.transform.position = new Vector2(_character.GetposX(), _character.GetposY());
+                            player._Animation.SetPlaySkill(_characterTarger._idSkill, 3);
+                            if (player._isMain)
+                            {
+                                GameServer.gI().AttackEnemy((short)_characterTarger._idSkill, _bytes);
+                                UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                            }
+
+                        }
+                    }
+                                    
                     break;
 
             }

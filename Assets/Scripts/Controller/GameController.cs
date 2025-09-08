@@ -31,7 +31,7 @@ public partial class GameController : MonoBehaviour
     /// <summary>
     /// GameObject chứa dữ liệu chính của game (thường là hệ thống quản lý toàn cục).
     /// </summary>
-    [SerializeField] GameObject _MainDataGame;
+   public GameObject _MainDataGame;
 
     /// <summary>
     /// Script xử lý load dữ liệu bản đồ, NPC, đạn, enemy...
@@ -72,6 +72,8 @@ public partial class GameController : MonoBehaviour
     /// Quản lý các UI đang mở và thao tác UI chung.
     /// </summary>
     private UIManager _uiManager => UIManager.Instance;
+
+    private CameraFollow _cameraFollow=>CameraFollow.Instance;
 
     /// <summary>
     /// Handle bất đồng bộ cho bản đồ hiện tại, dùng để quản lý việc load bằng Addressables.
@@ -260,7 +262,7 @@ public partial class GameController : MonoBehaviour
             await UIDelaySystem.WaitUntil(() => _boxMap2.iscomplete, this);
 
             // Load lại danh sách player trong map hiện tại
-            foreach (var data in GameData.Instance._CharacterInMap)
+            foreach (var data in _gameData._CharacterInMap)
             {
                 PlayerJoinMap(data);
             }
@@ -354,8 +356,8 @@ public partial class GameController : MonoBehaviour
                 LoadMainPlayer();
                 _boxMap2.LoadData();
             }
-           
-            await UIDelaySystem.WaitUntil(() => CameraFollow.Instance.transform.position == CameraFollow.Instance.transformTarget, this);
+            await UIDelaySystem.WaitUntil(()=>_mainCharacter!=null && _mainCharacter.gameObject.activeInHierarchy,this);
+            await UIDelaySystem.WaitUntil(() => _cameraFollow.transform.position == _cameraFollow.transformTarget, this);
             await UIDelaySystem.Delay(1, this);
            
             _uiManager.Get<UILoading>(WindowType.UI_Loading).CloseMe();
@@ -385,6 +387,7 @@ public partial class GameController : MonoBehaviour
             {
                 GameObject newo = Instantiate(_prefabManager.GetPrefab(KeyPrefab.Player.ToString()));
                 _mainCharacter = newo.GetComponentInChildren<CharacterPlayer>();
+                _mainCharacter.gameObject.SetActive(false);
             }
 
             // Đặt parent và cấu hình nhân vật chính
@@ -395,13 +398,14 @@ public partial class GameController : MonoBehaviour
 
             _mainCharacter.Init();
             _mainCharacter.SetBoxMain(false);
-            _mainCharacter.gameObject.SetActive(true);
+           
 
             // Đặt vị trí ban đầu dựa trên dữ liệu
             _mainCharacter.transform.position = new Vector2(
                 GameData.Instance._DataMain._x,
                 GameData.Instance._DataMain._y
             );
+            _mainCharacter.gameObject.SetActive(true);
         }
         catch (Exception ex)
         {
