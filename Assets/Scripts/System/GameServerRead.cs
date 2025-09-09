@@ -31,8 +31,8 @@ public partial class GameServer
     #region HandleMes
     private void HandleMessage(Message message)
     {
-        /* if (message.Command != 9)*/
-        MainLog.Log("Mess Nhận", message.Command.ToString(), ReadColor.Gold);
+        if (message.Command != 9 && message.Command !=23)
+            MainLog.Log("Mess Nhận", message.Command.ToString(), ReadColor.Gold);
         switch (message.Command)
         {
             case 0://login
@@ -1467,7 +1467,10 @@ public partial class GameServer
                     _gameData._DataMain._pointMP = message.readInt();
                     _gameData._DataMain._pointGiap = message.readInt();
                     _gameData._DataMain._pointXuyenGiap = message.readInt();
-
+                    if (GameController.HasInstance)
+                    {
+                        _gameEvent.Trigger(ListEvent.UpdatePotential.ToString());
+                    }
                 }
                 break;
             case 15:

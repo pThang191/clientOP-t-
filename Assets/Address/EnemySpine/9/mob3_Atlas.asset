@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
-  m_Name: mob2_Atlas
+  m_Name: mob3_Atlas
   m_EditorClassIdentifier: 
   textureLoadingMode: 0
   onDemandTextureLoader: {fileID: 0}
-  atlasFile: {fileID: 4900000, guid: 60bc7124cc61bde4f8fcfd66a6d92632, type: 3}
+  atlasFile: {fileID: 4900000, guid: 3608fbc175c875345a7031d65def239b, type: 3}
   materials:
-  - {fileID: 2100000, guid: 27080797b22fd4843a616b9c85c96314, type: 2}
+  - {fileID: 2100000, guid: 5f73801030db3ff4cbd27fae41f9398f, type: 2}

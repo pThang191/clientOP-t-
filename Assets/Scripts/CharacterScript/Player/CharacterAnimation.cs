@@ -112,6 +112,7 @@ namespace CharacterScript.Player
             isChange=true;
         }
 
+
         #region Event
 
         /// <summary>
@@ -174,12 +175,11 @@ namespace CharacterScript.Player
         public void PlayAnimation(PlayerAnimationState playerAnimationState, bool loop = false, float timescale = 1f, int t = 0)
         {
             try
-            {
-                // Xác định tên animation dựa trên trạng thái
+            {              
                 switch (playerAnimationState)
                 {
                     case PlayerAnimationState.PlayerSkill:
-                        animationName = GetSkill(_skillid,_ps); // Trả về tên animation kỹ năng
+                        animationName = GetSkill(_skillid,_ps); 
                         break;
 
                     default:
@@ -187,11 +187,10 @@ namespace CharacterScript.Player
                         break;
                 }
 
-                // Kiểm tra animation có tồn tại không
+              
                 var anim = _skeletonAnimation.skeleton.Data.FindAnimation(animationName);
                 if (anim != null)
-                {
-                    // Tránh phát lại animation nếu đang phát cùng một cái
+                {                  
                     if (_currentStatus != animationName)
                     {
                         _currentStatus = animationName;
@@ -439,7 +438,7 @@ namespace CharacterScript.Player
             Skeleton skeleton = _skeletonAnimation.skeleton;
             Skin combinedSkin = new Skin("CombinedSkin");
 
-            // Thêm skin mặc định nếu được yêu cầu
+            
             if (includeDefault)
             {
                 Skin defaultSkin = skeleton.Data.FindSkin(LoadBase());
@@ -449,7 +448,7 @@ namespace CharacterScript.Player
                 }
             }
 
-            // Kết hợp tất cả skin trong danh sách
+            
             foreach (string skinName in skinNames)
             {
                 Skin partSkin = skeleton.Data.FindSkin(skinName);
@@ -463,7 +462,7 @@ namespace CharacterScript.Player
                 }
             }
 
-            // Áp dụng skin kết hợp vào nhân vật
+            
             skeleton.SetSkin(combinedSkin);
             skeleton.SetSlotsToSetupPose();
             _skeletonAnimation.AnimationState.Apply(skeleton);
