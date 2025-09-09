@@ -186,15 +186,22 @@ namespace CharacterScript.Enemy
                 );
                 var ppx = pp.GetComponent<TextPopup>();
                 ppx.SetPos(transform);
-
-                if (enemyTakeDamage._iscrit)
+                if (enemyTakeDamage._damage > 0)
                 {
-                    ppx.Show($"-{enemyTakeDamage._damage}", ReadColor.Yellow);
+                    if (enemyTakeDamage._iscrit)
+                    {
+                        ppx.Show($"-{enemyTakeDamage._damage}", ReadColor.Yellow);
+                    }
+                    else
+                    {
+                        ppx.Show($"-{enemyTakeDamage._damage}", ReadColor.Red);
+                    }
                 }
                 else
                 {
-                    ppx.Show($"-{enemyTakeDamage._damage}", ReadColor.Red);
+                    ppx.Show($"Hụt", ReadColor.DarkGray);
                 }
+                
             }
         }
 

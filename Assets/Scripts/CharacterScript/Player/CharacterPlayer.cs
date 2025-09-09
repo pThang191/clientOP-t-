@@ -423,11 +423,18 @@ namespace CharacterScript.Player
             if (!_Animation._isSkill) { _isBlock = true; }                     
             var ppx = pp.GetComponent<TextPopup>();
             ppx.SetPos(transform);
-
-            if (isCrit)
-                ppx.Show($"-{damage}", ReadColor.Yellow);
+            if (damage > 0)
+            {
+                if (isCrit)
+                    ppx.Show($"-{damage}", ReadColor.Yellow);
+                else
+                    ppx.Show($"-{damage}", ReadColor.Red);
+            }
             else
-                ppx.Show($"-{damage}", ReadColor.Red);
+            {
+                ppx.Show($"Né", ReadColor.LightGray);
+            }
+           
         }
 
         /// <summary>

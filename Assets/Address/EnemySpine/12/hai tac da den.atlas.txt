@@ -1,118 +1,117 @@
 hai tac da den.png
-size:427,518
+size:1064,268
 filter:Linear,Linear
 pma:true
 Ban chan P 1
-bounds:163,35,26,24
+bounds:725,10,26,24
 rotate:90
 Ban chan P2
-bounds:400,68,40,25
+bounds:1005,130,40,25
 rotate:90
 Ban chan T1
-bounds:293,21,39,28
+bounds:725,46,39,28
 offsets:0,0,107,34
 Ban chan T2
-bounds:213,39,24,23
-Body 1
-bounds:324,333,45,98
+bounds:1026,193,24,23
 rotate:90
+Body 1
+bounds:137,69,45,98
 Body 1F
-bounds:251,69,45,98
+bounds:858,69,45,98
 Body 2
-bounds:298,105,45,98
+bounds:324,56,45,98
 rotate:90
 Cang chan P
-bounds:363,71,35,32
-Cang chan T
-bounds:298,152,26,41
+bounds:1005,85,35,32
 rotate:90
+Cang chan T
+bounds:437,10,26,41
 Cang tay P
-bounds:324,301,30,10
+bounds:324,122,30,10
 rotate:90
 Cang tay T
-bounds:183,2,17,24
-rotate:90
+bounds:801,13,17,24
 Canh tay P
-bounds:334,2,22,32
+bounds:1017,53,22,32
+rotate:90
 Canh tay T
-bounds:396,35,31,29
-rotate:90
+bounds:1017,14,31,29
 Dui P
-bounds:348,36,33,46
-rotate:90
+bounds:276,18,33,46
 Dui T
-bounds:251,34,40,33
+bounds:437,61,40,33
+rotate:90
 H1
-bounds:241,294,81,113
+bounds:770,177,81,113
+rotate:90
 H2
-bounds:182,169,78,113
+bounds:898,180,78,113
+rotate:90
 H3
-bounds:262,180,77,112
+bounds:486,91,77,112
+rotate:90
 H4
-bounds:341,219,78,112
+bounds:197,74,78,112
+rotate:90
 H5
-bounds:341,380,62,84
+bounds:918,10,62,84
 rotate:90
 H6
-bounds:2,404,188,112
+bounds:613,90,78,112
+offsets:110,0,188,112
+rotate:90
 Hand L1
-bounds:396,2,23,31
+bounds:1026,227,23,31
 Hand L2
-bounds:189,36,22,26
+bounds:764,10,22,26
 Hand L3
-bounds:209,2,20,17
+bounds:870,14,20,17
 Hand R1
-bounds:163,2,30,18
+bounds:858,41,30,18
 offsets:0,0,34,18
-rotate:90
 Hand R2
-bounds:2,63,124,80
-rotate:90
+bounds:353,178,124,80
 Hand R3
-bounds:100,195,124,80
-rotate:90
+bounds:492,178,124,80
 Layer 41
-bounds:358,6,28,36
-rotate:90
+bounds:324,10,28,36
 Layer 41 copy
-bounds:398,110,40,27
+bounds:779,47,40,27
 offsets:1,0,41,27
-rotate:90
 Layer 41 copy 2
-bounds:298,51,48,21
+bounds:367,25,48,21
 Layer 42
-bounds:126,15,35,46
+bounds:137,24,35,46
+rotate:90
 Layer 43
-bounds:69,2,55,59
+bounds:655,21,55,59
 Layer 44
-bounds:2,2,59,65
+bounds:575,21,59,65
 rotate:90
 Layer 45
-bounds:341,152,65,75
+bounds:485,16,65,75
 rotate:90
 Layer 45 copy
-bounds:2,321,178,81
+bounds:15,177,178,81
 Layer 45-2
-bounds:182,284,118,57
-rotate:90
+bounds:353,111,118,57
 Layer 46
-bounds:166,64,83,103
+bounds:740,84,83,103
+rotate:90
 Mu
-bounds:337,444,72,88
-rotate:90
+bounds:918,82,72,88
 Sung
-bounds:84,63,124,80
-rotate:90
+bounds:631,178,124,80
 That lung
-bounds:213,21,16,22
+bounds:833,15,16,22
 rotate:90
 VFX
-bounds:2,189,96,130
+bounds:208,162,96,130
+rotate:90
 bullet
-bounds:262,169,9,9
+bounds:834,65,9,9
 ghost
-bounds:298,74,29,63
+bounds:198,35,29,63
 rotate:90
 keyp
-bounds:192,409,107,143
-rotate:90
+bounds:15,24,107,143
