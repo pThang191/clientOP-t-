@@ -15,6 +15,12 @@ MonoBehaviour:
   m_GroupName: Map
   m_GUID: 097a61baaf30948458c42e109b6f5936
   m_SerializeEntries:
+  - m_GUID: 1a5c229cd01c11d499287ded6f2d617f
+    m_Address: Map13
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1ecd9371722539747ace77e2b092a514
     m_Address: Map10
     m_ReadOnly: 0
@@ -45,8 +51,26 @@ MonoBehaviour:
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 43dbb7788b187634b9437404c524f0c3
+    m_Address: Map18
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 72bad836d0e396943a5582172ae350ce
     m_Address: Map7
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 894fd6c0842e6fc4b84bb53fee3e0cd8
+    m_Address: Map11
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 909c9c330a835c640a8aa8bd541acfe6
+    m_Address: Map15
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload

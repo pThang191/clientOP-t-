@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: f74bcdb12a9fa264496f2c438130d28e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4265810931041437913
+    second: CLOUD_0
+  - first:
+      213: -3189037523544438887
+    second: CLOUD_1
+  - first:
+      213: 2538414798371927207
+    second: CLOUD_2
+  - first:
+      213: 3662668681075158696
+    second: CLOUD_3
+  - first:
+      213: 9162652607131163816
+    second: CLOUD_4
+  - first:
+      213: 1951425808681341715
+    second: CLOUD_5
+  - first:
+      213: -3368192306025982966
+    second: CLOUD_6
+  - first:
+      213: 7301012428240938273
+    second: CLOUD_7
+  - first:
+      213: -4648034428157823556
+    second: CLOUD_8
+  - first:
+      213: -8998226197520552385
+    second: CLOUD_9
+  - first:
+      213: 1893071924982535423
+    second: CLOUD_10
+  - first:
+      213: 4901200429005877850
+    second: CLOUD_11
+  - first:
+      213: -8508957224564805887
+    second: CLOUD_12
+  - first:
+      213: -1436901670156440957
+    second: CLOUD_13
+  - first:
+      213: -1760877658726827020
+    second: CLOUD_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CLOUD_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 621
+        width: 1199
+        height: 846
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d804b7c074333b30800000000000000
+      internalID: 4265810931041437913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1331
+        width: 262
+        height: 457
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9970eb1c4434eb3d0800000000000000
+      internalID: -3189037523544438887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_2
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1450
+        width: 594
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4bd8d5fc24a3320800000000000000
+      internalID: 2538414798371927207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_3
+      rect:
+        serializedVersion: 2
+        x: 5034
+        y: 1180
+        width: 771
+        height: 608
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aeee6182c964d230800000000000000
+      internalID: 3662668681075158696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_4
+      rect:
+        serializedVersion: 2
+        x: 5757
+        y: 1237
+        width: 885
+        height: 551
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac1c581008482f70800000000000000
+      internalID: 9162652607131163816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 548
+        width: 837
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3131bf31f6bd41b10800000000000000
+      internalID: 1951425808681341715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_6
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 853
+        width: 580
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a041e1071f6c141d0800000000000000
+      internalID: -3368192306025982966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_7
+      rect:
+        serializedVersion: 2
+        x: 5192
+        y: 996
+        width: 152
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125630efe18625560800000000000000
+      internalID: 7301012428240938273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_8
+      rect:
+        serializedVersion: 2
+        x: 5348
+        y: 621
+        width: 1336
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5fddd505dde7fb0800000000000000
+      internalID: -4648034428157823556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_9
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 0
+        width: 4497
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e6c20b2f0ef1380800000000000000
+      internalID: -8998226197520552385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_10
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 688
+        width: 607
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff459d6c2ea854a10800000000000000
+      internalID: 1893071924982535423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_11
+      rect:
+        serializedVersion: 2
+        x: 4695
+        y: 741
+        width: 409
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5233ef82df840440800000000000000
+      internalID: 4901200429005877850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_12
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 533
+        width: 106
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f22d49c7c1ae980800000000000000
+      internalID: -8508957224564805887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_13
+      rect:
+        serializedVersion: 2
+        x: 5368
+        y: 319
+        width: 693
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ae8254b891f0ce0800000000000000
+      internalID: -1436901670156440957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD_14
+      rect:
+        serializedVersion: 2
+        x: 5537
+        y: 408
+        width: 700
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb7aa2591b1097e0800000000000000
+      internalID: -1760877658726827020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CLOUD_0: 4265810931041437913
+      CLOUD_1: -3189037523544438887
+      CLOUD_10: 1893071924982535423
+      CLOUD_11: 4901200429005877850
+      CLOUD_12: -8508957224564805887
+      CLOUD_13: -1436901670156440957
+      CLOUD_14: -1760877658726827020
+      CLOUD_2: 2538414798371927207
+      CLOUD_3: 3662668681075158696
+      CLOUD_4: 9162652607131163816
+      CLOUD_5: 1951425808681341715
+      CLOUD_6: -3368192306025982966
+      CLOUD_7: 7301012428240938273
+      CLOUD_8: -4648034428157823556
+      CLOUD_9: -8998226197520552385
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

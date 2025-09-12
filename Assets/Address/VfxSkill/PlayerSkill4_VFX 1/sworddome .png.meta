@@ -1,0 +1,258 @@
+fileFormatVersion: 2
+guid: 36412483e28fc1f46a8c7bf3b82be826
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1107314146850465205
+    second: sworddome _0
+  - first:
+      213: -5222282778709443822
+    second: sworddome _1
+  - first:
+      213: -1940903917836607856
+    second: sworddome _2
+  - first:
+      213: -453518030367846114
+    second: sworddome _3
+  - first:
+      213: 4300621515580005335
+    second: sworddome _4
+  - first:
+      213: 3494203715733980040
+    second: sworddome _5
+  - first:
+      213: 783944281120565169
+    second: sworddome _6
+  - first:
+      213: 2872993008842541577
+    second: sworddome _7
+  - first:
+      213: 2575037048218042949
+    second: sworddome _8
+  - first:
+      213: 4137172799002373495
+    second: sworddome _9
+  - first:
+      213: 363718088588864270
+    second: sworddome _10
+  - first:
+      213: -2646918837358407533
+    second: sworddome _11
+  - first:
+      213: 8934595078335705059
+    second: sworddome _12
+  - first:
+      213: 3271439345689430059
+    second: sworddome _13
+  - first:
+      213: -8465830190526275704
+    second: sworddome _14
+  - first:
+      213: 752213313231801410
+    second: sworddome _15
+  - first:
+      213: -8941767363359569306
+    second: sworddome _16
+  - first:
+      213: -4786398220809262985
+    second: sworddome _17
+  - first:
+      213: 4977139808821742518
+    second: sworddome _18
+  - first:
+      213: -6765755331802993300
+    second: sworddome _19
+  - first:
+      213: 1532002256458449371
+    second: sworddome _20
+  - first:
+      213: 6457747549600368888
+    second: sworddome _21
+  - first:
+      213: 40783778360505731
+    second: sworddome _22
+  - first:
+      213: -92088469415916007
+    second: sworddome _23
+  - first:
+      213: -8985125267536846486
+    second: sworddome _24
+  - first:
+      213: -5336042931812698006
+    second: sworddome _25
+  - first:
+      213: 3524549338960208358
+    second: sworddome _26
+  - first:
+      213: 6102540461534330154
+    second: sworddome _27
+  - first:
+      213: 7459672674430200614
+    second: sworddome _28
+  - first:
+      213: 1593461430245645359
+    second: sworddome _29
+  - first:
+      213: -8679159127747070340
+    second: sworddome _30
+  - first:
+      213: 5692867495300983006
+    second: sworddome _31
+  - first:
+      213: 3381156435262398405
+    second: sworddome _32
+  - first:
+      213: -344628313648412182
+    second: sworddome _33
+  - first:
+      213: 2703320640355566181
+    second: sworddome _34
+  - first:
+      213: -5268369452030021403
+    second: sworddome _35
+  - first:
+      213: 8202283718932140254
+    second: sworddome _36
+  - first:
+      213: 8097037947623995666
+    second: sworddome _37
+  - first:
+      213: 1227636146494889571
+    second: sworddome _38
+  - first:
+      213: -743007276805229017
+    second: sworddome _39
+  - first:
+      213: 577140093339365884
+    second: sworddome _40
+  - first:
+      213: -8847039157759016777
+    second: sworddome _41
+  - first:
+      213: -4349705129812406686
+    second: sworddome _42
+  - first:
+      213: -569766634496165268
+    second: sworddome _43
+  - first:
+      213: -5803074886440234330
+    second: sworddome _44
+  - first:
+      213: 8060828575976627181
+    second: sworddome _45
+  - first:
+      213: 2781714988427066805
+    second: sworddome _46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

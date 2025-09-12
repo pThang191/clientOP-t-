@@ -8,7 +8,9 @@ using UIScripts.SystemUI;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
 using UnityEngine.UIElements;
-using static UnityEngine.GraphicsBuffer;
+using Spine;
+using Spine.Unity;
+using UnityEngine.SocialPlatforms;
 namespace CharacterScript.Player
 {
     public class CharacterActionSkill : MonoBehaviour
@@ -22,6 +24,8 @@ namespace CharacterScript.Player
         Tween moveTween;
         [Header("SKillid4")]
         [SerializeField] private Transform posSkill4;
+        [Header("SKillid3")]
+        [SerializeField] SkeletonAnimation skeletonAnimationSkill3;
         private void TargetMob()
         {
             if (_character != null)
@@ -75,7 +79,23 @@ namespace CharacterScript.Player
                         }
 
                         break;
-                    case 2 or 3 or 4 or 5:
+                    case 3:
+                        if (_character != null)
+                        {
+                            player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
+                            skeletonAnimationSkill3.gameObject.SetActive(true);
+                            var anim = skeletonAnimationSkill3.skeleton.Data.FindAnimation($"PlayerSkill3_VFX/1");
+                            if (anim != null)
+                            {
+                                var entry = skeletonAnimationSkill3.AnimationState.SetAnimation(0, anim, false);
+                                entry.MixDuration = 0f;
+                                skeletonAnimationSkill3.timeScale = 1;
+                            }
+
+                        }
+                        
+                        break;
+                    case 2 or 4 or 5:
                         if (_character != null)
                         {
                             player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
@@ -139,13 +159,13 @@ namespace CharacterScript.Player
         {
             switch (id)
             {
-                case 13001 or 15001 or 16001 or 17001 or 1000 or 2001:
+                case 13001 or 15001 or 16001 or 17001 or 1000 or 2001  or 3001:
                     {
                         TargetMob();
                     }
                     
                     break;
-                case 3001:
+                case 40044:
                     {
                         TargetMob();
                         float x = 0;
@@ -186,8 +206,8 @@ namespace CharacterScript.Player
                     {
                         TargetMob();
                         GameObject game=await AddressablesManager.Instance.LoadAssetAsync<GameObject>($"BulletSkill4");
-                        var bullet = Instantiate(game, GameController.Instance._MainDataGame.transform);
-                        bullet.transform.position = posSkill4.transform.position;
+                        var bullet = Instantiate(game, player._Animation.transform);
+                        bullet.transform.position = player._Animation.transform.position;
                         Destroy(bullet,5f);
                         if (player._isMain)
                         {
@@ -209,9 +229,17 @@ namespace CharacterScript.Player
                         }
                     }
                     break;
-                case 2002:
+                case 3002:
                     {
+
                         player._Animation.SetPlaySkill(_characterTarger._idSkill, 2);
+                        var anim = skeletonAnimationSkill3.skeleton.Data.FindAnimation($"PlayerSkill3_VFX/2");
+                        if (anim != null)
+                        {
+                            var entry = skeletonAnimationSkill3.AnimationState.SetAnimation(0, anim, false);
+                            entry.MixDuration = 0f;
+                            skeletonAnimationSkill3.timeScale = 1;
+                        }
                         float x = 0;
                         if (player.GetposX() < _character.GetposX())
                         {
@@ -223,22 +251,57 @@ namespace CharacterScript.Player
                             x = _character.GetposX() + 0.5f;
                         }
                         moveTween = player.transform.DOMove(new Vector2(x, _character.GetposY()), 0.1f)
-                                    .SetEase(Ease.Linear).OnComplete(() => { TargetMob(); });
+                                    .SetEase(Ease.Linear).OnComplete(() => {
+                                        TargetMob();
+                                        if (player._isMain)
+                                        {
+                                            player._Animation.SetPlaySkill(_characterTarger._idSkill, 3);
+                                            GameServer.gI().AttackEnemy((short)_characterTarger._idSkill, _bytes);
+                                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                                            var anim = skeletonAnimationSkill3.skeleton.Data.FindAnimation($"PlayerSkill3_VFX/3");
+                                            if (anim != null)
+                                            {
+                                                var entry = skeletonAnimationSkill3.AnimationState.SetAnimation(0, anim, false);
+                                                entry.MixDuration = 0f;
+                                                skeletonAnimationSkill3.timeScale = 1;
+                                            }
+                                        }
+                                    });
+                    }
+
+
+                    break;
+                case 2002:
+                    {
+                        
+                        player._Animation.SetPlaySkill(_characterTarger._idSkill, 2);
+                       
+                        float x = 0;
+                        if (player.GetposX() < _character.GetposX())
+                        {
+
+                            x = _character.GetposX() - 0.5f;
+                        }
+                        else
+                        {
+                            x = _character.GetposX() + 0.5f;
+                        }
+                        moveTween = player.transform.DOMove(new Vector2(x, _character.GetposY()), 0.1f)
+                                    .SetEase(Ease.Linear).OnComplete(() => {
+                                        TargetMob();
+                                        if (player._isMain)
+                                        {                                         
+                                            GameServer.gI().AttackEnemy((short)_characterTarger._idSkill, _bytes);
+                                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                                            
+                                        }
+                                    });
                     }
                    
 
                     break;
-                case 2003:
-                    {
-                        player._Animation.SetPlaySkill(_characterTarger._idSkill, 3);
-                        if (player._isMain)
-                        {
-                            GameServer.gI().AttackEnemy((short)_characterTarger._idSkill, _bytes);
-                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
-                        }
-                    }
-                    
-                    break;
+                
+                                    
                 case 14002:
                     {
                         player._Animation.PlayAnimation(PlayerAnimationState.PlayerFall);
@@ -251,11 +314,19 @@ namespace CharacterScript.Player
                    
 
                     break;
-                case 13002 or 15003 or 16002 or 17004 or 18001 or 1001 or 2004 or 3002 or 4002 or 5002:
+                case 13002 or 15003 or 16002 or 17004 or 18001 or 1001 or 2003 or 4002 or 5002:
                     {
                         player._Animation._isSkill = false;
+                        skeletonAnimationSkill3.gameObject.SetActive(false);
                     }
                    
+                    break;
+                case 3004:
+                    {
+                        player._Animation._isSkill = false;
+                        await UIDelaySystem.Delay(0.3f,this);
+                        skeletonAnimationSkill3.gameObject.SetActive(false);
+                    }
                     break;
                 case 15002:
                     {
