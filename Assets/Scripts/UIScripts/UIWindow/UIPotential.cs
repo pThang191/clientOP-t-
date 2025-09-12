@@ -128,8 +128,7 @@ namespace UIScripts.UIWindow
                 GameEvent.Instance.Subscribe(ListEvent.UpdatePotential.ToString(), UpdatePotial);
             }
             catch (Exception ex)
-            {
-                // Ghi log chi tiết nếu có lỗi trong quá trình khởi tạo
+            {               
                 string errorDetail = $"Exception: {ex.GetType().Name}\nMessage: {ex.Message}\nStackTrace:\n{ex.StackTrace}";
                 MainLog.LogError($"Xảy ra lỗi khi Khởi Tạo:UIPotential", $"\n{errorDetail}", ReadColor.Silver);
             }
@@ -182,47 +181,7 @@ namespace UIScripts.UIWindow
 
         public void ShowUseItem()
         {
-            _useItem.gameObject.SetActive(false);
-
-            if (indexPotential == -1) return;
-
-            var popup = UIManager.Instance.Get<UIShowItem>(WindowType.UI_ShowItem);
-            if (popup == null) return;
-
-            if (point > 1)
-            {
-                CreatePopupButton(popup, "Cộng", () =>
-                {
-                    popup.CloseMe();
-                    _useItem.gameObject.SetActive(true);
-                    GameServer.gI().SendUp(typeSend, 1);
-                });
-
-                CreatePopupButton(popup, "Cộng Nhiều", () =>
-                {
-                    popup.CloseMe();
-                    var input = UIManager.Instance.Get<UIInput>(WindowType.UI_Input);
-                    if (input != null)
-                    {
-                        input.SetTypeInput(TypeInput.Plus, typeSend, "Nhập Điểm Tiềm Năng");
-                        input.OpenMe();
-                        input._Ok.onClick.AddListener(() =>
-                        {
-                            _useItem.gameObject.SetActive(true);
-                        });
-                    }
-                });
-            }
-            else
-            {
-                CreatePopupButton(popup, "Cộng", () =>
-                {
-                    popup.CloseMe();
-                    _useItem.gameObject.SetActive(true);
-                });
-            }
-
-            popup.OpenMe();
+           
         }
 
         private void CreatePopupButton(UIShowItem popup, string label, UnityEngine.Events.UnityAction onClick)
@@ -242,7 +201,7 @@ namespace UIScripts.UIWindow
         }
 
         private void OnDisable() { }
-        private void OnEnable() { }
+        private void OnEnable() { } 
 
         #endregion
 

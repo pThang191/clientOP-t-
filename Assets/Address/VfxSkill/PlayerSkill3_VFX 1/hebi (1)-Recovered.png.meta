@@ -1,0 +1,387 @@
+fileFormatVersion: 2
+guid: f27c47b4c1264c44bb188eee989170d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6505253219139842786
+    second: hebi (1)-Recovered_0
+  - first:
+      213: 8004520490469002283
+    second: hebi (1)-Recovered_1
+  - first:
+      213: -4243709455258141735
+    second: hebi (1)-Recovered_2
+  - first:
+      213: 2077614025146229782
+    second: hebi (1)-Recovered_3
+  - first:
+      213: 6181980187949657418
+    second: hebi (1)-Recovered_4
+  - first:
+      213: -8043745897389025628
+    second: hebi (1)-Recovered_5
+  - first:
+      213: 7806723346323462576
+    second: hebi (1)-Recovered_6
+  - first:
+      213: 534018786696111415
+    second: hebi (1)-Recovered_7
+  - first:
+      213: -80177315164210502
+    second: hebi (1)-Recovered_8
+  - first:
+      213: 111625712669781474
+    second: hebi (1)-Recovered_9
+  - first:
+      213: -4085333989405634652
+    second: hebi (1)-Recovered_10
+  - first:
+      213: 3435512633744694474
+    second: hebi (1)-Recovered_11
+  - first:
+      213: -6911719199349841128
+    second: hebi (1)-Recovered_12
+  - first:
+      213: 7358851516590590502
+    second: hebi (1)-Recovered_13
+  - first:
+      213: 6043810968204520328
+    second: hebi (1)-Recovered_14
+  - first:
+      213: 1813252160567491603
+    second: hebi (1)-Recovered_15
+  - first:
+      213: 7859363808041966885
+    second: hebi (1)-Recovered_16
+  - first:
+      213: 2262694128128611962
+    second: hebi (1)-Recovered_17
+  - first:
+      213: 1123665798884641801
+    second: hebi (1)-Recovered_18
+  - first:
+      213: 7493968391134223493
+    second: hebi (1)-Recovered_19
+  - first:
+      213: -565339095137795047
+    second: hebi (1)-Recovered_20
+  - first:
+      213: 6948865583698229148
+    second: hebi (1)-Recovered_21
+  - first:
+      213: -8900270224426538582
+    second: hebi (1)-Recovered_22
+  - first:
+      213: 9073152924653550064
+    second: hebi (1)-Recovered_23
+  - first:
+      213: -1500661749204690542
+    second: hebi (1)-Recovered_24
+  - first:
+      213: -610253196863784897
+    second: hebi (1)-Recovered_25
+  - first:
+      213: 6041661976520329805
+    second: hebi (1)-Recovered_26
+  - first:
+      213: -1243823116316334632
+    second: hebi (1)-Recovered_27
+  - first:
+      213: 432247265633273564
+    second: hebi (1)-Recovered_28
+  - first:
+      213: 1918190790867686465
+    second: hebi (1)-Recovered_29
+  - first:
+      213: 4426101975978722849
+    second: hebi (1)-Recovered_30
+  - first:
+      213: -8333763988783356997
+    second: hebi (1)-Recovered_31
+  - first:
+      213: 187990060865545297
+    second: hebi (1)-Recovered_32
+  - first:
+      213: -1743315895947666271
+    second: hebi (1)-Recovered_33
+  - first:
+      213: 1819546715280073386
+    second: hebi (1)-Recovered_34
+  - first:
+      213: -7314080673149289054
+    second: hebi (1)-Recovered_35
+  - first:
+      213: -3130741270414485451
+    second: hebi (1)-Recovered_36
+  - first:
+      213: -367340779190647641
+    second: hebi (1)-Recovered_37
+  - first:
+      213: 2335692991248324084
+    second: hebi (1)-Recovered_38
+  - first:
+      213: 3223467791773998365
+    second: hebi (1)-Recovered_39
+  - first:
+      213: -1685891961156124271
+    second: hebi (1)-Recovered_40
+  - first:
+      213: -2481592777823538276
+    second: hebi (1)-Recovered_41
+  - first:
+      213: 5441325505703088947
+    second: hebi (1)-Recovered_42
+  - first:
+      213: -4792876406191792577
+    second: hebi (1)-Recovered_43
+  - first:
+      213: -4972906146100554777
+    second: hebi (1)-Recovered_44
+  - first:
+      213: -4247042965410179200
+    second: hebi (1)-Recovered_45
+  - first:
+      213: 697732119406852372
+    second: hebi (1)-Recovered_46
+  - first:
+      213: 401867728588675142
+    second: hebi (1)-Recovered_47
+  - first:
+      213: -8822959041156318445
+    second: hebi (1)-Recovered_48
+  - first:
+      213: 4298143218644026660
+    second: hebi (1)-Recovered_49
+  - first:
+      213: -3689789265618046111
+    second: hebi (1)-Recovered_50
+  - first:
+      213: -5517114841804627283
+    second: hebi (1)-Recovered_51
+  - first:
+      213: -6378646688072464682
+    second: hebi (1)-Recovered_52
+  - first:
+      213: -7967031705703826258
+    second: hebi (1)-Recovered_53
+  - first:
+      213: 312748270167235871
+    second: hebi (1)-Recovered_54
+  - first:
+      213: 2857133613438840687
+    second: hebi (1)-Recovered_55
+  - first:
+      213: -4892990980446932899
+    second: hebi (1)-Recovered_56
+  - first:
+      213: -3229375953833004151
+    second: hebi (1)-Recovered_57
+  - first:
+      213: -4990535028670968510
+    second: hebi (1)-Recovered_58
+  - first:
+      213: -7662669458558637332
+    second: hebi (1)-Recovered_59
+  - first:
+      213: 201024272173724276
+    second: hebi (1)-Recovered_60
+  - first:
+      213: 7222511498776563918
+    second: hebi (1)-Recovered_61
+  - first:
+      213: 5395022111133489640
+    second: hebi (1)-Recovered_62
+  - first:
+      213: 898328879925138157
+    second: hebi (1)-Recovered_63
+  - first:
+      213: 1458160826622394152
+    second: hebi (1)-Recovered_64
+  - first:
+      213: -4525451158514528210
+    second: hebi (1)-Recovered_65
+  - first:
+      213: -7902695882474160855
+    second: hebi (1)-Recovered_66
+  - first:
+      213: 195865420196954449
+    second: hebi (1)-Recovered_67
+  - first:
+      213: 8854455179684261349
+    second: hebi (1)-Recovered_68
+  - first:
+      213: -7292711164905369187
+    second: hebi (1)-Recovered_69
+  - first:
+      213: -7036441472118646432
+    second: hebi (1)-Recovered_70
+  - first:
+      213: 2230261844987293121
+    second: hebi (1)-Recovered_71
+  - first:
+      213: 5248267070880498476
+    second: hebi (1)-Recovered_72
+  - first:
+      213: -8391010941634898277
+    second: hebi (1)-Recovered_73
+  - first:
+      213: 810578834119482017
+    second: hebi (1)-Recovered_74
+  - first:
+      213: 1747835844659718649
+    second: hebi (1)-Recovered_75
+  - first:
+      213: 5330909110075733602
+    second: hebi (1)-Recovered_76
+  - first:
+      213: 4599461549006026276
+    second: hebi (1)-Recovered_77
+  - first:
+      213: 5274031714306717435
+    second: hebi (1)-Recovered_78
+  - first:
+      213: -8086754526370006378
+    second: hebi (1)-Recovered_79
+  - first:
+      213: -7633760702228364818
+    second: hebi (1)-Recovered_80
+  - first:
+      213: -6416173694784470722
+    second: hebi (1)-Recovered_81
+  - first:
+      213: -6766500716199150925
+    second: hebi (1)-Recovered_82
+  - first:
+      213: 7667328247745612769
+    second: hebi (1)-Recovered_83
+  - first:
+      213: 7273270970243727549
+    second: hebi (1)-Recovered_84
+  - first:
+      213: 339731374573355342
+    second: hebi (1)-Recovered_85
+  - first:
+      213: 8992312014561011743
+    second: hebi (1)-Recovered_86
+  - first:
+      213: -2386357469497780934
+    second: hebi (1)-Recovered_87
+  - first:
+      213: -723961404889509095
+    second: hebi (1)-Recovered_88
+  - first:
+      213: 3395857216602344128
+    second: hebi (1)-Recovered_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
