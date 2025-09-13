@@ -39,7 +39,8 @@ namespace UIScripts.SystemUI
         EnemyDead,
         EnemyTakeDamage,
         EnemyLive,
-        EnemyHealth
+        EnemyHealth,
+        EnemyDontMove
     }
     public enum ListEventGame
     {

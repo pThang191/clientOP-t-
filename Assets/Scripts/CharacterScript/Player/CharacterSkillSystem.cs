@@ -52,7 +52,7 @@ namespace CharacterScript.Player
             {
                 UISkillHUD uIActionHUD = UIManager.Instance.Get<UISkillHUD>(WindowType.UI_SkillHUD);
                 if (uIActionHUD != null)
-                {
+                {                              
                     uIActionHUD._skillSlots[InputController.Instance.CheckInputKeyboard()-1]._use.onClick.Invoke();
                 }
             }
@@ -68,7 +68,7 @@ namespace CharacterScript.Player
         {
             var skillToUse = GameData.Instance._DataMain._Skills.Find(s => s._Id == idSkill);
            
-            if (skillToUse._Id==18)
+            if (skillToUse._Id is 18 or 4 or 6)
             {
                 GameServer.gI().SendEff((short)idSkill);
                 return;

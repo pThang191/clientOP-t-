@@ -12,14 +12,14 @@ GameObject:
   - component: {fileID: 9110648217297128887}
   - component: {fileID: 3687252296509668920}
   - component: {fileID: 66487332267030399}
-  - component: {fileID: 5286629802380246234}
+  - component: {fileID: 5856712393763258844}
   m_Layer: 0
   m_Name: BulletSkill5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &803373205969590625
 Transform:
   m_ObjectHideFlags: 0
@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: -0.3, y: -0.3, z: -0.3}
+  m_LocalScale: {x: 0.3, y: 0.3, z: 0.3}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -58,7 +58,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f676f2848be924246b778d3ecbbd18fa, type: 2}
+  - {fileID: 2100000, guid: 5137b0d33f6d89443898ea2dc28958db, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -131,7 +131,7 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3030618873266386468}
   m_Mesh: {fileID: 0}
---- !u!114 &5286629802380246234
+--- !u!114 &5856712393763258844
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -140,11 +140,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 3030618873266386468}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5c454a6b66cde964fa1658d490951b09, type: 3}
+  m_Script: {fileID: 11500000, guid: 2c8aa1dd6474199459ff5d1b2a705864, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Speed: 0
+  Speed: 15
   Damage: 0
   isCrit: 0
-  LifeTime: 0
+  LifeTime: 5
   HitRadius: 0.5
+  isSend: 0

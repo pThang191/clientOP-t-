@@ -532,6 +532,13 @@ public partial class GameServer
             bool isdontmove = message.readBool();
             byte status = message.readByte();
             MainLog.Log("EnemyEff: ", $"{index}___{isdontmove}____{status}", ReadColor.Blue);
+            EnemyDontMove enemyDontMove = new EnemyDontMove()
+            {
+                _indexEnemy = index,
+                _isDontMove = isdontmove,
+                _status = status,
+            };
+            _gameEvent.Trigger<EnemyDontMove>(EnemyEvent.EnemyDontMove.ToString(), enemyDontMove);
         } catch (Exception ex)
         {
             MainLog.LogError($"Xuất Hiện lỗi {message.Command}", ex.ToString(), ReadColor.Yellow);
@@ -1015,13 +1022,12 @@ public partial class GameServer
             short skillid = (short)message.readInt();
             int target=message.readByte();
             int countp=message.readByte();
-            int charidDung = message.readInt();//id sử dụng
-            byte action=message.readByte();
+            int charidDung = message.readInt();//id sử dụng           
+            int action = message.readByte();//id sử dụng           
             byte countMob = message.readByte();
             CharacterPlayer characterPlayer1 = GameController.Instance.FindPlayerInMap(charidDung);
             characterPlayer1._Animation._isSkill = true;
-            Debug.Log("78:mob" + idskill + "___" + skillid + "___" + charidDung+"___"+ countp+"___"+action);
-            Debug.Log("78:action" + action);
+            Debug.Log("78:mob" + idskill + "___" + skillid + "___" + charidDung+"___"+ countp+"___"+action);         
             if (countMob > 0)
             {
                 List<byte> bytes = new List<byte>();
@@ -1044,17 +1050,12 @@ public partial class GameServer
                     _skillid = skillid,
                     _mobDatas = _ListMob,
                     _charDatas = null,
-                    countp = countp
+                    countp = countp,
+                    action = action,
+                    
                 };
-                if(action is 0)
-                {
-                    _gameEvent.Trigger<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), characterTarger);
-                }
-                else
-                {
-                    AttackEnemy(idskill, bytes);
-                    SendEffOther((short)idskill, 0, bytes[0], 1);                  
-                }
+               
+                _gameEvent.Trigger<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), characterTarger);
 
             }
            
@@ -1109,6 +1110,7 @@ public partial class GameServer
             _idSkill = b8,
             _charid = charidDung,
             _skillid = b8,
+            _type=type,
             _mobDatas = null,
             _charDatas = null,
             countp = b8
@@ -1289,7 +1291,7 @@ public partial class GameServer
                             _gameData._DataMain._shield = shield;
                             _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
                         }
-
+                        Debug.Log("GiapAOo:" + shield);
                     }
                     catch (Exception ex)
                     {
@@ -2060,7 +2062,8 @@ public partial class GameServer
                 int indexquai = message.readSByte();//indexquai
                 bool iscrit = message.readBool();//chimang          
                 long damage = message.readInt();// damage   int            
-                long hp = message.readInt();//hpcon  int             
+                long hp = message.readInt();//hpcon  int
+                Debug.Log("ChiMang:" + iscrit);
                 EnemyTakeDamage enemyTakeDamage = new EnemyTakeDamage()
                 {
                     _index = indexquai,

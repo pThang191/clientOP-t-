@@ -112,17 +112,17 @@ public partial class GameServer
     /// <param name="idSkill">ID kỹ năng</param>
     /// <param name="type">Loại mục tiêu (0: Quái, 1: Người, 2: Boss)</param>
     /// <param name="id">ID đối tượng</param>
-    public void SendEffOther(short idSkill, byte type, int id,int action=0)
+    public void SendEffOther(short idSkill, byte type, int id, byte action=0)
     {
         Message message = null;
         try
         {
-            MainLog.LogError("", $"{idSkill}   {type}  {id}",ReadColor.Blue);
+            MainLog.LogError("", $"{idSkill}   {type}  {id}  {action}",ReadColor.Blue);
             message = new Message(78);
             message.writeShort(idSkill);
             message.writeByte(type);
-            message.writeInt(id);
-            message.writeByte((byte)action);
+            message.writeInt(id);          
+            message.writeByte(action);          
             session.SendMessage(message);
         }
         catch (Exception ex)
