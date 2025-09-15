@@ -413,7 +413,7 @@ GameObject:
   - component: {fileID: 2230496084527910795}
   m_Layer: 0
   m_Name: Enemy
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -457,14 +457,7 @@ MonoBehaviour:
     _yEnemy: 0
     _hpEnemy: 0
     _maxHp: 0
-    _atk: 0
-    _isMobMe: 0
-    _isStunned: 0
-    _KhangLua: 0
-    _KhangGio: 0
-    _KhangBang: 0
     _lever: 0
-    _maxExp: 0
     _status: 0
     _levelBoss: 0
     _isBoss: 0
@@ -474,8 +467,6 @@ MonoBehaviour:
     _type: 0
     _distanceMove: 0
     _speed: 0
-    _chakra: 0
-    _effectStatus: 0
   _player: {fileID: 0}
   _enemyAnimation: {fileID: 4334979037572941176}
   _enemyMove: {fileID: 2230496084527910795}

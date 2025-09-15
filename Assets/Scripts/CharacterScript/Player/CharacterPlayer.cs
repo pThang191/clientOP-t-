@@ -3,8 +3,10 @@ using CharacterScript.Interface;
 using Cysharp.Threading.Tasks;
 using Data;
 using Sirenix.OdinInspector;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
+using System.Linq;
 using System.Threading;
 using TMPro;
 using UIScripts.SystemUI;
@@ -118,7 +120,7 @@ namespace CharacterScript.Player
         /// Token dùng để huỷ hiển thị popup nếu bị ghi đè hoặc kết thúc sớm.
         /// </summary>
         private CancellationTokenSource cts;
-
+        public int indexTarget;
         #endregion
 
 
@@ -190,7 +192,7 @@ namespace CharacterScript.Player
         public override void DoUpdate()
         {
             base.DoUpdate();
-
+            DetectTargets();
             // Cập nhật chuyển động
             _Movment.DoUpdate();
             _characterAuto.DoUpdate();
@@ -204,7 +206,7 @@ namespace CharacterScript.Player
             }
         }
 
-       
+
         /// <summary>
         /// Hàm khởi tạo nhân vật khi được spawn vào bản đồ.
         /// Thực hiện:
@@ -220,32 +222,32 @@ namespace CharacterScript.Player
 
             _name.text = _CharData._namePlayer;
             _name.gameObject.SetActive(!_isMain);
-          
-            GameEvent.Instance.Subscribe<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), _ActionSkill.Attack);         
-            GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerDie.ToString(), PlayerDie);          
+
+            GameEvent.Instance.Subscribe<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), _ActionSkill.Attack);
+            GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerDie.ToString(), PlayerDie);
             GameEvent.Instance.Subscribe<int>(ListEventGame.Game_PlayerLive.ToString(), PlayerLive);
 
             _Animation.Init();
             _SkillSystem.Init();
 
-           
+
             _Select.onClick.AddListener(() =>
             {
                 UISelectOther uIManager = UIManager.Instance.Get<UISelectOther>(WindowType.UI_SelectOther);
 
-                if (TargetController.Instance._targetNow != null  )
+                if (TargetController.Instance._targetNow != null)
                 {
-                    if(TargetController.Instance._targetNow is CharacterPlayer)
+                    if (TargetController.Instance._targetNow is CharacterPlayer)
                     {
                         CharacterPlayer characterPlayer = TargetController.Instance._targetNow.GetComponent<CharacterPlayer>();
                         uIManager.idplayer = characterPlayer._CharData._playerId;
                         uIManager.OpenMe();
                         _Select.gameObject.SetActive(false);
                     }
-                   
+
                 }
 
-               
+
             });
         }
 
@@ -309,12 +311,12 @@ namespace CharacterScript.Player
             base.OnEnable();
         }
 
-       
+
 
         protected override void Start()
         {
             base.Start();
-           
+
 
         }
         /// <summary>
@@ -383,7 +385,7 @@ namespace CharacterScript.Player
                 {
                     _Movment.rb.bodyType = RigidbodyType2D.Static;
                     _Movment.jumpPosition = transform.position;
-                   
+
                 }
             }
         }
@@ -420,7 +422,7 @@ namespace CharacterScript.Player
                 PrefabManager.Instance.GetPrefab(KeyPrefab.TextPopUp.ToString()),
                 Vector2.zero
             );
-            if (!_Animation._isSkill) { _isBlock = true; }                     
+            if (!_Animation._isSkill) { _isBlock = true; }
             var ppx = pp.GetComponent<TextPopup>();
             ppx.SetPos(transform);
             if (damage > 0)
@@ -434,7 +436,7 @@ namespace CharacterScript.Player
             {
                 ppx.Show($"Né", ReadColor.LightGray);
             }
-           
+
         }
 
         /// <summary>
@@ -453,7 +455,46 @@ namespace CharacterScript.Player
             ppx.Show($"+{exp} exp", ReadColor.Green);
         }
 
+        public void DetectTargets()
+        {
+            var targetNow = TargetController.Instance._targetNow;
 
+            if (targetNow != null && targetNow.CompareTag("Player"))
+            {
+                var character = targetNow.GetComponent<Character>();
+                if (character == null) return;
+            }
+
+            if (targetNow != null || TargetController.Instance._target2 != null) return;
+
+            var targets = Physics2D.OverlapCircleAll(transform.position, 1)
+             .Where(c =>
+             {
+               if (c.CompareTag("Player"))
+               {
+                  var cp = c.GetComponent<CharacterPlayer>();
+                  return cp != null && !cp._isMain;
+                }
+                return c.CompareTag("Enemy") || c.CompareTag("NPC");
+              })
+              .OrderBy(c => Vector2.Distance(transform.position, c.transform.position))
+              .ToArray();
+
+
+            if (targets.Length == 0) return;
+
+            float minDistance = 2f;
+            var closest = targets.FirstOrDefault(t =>
+                Vector2.Distance(transform.position, t.transform.position) < minDistance);
+
+            if (closest != null)
+            {
+                Character character = closest.GetComponent<Character>();
+                indexTarget = Array.IndexOf(targets, closest);
+                TargetController.Instance.Target2(character);
+
+            }
+        }
 
     }
 

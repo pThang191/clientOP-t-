@@ -67,13 +67,21 @@ namespace CharacterScript.Player
         public void UseSkill(int idSkill)
         {
             var skillToUse = GameData.Instance._DataMain._Skills.Find(s => s._Id == idSkill);
-           
             if (skillToUse._Id is 18 or 4 or 6)
             {
                 GameServer.gI().SendEff((short)idSkill);
                 return;
             }
-            if (skillToUse == null || TargetController.Instance._targetNow == null||_characterPlayer._Animation._isSkill) return;
+            var t = TargetController.Instance;
+            if (t._targetNow is null)
+            {
+                if(t._target2 != null)
+                {
+                    t._targetNow=t._target2;
+                    t._target2 = null;
+                }
+            } 
+            if (skillToUse == null || t._targetNow == null||_characterPlayer._Animation._isSkill) return;
             long currentTime = MSystem.currentTimeMillis();
             if (skillToUse.lastTimeUseThisSkill > currentTime) return;          
             var main = GameData.Instance._DataMain;         
@@ -87,17 +95,17 @@ namespace CharacterScript.Player
             if (!IsSkillInRange(skillToUse)) return;
 
             List<byte> bytes = new List<byte>();
-            if (TargetController.Instance._targetNow is EnemyCharacter)
+            if (t._targetNow is EnemyCharacter)
             {
-                EnemyCharacter enemyCharacter = TargetController.Instance._targetNow.GetComponent<EnemyCharacter>();
+                EnemyCharacter enemyCharacter = t._targetNow.GetComponent<EnemyCharacter>();
                 bytes.Add((byte)enemyCharacter._enemyData._indexEnemy);
                 GameServer.gI().SendEffOther(skillToUse._Id, 0, (byte)enemyCharacter._enemyData._indexEnemy);
 
                 skillToUse.lastTimeUseThisSkill = MSystem.currentTimeMillis() + (long)skillToUse._coolDown;
             }
-            if (TargetController.Instance._targetNow is CharacterPlayer)
+            if (t._targetNow is CharacterPlayer)
             {
-                CharacterPlayer characterPlayer = TargetController.Instance._targetNow.GetComponent<CharacterPlayer>();
+                CharacterPlayer characterPlayer = t._targetNow.GetComponent<CharacterPlayer>();
                 bytes.Add((byte)characterPlayer._CharData._playerId);
                 GameServer.gI().SendEffOther(skillToUse._Id, 1, characterPlayer._CharData._playerId);
               

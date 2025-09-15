@@ -9,21 +9,23 @@ using System.Linq;
 using UIScripts.SystemUI;
 using UIScripts.UIWindow;
 using UnityEngine;
+using static UnityEngine.GraphicsBuffer;
 
 
 public class TargetController : Singleton<TargetController>
 {
     [Header("Player")]
     public Character _targetNow;
+    public Character _target2;
     public int point, currentIndexPlayer;
 
     private void Update()
     {
-        if (_targetNow != null )
+        if (_targetNow != null)
         {
             if (InputUI.Instance.keyDown is KeyCode.Return or KeyCode.KeypadEnter && !UIManager.Instance.IsOpenUI)
             {
-                if(_targetNow is NpcCharacter)
+                if (_targetNow is NpcCharacter)
                 {
                     float distance = Vector2.Distance(_targetNow.transform.localPosition, GameController.Instance._mainCharacter.transform.localPosition);
                     if (distance < 3)
@@ -31,12 +33,21 @@ public class TargetController : Singleton<TargetController>
                         NpcCharacter character = (NpcCharacter)_targetNow;
                         character.Selectobject();
                     }
-                   
+
                 }
             }
             if (!IsInView(Camera.main, _targetNow.gameObject))
             {
                 TarGetNow(null);
+            }
+
+        }
+        if (_target2 != null)
+        {
+
+            if (!IsInView(Camera.main, _target2.gameObject))
+            {
+                Target2(null);
             }
         }
         if (InputUI.Instance.keyDown is KeyCode.Tab)
@@ -53,7 +64,7 @@ public class TargetController : Singleton<TargetController>
             if (select != null)
             {
                 select.ActiveArow(false);
-                _targetNow=null;
+                _targetNow = null;
             }
         }
         _targetNow = target;
@@ -63,10 +74,34 @@ public class TargetController : Singleton<TargetController>
             if (select != null)
             {
                 select.ActiveArow(true);
-              
+
             }
         }
         //GameEvent.Instance.Trigger(ListEvent.UPdateOther.ToString());
+    }
+
+    public void Target2(Character character)
+    {
+        if (_targetNow != null) return;
+        if (_target2 != null)
+        {
+            ISelect select = _target2.GetComponent<ISelect>();
+            if (select != null)
+            {
+                select.ActiveArow(false);
+                _target2 = null;
+            }
+        }
+        _target2 = character;
+        if (_target2 != null)
+        {
+            ISelect select = _target2.GetComponent<ISelect>();
+            if (select != null)
+            {
+                select.ActiveArow(true);
+
+            }
+        }
     }
     private bool IsInView(Camera camera, GameObject obj)
     {
@@ -75,7 +110,7 @@ public class TargetController : Singleton<TargetController>
     }
     public Character FindTargetInMap()
     {
-       
+
 
         var otherInMap = new List<Character>();
         var cam = Camera.main;
@@ -90,13 +125,13 @@ public class TargetController : Singleton<TargetController>
         }
 
         otherInMap.Sort((a, b) =>
-            a.GetComponent<CharacterPlayer>()._CharData._playerId .CompareTo(b.GetComponent<CharacterPlayer>()._CharData._playerId));
+            a.GetComponent<CharacterPlayer>()._CharData._playerId.CompareTo(b.GetComponent<CharacterPlayer>()._CharData._playerId));
 
         // Enemy
         foreach (var enemyGO in GameController.Instance._enemyCharacters)
         {
             var enemy = enemyGO.GetComponent<EnemyCharacter>();
-            
+
             if (IsInView(cam, enemyGO.gameObject) && enemy._enemyData._hpEnemy > 0)
                 otherInMap.Add(enemyGO);
         }
