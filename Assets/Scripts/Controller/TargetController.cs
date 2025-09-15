@@ -57,7 +57,15 @@ public class TargetController : Singleton<TargetController>
     }
     public void TarGetNow(Character target)
     {
-
+        if (_target2 != null)
+        {
+            ISelect select = _target2.GetComponent<ISelect>();
+            if (select != null)
+            {
+                select.ActiveArow(false);
+                _target2 = null;
+            }
+        }
         if (_targetNow != null)
         {
             ISelect select = _targetNow.GetComponent<ISelect>();

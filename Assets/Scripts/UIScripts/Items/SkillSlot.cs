@@ -5,6 +5,7 @@ using DG.Tweening;
 using CharacterScript.Player;
 using UIScripts.SystemUI;
 using UIScripts.UIHUD;
+using System.Collections.Generic;
 
 
 namespace UIScripts.Items
@@ -21,7 +22,7 @@ namespace UIScripts.Items
         public TextMeshProUGUI _count;
         public Image fillAmountl;
         CharacterSkillSystem characterSkillSystem ;
-
+        public List<int> idskillList = new List<int> { 4, 6, 18 };
         private Tweener cooldownTweener;
 
         public void Init()
@@ -63,7 +64,26 @@ namespace UIScripts.Items
                     {
                         if (characterSkillSystem is not null)
                         {
-                            characterSkillSystem.UseSkill(idSkill);
+                            bool hasSkill6 = idskillList.Contains(idSkill);
+                            if (hasSkill6)
+                            {
+                                characterSkillSystem.UseSkill(idSkill);
+                               
+                                
+                            }
+                            else
+                            {
+                                if (TargetController.Instance._target2 != null || TargetController.Instance._targetNow != null)
+                                {
+
+                                    InputController.Instance.isAuto = true;
+                                    InputController.Instance.isAttack = true;
+                                }
+                               
+                               
+                            }
+                            
+                           
                         }
                     }
                 }

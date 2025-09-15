@@ -465,7 +465,7 @@ namespace CharacterScript.Player
                 if (character == null) return;
             }
 
-            if (targetNow != null || TargetController.Instance._target2 != null) return;
+            if (targetNow != null /*|| TargetController.Instance._target2 != null*/) return;
 
             var targets = Physics2D.OverlapCircleAll(transform.position, 1)
              .Where(c =>
