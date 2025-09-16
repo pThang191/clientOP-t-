@@ -133,6 +133,7 @@ namespace CharacterScript.Player
             base.Awake();
             popup.gameObject.SetActive(false);
         }
+        public float GetLocalScaleAnimation() { return _Animation.transform.localScale.x; }
 
         /// <summary>
         /// Hiển thị popup văn bản trên nhân vật (ví dụ: sát thương, hồi máu...).

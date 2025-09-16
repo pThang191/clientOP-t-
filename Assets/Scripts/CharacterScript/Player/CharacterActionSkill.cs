@@ -16,6 +16,10 @@ namespace CharacterScript.Player
 {
     public class CharacterActionSkill : MonoBehaviour
     {
+        [Header("Instance")] 
+        GameController gameController=>GameController.Instance;
+        UIManager uiManager=>UIManager.Instance;
+
         [SerializeField] private CharacterPlayer player;
         public Character _character;
         public int typeTarget;
@@ -58,7 +62,7 @@ namespace CharacterScript.Player
                     {
                         bytes.Add((byte)characterTarger._mobDatas[i]._indexEnemy);
                     }
-                    _character = GameController.Instance.FindEnemyInMap(characterTarger._mobDatas[0]._indexEnemy);
+                    _character = gameController.FindEnemyInMap(characterTarger._mobDatas[0]._indexEnemy);
                 }
               
                 _bytes= bytes;            
@@ -73,7 +77,7 @@ namespace CharacterScript.Player
                             {
                                 GameServer.gI().AttackEnemy(
                                 (short)characterTarger._idSkill, bytes);
-                                UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
+                                uiManager._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
                             }
 
                         }
@@ -136,7 +140,7 @@ namespace CharacterScript.Player
                             player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
                             player._Animation.transform.rotation = Quaternion.Euler(0f, 0f, 20f);
                             GameServer.gI().AttackEnemy((short)characterTarger._idSkill, bytes);
-                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
+                            uiManager._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
                             int sorting = Mathf.RoundToInt(-transform.position.y-500 * 100);
                             if (player._Animation.GetSorting() != sorting)
                             {
@@ -150,14 +154,14 @@ namespace CharacterScript.Player
                         if (player._isMain)
                         {
                             
-                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
+                            uiManager._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
                         }
                         break;
                     case  16:
                         player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
                         if (player._isMain) { 
                             GameServer.gI().AttackEnemy((short)characterTarger._idSkill, bytes);
-                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
+                            uiManager._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
                         }
                         break;
                     case 17:
@@ -167,7 +171,7 @@ namespace CharacterScript.Player
                         player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
                         if (player._isMain)
                         {                          
-                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
+                            uiManager._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
                         }
                         break;
                     case 6:
@@ -177,7 +181,7 @@ namespace CharacterScript.Player
                                 player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
                                 if (player._isMain)
                                 {
-                                    UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
+                                    uiManager._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
                                 }
                             }
                             
@@ -216,11 +220,11 @@ namespace CharacterScript.Player
                         {
                             GameObject game = await AddressablesManager.Instance.LoadAssetAsync<GameObject>($"BulletSkill4");
                             var bullet = Instantiate(game, player._Animation.transform);
-                            bullet.transform.position = new Vector2(player._Animation.transform.position.x, player._Animation.transform.position.y+0.6f);
+                            bullet.transform.position = new Vector2(player.GetposX(), player.GetposY()+0.6f);
                             Destroy(bullet, 4f);
                             if (player._isMain)
                             {
-                                UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                                uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
                                 //UIDelaySystem.Repeat(0.5f,GameServer.gI().)
                             }
                         }
@@ -233,9 +237,9 @@ namespace CharacterScript.Player
 
                         GameObject game = await AddressablesManager.Instance.LoadAssetAsync<GameObject>($"BulletSkill5");
                         game.SetActive(false);
-                        var bullet = Instantiate(game, GameController.Instance._MainDataGame.transform);
+                        var bullet = Instantiate(game, gameController._MainDataGame.transform);
                         bullet.transform.position = posSkill4.transform.position;
-                        float scale = player._Animation.transform.localScale.x > 0 ? -1 : -1;
+                        float scale = player.GetLocalScaleAnimation() > 0 ? -1 : 1;
                         bullet.transform.localScale =new Vector3(scale* bullet.transform.localScale.x, bullet.transform.localScale.y*scale, bullet.transform.localScale.z);
                         BulletSkill3 bulletBase = bullet.GetComponent<BulletSkill3>();
                         if (bulletBase != null)
@@ -243,6 +247,7 @@ namespace CharacterScript.Player
                             bulletBase.Init(_character, _character.transform.position, 0, false);
                             bulletBase._characterTarger = _characterTarger;
                             bulletBase.isSend = true;
+                            await UIDelaySystem.Delay(0.1f, this);
                             bullet.SetActive(true);
                         }
 
@@ -272,7 +277,7 @@ namespace CharacterScript.Player
                         Destroy(bullet2, 5f);*/
                         if (player._isMain)
                         {
-                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                            uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
                         }
                     }
                     break;
@@ -312,7 +317,7 @@ namespace CharacterScript.Player
                                         {
                                             
                                             GameServer.gI().AttackEnemy((short)_characterTarger._idSkill, _bytes);
-                                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);                                    
+                                            uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);                                    
 
                                         }
                                     });
@@ -341,7 +346,7 @@ namespace CharacterScript.Player
                                         if (player._isMain)
                                         {                                         
                                             GameServer.gI().AttackEnemy((short)_characterTarger._idSkill, _bytes);
-                                            UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                                            uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
                                             
                                         }
                                     });
@@ -410,7 +415,7 @@ namespace CharacterScript.Player
                             if (player._isMain)
                             {
                                 GameServer.gI().AttackEnemy((short)_characterTarger._idSkill, _bytes);
-                                UIManager.Instance._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                                uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
                             }
 
                         }
