@@ -92,7 +92,7 @@ namespace CharacterScript.Enemy
                 MonterMove(_Enemy._enemyData._type);
 
             }
-            if (GameController.Instance._mainCharacter != null)
+            /*if (GameController.Instance._mainCharacter != null)
             {
                 float x = Vector2.Distance(GameController.Instance._mainCharacter.gameObject.transform.position, transform.position);
 
@@ -104,7 +104,7 @@ namespace CharacterScript.Enemy
                 {
                     _Enemy._healthBar.gameObject.SetActive(true);
                 }
-            }
+            }*/
         }
         /// <summary>
         /// Xoay hướng đối mặt của quái vật về phía nhân vật người chơi.

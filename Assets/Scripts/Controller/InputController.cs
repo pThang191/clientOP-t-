@@ -120,17 +120,12 @@ public class InputController : Singleton<InputController>
         isAuto = false;
     }
 
-    public void Update()
+    public void DoUpdate()
     {
         if (!canPress) return;
 
-        CheckInput();
-
-      /*  if (Main.main.IsIphone())
-            HandleTouchInput();
-        else*/
+        CheckInput();     
         HandleMouseInput();
-
         CheckInputKeyboard();
 
         if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
@@ -305,7 +300,7 @@ public class InputController : Singleton<InputController>
         {
             isAuto = true;
             clickPosition = new Vector2(Mathf.Round(clickPos.x), Mathf.Round(clickPos.y));
-
+            isAttack=false;
             // Hiển thị hiệu ứng click nếu cần
             /*
             GameObject click = PoolingContronller.Instance.GetClickPool();

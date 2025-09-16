@@ -118,8 +118,8 @@ public class Main : Singleton<Main>
             GameServer.gI().DoUpdate();
             setsizeChange();
             if (GameController.Instance != null) {
+                InputController.Instance.DoUpdate();
                 GameController.Instance.DoUpdate();
-                //InputController.Instance.DoUpdate();
             }
         }
     }

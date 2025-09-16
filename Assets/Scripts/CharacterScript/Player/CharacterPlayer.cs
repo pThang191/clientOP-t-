@@ -467,7 +467,7 @@ namespace CharacterScript.Player
 
             if (targetNow != null /*|| TargetController.Instance._target2 != null*/) return;
 
-            var targets = Physics2D.OverlapCircleAll(transform.position, 1)
+            var targets = Physics2D.OverlapCircleAll(transform.position, 3)
              .Where(c =>
              {
                if (c.CompareTag("Player"))
@@ -483,7 +483,7 @@ namespace CharacterScript.Player
 
             if (targets.Length == 0) return;
 
-            float minDistance = 2f;
+            float minDistance = 4f;
             var closest = targets.FirstOrDefault(t =>
                 Vector2.Distance(transform.position, t.transform.position) < minDistance);
 

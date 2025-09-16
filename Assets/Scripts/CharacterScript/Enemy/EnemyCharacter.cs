@@ -21,6 +21,7 @@ using UIScripts.Items;
 using UIScripts.SystemUI;
 using UnityEngine;
 using UnityEngine.UI;
+using static UnityEngine.Rendering.DebugUI;
 namespace CharacterScript.Enemy
 {
     public class EnemyCharacter : Character,ISelect,IAttackable
@@ -235,7 +236,7 @@ namespace CharacterScript.Enemy
 
             // Khởi tạo thanh máu
             SetHealth();
-
+            _healthBar.gameObject.SetActive(false);
             // Bắt đầu xử lý di chuyển
             _enemyMove.OnsetMove();
 
@@ -245,7 +246,7 @@ namespace CharacterScript.Enemy
             GameEvent.Instance.Subscribe<EnemyRevive>(EnemyEvent.EnemyLive.ToString(), EnemyRevive);
             GameEvent.Instance.Subscribe<int, long>(EnemyEvent.EnemyHealth.ToString(), EnemyHeal);
             GameEvent.Instance.Subscribe<EnemyAttack>(EnemyEvent.EnemyAttack.ToString(), EnemyAttack);
-            GameEvent.Instance.Subscribe<EnemyAttack>(EnemyEvent.EnemyDontMove.ToString(), EnemyAttack);
+            GameEvent.Instance.Subscribe<EnemyDontMove>(EnemyEvent.EnemyDontMove.ToString(), EnemyDontMove);
         }
 
         /// <summary>
@@ -358,6 +359,7 @@ namespace CharacterScript.Enemy
                     TargetController.Instance.TarGetNow(null);
                 }
                 _enemyAnimation.PlayAnimation(EnemyAnimationState.Enemy_die);
+                _healthBar.gameObject.SetActive(false);
             }
         }
 
@@ -412,6 +414,7 @@ namespace CharacterScript.Enemy
         public void ActiveArow(bool value)
         {
             _arrow.SetActive(value);
+            _healthBar.gameObject.SetActive(value);
         }
 
         protected override void OnMouseDown()

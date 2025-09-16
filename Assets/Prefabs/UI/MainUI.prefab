@@ -897,6 +897,7 @@ MonoBehaviour:
   _time: {fileID: 1965738159737981464}
   _count: {fileID: 3561212412836472958}
   fillAmountl: {fileID: 4172772870222206465}
+  idskillList: 040000000600000012000000
 --- !u!114 &8135840812511188959
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -79590,6 +79591,7 @@ MonoBehaviour:
   _time: {fileID: 1398632869390941519}
   _count: {fileID: 7701041880200575897}
   fillAmountl: {fileID: 1269301928901429288}
+  idskillList: 040000000600000012000000
 --- !u!114 &2437738217841173768
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -85430,6 +85432,7 @@ MonoBehaviour:
   _time: {fileID: 915186751673809111}
   _count: {fileID: 3938026589651318507}
   fillAmountl: {fileID: 8921816500875712217}
+  idskillList: 040000000600000012000000
 --- !u!114 &1760134477081849492
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -156125,6 +156128,7 @@ MonoBehaviour:
   _time: {fileID: 1639278038011825041}
   _count: {fileID: 7988277113989211173}
   fillAmountl: {fileID: 8784151570221380324}
+  idskillList: 040000000600000012000000
 --- !u!114 &7283461281068478854
 MonoBehaviour:
   m_ObjectHideFlags: 0

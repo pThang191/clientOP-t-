@@ -95,7 +95,7 @@ namespace UIScripts.Items
         public void SetCoolDown(float time)
         {
             var skillToUse = GameData.Instance._DataMain._Skills.Find(s => s._Id == idSkill);
-            skillToUse.lastTimeUseThisSkill = MSystem.currentTimeMillis() + (long)skillToUse._coolDown;
+            skillToUse.lastTimeUseThisSkill = MSystem.currentTimeMillis() + (long)time;
             if (cooldownTweener != null && cooldownTweener.IsActive()) cooldownTweener.Kill();          
             time /= 1000;
             pannelCoolDow.SetActive(true);

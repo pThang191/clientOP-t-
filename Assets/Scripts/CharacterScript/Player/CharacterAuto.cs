@@ -18,7 +18,7 @@ namespace CharacterScript.Player
             if(player._Animation._isSkill)return;
             if (inputController.isAuto && player._isMain)
             {
-                if (inputController.GetMove() !=6) { inputController.isAuto = false; return; }
+                if (inputController.GetMove() !=6) { inputController.isAuto = false; inputController.isAttack = false; inputController.isDoubleEnter = false; return; }
                 float distance = 0;
                 if (inputController.isAttack)
                 {
@@ -31,6 +31,7 @@ namespace CharacterScript.Player
                     {
                         InputController.Instance.isAuto = false;
                         InputController.Instance.isAttack = false;
+                        InputController.Instance.isDoubleEnter = false;
                     }
                     
                 }
@@ -73,10 +74,12 @@ namespace CharacterScript.Player
                         {
                             EnemyCharacter enemyCharacter= TargetController .Instance._targetNow as EnemyCharacter;
                             enemyCharacter.Selectobject();
+                            return;
                         }
                     }
-                   //InputController.Instance.isAuto=false;
-                  //InputController.Instance.isAttack = false;
+                   InputController.Instance.isAuto=false;
+                  InputController.Instance.isAttack = false;
+                  InputController.Instance.isDoubleEnter = false;
                 }
                 if (!characterMovement.IsGroundedDown() || !characterMovement.IsGroundedLeft() || !characterMovement.IsGroundedRight() || !characterMovement.IsGroundedUp())
                 {

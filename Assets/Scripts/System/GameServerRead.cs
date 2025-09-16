@@ -1145,7 +1145,7 @@ public partial class GameServer
             {
                 int num45 = message.readShort();
                 int num46 = message.readInt();
-                Debug.Log("timebar" + num45);
+                Debug.Log("timebar" + num45 +"___"+num46);
 
                 foreach (Skill skill in _gameData._DataMain._Skills)
                 {
@@ -1153,7 +1153,7 @@ public partial class GameServer
                     {
                         if (num46 < skill._coolDown)
                         {
-                            skill.lastTimeUseThisSkill = Main.Instance.currentTimeMillis() + num46;
+                            skill.lastTimeUseThisSkill = MSystem.currentTimeMillis() /*+ num46*/;
                             skill._timeBar = num46;
                             if(UIManager.HasInstance)
                             foreach (var data in UIManager.Instance.Get<UISkillHUD>(WindowType.UI_SkillHUD)._skillSlots)
