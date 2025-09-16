@@ -260,17 +260,13 @@ namespace CharacterScript.Player
 
                             if (_inputController.GetMove() == 1 || _inputController.GetMove() == 2)
                                 HandleDirection(_inputController.GetMove() == 1 ? -1 : 1);
-
                             rb.linearVelocity = Vector2.zero;
                             rb.AddForce(Vector2.up * (jumpForce / 1.2f), ForceMode2D.Impulse);
-
                             isJumping = true;
                             rb.bodyType = RigidbodyType2D.Dynamic;
                             rb.gravityScale = 3;
-
                             float x = _parentAnimation.transform.localScale.x >= 0 ? 1f : -1f;
                             GameServer.gI().OnSendCharMove(10, transform.position, (short)x);
-
                             jumpCount++; 
                         }
                     }

@@ -815,7 +815,7 @@ namespace UIScripts.UIHUD
         /// </remarks>
         private void UpDatePlayer()
         {
-            UpdateHP(GameData.Instance._DataMain._hp + GameData.Instance._DataMain._shield, GameData.Instance._DataMain._hpFull + GameData.Instance._DataMain._shield);
+            UpdateHP(GameData.Instance._DataMain._hp , GameData.Instance._DataMain._hpFull + GameData.Instance._DataMain._shield);
             UpdateShied();         
             UpdateMP(GameData.Instance._DataMain._mp, GameData.Instance._DataMain._mpFull);
             UpdateEXP(GameData.Instance._DataMain._expCurent, GameData.Instance._DataMain._expToUp);

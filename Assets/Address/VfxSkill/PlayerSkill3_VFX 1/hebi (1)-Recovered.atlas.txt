@@ -1,110 +1,113 @@
 hebi (1)-Recovered.png
-size:2012,984
+size:2048,956
 filter:Linear,Linear
 pma:true
 0
-bounds:716,709,160,166
-offsets:4,3,168,172
+bounds:1548,803,146,150
+offsets:10,10,168,172
 rotate:90
 1
-bounds:15,263,255,288
-offsets:1,30,262,318
+bounds:1141,353,248,261
+offsets:0,57,262,318
 rotate:90
 12
-bounds:1231,670,167,230
+bounds:1020,666,167,230
 rotate:90
 2
-bounds:905,134,366,261
-offsets:1,0,393,262
+bounds:1683,334,357,262
+offsets:0,0,393,262
 3
-bounds:1191,405,265,255
-offsets:32,2,306,264
+bounds:1412,341,261,255
+offsets:31,1,306,264
 4
-bounds:668,469,226,224
-offsets:1,8,234,240
+bounds:285,465,228,220
+offsets:0,7,234,240
 5
-bounds:1286,10,366,353
+bounds:858,410,273,246
 offsets:0,0,390,353
 Back Aura
-bounds:1624,822,149,332
+bounds:1708,800,149,332
 rotate:90
 Back Aura2
-bounds:897,703,156,319
+bounds:691,682,156,319
 rotate:90
 Back Aura3
-bounds:206,722,151,311
+bounds:191,700,151,311
 rotate:90
 Back Aura4
-bounds:15,528,184,298
+bounds:1621,606,184,298
 rotate:90
 Back Aura5
-bounds:328,487,220,325
+bounds:523,452,220,325
 rotate:90
 Back Aura6
-bounds:1476,630,182,351
+bounds:1260,611,182,351
 rotate:90
 Front aura
-bounds:797,879,92,203
+bounds:767,857,92,203
 rotate:90
 Front aura2
-bounds:586,882,89,196
+bounds:561,860,89,196
 rotate:90
 Front aura3
-bounds:15,733,149,176
+bounds:5,711,149,176
 rotate:90
 Front aura4
-bounds:15,892,79,176
+bounds:5,870,79,176
 rotate:90
 Front aura5
-bounds:206,889,82,153
+bounds:191,867,82,153
 rotate:90
 Front aura6
-bounds:374,883,88,197
+bounds:354,861,88,197
 rotate:90
 Layer 10
-bounds:532,717,155,169
-offsets:10,10,175,189
+bounds:512,695,155,169
 rotate:90
 Layer 11
-bounds:1376,847,233,124
-offsets:10,10,253,145
-Layer 12
-bounds:318,205,572,254
+bounds:1305,820,233,129
+offsets:0,1,233,130
 Layer 5
-bounds:1471,373,524,247
-offsets:0,0,530,247
+bounds:602,34,579,309
+Layer 5 copy 2
+bounds:1191,5,583,319
+Layer 5 copy 3
+bounds:5,136,587,306
 Layer 6
-bounds:1178,869,183,102
-offsets:10,11,231,123
+bounds:1138,843,157,106
+offsets:9,15,173,121
 Layer 7
-bounds:909,443,250,267
-offsets:0,1,388,268
+bounds:5,476,214,270
+offsets:0,0,461,399
 rotate:90
 Layer 8
-bounds:1015,870,101,148
-offsets:10,10,121,168
+bounds:980,848,101,148
 rotate:90
 
 hebi (1)-Recovered_2.png
-size:1992,864
+size:1968,916
 filter:Linear,Linear
 pma:true
 10
-bounds:15,407,509,445
-offsets:0,1,510,447
-11
-bounds:15,10,462,387
-offsets:1,1,464,389
-6
-bounds:1064,394,479,458
-offsets:24,0,524,458
-7
-bounds:1558,373,479,416
-offsets:0,25,482,454
+bounds:5,399,510,447
 rotate:90
+11
+bounds:1573,116,464,389
+rotate:90
+6
+bounds:897,459,421,450
+offsets:53,0,524,458
+7
+bounds:605,5,480,395
+offsets:0,47,482,454
 8
-bounds:539,22,467,395
+bounds:1095,53,468,396
 offsets:0,16,468,415
 9
-bounds:539,427,510,425
-offsets:1,0,511,425
+bounds:462,410,499,425
+offsets:0,0,511,425
+rotate:90
+Layer 5 copy
+bounds:1328,590,579,319
+Layer 5 copy 4
+bounds:5,64,590,325
