@@ -13,6 +13,7 @@ namespace CharacterScript.Player
         public CharacterPlayer player;
         public CharacterMovement characterMovement=>player._Movment;
         InputController inputController => InputController.Instance;
+        TargetController targetController => TargetController.Instance;
         public void DoUpdate()
         {
             if(player._Animation._isSkill)return;
@@ -22,16 +23,25 @@ namespace CharacterScript.Player
                 float distance = 0;
                 if (inputController.isAttack)
                 {
-                    if (TargetController.Instance._targetNow != null)
+                    if (targetController._targetNow != null)
                     {
-                        target = TargetController.Instance._targetNow.transform.position;
+                        target = targetController._targetNow.transform.position;
                         distance = GetdistanceSkill();
                     }
                     else
                     {
-                        InputController.Instance.isAuto = false;
-                        InputController.Instance.isAttack = false;
-                        InputController.Instance.isDoubleEnter = false;
+                        if (targetController._target2 != null)
+                        {
+                            target = targetController._target2.transform.position;
+                            distance = GetdistanceSkill();
+                        }
+                        else
+                        {
+                            inputController.isAuto = false;
+                            inputController.isAttack = false;
+                            inputController.isDoubleEnter = false;
+                        }
+                       
                     }
                     
                 }
@@ -62,24 +72,35 @@ namespace CharacterScript.Player
                 {
                     player._Animation.PlayAnimation(PlayerAnimationState.PlayerIdle,true);
                     if (inputController.isAttack)
-                    {                     
-                        if (TargetController.Instance._targetNow is NpcCharacter  )
+                    {     
+                        if(targetController._targetNow is null)
                         {
-                           NpcCharacter npcCharacter= TargetController.Instance._targetNow as NpcCharacter;
-                            npcCharacter.Selectobject();
-                            InputController.Instance.isAuto=false;
-                            InputController.Instance.isAttack = false;
+                            if (targetController._target2 != null)
+                            {
+                                targetController.TarGetNow(targetController._target2);
+                            }
                         }
-                        if (TargetController.Instance._targetNow is EnemyCharacter)
+                        if (targetController._targetNow != null)
                         {
-                            EnemyCharacter enemyCharacter= TargetController .Instance._targetNow as EnemyCharacter;
-                            enemyCharacter.Selectobject();
-                            return;
+                            if (targetController._targetNow is NpcCharacter)
+                            {
+                                NpcCharacter npcCharacter = TargetController.Instance._targetNow as NpcCharacter;
+                                npcCharacter.Selectobject();
+                                inputController.isAuto = false;
+                                inputController.isAttack = false;
+                            }
+                            if (targetController._targetNow is EnemyCharacter)
+                            {
+                                EnemyCharacter enemyCharacter = targetController._targetNow as EnemyCharacter;
+                                enemyCharacter.Selectobject();
+                                return;
+                            }
                         }
+                       
                     }
-                   InputController.Instance.isAuto=false;
-                  InputController.Instance.isAttack = false;
-                  InputController.Instance.isDoubleEnter = false;
+                   inputController.isAuto=false;
+                  inputController.isAttack = false;
+                  inputController.isDoubleEnter = false;
                 }
                 if (!characterMovement.IsGroundedDown() || !characterMovement.IsGroundedLeft() || !characterMovement.IsGroundedRight() || !characterMovement.IsGroundedUp())
                 {

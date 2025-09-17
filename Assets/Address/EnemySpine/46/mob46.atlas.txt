@@ -1,0 +1,48 @@
+mob46.png
+size:518,278
+filter:Linear,Linear
+pma:true
+Layer 41
+bounds:273,117,36,45
+rotate:90
+Layer 41 copy 2
+bounds:455,248,59,26
+LegR
+bounds:455,49,48,69
+LegR2
+bounds:361,10,43,64
+rotate:90
+armL
+bounds:322,119,34,51
+rotate:90
+armR
+bounds:210,112,37,59
+rotate:90
+body
+bounds:146,153,121,118
+rotate:90
+duiL
+bounds:455,190,58,54
+duiR
+bounds:455,122,54,64
+handL
+bounds:146,112,60,37
+handL copy
+bounds:268,157,117,72
+rotate:90
+handR
+bounds:4,110,138,164
+head
+bounds:242,6,115,102
+head copy
+bounds:123,4,115,102
+head copy 2
+bounds:4,4,115,102
+head copy 3
+bounds:344,159,115,107
+rotate:90
+hip
+bounds:377,106,74,49
+legL
+bounds:361,57,45,69
+rotate:90

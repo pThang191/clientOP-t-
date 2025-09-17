@@ -243,36 +243,7 @@ namespace CharacterScript.Player
         /// Hàm Update – xử lý logic theo mỗi frame.
         /// Gọi cho nhân vật chính, xử lý input nhảy, gửi dữ liệu, và xác định trạng thái rơi.
         /// </summary>
-        public void Update()
-        {
-            if (currentGround != null && _inputController.GetMove() == 5)
-            {
-                if (isJumping)              
-                {
-                   
-                    if (jumpCount < 1)
-                    {
-                       
-                        if (Input.GetKeyDown(KeyCode.Space))
-                        {
-                            isDoubleJumping = true;
-                            _characterPlayer._Animation.PlayAnimation(PlayerAnimationState.PlayerDoubleJump);
-
-                            if (_inputController.GetMove() == 1 || _inputController.GetMove() == 2)
-                                HandleDirection(_inputController.GetMove() == 1 ? -1 : 1);
-                            rb.linearVelocity = Vector2.zero;
-                            rb.AddForce(Vector2.up * (jumpForce / 1.2f), ForceMode2D.Impulse);
-                            isJumping = true;
-                            rb.bodyType = RigidbodyType2D.Dynamic;
-                            rb.gravityScale = 3;
-                            float x = _parentAnimation.transform.localScale.x >= 0 ? 1f : -1f;
-                            GameServer.gI().OnSendCharMove(10, transform.position, (short)x);
-                            jumpCount++; 
-                        }
-                    }
-                }
-            }
-        }
+      
 
 
         /// <summary>

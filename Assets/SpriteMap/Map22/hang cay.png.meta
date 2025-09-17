@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 71cb99eb9c3488443842398a6295efcc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9180814375432348507
+    second: hang cay_0
+  - first:
+      213: -946041719642492464
+    second: hang cay_1
+  - first:
+      213: 6746432865538336734
+    second: hang cay_2
+  - first:
+      213: -129053257829611104
+    second: hang cay_3
+  - first:
+      213: 4737561966201729013
+    second: hang cay_4
+  - first:
+      213: -55998967699055292
+    second: hang cay_5
+  - first:
+      213: 5668014767976507023
+    second: hang cay_6
+  - first:
+      213: 1165160193539780177
+    second: hang cay_7
+  - first:
+      213: 2097554689373252370
+    second: hang cay_8
+  - first:
+      213: -6833416851485285889
+    second: hang cay_9
+  - first:
+      213: 6275420382749924855
+    second: hang cay_10
+  - first:
+      213: 8494803085597257451
+    second: hang cay_11
+  - first:
+      213: -8571379913303364446
+    second: hang cay_12
+  - first:
+      213: -7830882315155060154
+    second: hang cay_13
+  - first:
+      213: -3656957403764153122
+    second: hang cay_14
+  - first:
+      213: 5416477566994777709
+    second: hang cay_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hang cay_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 204
+        width: 262
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac1e83b7f1379080800000000000000
+      internalID: -9180814375432348507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_1
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 117
+        width: 985
+        height: 622
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1720e711cfed2f0800000000000000
+      internalID: -946041719642492464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_2
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 125
+        width: 496
+        height: 703
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7ee6372f420ad50800000000000000
+      internalID: 6746432865538336734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_3
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 88
+        width: 673
+        height: 677
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a985f9eeb2853ef0800000000000000
+      internalID: -129053257829611104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_4
+      rect:
+        serializedVersion: 2
+        x: 3446
+        y: 71
+        width: 687
+        height: 680
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffead0f1833fb140800000000000000
+      internalID: 4737561966201729013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_5
+      rect:
+        serializedVersion: 2
+        x: 4174
+        y: 281
+        width: 267
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d528e4c3d093ff0800000000000000
+      internalID: -55998967699055292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_6
+      rect:
+        serializedVersion: 2
+        x: 4403
+        y: 75
+        width: 576
+        height: 596
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8668eaa665d8ae40800000000000000
+      internalID: 5668014767976507023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_7
+      rect:
+        serializedVersion: 2
+        x: 5022
+        y: 0
+        width: 631
+        height: 818
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e2d52d50b7b2010800000000000000
+      internalID: 1165160193539780177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_8
+      rect:
+        serializedVersion: 2
+        x: 5639
+        y: 229
+        width: 349
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b2c0d60e20c1d10800000000000000
+      internalID: 2097554689373252370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_9
+      rect:
+        serializedVersion: 2
+        x: 4970
+        y: 164
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff12d0d1493da21a0800000000000000
+      internalID: -6833416851485285889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_10
+      rect:
+        serializedVersion: 2
+        x: 4973
+        y: 146
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd1e0ae695c61750800000000000000
+      internalID: 6275420382749924855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_11
+      rect:
+        serializedVersion: 2
+        x: 4973
+        y: 147
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beeaae1266a93e570800000000000000
+      internalID: 8494803085597257451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_12
+      rect:
+        serializedVersion: 2
+        x: 4981
+        y: 147
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac62a8c1675c0980800000000000000
+      internalID: -8571379913303364446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_13
+      rect:
+        serializedVersion: 2
+        x: 5006
+        y: 99
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a4b4f260e135390800000000000000
+      internalID: -7830882315155060154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_14
+      rect:
+        serializedVersion: 2
+        x: 5013
+        y: 94
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed427eddd90ef3dc0800000000000000
+      internalID: -3656957403764153122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay_15
+      rect:
+        serializedVersion: 2
+        x: 5021
+        y: 92
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66889246a13b2b40800000000000000
+      internalID: 5416477566994777709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hang cay_0: -9180814375432348507
+      hang cay_1: -946041719642492464
+      hang cay_10: 6275420382749924855
+      hang cay_11: 8494803085597257451
+      hang cay_12: -8571379913303364446
+      hang cay_13: -7830882315155060154
+      hang cay_14: -3656957403764153122
+      hang cay_15: 5416477566994777709
+      hang cay_2: 6746432865538336734
+      hang cay_3: -129053257829611104
+      hang cay_4: 4737561966201729013
+      hang cay_5: -55998967699055292
+      hang cay_6: 5668014767976507023
+      hang cay_7: 1165160193539780177
+      hang cay_8: 2097554689373252370
+      hang cay_9: -6833416851485285889
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5bfff8f1bd89828418ffd5dd7c84f178
+guid: 30e58110fc5fcb1499e67ea8fb49ac2b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -202469855446333446
-    second: quay an_0
+      213: -4212557896036127240
+    second: bench copy 7_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -72,7 +72,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 1024
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -85,14 +85,14 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 1024
+    maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: 29
+    textureFormat: -1
     textureCompression: 1
-    compressionQuality: 100
-    crunchedCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
     allowsAlphaSplitting: 0
-    overridden: 1
+    overridden: 0
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: quay an_0
+      name: bench copy 7_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 884
-        height: 604
+        width: 388
+        height: 160
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: af7856c3dbea03df0800000000000000
-      internalID: -202469855446333446
+      spriteID: 8fdeff2a9ecf985c0800000000000000
+      internalID: -4212557896036127240
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      quay an_0: -202469855446333446
+      bench copy 7_0: -4212557896036127240
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

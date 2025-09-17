@@ -1,0 +1,52 @@
+mob39.png
+size:1181,242
+filter:Linear,Linear
+pma:true
+Layer 1
+bounds:243,64,245,174
+Layer 41
+bounds:1141,110,36,45
+Layer 41 copy 2
+bounds:492,69,59,26
+LegL
+bounds:579,7,63,88
+LegR
+bounds:1007,34,63,88
+aoL
+bounds:309,6,54,147
+rotate:90
+aoR
+bounds:4,17,235,221
+armL
+bounds:1055,157,75,81
+armR
+bounds:243,5,55,62
+rotate:90
+body
+bounds:492,99,135,139
+duiL
+bounds:1074,72,81,63
+rotate:90
+duiR
+bounds:1074,9,78,59
+fingerL
+bounds:1007,8,40,22
+gun
+bounds:631,110,270,128
+handL
+bounds:1134,159,37,79
+handR
+bounds:1011,152,40,86
+head
+bounds:905,126,102,112
+head copy
+bounds:775,4,102,112
+rotate:90
+head hit
+bounds:891,4,102,112
+rotate:90
+headdead
+bounds:646,4,102,125
+rotate:90
+hip
+bounds:460,7,115,53
