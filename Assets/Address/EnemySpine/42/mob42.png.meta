@@ -1,0 +1,180 @@
+fileFormatVersion: 2
+guid: cf31358e60539094d8036fbaee5027e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9134703349551778356
+    second: mob42_0
+  - first:
+      213: 5590511214839142399
+    second: mob42_1
+  - first:
+      213: -5442813928058318652
+    second: mob42_2
+  - first:
+      213: -6423281019771021467
+    second: mob42_3
+  - first:
+      213: -496775638213597366
+    second: mob42_4
+  - first:
+      213: -8001961713540952415
+    second: mob42_5
+  - first:
+      213: -1192586697100399519
+    second: mob42_6
+  - first:
+      213: -7627224970086699512
+    second: mob42_7
+  - first:
+      213: 6299637513167630565
+    second: mob42_8
+  - first:
+      213: 5827735207246746059
+    second: mob42_9
+  - first:
+      213: -3447972583248563544
+    second: mob42_10
+  - first:
+      213: 5960007800082384606
+    second: mob42_11
+  - first:
+      213: 6863982594440210391
+    second: mob42_12
+  - first:
+      213: -1220773984614097740
+    second: mob42_13
+  - first:
+      213: 1619707300442623596
+    second: mob42_14
+  - first:
+      213: -4135206459817771087
+    second: mob42_15
+  - first:
+      213: -3332927378884760521
+    second: mob42_16
+  - first:
+      213: 3508349047985293129
+    second: mob42_17
+  - first:
+      213: -1252684417001231845
+    second: mob42_18
+  - first:
+      213: -70084334295985673
+    second: mob42_19
+  - first:
+      213: -191742092240492819
+    second: mob42_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

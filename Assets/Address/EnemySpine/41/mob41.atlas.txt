@@ -1,0 +1,77 @@
+mob41.png
+size:412,823
+filter:Linear,Linear
+pma:true
+DuiL
+bounds:319,771,48,87
+rotate:90
+LegL
+bounds:322,130,44,71
+rotate:90
+LegR
+bounds:107,31,57,67
+rotate:90
+ShoeL
+bounds:322,178,80,50
+ShoeR2]
+bounds:135,186,80,59
+aoL
+bounds:313,374,95,217
+aoR
+bounds:4,609,136,231
+rotate:90
+aoback
+bounds:4,309,194,216
+rotate:90
+armL
+bounds:214,92,42,71
+rotate:90
+armR
+bounds:319,68,58,69
+rotate:90
+body
+bounds:4,192,113,127
+rotate:90
+duiR
+bounds:135,249,56,84
+rotate:90
+handL
+bounds:224,232,184,138
+handR
+bounds:239,605,68,73
+rotate:90
+handR 3
+bounds:318,595,129,90
+rotate:90
+handR copy
+bounds:239,677,68,75
+rotate:90
+head
+bounds:111,92,90,99
+rotate:90
+head copy
+bounds:219,138,90,99
+rotate:90
+head copy 2
+bounds:4,98,90,103
+rotate:90
+headhit
+bounds:4,4,90,99
+rotate:90
+hip
+bounds:319,728,86,39
+shoeR
+bounds:178,35,54,53
+vfx/Layer 41
+bounds:236,52,36,45
+rotate:90
+vfx/Layer 41 copy 2
+bounds:289,75,59,26
+rotate:90
+vfx/vf-toigian-4
+bounds:237,376,225,72
+rotate:90
+vfx/vf-toigian-7
+bounds:4,749,311,70
+vfx/vf-toigian-9
+bounds:4,507,229,98

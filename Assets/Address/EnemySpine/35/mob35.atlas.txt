@@ -1,0 +1,70 @@
+mob35.png
+size:357,530
+filter:Linear,Linear
+pma:true
+HandL
+bounds:4,9,28,58
+rotate:90
+HandL copy
+bounds:117,435,185,91
+Layer 41
+bounds:306,437,36,45
+rotate:90
+Layer 41 copy 2
+bounds:292,25,59,26
+ao_l
+bounds:117,356,75,131
+rotate:90
+ao_r
+bounds:206,229,97,123
+aoback
+bounds:4,341,185,109
+rotate:90
+armL
+bounds:307,243,58,41
+rotate:90
+armR
+bounds:186,6,53,50
+body
+bounds:252,357,74,97
+rotate:90
+duiL
+bounds:292,55,63,54
+rotate:90
+duiR
+bounds:186,60,58,63
+rotate:90
+handR
+bounds:4,247,198,90
+handR bz
+bounds:111,4,39,56
+rotate:90
+handR bz copy
+bounds:111,47,71,89
+head
+bounds:4,41,103,95
+head copy
+bounds:104,140,103,95
+rotate:90
+head dead
+bounds:4,140,103,96
+rotate:90
+head hit
+bounds:203,122,103,95
+rotate:90
+hip
+bounds:253,43,75,35
+rotate:90
+legL
+bounds:302,131,38,51
+rotate:90
+legR
+bounds:307,305,45,48
+shoeL
+bounds:302,173,52,45
+rotate:90
+shoeR2
+bounds:302,173,52,45
+rotate:90
+shoeR
+bounds:306,477,47,49
