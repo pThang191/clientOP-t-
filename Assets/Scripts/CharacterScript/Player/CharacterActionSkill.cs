@@ -35,16 +35,7 @@ namespace CharacterScript.Player
         {
             if (_character != null)
             {
-                float x = player.GetposX();
-                float y = _character.GetposX();               
-                if (x>y)
-                {
-                    player._Movment.HandleDirection(-1);
-                }
-                else
-                {
-                    player._Movment.HandleDirection(1);
-                }
+                player._Movment.HandleDirection(player.GetposX() > _character.GetposX() ? -1 : 1);
             }
         }
         public void Attack(CharacterTarger characterTarger)
@@ -246,35 +237,10 @@ namespace CharacterScript.Player
                         {
                             bulletBase.Init(_character, _character.transform.position, 0, false);
                             bulletBase._characterTarger = _characterTarger;
-                            bulletBase.isSend = true;
+                            if (player._isMain) { bulletBase.isSend = true; }                         
                             await UIDelaySystem.Delay(0.1f, this);
                             bullet.SetActive(true);
                         }
-
-
-                       /* var bullet1 = Instantiate(game, GameController.Instance._MainDataGame.transform);
-                        bullet1.transform.position = new Vector2(posSkill4.transform.position.x, posSkill4.transform.position.y + 3);
-                        float scale1 = player._Animation.transform.localScale.x > 0 ? -1 : -1;
-                        bullet1.transform.localScale *= scale1;
-                        BulletBase bulletBase1 = bullet1.GetComponent<BulletBase>();
-                        if (bulletBase1 != null)
-                        {
-                            bulletBase1.Init(_character, _character.transform.position, 0, false);
-                            bullet1.SetActive(true);
-                        }
-                        Destroy(bullet1, 5f);
-
-                        var bullet2 = Instantiate(game, GameController.Instance._MainDataGame.transform);
-                        bullet2.transform.position = new Vector2(posSkill4.transform.position.x, posSkill4.transform.position.y - 3);
-                        float scale2 = player._Animation.transform.localScale.x > 0 ? -1 : -1;
-                        bullet2.transform.localScale *= scale2;
-                        BulletBase bulletBase2 = bullet2.GetComponent<BulletBase>();
-                        if (bulletBase2 != null)
-                        {
-                            bulletBase2.Init(_character, _character.transform.position, 0, false);
-                            bullet2.SetActive(true);
-                        }
-                        Destroy(bullet2, 5f);*/
                         if (player._isMain)
                         {
                             uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
@@ -292,16 +258,7 @@ namespace CharacterScript.Player
                             entry.MixDuration = 0f;
                             skeletonAnimationSkill3.timeScale = 1;
                         }
-                        float x = 0;
-                        if (player.GetposX() < _character.GetposX())
-                        {
-
-                            x = _character.GetposX() - 0.5f;
-                        }
-                        else
-                        {
-                            x = _character.GetposX() + 0.5f;
-                        }
+                        float x = player.GetposX() < _character.GetposX()? _character.GetposX() - 0.5f: _character.GetposX() + 0.5f;                      
                         moveTween = player.transform.DOMove(new Vector2(x, _character.GetposY()), 0.2f)
                                     .SetEase(Ease.Linear).OnComplete(() => {
                                         TargetMob();
@@ -330,16 +287,7 @@ namespace CharacterScript.Player
                         
                         player._Animation.SetPlaySkill(_characterTarger._idSkill, 2);
                        
-                        float x = 0;
-                        if (player.GetposX() < _character.GetposX())
-                        {
-
-                            x = _character.GetposX() - 0.5f;
-                        }
-                        else
-                        {
-                            x = _character.GetposX() + 0.5f;
-                        }
+                        float x = player.GetposX() < _character.GetposX() ? _character.GetposX() - 0.5f: x = _character.GetposX() + 0.5f;                    
                         moveTween = player.transform.DOMove(new Vector2(x, _character.GetposY()), 0.2f)
                                     .SetEase(Ease.Linear).OnComplete(() => {
                                         TargetMob();
@@ -351,19 +299,12 @@ namespace CharacterScript.Player
                                         }
                                     });
                     }
-                   
-
                     break;
                 
                                     
                 case 14002:
                     {
-                        player._Animation.PlayAnimation(PlayerAnimationState.PlayerFall);
-                       
-                       
-
-                       
-
+                        player._Animation.PlayAnimation(PlayerAnimationState.PlayerFall);                                                                
                         moveTween = player.transform.DOMove(_position, 0.2f)
                                     .SetEase(Ease.Linear);
                         await UIDelaySystem.WaitUntil(

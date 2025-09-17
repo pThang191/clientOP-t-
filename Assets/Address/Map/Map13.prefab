@@ -576,7 +576,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c709aadfa68f824c84f80707d0614c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  LayerIndex: 50
+  LayerIndex: 10
 --- !u!114 &1481411985042244050
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -629,7 +629,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.06, y: 3.36}
+    oldSize: {x: 3.04, y: 3.36}
     newSize: {x: 3.06, y: 3.36}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -737,9 +737,9 @@ GameObject:
   - component: {fileID: 3391005151315015579}
   - component: {fileID: 9094686292324564428}
   - component: {fileID: 1899280838257570775}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: voi fun nuoc copy 3 (2)
-  m_TagString: Untagged
+  m_TagString: GroundD
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -827,7 +827,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c709aadfa68f824c84f80707d0614c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  LayerIndex: 50
+  LayerIndex: 10
 --- !u!114 &9094686292324564428
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -880,7 +880,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.06, y: 3.36}
+    oldSize: {x: 3.04, y: 3.36}
     newSize: {x: 3.06, y: 3.36}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -1607,7 +1607,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c709aadfa68f824c84f80707d0614c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  LayerIndex: 50
+  LayerIndex: 10
 --- !u!114 &5952153321171833092
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1660,7 +1660,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.06, y: 3.36}
+    oldSize: {x: 3.04, y: 3.36}
     newSize: {x: 3.06, y: 3.36}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -1939,6 +1939,7 @@ GameObject:
   m_Component:
   - component: {fileID: 963705407348027156}
   - component: {fileID: 5653516629930718846}
+  - component: {fileID: 7882585412320254648}
   m_Layer: 0
   m_Name: ca map copy 2 (1)
   m_TagString: Untagged
@@ -2016,6 +2017,19 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &7882585412320254648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3694805201497433486}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c709aadfa68f824c84f80707d0614c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  LayerIndex: 100
 --- !u!1 &3927597730134952100
 GameObject:
   m_ObjectHideFlags: 0
@@ -2382,6 +2396,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8406127962177637324}
   - component: {fileID: 8433179710373554994}
+  - component: {fileID: 6833069189263570011}
   m_Layer: 0
   m_Name: ca map copy 2
   m_TagString: Untagged
@@ -2459,6 +2474,19 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &6833069189263570011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5040725433597509544}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c709aadfa68f824c84f80707d0614c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  LayerIndex: 100
 --- !u!1 &5288151420940770226
 GameObject:
   m_ObjectHideFlags: 0
@@ -3705,8 +3733,9 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -2.9899511, y: -9.666853}
-      - {x: -6.0420547, y: -8.216384}
+    - - {x: -0.77598786, y: -7.726526}
+      - {x: -2.2422314, y: -6.887365}
+      - {x: -2.3106556, y: -6.848204}
       - {x: -3.094625, y: -6.461699}
       - {x: -4.8683352, y: -5.567878}
       - {x: -12.062733, y: -9.132395}
@@ -3761,6 +3790,9 @@ PolygonCollider2D:
   m_Points:
     m_Paths:
     - - {x: 26.303488, y: -8.252687}
+      - {x: 12.359413, y: -1.172174}
+      - {x: 9.580117, y: 0.2926954}
+      - {x: 9.401628, y: 0.367626}
       - {x: 7.4531307, y: 1.3191354}
       - {x: -1.840332, y: -3.4353256}
       - {x: -1.2222362, y: -3.7410455}
@@ -3831,8 +3863,8 @@ PolygonCollider2D:
     - - {x: 18.79278, y: 6.708087}
       - {x: 11.548191, y: 3.206969}
       - {x: 13.550707, y: 2.1182065}
-      - {x: 16.580282, y: 3.626416}
-      - {x: 19.781307, y: 2.1019177}
+      - {x: 14.217063, y: 1.8850965}
+      - {x: 16.199165, y: 0.7834902}
       - {x: 16.68177, y: 0.55299807}
       - {x: 18.824392, y: -0.5162947}
       - {x: 25.949553, y: 3.060608}
@@ -4281,7 +4313,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c709aadfa68f824c84f80707d0614c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  LayerIndex: 50
+  LayerIndex: 10
 --- !u!114 &3008326377572417938
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4334,7 +4366,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.06, y: 3.36}
+    oldSize: {x: 3.04, y: 3.36}
     newSize: {x: 3.06, y: 3.36}
     adaptiveTilingThreshold: 0.5
     drawMode: 0

@@ -1,0 +1,7969 @@
+fileFormatVersion: 2
+guid: 1edc0f4722b882948ab85ab6f493c666
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 904583660439152473
+    second: hang cay nam_0
+  - first:
+      213: -2896048629432586619
+    second: hang cay nam_1
+  - first:
+      213: 2348010111474890046
+    second: hang cay nam_2
+  - first:
+      213: -6631525986235135205
+    second: hang cay nam_3
+  - first:
+      213: 2470360314154422938
+    second: hang cay nam_4
+  - first:
+      213: -1669581075660855441
+    second: hang cay nam_5
+  - first:
+      213: -1956597977823995928
+    second: hang cay nam_6
+  - first:
+      213: -6036225579506803672
+    second: hang cay nam_7
+  - first:
+      213: -7240792965189323641
+    second: hang cay nam_8
+  - first:
+      213: 1341581547853869734
+    second: hang cay nam_9
+  - first:
+      213: -6688838605960702386
+    second: hang cay nam_10
+  - first:
+      213: -4421777979308614510
+    second: hang cay nam_11
+  - first:
+      213: -6693774863875084321
+    second: hang cay nam_12
+  - first:
+      213: -3692682581493735201
+    second: hang cay nam_13
+  - first:
+      213: -6976058287736834102
+    second: hang cay nam_14
+  - first:
+      213: 77498089206938084
+    second: hang cay nam_15
+  - first:
+      213: -5261622561233045487
+    second: hang cay nam_16
+  - first:
+      213: 2256333210882557057
+    second: hang cay nam_17
+  - first:
+      213: -7935030704516117642
+    second: hang cay nam_18
+  - first:
+      213: 3817044420757785564
+    second: hang cay nam_19
+  - first:
+      213: 8106724044837177738
+    second: hang cay nam_20
+  - first:
+      213: 474367666146101780
+    second: hang cay nam_21
+  - first:
+      213: 8747961468713954473
+    second: hang cay nam_22
+  - first:
+      213: 5132468672157433624
+    second: hang cay nam_23
+  - first:
+      213: -3033257249770345743
+    second: hang cay nam_24
+  - first:
+      213: -2520378057774802485
+    second: hang cay nam_25
+  - first:
+      213: -2638669498255490492
+    second: hang cay nam_26
+  - first:
+      213: 1485780788854796486
+    second: hang cay nam_27
+  - first:
+      213: 526766407147046973
+    second: hang cay nam_28
+  - first:
+      213: -7551751681705250078
+    second: hang cay nam_29
+  - first:
+      213: -9113548726934830867
+    second: hang cay nam_30
+  - first:
+      213: 1423516074067829202
+    second: hang cay nam_31
+  - first:
+      213: 4734208732867523757
+    second: hang cay nam_32
+  - first:
+      213: -714676481872651514
+    second: hang cay nam_33
+  - first:
+      213: -484703551640628219
+    second: hang cay nam_34
+  - first:
+      213: 4611763130662260788
+    second: hang cay nam_35
+  - first:
+      213: 8602443846344830418
+    second: hang cay nam_36
+  - first:
+      213: 8368246904197848979
+    second: hang cay nam_37
+  - first:
+      213: -3677790244337306186
+    second: hang cay nam_38
+  - first:
+      213: -3648203302839174002
+    second: hang cay nam_39
+  - first:
+      213: -8984664086548932009
+    second: hang cay nam_40
+  - first:
+      213: 2961630095169998623
+    second: hang cay nam_41
+  - first:
+      213: -8277428720207934852
+    second: hang cay nam_42
+  - first:
+      213: 6932257273614506768
+    second: hang cay nam_43
+  - first:
+      213: 7367325244751579051
+    second: hang cay nam_44
+  - first:
+      213: -2678225630439381868
+    second: hang cay nam_45
+  - first:
+      213: 610404124132342548
+    second: hang cay nam_46
+  - first:
+      213: 624204705072141932
+    second: hang cay nam_47
+  - first:
+      213: -787267739635408750
+    second: hang cay nam_48
+  - first:
+      213: 8911820090071988730
+    second: hang cay nam_49
+  - first:
+      213: 4024108814355837484
+    second: hang cay nam_50
+  - first:
+      213: 8214216956314328049
+    second: hang cay nam_51
+  - first:
+      213: 2194684495418008500
+    second: hang cay nam_52
+  - first:
+      213: -5039239628806889066
+    second: hang cay nam_53
+  - first:
+      213: -629184823262992400
+    second: hang cay nam_54
+  - first:
+      213: -3258137918866090479
+    second: hang cay nam_55
+  - first:
+      213: 9077956279420229294
+    second: hang cay nam_56
+  - first:
+      213: -2847703263355292401
+    second: hang cay nam_57
+  - first:
+      213: -5500690683885910884
+    second: hang cay nam_58
+  - first:
+      213: 7346728240208683587
+    second: hang cay nam_59
+  - first:
+      213: 3301273224902230676
+    second: hang cay nam_60
+  - first:
+      213: -2253491957175841479
+    second: hang cay nam_61
+  - first:
+      213: 8598752086964573628
+    second: hang cay nam_62
+  - first:
+      213: 3236031750191390120
+    second: hang cay nam_63
+  - first:
+      213: -860323303375659963
+    second: hang cay nam_64
+  - first:
+      213: -9035315567873504168
+    second: hang cay nam_65
+  - first:
+      213: -8150822096281130321
+    second: hang cay nam_66
+  - first:
+      213: 103850505646172618
+    second: hang cay nam_67
+  - first:
+      213: 6933964382905992793
+    second: hang cay nam_68
+  - first:
+      213: 3792079372646244740
+    second: hang cay nam_69
+  - first:
+      213: -5796197490979397306
+    second: hang cay nam_70
+  - first:
+      213: 8268106642167298075
+    second: hang cay nam_71
+  - first:
+      213: 923782539846788129
+    second: hang cay nam_72
+  - first:
+      213: 5544608970350397303
+    second: hang cay nam_73
+  - first:
+      213: -7251800038045072600
+    second: hang cay nam_74
+  - first:
+      213: 285743442100216110
+    second: hang cay nam_75
+  - first:
+      213: 7286107306192301187
+    second: hang cay nam_76
+  - first:
+      213: -1200747538187067840
+    second: hang cay nam_77
+  - first:
+      213: -3165270572665394663
+    second: hang cay nam_78
+  - first:
+      213: -417681041555863779
+    second: hang cay nam_79
+  - first:
+      213: -4780839394779612570
+    second: hang cay nam_80
+  - first:
+      213: 3725059389339475585
+    second: hang cay nam_81
+  - first:
+      213: -7577040280507368316
+    second: hang cay nam_82
+  - first:
+      213: 3943848013967653471
+    second: hang cay nam_83
+  - first:
+      213: 1968491661539797522
+    second: hang cay nam_84
+  - first:
+      213: -2471393224577747850
+    second: hang cay nam_85
+  - first:
+      213: 6423569375088555242
+    second: hang cay nam_86
+  - first:
+      213: -2782968338758673359
+    second: hang cay nam_87
+  - first:
+      213: 3917030028040869410
+    second: hang cay nam_88
+  - first:
+      213: -1267841314711610808
+    second: hang cay nam_89
+  - first:
+      213: -8631846544676039343
+    second: hang cay nam_90
+  - first:
+      213: -3425867067188006682
+    second: hang cay nam_91
+  - first:
+      213: -5204055926174427049
+    second: hang cay nam_92
+  - first:
+      213: 152031996117195888
+    second: hang cay nam_93
+  - first:
+      213: 6737283071882636298
+    second: hang cay nam_94
+  - first:
+      213: 7932440444248865226
+    second: hang cay nam_95
+  - first:
+      213: 6593466062249424227
+    second: hang cay nam_96
+  - first:
+      213: 7114647241733421414
+    second: hang cay nam_97
+  - first:
+      213: -8365212737448262135
+    second: hang cay nam_98
+  - first:
+      213: 1653499778430320
+    second: hang cay nam_99
+  - first:
+      213: -4161040551176613736
+    second: hang cay nam_100
+  - first:
+      213: 936916884841646084
+    second: hang cay nam_101
+  - first:
+      213: -2234651685449332060
+    second: hang cay nam_102
+  - first:
+      213: -3537118489755606560
+    second: hang cay nam_103
+  - first:
+      213: 8322833756197373051
+    second: hang cay nam_104
+  - first:
+      213: -6115669015805451457
+    second: hang cay nam_105
+  - first:
+      213: -4354269741560200084
+    second: hang cay nam_106
+  - first:
+      213: 338260096705035771
+    second: hang cay nam_107
+  - first:
+      213: -6107472126344637096
+    second: hang cay nam_108
+  - first:
+      213: -7903614821496920941
+    second: hang cay nam_109
+  - first:
+      213: -902003470404238912
+    second: hang cay nam_110
+  - first:
+      213: 1081468609487641354
+    second: hang cay nam_111
+  - first:
+      213: -2790193339786688636
+    second: hang cay nam_112
+  - first:
+      213: -1064206118176959112
+    second: hang cay nam_113
+  - first:
+      213: -6538589602065463227
+    second: hang cay nam_114
+  - first:
+      213: -1416249366648183063
+    second: hang cay nam_115
+  - first:
+      213: 5994129541519502777
+    second: hang cay nam_116
+  - first:
+      213: -4159247657994898657
+    second: hang cay nam_117
+  - first:
+      213: -1851617483756338397
+    second: hang cay nam_118
+  - first:
+      213: -3192294136058405305
+    second: hang cay nam_119
+  - first:
+      213: 5867628490339685994
+    second: hang cay nam_120
+  - first:
+      213: -6108889705165682470
+    second: hang cay nam_121
+  - first:
+      213: -6074741075152356250
+    second: hang cay nam_122
+  - first:
+      213: -5009825179116615621
+    second: hang cay nam_123
+  - first:
+      213: 4958637099054105350
+    second: hang cay nam_124
+  - first:
+      213: -6934830658148053519
+    second: hang cay nam_125
+  - first:
+      213: 8100052798021154878
+    second: hang cay nam_126
+  - first:
+      213: -4069791298156854598
+    second: hang cay nam_127
+  - first:
+      213: 3323649572696789170
+    second: hang cay nam_128
+  - first:
+      213: 9221876541575130634
+    second: hang cay nam_129
+  - first:
+      213: -2591928034261519776
+    second: hang cay nam_130
+  - first:
+      213: -2148812229059585325
+    second: hang cay nam_131
+  - first:
+      213: 7292778914443072676
+    second: hang cay nam_132
+  - first:
+      213: -6403428531010591976
+    second: hang cay nam_133
+  - first:
+      213: 2083788800720854555
+    second: hang cay nam_134
+  - first:
+      213: -116393277165995
+    second: hang cay nam_135
+  - first:
+      213: -6602506990991555122
+    second: hang cay nam_136
+  - first:
+      213: -6615853021286009396
+    second: hang cay nam_137
+  - first:
+      213: -6675839033263888128
+    second: hang cay nam_138
+  - first:
+      213: 6482057607834048402
+    second: hang cay nam_139
+  - first:
+      213: -2019783083104238769
+    second: hang cay nam_140
+  - first:
+      213: 1373473214840585466
+    second: hang cay nam_141
+  - first:
+      213: -5286384590763213725
+    second: hang cay nam_142
+  - first:
+      213: 3141969716263447925
+    second: hang cay nam_143
+  - first:
+      213: 4980231864963086325
+    second: hang cay nam_144
+  - first:
+      213: 8730123961661959255
+    second: hang cay nam_145
+  - first:
+      213: -5480505332325325367
+    second: hang cay nam_146
+  - first:
+      213: -905438081507526444
+    second: hang cay nam_147
+  - first:
+      213: 952142235127627115
+    second: hang cay nam_148
+  - first:
+      213: -8134656579366673445
+    second: hang cay nam_149
+  - first:
+      213: -3419330538853877761
+    second: hang cay nam_150
+  - first:
+      213: 5647087871722281927
+    second: hang cay nam_151
+  - first:
+      213: 3429783653521285926
+    second: hang cay nam_152
+  - first:
+      213: -1140249535432118261
+    second: hang cay nam_153
+  - first:
+      213: 8777661741245478225
+    second: hang cay nam_154
+  - first:
+      213: -958359205293132411
+    second: hang cay nam_155
+  - first:
+      213: 5621457586333370382
+    second: hang cay nam_156
+  - first:
+      213: -7149421276149027139
+    second: hang cay nam_157
+  - first:
+      213: 3237091350815371388
+    second: hang cay nam_158
+  - first:
+      213: 7856403927964876
+    second: hang cay nam_159
+  - first:
+      213: -3107877353819586706
+    second: hang cay nam_160
+  - first:
+      213: -3756944180841570830
+    second: hang cay nam_161
+  - first:
+      213: 4926063040732153467
+    second: hang cay nam_162
+  - first:
+      213: 8377957663228461808
+    second: hang cay nam_163
+  - first:
+      213: 7947887638619588608
+    second: hang cay nam_164
+  - first:
+      213: 7083402937825311725
+    second: hang cay nam_165
+  - first:
+      213: 9178612248565867027
+    second: hang cay nam_166
+  - first:
+      213: 6541707163693782317
+    second: hang cay nam_167
+  - first:
+      213: 7707825931501040907
+    second: hang cay nam_168
+  - first:
+      213: -7521486389314391554
+    second: hang cay nam_169
+  - first:
+      213: 7710098079802939663
+    second: hang cay nam_170
+  - first:
+      213: -2996847611204060667
+    second: hang cay nam_171
+  - first:
+      213: 5440848429348735305
+    second: hang cay nam_172
+  - first:
+      213: 1710525044217552745
+    second: hang cay nam_173
+  - first:
+      213: 1963128909187207813
+    second: hang cay nam_174
+  - first:
+      213: -69902017566900039
+    second: hang cay nam_175
+  - first:
+      213: -4555557817824859589
+    second: hang cay nam_176
+  - first:
+      213: 8185651960983896682
+    second: hang cay nam_177
+  - first:
+      213: -3768046658115425942
+    second: hang cay nam_178
+  - first:
+      213: 3724897908126894272
+    second: hang cay nam_179
+  - first:
+      213: 1314699070765503041
+    second: hang cay nam_180
+  - first:
+      213: -3577124114301885602
+    second: hang cay nam_181
+  - first:
+      213: -2904839534413389908
+    second: hang cay nam_182
+  - first:
+      213: 5180435647044255602
+    second: hang cay nam_183
+  - first:
+      213: 6385085048964841653
+    second: hang cay nam_184
+  - first:
+      213: -6909513082875763327
+    second: hang cay nam_185
+  - first:
+      213: 4832513699575810075
+    second: hang cay nam_186
+  - first:
+      213: -8773891424135892307
+    second: hang cay nam_187
+  - first:
+      213: 8865217331258517467
+    second: hang cay nam_188
+  - first:
+      213: -6369168351303355910
+    second: hang cay nam_189
+  - first:
+      213: -642792873317944713
+    second: hang cay nam_190
+  - first:
+      213: -5060522279478443326
+    second: hang cay nam_191
+  - first:
+      213: 4088992677301453747
+    second: hang cay nam_192
+  - first:
+      213: -8435848866492159176
+    second: hang cay nam_193
+  - first:
+      213: -4430596631216570845
+    second: hang cay nam_194
+  - first:
+      213: -3095969655795428000
+    second: hang cay nam_195
+  - first:
+      213: -7397058663153474898
+    second: hang cay nam_196
+  - first:
+      213: 6223229974821645325
+    second: hang cay nam_197
+  - first:
+      213: -2088157879253100480
+    second: hang cay nam_198
+  - first:
+      213: 2839454588072016909
+    second: hang cay nam_199
+  - first:
+      213: 4394091029032465492
+    second: hang cay nam_200
+  - first:
+      213: 6132364251229952774
+    second: hang cay nam_201
+  - first:
+      213: 8917998148684619329
+    second: hang cay nam_202
+  - first:
+      213: 9122339938745761432
+    second: hang cay nam_203
+  - first:
+      213: -2994463868187543258
+    second: hang cay nam_204
+  - first:
+      213: 889952867561841014
+    second: hang cay nam_205
+  - first:
+      213: 8733602780185379184
+    second: hang cay nam_206
+  - first:
+      213: -7106186886777245673
+    second: hang cay nam_207
+  - first:
+      213: 3587263930137223015
+    second: hang cay nam_208
+  - first:
+      213: -2872635914642345081
+    second: hang cay nam_209
+  - first:
+      213: 5997584186261324197
+    second: hang cay nam_210
+  - first:
+      213: 8533289365897551392
+    second: hang cay nam_211
+  - first:
+      213: -5573757484514109815
+    second: hang cay nam_212
+  - first:
+      213: 579338567811192281
+    second: hang cay nam_213
+  - first:
+      213: -2369485121887176789
+    second: hang cay nam_214
+  - first:
+      213: -3311723357933505592
+    second: hang cay nam_215
+  - first:
+      213: 7883032355109481451
+    second: hang cay nam_216
+  - first:
+      213: -4733432749529143238
+    second: hang cay nam_217
+  - first:
+      213: 4079042234551072112
+    second: hang cay nam_218
+  - first:
+      213: -7531176891818182634
+    second: hang cay nam_219
+  - first:
+      213: -1313603198759285394
+    second: hang cay nam_220
+  - first:
+      213: 773618277672166138
+    second: hang cay nam_221
+  - first:
+      213: -8014676675124293741
+    second: hang cay nam_222
+  - first:
+      213: -8527479063833335715
+    second: hang cay nam_223
+  - first:
+      213: -7231717880640970047
+    second: hang cay nam_224
+  - first:
+      213: -4278405058774188957
+    second: hang cay nam_225
+  - first:
+      213: -4050871015642006889
+    second: hang cay nam_226
+  - first:
+      213: 4096753176509036387
+    second: hang cay nam_227
+  - first:
+      213: -1180922957077793488
+    second: hang cay nam_228
+  - first:
+      213: -6887912484196451852
+    second: hang cay nam_229
+  - first:
+      213: -7178043656325849286
+    second: hang cay nam_230
+  - first:
+      213: 6704897276114080112
+    second: hang cay nam_231
+  - first:
+      213: -6414398856235462422
+    second: hang cay nam_232
+  - first:
+      213: -7002950848584795189
+    second: hang cay nam_233
+  - first:
+      213: -4839995823904590738
+    second: hang cay nam_234
+  - first:
+      213: -5889476188712007811
+    second: hang cay nam_235
+  - first:
+      213: 7016767258567929974
+    second: hang cay nam_236
+  - first:
+      213: -2164874149983239681
+    second: hang cay nam_237
+  - first:
+      213: 1813562014254340601
+    second: hang cay nam_238
+  - first:
+      213: -486385018038544679
+    second: hang cay nam_239
+  - first:
+      213: -2477891926112887066
+    second: hang cay nam_240
+  - first:
+      213: 4315344194904656994
+    second: hang cay nam_241
+  - first:
+      213: 4243478575906292442
+    second: hang cay nam_242
+  - first:
+      213: 3025723030592019754
+    second: hang cay nam_243
+  - first:
+      213: 8618907063008781324
+    second: hang cay nam_244
+  - first:
+      213: 4833565307605896319
+    second: hang cay nam_245
+  - first:
+      213: 3021489526398427679
+    second: hang cay nam_246
+  - first:
+      213: -7090891661549028787
+    second: hang cay nam_247
+  - first:
+      213: -7924542828626813390
+    second: hang cay nam_248
+  - first:
+      213: -6167547801524935700
+    second: hang cay nam_249
+  - first:
+      213: -4319935006737473268
+    second: hang cay nam_250
+  - first:
+      213: 879409029126848319
+    second: hang cay nam_251
+  - first:
+      213: 3016990957542885262
+    second: hang cay nam_252
+  - first:
+      213: 2474197231596690259
+    second: hang cay nam_253
+  - first:
+      213: -3774435080012369998
+    second: hang cay nam_254
+  - first:
+      213: 7439423549053500211
+    second: hang cay nam_255
+  - first:
+      213: -9137244690081059804
+    second: hang cay nam_256
+  - first:
+      213: 8065923494592533198
+    second: hang cay nam_257
+  - first:
+      213: 4995214019059150820
+    second: hang cay nam_258
+  - first:
+      213: -1647866360501299419
+    second: hang cay nam_259
+  - first:
+      213: 3989113107608820921
+    second: hang cay nam_260
+  - first:
+      213: -402449725415017517
+    second: hang cay nam_261
+  - first:
+      213: 5584457633521898895
+    second: hang cay nam_262
+  - first:
+      213: 2808061481716869280
+    second: hang cay nam_263
+  - first:
+      213: -3407438772680233416
+    second: hang cay nam_264
+  - first:
+      213: 5360251314622655802
+    second: hang cay nam_265
+  - first:
+      213: 8256643114908119618
+    second: hang cay nam_266
+  - first:
+      213: 708604877350124608
+    second: hang cay nam_267
+  - first:
+      213: -1717394537759380570
+    second: hang cay nam_268
+  - first:
+      213: 1992168862040354273
+    second: hang cay nam_269
+  - first:
+      213: -4248127519879559962
+    second: hang cay nam_270
+  - first:
+      213: -4263168076736096659
+    second: hang cay nam_271
+  - first:
+      213: -4215141291792827316
+    second: hang cay nam_272
+  - first:
+      213: -8899793236393136903
+    second: hang cay nam_273
+  - first:
+      213: -3720852252002802941
+    second: hang cay nam_274
+  - first:
+      213: -6844017068599552880
+    second: hang cay nam_275
+  - first:
+      213: 3418593321377916863
+    second: hang cay nam_276
+  - first:
+      213: 8388596439765414213
+    second: hang cay nam_277
+  - first:
+      213: -417880611713471343
+    second: hang cay nam_278
+  - first:
+      213: 1784374794859828726
+    second: hang cay nam_279
+  - first:
+      213: -3486342318777861244
+    second: hang cay nam_280
+  - first:
+      213: 1474617487303034999
+    second: hang cay nam_281
+  - first:
+      213: 6621386480725096021
+    second: hang cay nam_282
+  - first:
+      213: 5501288485617356644
+    second: hang cay nam_283
+  - first:
+      213: 1711519695859225480
+    second: hang cay nam_284
+  - first:
+      213: 6766071461364626956
+    second: hang cay nam_285
+  - first:
+      213: -659974401635231190
+    second: hang cay nam_286
+  - first:
+      213: -5408742876636728109
+    second: hang cay nam_287
+  - first:
+      213: 6883942767708088094
+    second: hang cay nam_288
+  - first:
+      213: -8190596432078963664
+    second: hang cay nam_289
+  - first:
+      213: -6631612174413544027
+    second: hang cay nam_290
+  - first:
+      213: -641389424851946154
+    second: hang cay nam_291
+  - first:
+      213: -2841355224940187029
+    second: hang cay nam_292
+  - first:
+      213: -7522525288533438056
+    second: hang cay nam_293
+  - first:
+      213: -4261963789826945789
+    second: hang cay nam_294
+  - first:
+      213: -1563946139759181050
+    second: hang cay nam_295
+  - first:
+      213: 4152432377600078288
+    second: hang cay nam_296
+  - first:
+      213: -333362979082714849
+    second: hang cay nam_297
+  - first:
+      213: 35883476126402472
+    second: hang cay nam_298
+  - first:
+      213: -5021434908695228676
+    second: hang cay nam_299
+  - first:
+      213: -563980311792595999
+    second: hang cay nam_300
+  - first:
+      213: -7598613612154234074
+    second: hang cay nam_301
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hang cay nam_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 2692
+        height: 1368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9572916eb0abd8c00800000000000000
+      internalID: 904583660439152473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_1
+      rect:
+        serializedVersion: 2
+        x: 3373
+        y: 769
+        width: 2627
+        height: 1293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ee96e8d1b2fc7d0800000000000000
+      internalID: -2896048629432586619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_2
+      rect:
+        serializedVersion: 2
+        x: 3853
+        y: 762
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e357c7f81cec59020800000000000000
+      internalID: 2348010111474890046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_3
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 749
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bcea7304618f3a0800000000000000
+      internalID: -6631525986235135205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_4
+      rect:
+        serializedVersion: 2
+        x: 3827
+        y: 744
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9295600e9b784220800000000000000
+      internalID: 2470360314154422938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_5
+      rect:
+        serializedVersion: 2
+        x: 3844
+        y: 741
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6725858bd474d8e0800000000000000
+      internalID: -1669581075660855441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_6
+      rect:
+        serializedVersion: 2
+        x: 3867
+        y: 749
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e79d837184c8d4e0800000000000000
+      internalID: -1956597977823995928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_7
+      rect:
+        serializedVersion: 2
+        x: 3876
+        y: 755
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82cde5511d40b3ca0800000000000000
+      internalID: -6036225579506803672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_8
+      rect:
+        serializedVersion: 2
+        x: 4264
+        y: 747
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7843eb95929838b90800000000000000
+      internalID: -7240792965189323641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_9
+      rect:
+        serializedVersion: 2
+        x: 5070
+        y: 739
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a27c0d4f414e9210800000000000000
+      internalID: 1341581547853869734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_10
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 731
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e461bc31ab87c23a0800000000000000
+      internalID: -6688838605960702386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_11
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 728
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c5aabfa50b2a2c0800000000000000
+      internalID: -4421777979308614510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_12
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 736
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf6948f93fea13a0800000000000000
+      internalID: -6693774863875084321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_13
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 733
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd02bcdb1c4f0ccc0800000000000000
+      internalID: -3692682581493735201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_14
+      rect:
+        serializedVersion: 2
+        x: 3863
+        y: 740
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7b603b2ff003f90800000000000000
+      internalID: -6976058287736834102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_15
+      rect:
+        serializedVersion: 2
+        x: 4015
+        y: 709
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e973fdf914531100800000000000000
+      internalID: 77498089206938084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_16
+      rect:
+        serializedVersion: 2
+        x: 4092
+        y: 729
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118f5876826faf6b0800000000000000
+      internalID: -5261622561233045487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_17
+      rect:
+        serializedVersion: 2
+        x: 4125
+        y: 725
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1844299c91b105f10800000000000000
+      internalID: 2256333210882557057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_18
+      rect:
+        serializedVersion: 2
+        x: 4238
+        y: 736
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bcf77ad9b11e190800000000000000
+      internalID: -7935030704516117642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_19
+      rect:
+        serializedVersion: 2
+        x: 4250
+        y: 733
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb87275dadd8f430800000000000000
+      internalID: 3817044420757785564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_20
+      rect:
+        serializedVersion: 2
+        x: 4993
+        y: 719
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8943a8419ed08070800000000000000
+      internalID: 8106724044837177738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_21
+      rect:
+        serializedVersion: 2
+        x: 5002
+        y: 740
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ac19901ea459600800000000000000
+      internalID: 474367666146101780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_22
+      rect:
+        serializedVersion: 2
+        x: 5016
+        y: 728
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acef7b6b90076970800000000000000
+      internalID: 8747961468713954473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_23
+      rect:
+        serializedVersion: 2
+        x: 5102
+        y: 735
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fb3c870113a3740800000000000000
+      internalID: 5132468672157433624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_24
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 727
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa6f0b2a94b7e5d0800000000000000
+      internalID: -3033257249770345743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_25
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 715
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9d4ae8281d50dd0800000000000000
+      internalID: -2520378057774802485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_26
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 711
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442c2d45210916bd0800000000000000
+      internalID: -2638669498255490492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_27
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 721
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c03ac561cd8e9410800000000000000
+      internalID: 1485780788854796486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_28
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 726
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38cb91a1437f4700800000000000000
+      internalID: 526766407147046973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_29
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 714
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2fffb3bd9c23790800000000000000
+      internalID: -7551751681705250078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_30
+      rect:
+        serializedVersion: 2
+        x: 4000
+        y: 712
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de006dfe7bb268180800000000000000
+      internalID: -9113548726934830867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_31
+      rect:
+        serializedVersion: 2
+        x: 4038
+        y: 717
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d12fd6c35851c310800000000000000
+      internalID: 1423516074067829202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_32
+      rect:
+        serializedVersion: 2
+        x: 4888
+        y: 709
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4fe1772c943b140800000000000000
+      internalID: 4734208732867523757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_33
+      rect:
+        serializedVersion: 2
+        x: 4903
+        y: 723
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b97a8b685f416f0800000000000000
+      internalID: -714676481872651514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_34
+      rect:
+        serializedVersion: 2
+        x: 4978
+        y: 723
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504171710bcf549f0800000000000000
+      internalID: -484703551640628219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_35
+      rect:
+        serializedVersion: 2
+        x: 5013
+        y: 718
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4301e571226400040800000000000000
+      internalID: 4611763130662260788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_36
+      rect:
+        serializedVersion: 2
+        x: 5109
+        y: 714
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dde0adb915026770800000000000000
+      internalID: 8602443846344830418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_37
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 708
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f9975f83cf12470800000000000000
+      internalID: 8368246904197848979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_38
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 695
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5b0ef224dd5fcc0800000000000000
+      internalID: -3677790244337306186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_39
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 717
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c3dd1dc6afe5dc0800000000000000
+      internalID: -3648203302839174002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_40
+      rect:
+        serializedVersion: 2
+        x: 3513
+        y: 710
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a9a07bd9f005380800000000000000
+      internalID: -8984664086548932009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_41
+      rect:
+        serializedVersion: 2
+        x: 3911
+        y: 698
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fc6b251e2d91920800000000000000
+      internalID: 2961630095169998623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_42
+      rect:
+        serializedVersion: 2
+        x: 3926
+        y: 713
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ac3664f6aa02d80800000000000000
+      internalID: -8277428720207934852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_43
+      rect:
+        serializedVersion: 2
+        x: 4035
+        y: 708
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b196df243543060800000000000000
+      internalID: 6932257273614506768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_44
+      rect:
+        serializedVersion: 2
+        x: 4131
+        y: 703
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba78f2eb64ffd3660800000000000000
+      internalID: 7367325244751579051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_45
+      rect:
+        serializedVersion: 2
+        x: 4229
+        y: 693
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494605d9af705dad0800000000000000
+      internalID: -2678225630439381868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_46
+      rect:
+        serializedVersion: 2
+        x: 4239
+        y: 713
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b775c1157987800800000000000000
+      internalID: 610404124132342548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_47
+      rect:
+        serializedVersion: 2
+        x: 4253
+        y: 701
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66d3f04fde99a800800000000000000
+      internalID: 624204705072141932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_48
+      rect:
+        serializedVersion: 2
+        x: 4877
+        y: 712
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29028e379201315f0800000000000000
+      internalID: -787267739635408750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_49
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 690
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af93ee2b7252dab70800000000000000
+      internalID: 8911820090071988730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_50
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 687
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22b23165a188d730800000000000000
+      internalID: 4024108814355837484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_51
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 695
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb1b1d0dc2cef170800000000000000
+      internalID: 8214216956314328049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_52
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 701
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3a27fabe5157e10800000000000000
+      internalID: 2194684495418008500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_53
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 698
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691e4e2b146011ab0800000000000000
+      internalID: -5039239628806889066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_54
+      rect:
+        serializedVersion: 2
+        x: 3489
+        y: 693
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7a75f9cbfa447f0800000000000000
+      internalID: -629184823262992400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_55
+      rect:
+        serializedVersion: 2
+        x: 3504
+        y: 689
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11691cc33d4c8c2d0800000000000000
+      internalID: -3258137918866090479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_56
+      rect:
+        serializedVersion: 2
+        x: 3527
+        y: 698
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea69e5993216bfd70800000000000000
+      internalID: 9077956279420229294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_57
+      rect:
+        serializedVersion: 2
+        x: 3899
+        y: 702
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05bcf148fcea78d0800000000000000
+      internalID: -2847703263355292401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_58
+      rect:
+        serializedVersion: 2
+        x: 4215
+        y: 696
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c940ea787fe99a3b0800000000000000
+      internalID: -5500690683885910884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_59
+      rect:
+        serializedVersion: 2
+        x: 5535
+        y: 683
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34228fae862d4f560800000000000000
+      internalID: 7346728240208683587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_60
+      rect:
+        serializedVersion: 2
+        x: 5544
+        y: 704
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4924ec4d18a70dd20800000000000000
+      internalID: 3301273224902230676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_61
+      rect:
+        serializedVersion: 2
+        x: 5568
+        y: 697
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d8554210df9b0e0800000000000000
+      internalID: -2253491957175841479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_62
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 686
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb51c270777e45770800000000000000
+      internalID: 8598752086964573628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_63
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 661
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad1b084bb1b8ec20800000000000000
+      internalID: 3236031750191390120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_64
+      rect:
+        serializedVersion: 2
+        x: 3524
+        y: 688
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c9d4683848f04f0800000000000000
+      internalID: -860323303375659963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_65
+      rect:
+        serializedVersion: 2
+        x: 4250
+        y: 692
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85cc757bc5c1c9280800000000000000
+      internalID: -9035315567873504168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_66
+      rect:
+        serializedVersion: 2
+        x: 5431
+        y: 673
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa22c30d7672ee80800000000000000
+      internalID: -8150822096281130321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_67
+      rect:
+        serializedVersion: 2
+        x: 5519
+        y: 686
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9e8c21c73f07100800000000000000
+      internalID: 103850505646172618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_68
+      rect:
+        serializedVersion: 2
+        x: 5555
+        y: 682
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95682585ed36a3060800000000000000
+      internalID: 6933964382905992793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_69
+      rect:
+        serializedVersion: 2
+        x: 5559
+        y: 691
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4816aae191c20a430800000000000000
+      internalID: 3792079372646244740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_70
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 667
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641a92e6715cf8fa0800000000000000
+      internalID: -5796197490979397306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_71
+      rect:
+        serializedVersion: 2
+        x: 2421
+        y: 664
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18fd6b4f273eb270800000000000000
+      internalID: 8268106642167298075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_72
+      rect:
+        serializedVersion: 2
+        x: 2458
+        y: 669
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124a649535fe1dc00800000000000000
+      internalID: 923782539846788129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_73
+      rect:
+        serializedVersion: 2
+        x: 2468
+        y: 675
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7770e206b7862fc40800000000000000
+      internalID: 5544608970350397303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_74
+      rect:
+        serializedVersion: 2
+        x: 2498
+        y: 667
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823c82e794e6c5b90800000000000000
+      internalID: -7251800038045072600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_75
+      rect:
+        serializedVersion: 2
+        x: 5419
+        y: 676
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21e74b852a27f300800000000000000
+      internalID: 285743442100216110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_76
+      rect:
+        serializedVersion: 2
+        x: 2456
+        y: 660
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c68f4ddf37d1560800000000000000
+      internalID: 7286107306192301187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_77
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 656
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e5f61d976165fe0800000000000000
+      internalID: -1200747538187067840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_78
+      rect:
+        serializedVersion: 2
+        x: 2484
+        y: 652
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a284a3f23b214d0800000000000000
+      internalID: -3165270572665394663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_79
+      rect:
+        serializedVersion: 2
+        x: 3504
+        y: 648
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17c5a04e49143af0800000000000000
+      internalID: -417681041555863779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_80
+      rect:
+        serializedVersion: 2
+        x: 3492
+        y: 652
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ab7f186eb07adb0800000000000000
+      internalID: -4780839394779612570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_81
+      rect:
+        serializedVersion: 2
+        x: 5030
+        y: 641
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e10d447c112b330800000000000000
+      internalID: 3725059389339475585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_82
+      rect:
+        serializedVersion: 2
+        x: 5061
+        y: 636
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c388f7202f8d690800000000000000
+      internalID: -7577040280507368316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_83
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 632
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5afba09fdc5bb630800000000000000
+      internalID: 3943848013967653471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_84
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 628
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ae5659cbc715b10800000000000000
+      internalID: 1968491661539797522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_85
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 616
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6747cbcc4f8d3bdd0800000000000000
+      internalID: -2471393224577747850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_86
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 613
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae43b38205a152950800000000000000
+      internalID: 6423569375088555242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_87
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 621
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c512b6a09e069d0800000000000000
+      internalID: -2782968338758673359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_88
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 633
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2261ae3ae061c5630800000000000000
+      internalID: 3917030028040869410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_89
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 629
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84adc05aa09b76ee0800000000000000
+      internalID: -1267841314711610808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_90
+      rect:
+        serializedVersion: 2
+        x: 2695
+        y: 604
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155d6e41d45853880800000000000000
+      internalID: -8631846544676039343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_91
+      rect:
+        serializedVersion: 2
+        x: 2766
+        y: 610
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0bc8cad00e470d0800000000000000
+      internalID: -3425867067188006682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_92
+      rect:
+        serializedVersion: 2
+        x: 3867
+        y: 628
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7585b1915ba77c7b0800000000000000
+      internalID: -5204055926174427049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_93
+      rect:
+        serializedVersion: 2
+        x: 4176
+        y: 607
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c1f038b402c1200800000000000000
+      internalID: 152031996117195888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_94
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 602
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c21da1243af7d50800000000000000
+      internalID: 6737283071882636298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_95
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 612
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac935616e80b51e60800000000000000
+      internalID: 7932440444248865226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_96
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 607
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36578fe2372b08b50800000000000000
+      internalID: 6593466062249424227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_97
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 611
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669bbb9a8fd4cb260800000000000000
+      internalID: 7114647241733421414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_98
+      rect:
+        serializedVersion: 2
+        x: 2587
+        y: 602
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906c2d9065bc8eb80800000000000000
+      internalID: -8365212737448262135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_99
+      rect:
+        serializedVersion: 2
+        x: 2679
+        y: 607
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075fdea69dfd50000800000000000000
+      internalID: 1653499778430320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_100
+      rect:
+        serializedVersion: 2
+        x: 2719
+        y: 612
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8905f133aa30146c0800000000000000
+      internalID: -4161040551176613736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_101
+      rect:
+        serializedVersion: 2
+        x: 2728
+        y: 618
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4084d0951f8900d00800000000000000
+      internalID: 936916884841646084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_102
+      rect:
+        serializedVersion: 2
+        x: 2754
+        y: 613
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa801cb12cecf0e0800000000000000
+      internalID: -2234651685449332060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_103
+      rect:
+        serializedVersion: 2
+        x: 3383
+        y: 602
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1a6a95971a9eec0800000000000000
+      internalID: -3537118489755606560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_104
+      rect:
+        serializedVersion: 2
+        x: 3842
+        y: 610
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7446ca7435a08370800000000000000
+      internalID: 8322833756197373051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_105
+      rect:
+        serializedVersion: 2
+        x: 3858
+        y: 607
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33ad0dae67c02ba0800000000000000
+      internalID: -6115669015805451457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_106
+      rect:
+        serializedVersion: 2
+        x: 3881
+        y: 615
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64821e6db68293c0800000000000000
+      internalID: -4354269741560200084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_107
+      rect:
+        serializedVersion: 2
+        x: 4162
+        y: 610
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfdfac904cdb1b400800000000000000
+      internalID: 338260096705035771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_108
+      rect:
+        serializedVersion: 2
+        x: 4199
+        y: 615
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855d0a9b576ed3ba0800000000000000
+      internalID: -6107472126344637096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_109
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 605
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394e92be138b05290800000000000000
+      internalID: -7903614821496920941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_110
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 600
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1c2686f907b73f0800000000000000
+      internalID: -902003470404238912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_111
+      rect:
+        serializedVersion: 2
+        x: 2168
+        y: 596
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b1f3078f5220f00800000000000000
+      internalID: 1081468609487641354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_112
+      rect:
+        serializedVersion: 2
+        x: 2612
+        y: 605
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4878a57c0fd3749d0800000000000000
+      internalID: -2790193339786688636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_113
+      rect:
+        serializedVersion: 2
+        x: 2715
+        y: 602
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875d3468c2e2b31f0800000000000000
+      internalID: -1064206118176959112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_114
+      rect:
+        serializedVersion: 2
+        x: 3371
+        y: 605
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54843dc56634245a0800000000000000
+      internalID: -6538589602065463227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_115
+      rect:
+        serializedVersion: 2
+        x: 3539
+        y: 586
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6209364b8785ce0800000000000000
+      internalID: -1416249366648183063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_116
+      rect:
+        serializedVersion: 2
+        x: 3830
+        y: 596
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bde1fb4f0d6f2350800000000000000
+      internalID: 5994129541519502777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_117
+      rect:
+        serializedVersion: 2
+        x: 3878
+        y: 606
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13b65caa426746c0800000000000000
+      internalID: -4159247657994898657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_118
+      rect:
+        serializedVersion: 2
+        x: 4197
+        y: 606
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3230dc475bbbd46e0800000000000000
+      internalID: -1851617483756338397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_119
+      rect:
+        serializedVersion: 2
+        x: 4682
+        y: 583
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e1da19561b2b3d0800000000000000
+      internalID: -3192294136058405305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_120
+      rect:
+        serializedVersion: 2
+        x: 4691
+        y: 604
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6698a026010e6150800000000000000
+      internalID: 5867628490339685994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_121
+      rect:
+        serializedVersion: 2
+        x: 4715
+        y: 598
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad80f8fed2dd83ba0800000000000000
+      internalID: -6108889705165682470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_122
+      rect:
+        serializedVersion: 2
+        x: 1893
+        y: 583
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cb1117d2f22bba0800000000000000
+      internalID: -6074741075152356250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_123
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 578
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3842f3fa86897ab0800000000000000
+      internalID: -5009825179116615621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_124
+      rect:
+        serializedVersion: 2
+        x: 3527
+        y: 589
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603813b6b2e90d440800000000000000
+      internalID: 4958637099054105350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_125
+      rect:
+        serializedVersion: 2
+        x: 3804
+        y: 585
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdc89b324882cf90800000000000000
+      internalID: -6934830658148053519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_126
+      rect:
+        serializedVersion: 2
+        x: 3816
+        y: 582
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38b5f79a1b296070800000000000000
+      internalID: 8100052798021154878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_127
+      rect:
+        serializedVersion: 2
+        x: 4080
+        y: 584
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2826380623587c0800000000000000
+      internalID: -4069791298156854598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_128
+      rect:
+        serializedVersion: 2
+        x: 4112
+        y: 580
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0987a4da9ff1e20800000000000000
+      internalID: 3323649572696789170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_129
+      rect:
+        serializedVersion: 2
+        x: 4667
+        y: 587
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ee71fdadfaaff70800000000000000
+      internalID: 9221876541575130634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_130
+      rect:
+        serializedVersion: 2
+        x: 4702
+        y: 582
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062377a7f2f970cd0800000000000000
+      internalID: -2591928034261519776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_131
+      rect:
+        serializedVersion: 2
+        x: 4706
+        y: 592
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da53ed99a2ed22e0800000000000000
+      internalID: -2148812229059585325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_132
+      rect:
+        serializedVersion: 2
+        x: 5183
+        y: 552
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a496dca8c7253560800000000000000
+      internalID: 7292778914443072676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_133
+      rect:
+        serializedVersion: 2
+        x: 5192
+        y: 573
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81323888da37227a0800000000000000
+      internalID: -6403428531010591976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_134
+      rect:
+        serializedVersion: 2
+        x: 5206
+        y: 561
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e57e5bfda1bec10800000000000000
+      internalID: 2083788800720854555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_135
+      rect:
+        serializedVersion: 2
+        x: 5167
+        y: 556
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e6f0414269ffff0800000000000000
+      internalID: -116393277165995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_136
+      rect:
+        serializedVersion: 2
+        x: 5203
+        y: 551
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec54aee8fde2f54a0800000000000000
+      internalID: -6602506990991555122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_137
+      rect:
+        serializedVersion: 2
+        x: 2976
+        y: 209
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc57d0cbab4cf24a0800000000000000
+      internalID: -6615853021286009396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_138
+      rect:
+        serializedVersion: 2
+        x: 2985
+        y: 230
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0096e94f4c7aa53a0800000000000000
+      internalID: -6675839033263888128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_139
+      rect:
+        serializedVersion: 2
+        x: 3009
+        y: 224
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29711980d05e4f950800000000000000
+      internalID: 6482057607834048402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_140
+      rect:
+        serializedVersion: 2
+        x: 2872
+        y: 199
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f438a38bcf948f3e0800000000000000
+      internalID: -2019783083104238769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_141
+      rect:
+        serializedVersion: 2
+        x: 2961
+        y: 213
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc3617ac9e8f0310800000000000000
+      internalID: 1373473214840585466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_142
+      rect:
+        serializedVersion: 2
+        x: 2996
+        y: 208
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36cb571293df2a6b0800000000000000
+      internalID: -5286384590763213725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_143
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 218
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57deae06fc48a9b20800000000000000
+      internalID: 3141969716263447925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_144
+      rect:
+        serializedVersion: 2
+        x: 4450
+        y: 201
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7b43aae765d1540800000000000000
+      internalID: 4980231864963086325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_145
+      rect:
+        serializedVersion: 2
+        x: 4466
+        y: 197
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cacfb2d71a72970800000000000000
+      internalID: 8730123961661959255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_146
+      rect:
+        serializedVersion: 2
+        x: 4486
+        y: 196
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c56d1def6551f3b0800000000000000
+      internalID: -5480505332325325367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_147
+      rect:
+        serializedVersion: 2
+        x: 2860
+        y: 202
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8f1a1bcdc3f63f0800000000000000
+      internalID: -905438081507526444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_148
+      rect:
+        serializedVersion: 2
+        x: 4362
+        y: 187
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6dbd647150b63d00800000000000000
+      internalID: 952142235127627115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_149
+      rect:
+        serializedVersion: 2
+        x: 4350
+        y: 190
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd32e09b0f4eb1f80800000000000000
+      internalID: -8134656579366673445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_150
+      rect:
+        serializedVersion: 2
+        x: 5081
+        y: 161
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff738f5cdf81c80d0800000000000000
+      internalID: -3419330538853877761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_151
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 148
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb5c61ff7c7e5e40800000000000000
+      internalID: 5647087871722281927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_152
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 157
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623e394af0a099f20800000000000000
+      internalID: 3429783653521285926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_153
+      rect:
+        serializedVersion: 2
+        x: 3208
+        y: 162
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00b34db6150d20f0800000000000000
+      internalID: -1140249535432118261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_154
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 161
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155397df8d480d970800000000000000
+      internalID: 8777661741245478225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_155
+      rect:
+        serializedVersion: 2
+        x: 3782
+        y: 153
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585f641616933b2f0800000000000000
+      internalID: -958359205293132411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_156
+      rect:
+        serializedVersion: 2
+        x: 3798
+        y: 149
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08435914ed630e40800000000000000
+      internalID: 5621457586333370382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_157
+      rect:
+        serializedVersion: 2
+        x: 3808
+        y: 170
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe64858a3728cc90800000000000000
+      internalID: -7149421276149027139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_158
+      rect:
+        serializedVersion: 2
+        x: 3822
+        y: 158
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70f6d6ce657cec20800000000000000
+      internalID: 3237091350815371388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_159
+      rect:
+        serializedVersion: 2
+        x: 4507
+        y: 160
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc96559b59eb1000800000000000000
+      internalID: 7856403927964876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_160
+      rect:
+        serializedVersion: 2
+        x: 4862
+        y: 166
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f3a10530a9ed4d0800000000000000
+      internalID: -3107877353819586706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_161
+      rect:
+        serializedVersion: 2
+        x: 4882
+        y: 162
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd97f33c27acdbc0800000000000000
+      internalID: -3756944180841570830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_162
+      rect:
+        serializedVersion: 2
+        x: 4992
+        y: 164
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7645047c34ec5440800000000000000
+      internalID: 4926063040732153467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_163
+      rect:
+        serializedVersion: 2
+        x: 5067
+        y: 164
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f28efb3b1c744470800000000000000
+      internalID: 8377957663228461808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_164
+      rect:
+        serializedVersion: 2
+        x: 5102
+        y: 159
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00883a692b19c4e60800000000000000
+      internalID: 7947887638619588608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_165
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 138
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb3906417d4d4260800000000000000
+      internalID: 7083402937825311725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_166
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 152
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31261dea53bf06f70800000000000000
+      internalID: 9178612248565867027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_167
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 151
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2598948100d8ca50800000000000000
+      internalID: 6541707163693782317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_168
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 147
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05f9adc8d2b7fa60800000000000000
+      internalID: 7707825931501040907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_169
+      rect:
+        serializedVersion: 2
+        x: 3204
+        y: 154
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1fafdbaff4e9790800000000000000
+      internalID: -7521486389314391554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_170
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 150
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09531e8a55cffa60800000000000000
+      internalID: 7710098079802939663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_171
+      rect:
+        serializedVersion: 2
+        x: 3695
+        y: 139
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a3430c9fe0966d0800000000000000
+      internalID: -2996847611204060667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_172
+      rect:
+        serializedVersion: 2
+        x: 3819
+        y: 148
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949c214d1d6c18b40800000000000000
+      internalID: 5440848429348735305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_173
+      rect:
+        serializedVersion: 2
+        x: 4497
+        y: 143
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f1ff707710db710800000000000000
+      internalID: 1710525044217552745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_174
+      rect:
+        serializedVersion: 2
+        x: 4532
+        y: 148
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5825760875f6e3b10800000000000000
+      internalID: 1963128909187207813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_175
+      rect:
+        serializedVersion: 2
+        x: 4966
+        y: 153
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b087d14c78a70ff0800000000000000
+      internalID: -69902017566900039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_176
+      rect:
+        serializedVersion: 2
+        x: 4978
+        y: 150
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3aabc21d4867c0c0800000000000000
+      internalID: -4555557817824859589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_177
+      rect:
+        serializedVersion: 2
+        x: 5005
+        y: 147
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62cc6dc617499170800000000000000
+      internalID: 8185651960983896682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_178
+      rect:
+        serializedVersion: 2
+        x: 5026
+        y: 129
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69aee5478535bbc0800000000000000
+      internalID: -3768046658115425942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_179
+      rect:
+        serializedVersion: 2
+        x: 5415
+        y: 127
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8cf7e79ee71b330800000000000000
+      internalID: 3724897908126894272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_180
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 141
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142938bd6dfbe3210800000000000000
+      internalID: 1314699070765503041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_181
+      rect:
+        serializedVersion: 2
+        x: 3029
+        y: 132
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e536d8902908b5ec0800000000000000
+      internalID: -3577124114301885602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_182
+      rect:
+        serializedVersion: 2
+        x: 3243
+        y: 128
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf57cd75dfefa7d0800000000000000
+      internalID: -2904839534413389908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_183
+      rect:
+        serializedVersion: 2
+        x: 3683
+        y: 142
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ff7db16ca94e740800000000000000
+      internalID: 5180435647044255602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_184
+      rect:
+        serializedVersion: 2
+        x: 4010
+        y: 112
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0053cb5016c9850800000000000000
+      internalID: 6385085048964841653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_185
+      rect:
+        serializedVersion: 2
+        x: 4088
+        y: 133
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185a644957a7c10a0800000000000000
+      internalID: -6909513082875763327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_186
+      rect:
+        serializedVersion: 2
+        x: 4120
+        y: 128
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18cc632b99801340800000000000000
+      internalID: 4832513699575810075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_187
+      rect:
+        serializedVersion: 2
+        x: 4704
+        y: 125
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2b88e5c30ec3680800000000000000
+      internalID: -8773891424135892307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_188
+      rect:
+        serializedVersion: 2
+        x: 5004
+        y: 138
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7ec4e5134970b70800000000000000
+      internalID: 8865217331258517467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_189
+      rect:
+        serializedVersion: 2
+        x: 5384
+        y: 141
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af137e9312b2c97a0800000000000000
+      internalID: -6369168351303355910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_190
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 126
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7723bb199475417f0800000000000000
+      internalID: -642792873317944713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_191
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 124
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2ccb17cc965c9b0800000000000000
+      internalID: -5060522279478443326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_192
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 123
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b30ab3fc250fb830800000000000000
+      internalID: 4088992677301453747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_193
+      rect:
+        serializedVersion: 2
+        x: 2428
+        y: 130
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b6ad5a628ddea80800000000000000
+      internalID: -8435848866492159176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_194
+      rect:
+        serializedVersion: 2
+        x: 2448
+        y: 126
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e3b4596db5382c0800000000000000
+      internalID: -4430596631216570845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_195
+      rect:
+        serializedVersion: 2
+        x: 3011
+        y: 127
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065dcee4008e805d0800000000000000
+      internalID: -3095969655795428000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_196
+      rect:
+        serializedVersion: 2
+        x: 3023
+        y: 123
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2e200565e585990800000000000000
+      internalID: -7397058663153474898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_197
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 122
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0caec4a0ba5d5650800000000000000
+      internalID: 6223229974821645325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_198
+      rect:
+        serializedVersion: 2
+        x: 3601
+        y: 119
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0489f2ce87f5503e0800000000000000
+      internalID: -2088157879253100480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_199
+      rect:
+        serializedVersion: 2
+        x: 3996
+        y: 116
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0cb2ed57e4c76720800000000000000
+      internalID: 2839454588072016909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_200
+      rect:
+        serializedVersion: 2
+        x: 4034
+        y: 121
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454f5309282fafc30800000000000000
+      internalID: 4394091029032465492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_201
+      rect:
+        serializedVersion: 2
+        x: 4493
+        y: 130
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b9ddbbbc88a1550800000000000000
+      internalID: 6132364251229952774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_202
+      rect:
+        serializedVersion: 2
+        x: 4493
+        y: 122
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e10ff011813cb70800000000000000
+      internalID: 8917998148684619329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_203
+      rect:
+        serializedVersion: 2
+        x: 5385
+        y: 131
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ebc4197df099e70800000000000000
+      internalID: 9122339938745761432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_204
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 118
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62970fb2af68176d0800000000000000
+      internalID: -2994463868187543258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_205
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 113
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6712dd9fa6fb95c00800000000000000
+      internalID: 889952867561841014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_206
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 115
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071405ab47df33970800000000000000
+      internalID: 8733602780185379184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_207
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 111
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7107a1a3da0c16d90800000000000000
+      internalID: -7106186886777245673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_208
+      rect:
+        serializedVersion: 2
+        x: 2571
+        y: 111
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f966fc98588c130800000000000000
+      internalID: 3587263930137223015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_209
+      rect:
+        serializedVersion: 2
+        x: 2990
+        y: 110
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783b6b20bd85228d0800000000000000
+      internalID: -2872635914642345081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_210
+      rect:
+        serializedVersion: 2
+        x: 3618
+        y: 118
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a14b947a03bb3350800000000000000
+      internalID: 5997584186261324197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_211
+      rect:
+        serializedVersion: 2
+        x: 3907
+        y: 102
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e11fb87755c6670800000000000000
+      internalID: 8533289365897551392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_212
+      rect:
+        serializedVersion: 2
+        x: 3921
+        y: 116
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9869c5f491906a2b0800000000000000
+      internalID: -5573757484514109815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_213
+      rect:
+        serializedVersion: 2
+        x: 4031
+        y: 111
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5d113ab593a0800800000000000000
+      internalID: 579338567811192281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_214
+      rect:
+        serializedVersion: 2
+        x: 4127
+        y: 107
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba77751f5d5ed1fd0800000000000000
+      internalID: -2369485121887176789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_215
+      rect:
+        serializedVersion: 2
+        x: 4703
+        y: 116
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c37208f6256a02d0800000000000000
+      internalID: -3311723357933505592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_216
+      rect:
+        serializedVersion: 2
+        x: 4728
+        y: 120
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb263f2928266d60800000000000000
+      internalID: 7883032355109481451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_217
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 96
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a386d1c3ef77f4eb0800000000000000
+      internalID: -4733432749529143238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_218
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 104
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0757b36fc4bab9830800000000000000
+      internalID: 4079042234551072112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_219
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 92
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618fb8ec482eb7790800000000000000
+      internalID: -7531176891818182634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_220
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 76
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dc22ab9d425cde0800000000000000
+      internalID: -1313603198759285394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_221
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 96
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2266889b17cba00800000000000000
+      internalID: 773618277672166138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_222
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 92
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f8b9d070626c090800000000000000
+      internalID: -8014676675124293741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_223
+      rect:
+        serializedVersion: 2
+        x: 2062
+        y: 107
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5822a2d8fe48a980800000000000000
+      internalID: -8527479063833335715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_224
+      rect:
+        serializedVersion: 2
+        x: 2269
+        y: 89
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2ed8027e6c3ab90800000000000000
+      internalID: -7231717880640970047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_225
+      rect:
+        serializedVersion: 2
+        x: 2570
+        y: 102
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36cb78a544d00a4c0800000000000000
+      internalID: -4278405058774188957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_226
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 98
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a7bb1164a68c7c0800000000000000
+      internalID: -4050871015642006889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_227
+      rect:
+        serializedVersion: 2
+        x: 2949
+        y: 104
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367364afe479ad830800000000000000
+      internalID: 4096753176509036387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_228
+      rect:
+        serializedVersion: 2
+        x: 2981
+        y: 91
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035364cc3d48c9fe0800000000000000
+      internalID: -1180922957077793488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_229
+      rect:
+        serializedVersion: 2
+        x: 3895
+        y: 105
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9fd7fd6183960a0800000000000000
+      internalID: -6887912484196451852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_230
+      rect:
+        serializedVersion: 2
+        x: 5423
+        y: 105
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f93725357726c90800000000000000
+      internalID: -7178043656325849286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_231
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 90
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071934e6c849c0d50800000000000000
+      internalID: 6704897276114080112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_232
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 86
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0d966a93a7bf6a0800000000000000
+      internalID: -6414398856235462422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_233
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 86
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb35927e4580de90800000000000000
+      internalID: -7002950848584795189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_234
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 83
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64fac90171e4dcb0800000000000000
+      internalID: -4839995823904590738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_235
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 79
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7703b23c90644ea0800000000000000
+      internalID: -5889476188712007811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_236
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 85
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670788e25a0906160800000000000000
+      internalID: 7016767258567929974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_237
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 90
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1c2da3e62d4f1e0800000000000000
+      internalID: -2164874149983239681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_238
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 85
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f995c51b011b2910800000000000000
+      internalID: 1813562014254340601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_239
+      rect:
+        serializedVersion: 2
+        x: 2059
+        y: 93
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d69dbf27630049f0800000000000000
+      internalID: -486385018038544679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_240
+      rect:
+        serializedVersion: 2
+        x: 2593
+        y: 93
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee9b30fb62cc9dd0800000000000000
+      internalID: -2477891926112887066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_241
+      rect:
+        serializedVersion: 2
+        x: 2950
+        y: 95
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c06dc7eae23eb30800000000000000
+      internalID: 4315344194904656994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_242
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 81
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad200e8284dd3ea30800000000000000
+      internalID: 4243478575906292442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_243
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 66
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2dd72bb0178df920800000000000000
+      internalID: 3025723030592019754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_244
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 75
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c046eb21f428c9770800000000000000
+      internalID: 8618907063008781324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_245
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 70
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c4086b906441340800000000000000
+      internalID: 4833565307605896319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_246
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 80
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12aa8937bc7ee920800000000000000
+      internalID: 3021489526398427679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_247
+      rect:
+        serializedVersion: 2
+        x: 2294
+        y: 84
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a379c5a97189d90800000000000000
+      internalID: -7090891661549028787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_248
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 69
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e545c884e560290800000000000000
+      internalID: -7924542828626813390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_249
+      rect:
+        serializedVersion: 2
+        x: 2989
+        y: 69
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce36dda93f7786aa0800000000000000
+      internalID: -6167547801524935700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_250
+      rect:
+        serializedVersion: 2
+        x: 4654
+        y: 61
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0163a6dff18c04c0800000000000000
+      internalID: -4319935006737473268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_251
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 49
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f70694ad9443c00800000000000000
+      internalID: 879409029126848319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_252
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 58
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87c8ea8a418ed920800000000000000
+      internalID: 3016990957542885262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_253
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 56
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b5395f54d165220800000000000000
+      internalID: 2474197231596690259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_254
+      rect:
+        serializedVersion: 2
+        x: 2997
+        y: 49
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfe614ea438e9bc0800000000000000
+      internalID: -3774435080012369998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_255
+      rect:
+        serializedVersion: 2
+        x: 3001
+        y: 57
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b72075d442e3760800000000000000
+      internalID: 7439423549053500211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_256
+      rect:
+        serializedVersion: 2
+        x: 3032
+        y: 55
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ce4e59d5cf13180800000000000000
+      internalID: -9137244690081059804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_257
+      rect:
+        serializedVersion: 2
+        x: 4290
+        y: 47
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec25aa8eeaaefef60800000000000000
+      internalID: 8065923494592533198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_258
+      rect:
+        serializedVersion: 2
+        x: 4675
+        y: 57
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef621f3fa0925540800000000000000
+      internalID: 4995214019059150820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_259
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 36
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5271101a64a9129e0800000000000000
+      internalID: -1647866360501299419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_260
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 45
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcd0e37c3d2c5730800000000000000
+      internalID: 3989113107608820921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_261
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 36
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d33fa46b163a6af0800000000000000
+      internalID: -402449725415017517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_262
+      rect:
+        serializedVersion: 2
+        x: 2831
+        y: 35
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f859a4541aaff7d40800000000000000
+      internalID: 5584457633521898895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_263
+      rect:
+        serializedVersion: 2
+        x: 3029
+        y: 44
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8e0353a0d38f620800000000000000
+      internalID: 2808061481716869280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_264
+      rect:
+        serializedVersion: 2
+        x: 3036
+        y: 23
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e60885d7856b0d0800000000000000
+      internalID: -3407438772680233416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_265
+      rect:
+        serializedVersion: 2
+        x: 4289
+        y: 38
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d67eabb20736a40800000000000000
+      internalID: 5360251314622655802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_266
+      rect:
+        serializedVersion: 2
+        x: 4325
+        y: 42
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242f54dda2d759270800000000000000
+      internalID: 8256643114908119618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_267
+      rect:
+        serializedVersion: 2
+        x: 4798
+        y: 42
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c3090b16875d900800000000000000
+      internalID: 708604877350124608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_268
+      rect:
+        serializedVersion: 2
+        x: 4828
+        y: 40
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abe7ad54c69a28e0800000000000000
+      internalID: -1717394537759380570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_269
+      rect:
+        serializedVersion: 2
+        x: 5176
+        y: 36
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed628a660b95ab10800000000000000
+      internalID: 1992168862040354273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_270
+      rect:
+        serializedVersion: 2
+        x: 5207
+        y: 22
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e48409378e9b05c0800000000000000
+      internalID: -4248127519879559962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_271
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 28
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d661c50b83f26d4c0800000000000000
+      internalID: -4263168076736096659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_272
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 23
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c7b90f35fc085c0800000000000000
+      internalID: -4215141291792827316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_273
+      rect:
+        serializedVersion: 2
+        x: 2822
+        y: 27
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcec5264359d7480800000000000000
+      internalID: -8899793236393136903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_274
+      rect:
+        serializedVersion: 2
+        x: 3803
+        y: 7
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30329a93790ec5cc0800000000000000
+      internalID: -3720852252002802941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_275
+      rect:
+        serializedVersion: 2
+        x: 3880
+        y: 27
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094d96dbcba2501a0800000000000000
+      internalID: -6844017068599552880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_276
+      rect:
+        serializedVersion: 2
+        x: 3913
+        y: 23
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7e0486388417f20800000000000000
+      internalID: 3418593321377916863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_277
+      rect:
+        serializedVersion: 2
+        x: 4286
+        y: 25
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541f25c64084a6470800000000000000
+      internalID: 8388596439765414213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_278
+      rect:
+        serializedVersion: 2
+        x: 4497
+        y: 20
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cab443cc3633af0800000000000000
+      internalID: -417880611713471343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_279
+      rect:
+        serializedVersion: 2
+        x: 4506
+        y: 34
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5d7c10c6f53c810800000000000000
+      internalID: 1784374794859828726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_280
+      rect:
+        serializedVersion: 2
+        x: 4797
+        y: 33
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b75dbe1260e9fc0800000000000000
+      internalID: -3486342318777861244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_281
+      rect:
+        serializedVersion: 2
+        x: 4819
+        y: 29
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778c646bac4e67410800000000000000
+      internalID: 1474617487303034999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_282
+      rect:
+        serializedVersion: 2
+        x: 4820
+        y: 24
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55671303ce3e3eb50800000000000000
+      internalID: 6621386480725096021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_283
+      rect:
+        serializedVersion: 2
+        x: 5177
+        y: 26
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f4b280bb0885c40800000000000000
+      internalID: 5501288485617356644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_284
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 22
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88316c9681a80c710800000000000000
+      internalID: 1711519695859225480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_285
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 18
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06fb8b552ae5ed50800000000000000
+      internalID: 6766071461364626956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_286
+      rect:
+        serializedVersion: 2
+        x: 2804
+        y: 21
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a5ea547cc47d6f0800000000000000
+      internalID: -659974401635231190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_287
+      rect:
+        serializedVersion: 2
+        x: 2815
+        y: 17
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4b4aca20940f4b0800000000000000
+      internalID: -5408742876636728109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_288
+      rect:
+        serializedVersion: 2
+        x: 3377
+        y: 17
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e172c5b797da88f50800000000000000
+      internalID: 6883942767708088094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_289
+      rect:
+        serializedVersion: 2
+        x: 3394
+        y: 14
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cf95fc0f7255e80800000000000000
+      internalID: -8190596432078963664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_290
+      rect:
+        serializedVersion: 2
+        x: 3410
+        y: 13
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5cce7fcd7c7f3a0800000000000000
+      internalID: -6631612174413544027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_291
+      rect:
+        serializedVersion: 2
+        x: 3787
+        y: 10
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655f10167b35917f0800000000000000
+      internalID: -641389424851946154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_292
+      rect:
+        serializedVersion: 2
+        x: 3826
+        y: 16
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b627db02a7a7198d0800000000000000
+      internalID: -2841355224940187029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_293
+      rect:
+        serializedVersion: 2
+        x: 4286
+        y: 16
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891521b2b1f9a9790800000000000000
+      internalID: -7522525288533438056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_294
+      rect:
+        serializedVersion: 2
+        x: 4496
+        y: 11
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d89c593867ad4c0800000000000000
+      internalID: -4261963789826945789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_295
+      rect:
+        serializedVersion: 2
+        x: 4521
+        y: 15
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6038fc3a54fbb4ae0800000000000000
+      internalID: -1563946139759181050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_296
+      rect:
+        serializedVersion: 2
+        x: 3700
+        y: 0
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1fea43f3760a930800000000000000
+      internalID: 4152432377600078288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_297
+      rect:
+        serializedVersion: 2
+        x: 3714
+        y: 11
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1142820328af5bf0800000000000000
+      internalID: -333362979082714849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_298
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 6
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a702d7d4db7f7000800000000000000
+      internalID: 35883476126402472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_299
+      rect:
+        serializedVersion: 2
+        x: 3919
+        y: 1
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe89742e87405ab0800000000000000
+      internalID: -5021434908695228676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_300
+      rect:
+        serializedVersion: 2
+        x: 3687
+        y: 0
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebc94ff4e65c28f0800000000000000
+      internalID: -563980311792595999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hang cay nam_301
+      rect:
+        serializedVersion: 2
+        x: 5216
+        y: 0
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b591ecd2d4c8690800000000000000
+      internalID: -7598613612154234074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hang cay nam_0: 904583660439152473
+      hang cay nam_1: -2896048629432586619
+      hang cay nam_10: -6688838605960702386
+      hang cay nam_100: -4161040551176613736
+      hang cay nam_101: 936916884841646084
+      hang cay nam_102: -2234651685449332060
+      hang cay nam_103: -3537118489755606560
+      hang cay nam_104: 8322833756197373051
+      hang cay nam_105: -6115669015805451457
+      hang cay nam_106: -4354269741560200084
+      hang cay nam_107: 338260096705035771
+      hang cay nam_108: -6107472126344637096
+      hang cay nam_109: -7903614821496920941
+      hang cay nam_11: -4421777979308614510
+      hang cay nam_110: -902003470404238912
+      hang cay nam_111: 1081468609487641354
+      hang cay nam_112: -2790193339786688636
+      hang cay nam_113: -1064206118176959112
+      hang cay nam_114: -6538589602065463227
+      hang cay nam_115: -1416249366648183063
+      hang cay nam_116: 5994129541519502777
+      hang cay nam_117: -4159247657994898657
+      hang cay nam_118: -1851617483756338397
+      hang cay nam_119: -3192294136058405305
+      hang cay nam_12: -6693774863875084321
+      hang cay nam_120: 5867628490339685994
+      hang cay nam_121: -6108889705165682470
+      hang cay nam_122: -6074741075152356250
+      hang cay nam_123: -5009825179116615621
+      hang cay nam_124: 4958637099054105350
+      hang cay nam_125: -6934830658148053519
+      hang cay nam_126: 8100052798021154878
+      hang cay nam_127: -4069791298156854598
+      hang cay nam_128: 3323649572696789170
+      hang cay nam_129: 9221876541575130634
+      hang cay nam_13: -3692682581493735201
+      hang cay nam_130: -2591928034261519776
+      hang cay nam_131: -2148812229059585325
+      hang cay nam_132: 7292778914443072676
+      hang cay nam_133: -6403428531010591976
+      hang cay nam_134: 2083788800720854555
+      hang cay nam_135: -116393277165995
+      hang cay nam_136: -6602506990991555122
+      hang cay nam_137: -6615853021286009396
+      hang cay nam_138: -6675839033263888128
+      hang cay nam_139: 6482057607834048402
+      hang cay nam_14: -6976058287736834102
+      hang cay nam_140: -2019783083104238769
+      hang cay nam_141: 1373473214840585466
+      hang cay nam_142: -5286384590763213725
+      hang cay nam_143: 3141969716263447925
+      hang cay nam_144: 4980231864963086325
+      hang cay nam_145: 8730123961661959255
+      hang cay nam_146: -5480505332325325367
+      hang cay nam_147: -905438081507526444
+      hang cay nam_148: 952142235127627115
+      hang cay nam_149: -8134656579366673445
+      hang cay nam_15: 77498089206938084
+      hang cay nam_150: -3419330538853877761
+      hang cay nam_151: 5647087871722281927
+      hang cay nam_152: 3429783653521285926
+      hang cay nam_153: -1140249535432118261
+      hang cay nam_154: 8777661741245478225
+      hang cay nam_155: -958359205293132411
+      hang cay nam_156: 5621457586333370382
+      hang cay nam_157: -7149421276149027139
+      hang cay nam_158: 3237091350815371388
+      hang cay nam_159: 7856403927964876
+      hang cay nam_16: -5261622561233045487
+      hang cay nam_160: -3107877353819586706
+      hang cay nam_161: -3756944180841570830
+      hang cay nam_162: 4926063040732153467
+      hang cay nam_163: 8377957663228461808
+      hang cay nam_164: 7947887638619588608
+      hang cay nam_165: 7083402937825311725
+      hang cay nam_166: 9178612248565867027
+      hang cay nam_167: 6541707163693782317
+      hang cay nam_168: 7707825931501040907
+      hang cay nam_169: -7521486389314391554
+      hang cay nam_17: 2256333210882557057
+      hang cay nam_170: 7710098079802939663
+      hang cay nam_171: -2996847611204060667
+      hang cay nam_172: 5440848429348735305
+      hang cay nam_173: 1710525044217552745
+      hang cay nam_174: 1963128909187207813
+      hang cay nam_175: -69902017566900039
+      hang cay nam_176: -4555557817824859589
+      hang cay nam_177: 8185651960983896682
+      hang cay nam_178: -3768046658115425942
+      hang cay nam_179: 3724897908126894272
+      hang cay nam_18: -7935030704516117642
+      hang cay nam_180: 1314699070765503041
+      hang cay nam_181: -3577124114301885602
+      hang cay nam_182: -2904839534413389908
+      hang cay nam_183: 5180435647044255602
+      hang cay nam_184: 6385085048964841653
+      hang cay nam_185: -6909513082875763327
+      hang cay nam_186: 4832513699575810075
+      hang cay nam_187: -8773891424135892307
+      hang cay nam_188: 8865217331258517467
+      hang cay nam_189: -6369168351303355910
+      hang cay nam_19: 3817044420757785564
+      hang cay nam_190: -642792873317944713
+      hang cay nam_191: -5060522279478443326
+      hang cay nam_192: 4088992677301453747
+      hang cay nam_193: -8435848866492159176
+      hang cay nam_194: -4430596631216570845
+      hang cay nam_195: -3095969655795428000
+      hang cay nam_196: -7397058663153474898
+      hang cay nam_197: 6223229974821645325
+      hang cay nam_198: -2088157879253100480
+      hang cay nam_199: 2839454588072016909
+      hang cay nam_2: 2348010111474890046
+      hang cay nam_20: 8106724044837177738
+      hang cay nam_200: 4394091029032465492
+      hang cay nam_201: 6132364251229952774
+      hang cay nam_202: 8917998148684619329
+      hang cay nam_203: 9122339938745761432
+      hang cay nam_204: -2994463868187543258
+      hang cay nam_205: 889952867561841014
+      hang cay nam_206: 8733602780185379184
+      hang cay nam_207: -7106186886777245673
+      hang cay nam_208: 3587263930137223015
+      hang cay nam_209: -2872635914642345081
+      hang cay nam_21: 474367666146101780
+      hang cay nam_210: 5997584186261324197
+      hang cay nam_211: 8533289365897551392
+      hang cay nam_212: -5573757484514109815
+      hang cay nam_213: 579338567811192281
+      hang cay nam_214: -2369485121887176789
+      hang cay nam_215: -3311723357933505592
+      hang cay nam_216: 7883032355109481451
+      hang cay nam_217: -4733432749529143238
+      hang cay nam_218: 4079042234551072112
+      hang cay nam_219: -7531176891818182634
+      hang cay nam_22: 8747961468713954473
+      hang cay nam_220: -1313603198759285394
+      hang cay nam_221: 773618277672166138
+      hang cay nam_222: -8014676675124293741
+      hang cay nam_223: -8527479063833335715
+      hang cay nam_224: -7231717880640970047
+      hang cay nam_225: -4278405058774188957
+      hang cay nam_226: -4050871015642006889
+      hang cay nam_227: 4096753176509036387
+      hang cay nam_228: -1180922957077793488
+      hang cay nam_229: -6887912484196451852
+      hang cay nam_23: 5132468672157433624
+      hang cay nam_230: -7178043656325849286
+      hang cay nam_231: 6704897276114080112
+      hang cay nam_232: -6414398856235462422
+      hang cay nam_233: -7002950848584795189
+      hang cay nam_234: -4839995823904590738
+      hang cay nam_235: -5889476188712007811
+      hang cay nam_236: 7016767258567929974
+      hang cay nam_237: -2164874149983239681
+      hang cay nam_238: 1813562014254340601
+      hang cay nam_239: -486385018038544679
+      hang cay nam_24: -3033257249770345743
+      hang cay nam_240: -2477891926112887066
+      hang cay nam_241: 4315344194904656994
+      hang cay nam_242: 4243478575906292442
+      hang cay nam_243: 3025723030592019754
+      hang cay nam_244: 8618907063008781324
+      hang cay nam_245: 4833565307605896319
+      hang cay nam_246: 3021489526398427679
+      hang cay nam_247: -7090891661549028787
+      hang cay nam_248: -7924542828626813390
+      hang cay nam_249: -6167547801524935700
+      hang cay nam_25: -2520378057774802485
+      hang cay nam_250: -4319935006737473268
+      hang cay nam_251: 879409029126848319
+      hang cay nam_252: 3016990957542885262
+      hang cay nam_253: 2474197231596690259
+      hang cay nam_254: -3774435080012369998
+      hang cay nam_255: 7439423549053500211
+      hang cay nam_256: -9137244690081059804
+      hang cay nam_257: 8065923494592533198
+      hang cay nam_258: 4995214019059150820
+      hang cay nam_259: -1647866360501299419
+      hang cay nam_26: -2638669498255490492
+      hang cay nam_260: 3989113107608820921
+      hang cay nam_261: -402449725415017517
+      hang cay nam_262: 5584457633521898895
+      hang cay nam_263: 2808061481716869280
+      hang cay nam_264: -3407438772680233416
+      hang cay nam_265: 5360251314622655802
+      hang cay nam_266: 8256643114908119618
+      hang cay nam_267: 708604877350124608
+      hang cay nam_268: -1717394537759380570
+      hang cay nam_269: 1992168862040354273
+      hang cay nam_27: 1485780788854796486
+      hang cay nam_270: -4248127519879559962
+      hang cay nam_271: -4263168076736096659
+      hang cay nam_272: -4215141291792827316
+      hang cay nam_273: -8899793236393136903
+      hang cay nam_274: -3720852252002802941
+      hang cay nam_275: -6844017068599552880
+      hang cay nam_276: 3418593321377916863
+      hang cay nam_277: 8388596439765414213
+      hang cay nam_278: -417880611713471343
+      hang cay nam_279: 1784374794859828726
+      hang cay nam_28: 526766407147046973
+      hang cay nam_280: -3486342318777861244
+      hang cay nam_281: 1474617487303034999
+      hang cay nam_282: 6621386480725096021
+      hang cay nam_283: 5501288485617356644
+      hang cay nam_284: 1711519695859225480
+      hang cay nam_285: 6766071461364626956
+      hang cay nam_286: -659974401635231190
+      hang cay nam_287: -5408742876636728109
+      hang cay nam_288: 6883942767708088094
+      hang cay nam_289: -8190596432078963664
+      hang cay nam_29: -7551751681705250078
+      hang cay nam_290: -6631612174413544027
+      hang cay nam_291: -641389424851946154
+      hang cay nam_292: -2841355224940187029
+      hang cay nam_293: -7522525288533438056
+      hang cay nam_294: -4261963789826945789
+      hang cay nam_295: -1563946139759181050
+      hang cay nam_296: 4152432377600078288
+      hang cay nam_297: -333362979082714849
+      hang cay nam_298: 35883476126402472
+      hang cay nam_299: -5021434908695228676
+      hang cay nam_3: -6631525986235135205
+      hang cay nam_30: -9113548726934830867
+      hang cay nam_300: -563980311792595999
+      hang cay nam_301: -7598613612154234074
+      hang cay nam_31: 1423516074067829202
+      hang cay nam_32: 4734208732867523757
+      hang cay nam_33: -714676481872651514
+      hang cay nam_34: -484703551640628219
+      hang cay nam_35: 4611763130662260788
+      hang cay nam_36: 8602443846344830418
+      hang cay nam_37: 8368246904197848979
+      hang cay nam_38: -3677790244337306186
+      hang cay nam_39: -3648203302839174002
+      hang cay nam_4: 2470360314154422938
+      hang cay nam_40: -8984664086548932009
+      hang cay nam_41: 2961630095169998623
+      hang cay nam_42: -8277428720207934852
+      hang cay nam_43: 6932257273614506768
+      hang cay nam_44: 7367325244751579051
+      hang cay nam_45: -2678225630439381868
+      hang cay nam_46: 610404124132342548
+      hang cay nam_47: 624204705072141932
+      hang cay nam_48: -787267739635408750
+      hang cay nam_49: 8911820090071988730
+      hang cay nam_5: -1669581075660855441
+      hang cay nam_50: 4024108814355837484
+      hang cay nam_51: 8214216956314328049
+      hang cay nam_52: 2194684495418008500
+      hang cay nam_53: -5039239628806889066
+      hang cay nam_54: -629184823262992400
+      hang cay nam_55: -3258137918866090479
+      hang cay nam_56: 9077956279420229294
+      hang cay nam_57: -2847703263355292401
+      hang cay nam_58: -5500690683885910884
+      hang cay nam_59: 7346728240208683587
+      hang cay nam_6: -1956597977823995928
+      hang cay nam_60: 3301273224902230676
+      hang cay nam_61: -2253491957175841479
+      hang cay nam_62: 8598752086964573628
+      hang cay nam_63: 3236031750191390120
+      hang cay nam_64: -860323303375659963
+      hang cay nam_65: -9035315567873504168
+      hang cay nam_66: -8150822096281130321
+      hang cay nam_67: 103850505646172618
+      hang cay nam_68: 6933964382905992793
+      hang cay nam_69: 3792079372646244740
+      hang cay nam_7: -6036225579506803672
+      hang cay nam_70: -5796197490979397306
+      hang cay nam_71: 8268106642167298075
+      hang cay nam_72: 923782539846788129
+      hang cay nam_73: 5544608970350397303
+      hang cay nam_74: -7251800038045072600
+      hang cay nam_75: 285743442100216110
+      hang cay nam_76: 7286107306192301187
+      hang cay nam_77: -1200747538187067840
+      hang cay nam_78: -3165270572665394663
+      hang cay nam_79: -417681041555863779
+      hang cay nam_8: -7240792965189323641
+      hang cay nam_80: -4780839394779612570
+      hang cay nam_81: 3725059389339475585
+      hang cay nam_82: -7577040280507368316
+      hang cay nam_83: 3943848013967653471
+      hang cay nam_84: 1968491661539797522
+      hang cay nam_85: -2471393224577747850
+      hang cay nam_86: 6423569375088555242
+      hang cay nam_87: -2782968338758673359
+      hang cay nam_88: 3917030028040869410
+      hang cay nam_89: -1267841314711610808
+      hang cay nam_9: 1341581547853869734
+      hang cay nam_90: -8631846544676039343
+      hang cay nam_91: -3425867067188006682
+      hang cay nam_92: -5204055926174427049
+      hang cay nam_93: 152031996117195888
+      hang cay nam_94: 6737283071882636298
+      hang cay nam_95: 7932440444248865226
+      hang cay nam_96: 6593466062249424227
+      hang cay nam_97: 7114647241733421414
+      hang cay nam_98: -8365212737448262135
+      hang cay nam_99: 1653499778430320
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: c7ebd582a10ed594884a95bfbd4cfd8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -165997857379499290
+    second: khom chinh_0
+  - first:
+      213: 7528594076814047456
+    second: khom chinh_1
+  - first:
+      213: -3436629062895203276
+    second: khom chinh_2
+  - first:
+      213: -4452155917029971770
+    second: khom chinh_3
+  - first:
+      213: 447468269434563571
+    second: khom chinh_4
+  - first:
+      213: 2547516469601971863
+    second: khom chinh_5
+  - first:
+      213: 3049043931214200774
+    second: khom chinh_6
+  - first:
+      213: -6593916198661463771
+    second: khom chinh_7
+  - first:
+      213: -5710698579365785222
+    second: khom chinh_8
+  - first:
+      213: -8851559001732636303
+    second: khom chinh_9
+  - first:
+      213: -1963752018746868472
+    second: khom chinh_10
+  - first:
+      213: -4091645856002732867
+    second: khom chinh_11
+  - first:
+      213: 4975283033650092107
+    second: khom chinh_12
+  - first:
+      213: 4229995635810810101
+    second: khom chinh_13
+  - first:
+      213: 7445207632827816626
+    second: khom chinh_14
+  - first:
+      213: -4801123345690827235
+    second: khom chinh_15
+  - first:
+      213: 8745958420165278190
+    second: khom chinh_16
+  - first:
+      213: -1112883890065815517
+    second: khom chinh_17
+  - first:
+      213: -3733023744544415198
+    second: khom chinh_18
+  - first:
+      213: 319618987703884007
+    second: khom chinh_19
+  - first:
+      213: -4589980018238524619
+    second: khom chinh_20
+  - first:
+      213: 6397382184000062837
+    second: khom chinh_21
+  - first:
+      213: -1084976016972512011
+    second: khom chinh_22
+  - first:
+      213: 8174654974358981543
+    second: khom chinh_23
+  - first:
+      213: 6094306606973213038
+    second: khom chinh_24
+  - first:
+      213: 6710438481940034676
+    second: khom chinh_25
+  - first:
+      213: -4046687575657680930
+    second: khom chinh_26
+  - first:
+      213: -7712095837671849146
+    second: khom chinh_27
+  - first:
+      213: -8179217933989991424
+    second: khom chinh_28
+  - first:
+      213: 2086650394860813499
+    second: khom chinh_29
+  - first:
+      213: 730107862014360391
+    second: khom chinh_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: khom chinh_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 849
+        height: 1386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e24b6504d142bdf0800000000000000
+      internalID: -165997857379499290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_1
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 84
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e87c96bc60fa7860800000000000000
+      internalID: 7528594076814047456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_2
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 40
+        width: 66
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c09594314ae40d0800000000000000
+      internalID: -3436629062895203276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_3
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 60
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c866c038c3c632c0800000000000000
+      internalID: -4452155917029971770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_4
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 37
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbe7ef250ab53600800000000000000
+      internalID: 447468269434563571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_5
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 23
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e25165bb89a5320800000000000000
+      internalID: 2547516469601971863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_6
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 41
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf35980d41605a20800000000000000
+      internalID: 3049043931214200774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_7
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 44
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521e6144724bd74a0800000000000000
+      internalID: -6593916198661463771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_8
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 16
+        width: 52
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71139d06e58fb0b0800000000000000
+      internalID: -5710698579365785222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_9
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 20
+        width: 66
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171a0594cf1f82580800000000000000
+      internalID: -8851559001732636303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_10
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 10
+        width: 66
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80df2af71f95fb4e0800000000000000
+      internalID: -1963752018746868472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_11
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 25
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc024eb5cd8737c0800000000000000
+      internalID: -4091645856002732867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_12
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 34
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48ddb51f81cb0540800000000000000
+      internalID: 4975283033650092107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_13
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 22
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8b4f98e96f3ba30800000000000000
+      internalID: 4229995635810810101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_14
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 29
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba9ab945e0b25760800000000000000
+      internalID: 7445207632827816626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_15
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 28
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16634921cbfe5db0800000000000000
+      internalID: -4801123345690827235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_16
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 27
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9b94658d2ef5970800000000000000
+      internalID: 8745958420165278190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_17
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 28
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3284f509ffd3e80f0800000000000000
+      internalID: -1112883890065815517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_18
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 25
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222e458cea2a13cc0800000000000000
+      internalID: -3733023744544415198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_19
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 20
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e85f81a6c38f6400800000000000000
+      internalID: 319618987703884007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_20
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 16
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53370cefd7d1d40c0800000000000000
+      internalID: -4589980018238524619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_21
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 19
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5758cb9933118c850800000000000000
+      internalID: 6397382184000062837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_22
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 8
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4098e9f0461f0f0800000000000000
+      internalID: -1084976016972512011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_23
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 16
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab0c045365327170800000000000000
+      internalID: 8174654974358981543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_24
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 14
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6954fce193539450800000000000000
+      internalID: 6094306606973213038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_25
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 12
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474b523fe34402d50800000000000000
+      internalID: 6710438481940034676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_26
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 0
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfefe7171747d7c0800000000000000
+      internalID: -4046687575657680930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_27
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 5
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6430dc132b129f490800000000000000
+      internalID: -7712095837671849146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_28
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 6
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ca508df949d7e80800000000000000
+      internalID: -8179217933989991424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_29
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 6
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc7b148a7545fc10800000000000000
+      internalID: 2086650394860813499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khom chinh_30
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 4
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bf5137b3dd12a00800000000000000
+      internalID: 730107862014360391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      khom chinh_0: -165997857379499290
+      khom chinh_1: 7528594076814047456
+      khom chinh_10: -1963752018746868472
+      khom chinh_11: -4091645856002732867
+      khom chinh_12: 4975283033650092107
+      khom chinh_13: 4229995635810810101
+      khom chinh_14: 7445207632827816626
+      khom chinh_15: -4801123345690827235
+      khom chinh_16: 8745958420165278190
+      khom chinh_17: -1112883890065815517
+      khom chinh_18: -3733023744544415198
+      khom chinh_19: 319618987703884007
+      khom chinh_2: -3436629062895203276
+      khom chinh_20: -4589980018238524619
+      khom chinh_21: 6397382184000062837
+      khom chinh_22: -1084976016972512011
+      khom chinh_23: 8174654974358981543
+      khom chinh_24: 6094306606973213038
+      khom chinh_25: 6710438481940034676
+      khom chinh_26: -4046687575657680930
+      khom chinh_27: -7712095837671849146
+      khom chinh_28: -8179217933989991424
+      khom chinh_29: 2086650394860813499
+      khom chinh_3: -4452155917029971770
+      khom chinh_30: 730107862014360391
+      khom chinh_4: 447468269434563571
+      khom chinh_5: 2547516469601971863
+      khom chinh_6: 3049043931214200774
+      khom chinh_7: -6593916198661463771
+      khom chinh_8: -5710698579365785222
+      khom chinh_9: -8851559001732636303
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
