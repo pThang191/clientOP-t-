@@ -1,0 +1,23 @@
+NPC23.png
+size:206,277
+filter:Linear,Linear
+pma:true
+Layer 2
+bounds:130,110,66,93
+Layer 3
+bounds:130,207,72,66
+Layer 4
+bounds:4,4,44,63
+Layer 5
+bounds:52,7,36,60
+Layer 6
+bounds:92,7,35,60
+Layer 7
+bounds:131,7,39,53
+Layer 8
+bounds:131,64,42,55
+rotate:90
+head
+bounds:4,71,122,99
+head copy
+bounds:4,174,122,99
