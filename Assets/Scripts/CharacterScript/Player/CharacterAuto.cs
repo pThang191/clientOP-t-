@@ -84,7 +84,7 @@ namespace CharacterScript.Player
                         {
                             if (targetController._targetNow is NpcCharacter)
                             {
-                                NpcCharacter npcCharacter = TargetController.Instance._targetNow as NpcCharacter;
+                                NpcCharacter npcCharacter = targetController._targetNow as NpcCharacter;
                                 npcCharacter.Selectobject();
                                 inputController.isAuto = false;
                                 inputController.isAttack = false;

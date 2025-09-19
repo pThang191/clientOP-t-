@@ -29,12 +29,6 @@ TextureImporter:
   - first:
       213: 1105847800210204709
     second: khom da tien canh 2_8
-  - first:
-      213: 6182390023874694071
-    second: khom da tien canh 2_9
-  - first:
-      213: -4967572509493210297
-    second: khom da tien canh 2_10
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -84,7 +78,7 @@ TextureImporter:
   spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
-  alphaUsage: 1
+  alphaUsage: 0
   alphaIsTransparency: 1
   spriteTessellationDetail: -1
   textureType: 8
@@ -102,7 +96,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 8192
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -115,12 +109,12 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 8192
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
     compressionQuality: 100
-    crunchedCompression: 1
+    crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
     ignorePlatformSupport: 0
@@ -133,10 +127,10 @@ TextureImporter:
       name: khom da tien canh 2_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 910
-        width: 1534
-        height: 710
+        x: 1373
+        y: 787
+        width: 923
+        height: 329
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -155,10 +149,10 @@ TextureImporter:
       name: khom da tien canh 2_1
       rect:
         serializedVersion: 2
-        x: 393
-        y: 1541
-        width: 203
-        height: 107
+        x: 1581
+        y: 1079
+        width: 128
+        height: 50
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -177,10 +171,10 @@ TextureImporter:
       name: khom da tien canh 2_2
       rect:
         serializedVersion: 2
-        x: 1588
-        y: 556
-        width: 3135
-        height: 851
+        x: 2329
+        y: 520
+        width: 1963
+        height: 497
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -199,10 +193,10 @@ TextureImporter:
       name: khom da tien canh 2_3
       rect:
         serializedVersion: 2
-        x: 4720
-        y: 820
-        width: 325
-        height: 224
+        x: 4289
+        y: 745
+        width: 204
+        height: 105
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -221,10 +215,10 @@ TextureImporter:
       name: khom da tien canh 2_4
       rect:
         serializedVersion: 2
-        x: 5148
-        y: 479
-        width: 1582
-        height: 527
+        x: 4559
+        y: 589
+        width: 989
+        height: 243
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -243,10 +237,10 @@ TextureImporter:
       name: khom da tien canh 2_5
       rect:
         serializedVersion: 2
-        x: 6453
-        y: 861
-        width: 791
-        height: 417
+        x: 5374
+        y: 764
+        width: 497
+        height: 194
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -265,10 +259,10 @@ TextureImporter:
       name: khom da tien canh 2_6
       rect:
         serializedVersion: 2
-        x: 6730
-        y: 828
-        width: 98
-        height: 48
+        x: 5547
+        y: 749
+        width: 62
+        height: 23
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -287,10 +281,10 @@ TextureImporter:
       name: khom da tien canh 2_7
       rect:
         serializedVersion: 2
-        x: 4391
-        y: 448
-        width: 519
-        height: 174
+        x: 4083
+        y: 574
+        width: 326
+        height: 82
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -309,10 +303,10 @@ TextureImporter:
       name: khom da tien canh 2_8
       rect:
         serializedVersion: 2
-        x: 4952
-        y: 402
-        width: 334
-        height: 135
+        x: 4435
+        y: 553
+        width: 209
+        height: 63
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -323,50 +317,6 @@ TextureImporter:
       bones: []
       spriteID: 5282d2b17b2c85f00800000000000000
       internalID: 1105847800210204709
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: khom da tien canh 2_9
-      rect:
-        serializedVersion: 2
-        x: 4151
-        y: 330
-        width: 6
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7bb48f398f24cc550800000000000000
-      internalID: 6182390023874694071
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: khom da tien canh 2_10
-      rect:
-        serializedVersion: 2
-        x: 1819
-        y: 0
-        width: 19
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 74359a73f13af0bb0800000000000000
-      internalID: -4967572509493210297
       vertices: []
       indices: 
       edges: []
@@ -387,7 +337,6 @@ TextureImporter:
     nameFileIdTable:
       khom da tien canh 2_0: -7651878949419734770
       khom da tien canh 2_1: -1318698998273445745
-      khom da tien canh 2_10: -4967572509493210297
       khom da tien canh 2_2: -7115130293795080391
       khom da tien canh 2_3: -3378179905853608260
       khom da tien canh 2_4: -4323854844147178940
@@ -395,7 +344,6 @@ TextureImporter:
       khom da tien canh 2_6: 1844567898906107319
       khom da tien canh 2_7: -5228221693659150024
       khom da tien canh 2_8: 1105847800210204709
-      khom da tien canh 2_9: 6182390023874694071
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

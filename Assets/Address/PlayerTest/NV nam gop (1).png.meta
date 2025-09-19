@@ -695,9 +695,6 @@ TextureImporter:
   - first:
       213: -7379801910100372102
     second: NV nam gop (1)_230
-  - first:
-      213: 5217916157439853437
-    second: NV nam gop (1)_231
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -741,7 +738,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100

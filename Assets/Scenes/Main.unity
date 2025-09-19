@@ -864,6 +864,8 @@ MonoBehaviour:
     KeyPrefab: 7
   - prefab: {fileID: 4533332657636592296, guid: b5fd0b36339aaaf4a9578ce70eda6e3e, type: 3}
     KeyPrefab: 6
+  - prefab: {fileID: 3030618873266386468, guid: f1b5bed1ad44e81448f0763f16a36a26, type: 3}
+    KeyPrefab: 9
 --- !u!114 &992500435
 MonoBehaviour:
   m_ObjectHideFlags: 0

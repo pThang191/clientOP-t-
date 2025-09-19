@@ -11,6 +11,27 @@ TextureImporter:
   - first:
       213: 977689234184802772
     second: NV nam gop (1)_9_2
+  - first:
+      213: 3113612589813080625
+    second: NV nam gop (1)_9_3
+  - first:
+      213: 6456614370239676392
+    second: NV nam gop (1)_9_4
+  - first:
+      213: -3209238211421605953
+    second: NV nam gop (1)_9_5
+  - first:
+      213: -1952111411250100457
+    second: NV nam gop (1)_9_6
+  - first:
+      213: -3373689432664725727
+    second: NV nam gop (1)_9_7
+  - first:
+      213: 8613859149497340332
+    second: NV nam gop (1)_9_8
+  - first:
+      213: 1215518019728449792
+    second: NV nam gop (1)_9_9
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -54,7 +75,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100

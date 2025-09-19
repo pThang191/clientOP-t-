@@ -1,13 +1,22 @@
 fileFormatVersion: 2
-guid: 0a0a205798d5f2647b31d81833d0fd4f
+guid: b65d5ff2f7f8a0545b1cdc283a049ba4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3729047112512195683
-    second: NV nam gop (1)_10_0
+      213: 2524684647740783751
+    second: NPC22_0
   - first:
-      213: 8044733152803503365
-    second: NV nam gop (1)_10_1
+      213: 2059393263432440537
+    second: NPC22_1
+  - first:
+      213: 3346379628464403139
+    second: NPC22_2
+  - first:
+      213: 163236836883229691
+    second: NPC22_3
+  - first:
+      213: 2707827681136874923
+    second: NPC22_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +60,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -90,12 +99,12 @@ TextureImporter:
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 29
     textureCompression: 0
-    compressionQuality: 50
+    compressionQuality: 100
     crunchedCompression: 0
     allowsAlphaSplitting: 0
-    overridden: 0
+    overridden: 1
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0

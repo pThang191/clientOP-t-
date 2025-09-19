@@ -20,6 +20,8 @@ namespace CharacterScript.Player
         GameController gameController=>GameController.Instance;
         UIManager uiManager=>UIManager.Instance;
 
+        PoolingContronller _poolingContronller=>PoolingContronller.Instance;
+
         [SerializeField] private CharacterPlayer player;
         public Character _character;
         public int typeTarget;
@@ -111,14 +113,24 @@ namespace CharacterScript.Player
                             }
                         }
                         break;
-                    case 2:
+                    case 7:
+                        {
+                            if (_character != null)
+                            {
+                                player._Animation.SetPlaySkill(characterTarger._idSkill, characterTarger.countp);
+
+
+                            }
+                        }
+                        break;
+                    case 2 or 7:
                         if (_character != null)
                         {
                             player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
                             
                         }
                             break;
-                    case 4:
+                    case 4 or 8:
                         player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
                         break;
                     case 14:
@@ -198,13 +210,26 @@ namespace CharacterScript.Player
         {
             switch (id)
             {
-                case 13001 or 15001 or 16001 or 17001 or 1000 or 2001  or 3001:
+                case 13001 or 15001 or 16001 or 17001 or 1000 or 2001  or 3001 or 7001 or 8001:
                     {
                         TargetMob();
                     }
                     
                     break;
-               
+                case 8002:
+                    {
+                        player._Animation.SetPlaySkill(_characterTarger._idSkill, 2);
+                    }
+                    break;
+                case 8003:
+                    {
+                        player._Animation.SetPlaySkill(_characterTarger._idSkill, 3);
+                        if (player._isMain)
+                        {
+                            uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);                          
+                        }
+                    } 
+                    break;
                 case 4001:
                     {
                         if(_characterTarger._type is 1)
@@ -316,7 +341,29 @@ namespace CharacterScript.Player
                    
 
                     break;
-                case 13002 or 15003 or 16002 or 17004 or 18001 or 1001 or 2003 or 4002 or  3003 or 6001 :
+                case 7002:
+                    {
+
+                        var bullet = _poolingContronller.Spawn(PrefabManager.Instance.GetPrefab(KeyPrefab.BulletSkill7.ToString()), Vector2.zero);                                            
+                        bullet.transform.position = posSkill4.transform.position;
+                        float scale = player.GetLocalScaleAnimation() > 0 ? -1 : 1;
+                        bullet.transform.localScale = new Vector3(scale * bullet.transform.localScale.x, bullet.transform.localScale.y * scale, bullet.transform.localScale.z);
+                        BulletSkill7 bulletBase = bullet.GetComponent<BulletSkill7>();
+                        if (bulletBase != null)
+                        {
+                            bulletBase.Init(_character, _character.transform.position, 0, false);
+                            bulletBase._characterTarger = _characterTarger;
+                            if (player._isMain) { bulletBase.isSend = true; }
+                            await UIDelaySystem.Delay(0.1f, this);
+                            bullet.SetActive(true);
+                        }
+                        if (player._isMain)
+                        {
+                            uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                        }
+                    }
+                    break;
+                case 13002 or 15003 or 16002 or 17004 or 18001 or 1001 or 2003 or 4002 or  3003 or 6001 or 7003 or 8004 :
                     {
                         player._Animation._isSkill = false;
                         skeletonAnimationSkill3.gameObject.SetActive(false);
