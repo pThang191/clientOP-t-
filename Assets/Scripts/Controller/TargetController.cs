@@ -11,7 +11,6 @@ using UIScripts.UIWindow;
 using UnityEngine;
 using static UnityEngine.GraphicsBuffer;
 
-
 public class TargetController : Singleton<TargetController>
 {
     [Header("Player")]

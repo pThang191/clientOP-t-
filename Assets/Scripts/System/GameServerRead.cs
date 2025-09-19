@@ -1182,6 +1182,7 @@ public partial class GameServer
             for (int l = 0; l < Count; l++)
             {
                 _gameData._DataMain._skillbar.Add(message.readSByte());
+                Debug.Log("SKillBar:" + _gameData._DataMain._skillbar[l]);
             }
 
         }

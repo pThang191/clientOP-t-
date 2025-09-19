@@ -304,7 +304,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 59.88, y: 8.28}
+  m_Size: {x: 49.72856, y: 8.28}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1442,7 +1442,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 60, y: 2.64}
+  m_Size: {x: 50.06222, y: 2.6399999}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1820,10 +1820,10 @@ PolygonCollider2D:
   m_Points:
     m_Paths:
     - - {x: 51.709373, y: -14.119012}
-      - {x: 31.797485, y: 23.34803}
-      - {x: 31.763931, y: -5.614282}
-      - {x: -27.859869, y: -6.011391}
-      - {x: -27.695328, y: 20.61829}
+      - {x: 27.000288, y: 23.795769}
+      - {x: 26.64692, y: -5.2305064}
+      - {x: -22.359081, y: -5.8834653}
+      - {x: -22.002653, y: 20.61829}
       - {x: -48.243042, y: -10.598217}
       - {x: -4.0059648, y: -15.384652}
       - {x: 14.19601, y: -19.576761}
@@ -2118,7 +2118,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 2.1007729, y: 8.452283}
+  m_Offset: {x: 2.3246431, y: 8.452283}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -2128,7 +2128,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 59.199158, y: 29.264292}
+  m_Size: {x: 49.0291, y: 29.264292}
   m_EdgeRadius: 0
 --- !u!1 &8880121163381709896
 GameObject:
@@ -2314,7 +2314,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 60, y: 21.36}
+  m_Size: {x: 50, y: 21.362305}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -2401,7 +2401,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 11.32, y: 14.52}
+  m_Size: {x: 9.28, y: 14.52}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1

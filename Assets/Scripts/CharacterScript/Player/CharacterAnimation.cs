@@ -108,7 +108,7 @@ namespace CharacterScript.Player
             _skeletonAnimation.AnimationState.Complete += HandleSpineComplete;
             _skeletonAnimation.AnimationState.Start += HandleSpineStart;
             // Có thể gọi thêm hàm đổi skin ở đây nếu cần
-            ChangeSkinFull(-1,-1,-1,-1,-1,-1,-1,1,-1,-1);
+            ChangeSkinFull(-1,-1,-1,-1,-1,-1,-1,2,-1,-1);
             isChange=true;
         }
 

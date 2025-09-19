@@ -50,6 +50,84 @@ TextureImporter:
   - first:
       213: -476579569866694226
     second: NV nam gop (1)_5_15
+  - first:
+      213: -5304545262208876205
+    second: NV nam gop (1)_5_16
+  - first:
+      213: 5523650256010514347
+    second: NV nam gop (1)_5_17
+  - first:
+      213: -3330173722665398254
+    second: NV nam gop (1)_5_18
+  - first:
+      213: -2592437632966088712
+    second: NV nam gop (1)_5_19
+  - first:
+      213: 4076968918538110866
+    second: NV nam gop (1)_5_20
+  - first:
+      213: -4693611935168990173
+    second: NV nam gop (1)_5_21
+  - first:
+      213: 7935214790425617643
+    second: NV nam gop (1)_5_22
+  - first:
+      213: -322581400576759591
+    second: NV nam gop (1)_5_23
+  - first:
+      213: 641347866932431279
+    second: NV nam gop (1)_5_24
+  - first:
+      213: 3158337490332834506
+    second: NV nam gop (1)_5_25
+  - first:
+      213: 2953627926821744755
+    second: NV nam gop (1)_5_26
+  - first:
+      213: -975871990016033110
+    second: NV nam gop (1)_5_27
+  - first:
+      213: 3997717452843069312
+    second: NV nam gop (1)_5_28
+  - first:
+      213: 6847890190499203501
+    second: NV nam gop (1)_5_29
+  - first:
+      213: -116149963703719831
+    second: NV nam gop (1)_5_30
+  - first:
+      213: 6964969087310805120
+    second: NV nam gop (1)_5_31
+  - first:
+      213: -3524848992269712765
+    second: NV nam gop (1)_5_32
+  - first:
+      213: 7729137435239766428
+    second: NV nam gop (1)_5_33
+  - first:
+      213: 1509977947774576396
+    second: NV nam gop (1)_5_34
+  - first:
+      213: -4227800936307335645
+    second: NV nam gop (1)_5_35
+  - first:
+      213: -334648096923993410
+    second: NV nam gop (1)_5_36
+  - first:
+      213: 2685329834342393155
+    second: NV nam gop (1)_5_37
+  - first:
+      213: -7734983696961625094
+    second: NV nam gop (1)_5_38
+  - first:
+      213: -4348800303244901137
+    second: NV nam gop (1)_5_39
+  - first:
+      213: -8163409082905000297
+    second: NV nam gop (1)_5_40
+  - first:
+      213: 8576598195487584155
+    second: NV nam gop (1)_5_41
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -93,7 +171,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100

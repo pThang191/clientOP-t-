@@ -21,7 +21,8 @@ public enum KeyPrefab
     BulletEnemy,
     BoxRight,
     BoxLeft,
-    BoxMiddle
+    BoxMiddle,
+    BulletSkill7
 }
 
 public class PrefabManager : MonoBehaviour

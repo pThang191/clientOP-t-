@@ -119,6 +119,147 @@ TextureImporter:
   - first:
       213: 8566345979126559496
     second: NV nam gop (1)_4_38
+  - first:
+      213: -5301613545184315446
+    second: NV nam gop (1)_4_39
+  - first:
+      213: -3900119566290596375
+    second: NV nam gop (1)_4_40
+  - first:
+      213: 9093959260039429795
+    second: NV nam gop (1)_4_41
+  - first:
+      213: 1341361776587504930
+    second: NV nam gop (1)_4_42
+  - first:
+      213: 1644997312252357130
+    second: NV nam gop (1)_4_43
+  - first:
+      213: 7492293856929772571
+    second: NV nam gop (1)_4_44
+  - first:
+      213: 6110971208482190830
+    second: NV nam gop (1)_4_45
+  - first:
+      213: -953834453852182963
+    second: NV nam gop (1)_4_46
+  - first:
+      213: 1628683490174208503
+    second: NV nam gop (1)_4_47
+  - first:
+      213: 1361352912419696124
+    second: NV nam gop (1)_4_48
+  - first:
+      213: 7123054973083166277
+    second: NV nam gop (1)_4_49
+  - first:
+      213: -6466288370606080196
+    second: NV nam gop (1)_4_50
+  - first:
+      213: -3173110839139676043
+    second: NV nam gop (1)_4_51
+  - first:
+      213: -4851355964174448542
+    second: NV nam gop (1)_4_52
+  - first:
+      213: 2558726711241589078
+    second: NV nam gop (1)_4_53
+  - first:
+      213: -7680830701243574867
+    second: NV nam gop (1)_4_54
+  - first:
+      213: -3597374719243865681
+    second: NV nam gop (1)_4_55
+  - first:
+      213: -2465815563452825845
+    second: NV nam gop (1)_4_56
+  - first:
+      213: 4485621367141421884
+    second: NV nam gop (1)_4_57
+  - first:
+      213: 6737415137215933863
+    second: NV nam gop (1)_4_58
+  - first:
+      213: 5462183826084066580
+    second: NV nam gop (1)_4_59
+  - first:
+      213: 7991914107946438790
+    second: NV nam gop (1)_4_60
+  - first:
+      213: 5900085593666534591
+    second: NV nam gop (1)_4_61
+  - first:
+      213: 5816558006556552381
+    second: NV nam gop (1)_4_62
+  - first:
+      213: -7414321286667293365
+    second: NV nam gop (1)_4_63
+  - first:
+      213: -6344846407977980609
+    second: NV nam gop (1)_4_64
+  - first:
+      213: 7153901021328506644
+    second: NV nam gop (1)_4_65
+  - first:
+      213: 5259165282598770331
+    second: NV nam gop (1)_4_66
+  - first:
+      213: 6550688908252440913
+    second: NV nam gop (1)_4_67
+  - first:
+      213: 2167473726169343928
+    second: NV nam gop (1)_4_68
+  - first:
+      213: 8668554767503234854
+    second: NV nam gop (1)_4_69
+  - first:
+      213: -3316728765110836103
+    second: NV nam gop (1)_4_70
+  - first:
+      213: 1827576968577977911
+    second: NV nam gop (1)_4_71
+  - first:
+      213: -5868398955360340497
+    second: NV nam gop (1)_4_72
+  - first:
+      213: 1724319771980538835
+    second: NV nam gop (1)_4_73
+  - first:
+      213: 7544980104245050312
+    second: NV nam gop (1)_4_74
+  - first:
+      213: 6008227287432145870
+    second: NV nam gop (1)_4_75
+  - first:
+      213: -2442360300145557763
+    second: NV nam gop (1)_4_76
+  - first:
+      213: 5102678169810632729
+    second: NV nam gop (1)_4_77
+  - first:
+      213: -3107901512005824259
+    second: NV nam gop (1)_4_78
+  - first:
+      213: -5584079447366927379
+    second: NV nam gop (1)_4_79
+  - first:
+      213: 894345962706760625
+    second: NV nam gop (1)_4_80
+  - first:
+      213: 615524701471690908
+    second: NV nam gop (1)_4_81
+  - first:
+      213: -1696059680363069703
+    second: NV nam gop (1)_4_82
+  - first:
+      213: 6408609466899350579
+    second: NV nam gop (1)_4_83
+  - first:
+      213: 8111996340446873912
+    second: NV nam gop (1)_4_84
+  - first:
+      213: 6773870104085718061
+    second: NV nam gop (1)_4_85
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -162,7 +303,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100

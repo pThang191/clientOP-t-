@@ -62,48 +62,6 @@ TextureImporter:
   - first:
       213: -3805921486706466943
     second: may 1_19
-  - first:
-      213: -2537948080416970944
-    second: may 1_20
-  - first:
-      213: 6967452029876757739
-    second: may 1_21
-  - first:
-      213: 5056899416090816346
-    second: may 1_22
-  - first:
-      213: 2140341539851767865
-    second: may 1_23
-  - first:
-      213: -129217814122455691
-    second: may 1_24
-  - first:
-      213: -836986647345656487
-    second: may 1_25
-  - first:
-      213: -9155758761305094357
-    second: may 1_26
-  - first:
-      213: -8835430698901004913
-    second: may 1_27
-  - first:
-      213: -8453473522155922223
-    second: may 1_28
-  - first:
-      213: 7068222067138109359
-    second: may 1_29
-  - first:
-      213: -7745894141193884925
-    second: may 1_30
-  - first:
-      213: 6987402312254176919
-    second: may 1_31
-  - first:
-      213: 8181458208321659184
-    second: may 1_32
-  - first:
-      213: -1394123431152253732
-    second: may 1_33
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -153,7 +111,7 @@ TextureImporter:
   spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
-  alphaUsage: 1
+  alphaUsage: 0
   alphaIsTransparency: 1
   spriteTessellationDetail: -1
   textureType: 8
@@ -171,7 +129,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 8192
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -184,12 +142,12 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 8192
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
     compressionQuality: 100
-    crunchedCompression: 1
+    crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
     ignorePlatformSupport: 0
@@ -202,10 +160,10 @@ TextureImporter:
       name: may 1_0
       rect:
         serializedVersion: 2
-        x: 43
-        y: 575
-        width: 188
-        height: 279
+        x: 1026
+        y: 176
+        width: 2992
+        height: 506
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -224,10 +182,10 @@ TextureImporter:
       name: may 1_1
       rect:
         serializedVersion: 2
-        x: 280
-        y: 835
-        width: 16
-        height: 20
+        x: 1154
+        y: 621
+        width: 6
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -246,10 +204,10 @@ TextureImporter:
       name: may 1_2
       rect:
         serializedVersion: 2
-        x: 298
-        y: 839
-        width: 26
-        height: 17
+        x: 1173
+        y: 573
+        width: 7
+        height: 13
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -268,10 +226,10 @@ TextureImporter:
       name: may 1_3
       rect:
         serializedVersion: 2
-        x: 300
-        y: 4
-        width: 4585
-        height: 852
+        x: 1177
+        y: 560
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -290,10 +248,10 @@ TextureImporter:
       name: may 1_4
       rect:
         serializedVersion: 2
-        x: 301
-        y: 830
-        width: 7
-        height: 11
+        x: 1144
+        y: 521
+        width: 6
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -312,10 +270,10 @@ TextureImporter:
       name: may 1_5
       rect:
         serializedVersion: 2
-        x: 328
-        y: 826
-        width: 23
-        height: 21
+        x: 1157
+        y: 516
+        width: 12
+        height: 9
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -334,10 +292,10 @@ TextureImporter:
       name: may 1_6
       rect:
         serializedVersion: 2
-        x: 228
-        y: 748
-        width: 12
-        height: 29
+        x: 1139
+        y: 514
+        width: 6
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -356,10 +314,10 @@ TextureImporter:
       name: may 1_7
       rect:
         serializedVersion: 2
-        x: 248
-        y: 753
-        width: 20
-        height: 19
+        x: 1165
+        y: 496
+        width: 6
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -378,10 +336,10 @@ TextureImporter:
       name: may 1_8
       rect:
         serializedVersion: 2
-        x: 273
-        y: 761
-        width: 8
-        height: 37
+        x: 1106
+        y: 474
+        width: 6
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -400,10 +358,10 @@ TextureImporter:
       name: may 1_9
       rect:
         serializedVersion: 2
-        x: 337
-        y: 761
-        width: 11
-        height: 19
+        x: 995
+        y: 215
+        width: 105
+        height: 49
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -422,10 +380,10 @@ TextureImporter:
       name: may 1_10
       rect:
         serializedVersion: 2
-        x: 338
-        y: 762
-        width: 31
-        height: 41
+        x: 3957
+        y: 257
+        width: 36
+        height: 19
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -444,10 +402,10 @@ TextureImporter:
       name: may 1_11
       rect:
         serializedVersion: 2
-        x: 219
-        y: 736
-        width: 11
-        height: 13
+        x: 3959
+        y: 257
+        width: 10
+        height: 9
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -466,10 +424,10 @@ TextureImporter:
       name: may 1_12
       rect:
         serializedVersion: 2
-        x: 234
-        y: 724
-        width: 26
-        height: 25
+        x: 3988
+        y: 264
+        width: 10
+        height: 11
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -488,10 +446,10 @@ TextureImporter:
       name: may 1_13
       rect:
         serializedVersion: 2
-        x: 248
-        y: 745
-        width: 8
-        height: 8
+        x: 3992
+        y: 261
+        width: 10
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -510,10 +468,10 @@ TextureImporter:
       name: may 1_14
       rect:
         serializedVersion: 2
-        x: 254
-        y: 748
+        x: 3996
+        y: 264
         width: 8
-        height: 10
+        height: 9
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -532,10 +490,10 @@ TextureImporter:
       name: may 1_15
       rect:
         serializedVersion: 2
-        x: 255
-        y: 743
-        width: 6
-        height: 7
+        x: 3999
+        y: 262
+        width: 8
+        height: 11
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -554,10 +512,10 @@ TextureImporter:
       name: may 1_16
       rect:
         serializedVersion: 2
-        x: 258
-        y: 739
-        width: 9
-        height: 15
+        x: 4004
+        y: 262
+        width: 6
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -576,10 +534,10 @@ TextureImporter:
       name: may 1_17
       rect:
         serializedVersion: 2
-        x: 261
-        y: 729
+        x: 4006
+        y: 261
         width: 13
-        height: 16
+        height: 11
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -598,10 +556,10 @@ TextureImporter:
       name: may 1_18
       rect:
         serializedVersion: 2
-        x: 207
-        y: 700
-        width: 19
-        height: 11
+        x: 4016
+        y: 264
+        width: 16
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -620,10 +578,10 @@ TextureImporter:
       name: may 1_19
       rect:
         serializedVersion: 2
-        x: 252
-        y: 676
-        width: 20
-        height: 34
+        x: 1098
+        y: 214
+        width: 7
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -634,314 +592,6 @@ TextureImporter:
       bones: []
       spriteID: 18f95dd8296ae2bc0800000000000000
       internalID: -3805921486706466943
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_20
-      rect:
-        serializedVersion: 2
-        x: 269
-        y: 709
-        width: 7
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 047ac50eaa567ccd0800000000000000
-      internalID: -2537948080416970944
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_21
-      rect:
-        serializedVersion: 2
-        x: 175
-        y: 676
-        width: 7
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: be4e06eb4bc51b060800000000000000
-      internalID: 6967452029876757739
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_22
-      rect:
-        serializedVersion: 2
-        x: 166
-        y: 650
-        width: 11
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a5f29f0f937bd2640800000000000000
-      internalID: 5056899416090816346
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_23
-      rect:
-        serializedVersion: 2
-        x: 207
-        y: 648
-        width: 9
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 93090ec5a4504bd10800000000000000
-      internalID: 2140341539851767865
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_24
-      rect:
-        serializedVersion: 2
-        x: 4770
-        y: 207
-        width: 9
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 57d149a251de43ef0800000000000000
-      internalID: -129217814122455691
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_25
-      rect:
-        serializedVersion: 2
-        x: 4773
-        y: 194
-        width: 19
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 95d873b241d6264f0800000000000000
-      internalID: -836986647345656487
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_26
-      rect:
-        serializedVersion: 2
-        x: 4780
-        y: 190
-        width: 30
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b274d377ae530f080800000000000000
-      internalID: -9155758761305094357
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_27
-      rect:
-        serializedVersion: 2
-        x: 4803
-        y: 196
-        width: 12
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f8d9c6a679e326580800000000000000
-      internalID: -8835430698901004913
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_28
-      rect:
-        serializedVersion: 2
-        x: 4809
-        y: 188
-        width: 24
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1dcd9b9be9a3faa80800000000000000
-      internalID: -8453473522155922223
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_29
-      rect:
-        serializedVersion: 2
-        x: 4826
-        y: 196
-        width: 46
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: faf1851658e571260800000000000000
-      internalID: 7068222067138109359
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_30
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 88
-        width: 238
-        height: 107
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 30beb5e615e018490800000000000000
-      internalID: -7745894141193884925
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_31
-      rect:
-        serializedVersion: 2
-        x: 139
-        y: 97
-        width: 13
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 79e37a4d16d38f060800000000000000
-      internalID: 6987402312254176919
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_32
-      rect:
-        serializedVersion: 2
-        x: 147
-        y: 89
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 03167bba4e06a8170800000000000000
-      internalID: 8181458208321659184
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 1_33
-      rect:
-        serializedVersion: 2
-        x: 156
-        y: 89
-        width: 10
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cd40f11302417ace0800000000000000
-      internalID: -1394123431152253732
       vertices: []
       indices: 
       edges: []
@@ -973,21 +623,7 @@ TextureImporter:
       may 1_18: 3957718097337319619
       may 1_19: -3805921486706466943
       may 1_2: -5597496854730668325
-      may 1_20: -2537948080416970944
-      may 1_21: 6967452029876757739
-      may 1_22: 5056899416090816346
-      may 1_23: 2140341539851767865
-      may 1_24: -129217814122455691
-      may 1_25: -836986647345656487
-      may 1_26: -9155758761305094357
-      may 1_27: -8835430698901004913
-      may 1_28: -8453473522155922223
-      may 1_29: 7068222067138109359
       may 1_3: 1243103359875413986
-      may 1_30: -7745894141193884925
-      may 1_31: 6987402312254176919
-      may 1_32: 8181458208321659184
-      may 1_33: -1394123431152253732
       may 1_4: -5361789583533748272
       may 1_5: -7779359148917192940
       may 1_6: -3092801238688333325

@@ -67,7 +67,10 @@ namespace CharacterScript.Player
         public void UseSkill(int idSkill)
         {
             var skillToUse = GameData.Instance._DataMain._Skills.Find(s => s._Id == idSkill);
-            if (skillToUse._Id is 18 or 4 or 6)
+            if (skillToUse == null|| _characterPlayer._Animation._isSkill) return;
+            long currentTime = MSystem.currentTimeMillis();
+            if (skillToUse.lastTimeUseThisSkill > currentTime) return;
+            if (skillToUse._Id is 18 or 4 or 6 or 8)
             {
                 GameServer.gI().SendEff((short)idSkill);
                 return;
@@ -81,9 +84,8 @@ namespace CharacterScript.Player
                     t._target2 = null;
                 }
             } 
-            if (skillToUse == null || t._targetNow == null||_characterPlayer._Animation._isSkill) return;
-            long currentTime = MSystem.currentTimeMillis();
-            if (skillToUse.lastTimeUseThisSkill > currentTime) return;          
+            if ( t._targetNow == null) return;
+                      
             var main = GameData.Instance._DataMain;         
             int needMP = 0;
             if (skillToUse._manaUse > 0) needMP += skillToUse._manaUse;

@@ -83,18 +83,6 @@ TextureImporter:
   - first:
       213: -4046687575657680930
     second: khom chinh_26
-  - first:
-      213: -7712095837671849146
-    second: khom chinh_27
-  - first:
-      213: -8179217933989991424
-    second: khom chinh_28
-  - first:
-      213: 2086650394860813499
-    second: khom chinh_29
-  - first:
-      213: 730107862014360391
-    second: khom chinh_30
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -180,7 +168,7 @@ TextureImporter:
     textureFormat: 29
     textureCompression: 1
     compressionQuality: 100
-    crunchedCompression: 1
+    crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
     ignorePlatformSupport: 0
@@ -194,9 +182,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 66
-        width: 849
-        height: 1386
+        y: 185
+        width: 696
+        height: 1138
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -215,10 +203,10 @@ TextureImporter:
       name: khom chinh_1
       rect:
         serializedVersion: 2
-        x: 842
-        y: 84
-        width: 11
-        height: 11
+        x: 690
+        y: 199
+        width: 9
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -237,10 +225,10 @@ TextureImporter:
       name: khom chinh_2
       rect:
         serializedVersion: 2
-        x: 416
-        y: 40
-        width: 66
-        height: 25
+        x: 341
+        y: 163
+        width: 54
+        height: 22
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -259,10 +247,10 @@ TextureImporter:
       name: khom chinh_3
       rect:
         serializedVersion: 2
-        x: 425
-        y: 60
-        width: 14
-        height: 11
+        x: 348
+        y: 180
+        width: 12
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -281,8 +269,8 @@ TextureImporter:
       name: khom chinh_4
       rect:
         serializedVersion: 2
-        x: 334
-        y: 37
+        x: 272
+        y: 159
         width: 13
         height: 11
       alignment: 0
@@ -303,10 +291,10 @@ TextureImporter:
       name: khom chinh_5
       rect:
         serializedVersion: 2
-        x: 341
-        y: 23
-        width: 46
-        height: 22
+        x: 279
+        y: 150
+        width: 41
+        height: 19
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -325,10 +313,10 @@ TextureImporter:
       name: khom chinh_6
       rect:
         serializedVersion: 2
-        x: 368
-        y: 41
-        width: 9
-        height: 6
+        x: 306
+        y: 167
+        width: 10
+        height: 9
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -347,10 +335,10 @@ TextureImporter:
       name: khom chinh_7
       rect:
         serializedVersion: 2
-        x: 373
-        y: 44
-        width: 13
-        height: 10
+        x: 313
+        y: 144
+        width: 43
+        height: 27
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -369,10 +357,10 @@ TextureImporter:
       name: khom chinh_8
       rect:
         serializedVersion: 2
-        x: 382
-        y: 16
-        width: 52
-        height: 33
+        x: 535
+        y: 147
+        width: 55
+        height: 29
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -391,10 +379,10 @@ TextureImporter:
       name: khom chinh_9
       rect:
         serializedVersion: 2
-        x: 653
-        y: 20
-        width: 66
-        height: 35
+        x: 845
+        y: 139
+        width: 55
+        height: 29
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -413,10 +401,10 @@ TextureImporter:
       name: khom chinh_10
       rect:
         serializedVersion: 2
-        x: 1031
-        y: 10
-        width: 66
-        height: 35
+        x: 246
+        y: 151
+        width: 9
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -435,10 +423,10 @@ TextureImporter:
       name: khom chinh_11
       rect:
         serializedVersion: 2
-        x: 300
-        y: 25
+        x: 265
+        y: 147
         width: 11
-        height: 9
+        height: 11
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -457,10 +445,10 @@ TextureImporter:
       name: khom chinh_12
       rect:
         serializedVersion: 2
-        x: 332
-        y: 34
-        width: 6
-        height: 7
+        x: 274
+        y: 151
+        width: 7
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -479,10 +467,10 @@ TextureImporter:
       name: khom chinh_13
       rect:
         serializedVersion: 2
-        x: 432
-        y: 22
-        width: 13
-        height: 12
+        x: 354
+        y: 149
+        width: 11
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -501,10 +489,10 @@ TextureImporter:
       name: khom chinh_14
       rect:
         serializedVersion: 2
-        x: 489
-        y: 29
-        width: 10
-        height: 9
+        x: 401
+        y: 154
+        width: 8
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -523,10 +511,10 @@ TextureImporter:
       name: khom chinh_15
       rect:
         serializedVersion: 2
-        x: 718
-        y: 28
-        width: 10
-        height: 8
+        x: 589
+        y: 154
+        width: 8
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -545,10 +533,10 @@ TextureImporter:
       name: khom chinh_16
       rect:
         serializedVersion: 2
-        x: 728
-        y: 27
-        width: 10
-        height: 8
+        x: 597
+        y: 153
+        width: 8
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -567,9 +555,9 @@ TextureImporter:
       name: khom chinh_17
       rect:
         serializedVersion: 2
-        x: 1102
-        y: 28
-        width: 13
+        x: 903
+        y: 153
+        width: 12
         height: 9
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -589,10 +577,10 @@ TextureImporter:
       name: khom chinh_18
       rect:
         serializedVersion: 2
-        x: 324
-        y: 25
-        width: 18
-        height: 8
+        x: 360
+        y: 144
+        width: 8
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -611,10 +599,10 @@ TextureImporter:
       name: khom chinh_19
       rect:
         serializedVersion: 2
-        x: 330
-        y: 20
-        width: 6
-        height: 6
+        x: 817
+        y: 142
+        width: 13
+        height: 11
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -633,10 +621,10 @@ TextureImporter:
       name: khom chinh_20
       rect:
         serializedVersion: 2
-        x: 1000
-        y: 16
-        width: 13
-        height: 11
+        x: 826
+        y: 140
+        width: 7
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -655,9 +643,9 @@ TextureImporter:
       name: khom chinh_21
       rect:
         serializedVersion: 2
-        x: 1096
-        y: 19
-        width: 10
+        x: 899
+        y: 146
+        width: 8
         height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -677,10 +665,10 @@ TextureImporter:
       name: khom chinh_22
       rect:
         serializedVersion: 2
-        x: 1106
-        y: 8
-        width: 23
-        height: 18
+        x: 907
+        y: 136
+        width: 19
+        height: 16
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -699,10 +687,10 @@ TextureImporter:
       name: khom chinh_23
       rect:
         serializedVersion: 2
-        x: 439
-        y: 16
-        width: 9
-        height: 8
+        x: 329
+        y: 129
+        width: 13
+        height: 9
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -721,10 +709,10 @@ TextureImporter:
       name: khom chinh_24
       rect:
         serializedVersion: 2
-        x: 997
-        y: 14
-        width: 6
-        height: 7
+        x: 895
+        y: 135
+        width: 7
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -743,9 +731,9 @@ TextureImporter:
       name: khom chinh_25
       rect:
         serializedVersion: 2
-        x: 1007
-        y: 12
-        width: 9
+        x: 906
+        y: 136
+        width: 7
         height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -765,10 +753,10 @@ TextureImporter:
       name: khom chinh_26
       rect:
         serializedVersion: 2
-        x: 401
-        y: 0
-        width: 16
-        height: 9
+        x: 922
+        y: 134
+        width: 6
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -779,94 +767,6 @@ TextureImporter:
       bones: []
       spriteID: edfefe7171747d7c0800000000000000
       internalID: -4046687575657680930
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: khom chinh_27
-      rect:
-        serializedVersion: 2
-        x: 1092
-        y: 5
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6430dc132b129f490800000000000000
-      internalID: -7712095837671849146
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: khom chinh_28
-      rect:
-        serializedVersion: 2
-        x: 1106
-        y: 6
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 00ca508df949d7e80800000000000000
-      internalID: -8179217933989991424
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: khom chinh_29
-      rect:
-        serializedVersion: 2
-        x: 1115
-        y: 6
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bbc7b148a7545fc10800000000000000
-      internalID: 2086650394860813499
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: khom chinh_30
-      rect:
-        serializedVersion: 2
-        x: 1125
-        y: 4
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 74bf5137b3dd12a00800000000000000
-      internalID: 730107862014360391
       vertices: []
       indices: 
       edges: []
@@ -905,11 +805,7 @@ TextureImporter:
       khom chinh_24: 6094306606973213038
       khom chinh_25: 6710438481940034676
       khom chinh_26: -4046687575657680930
-      khom chinh_27: -7712095837671849146
-      khom chinh_28: -8179217933989991424
-      khom chinh_29: 2086650394860813499
       khom chinh_3: -4452155917029971770
-      khom chinh_30: 730107862014360391
       khom chinh_4: 447468269434563571
       khom chinh_5: 2547516469601971863
       khom chinh_6: 3049043931214200774

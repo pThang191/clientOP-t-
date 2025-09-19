@@ -5,6 +5,21 @@ TextureImporter:
   - first:
       213: -176910164792354547
     second: may 7_0
+  - first:
+      213: 5843912062087391606
+    second: may 7_1
+  - first:
+      213: -8489135266222914088
+    second: may 7_2
+  - first:
+      213: 587709936471184653
+    second: may 7_3
+  - first:
+      213: 8099936937001956902
+    second: may 7_4
+  - first:
+      213: 3497235297713271095
+    second: may 7_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -54,7 +69,7 @@ TextureImporter:
   spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
-  alphaUsage: 1
+  alphaUsage: 0
   alphaIsTransparency: 1
   spriteTessellationDetail: -1
   textureType: 8
@@ -72,7 +87,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 8192
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -85,12 +100,12 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 8192
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
     compressionQuality: 100
-    crunchedCompression: 1
+    crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
     ignorePlatformSupport: 0
@@ -103,10 +118,10 @@ TextureImporter:
       name: may 7_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 8000
-        height: 1988
+        x: 1499
+        y: 545
+        width: 5002
+        height: 853
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,6 +132,116 @@ TextureImporter:
       bones: []
       spriteID: d095566742d7b8df0800000000000000
       internalID: -176910164792354547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: may 7_1
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 1349
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679e65fde0fb91150800000000000000
+      internalID: 5843912062087391606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: may 7_2
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 1349
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5ca86e378803a80800000000000000
+      internalID: -8489135266222914088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: may 7_3
+      rect:
+        serializedVersion: 2
+        x: 2858
+        y: 1354
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05155ac217f72800800000000000000
+      internalID: 587709936471184653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: may 7_4
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 1351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62631199ab1c86070800000000000000
+      internalID: 8099936937001956902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: may 7_5
+      rect:
+        serializedVersion: 2
+        x: 5632
+        y: 1350
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731382069fca88030800000000000000
+      internalID: 3497235297713271095
       vertices: []
       indices: 
       edges: []
@@ -136,6 +261,11 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       may 7_0: -176910164792354547
+      may 7_1: 5843912062087391606
+      may 7_2: -8489135266222914088
+      may 7_3: 587709936471184653
+      may 7_4: 8099936937001956902
+      may 7_5: 3497235297713271095
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

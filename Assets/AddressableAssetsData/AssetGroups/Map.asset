@@ -27,6 +27,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 209ffa6bd29f65b4f9d3d5340d2a03c3
+    m_Address: Map21
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 24278730715ac0b43854a5138cc933ea
     m_Address: Map8
     m_ReadOnly: 0
@@ -53,6 +59,12 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 43dbb7788b187634b9437404c524f0c3
     m_Address: Map18
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a21a50104a6ada48906b2509c70c94e
+    m_Address: Map20
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload

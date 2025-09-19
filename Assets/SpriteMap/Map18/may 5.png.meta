@@ -17,21 +17,6 @@ TextureImporter:
   - first:
       213: -1312669244750411287
     second: may 5_4
-  - first:
-      213: 7437217081057810964
-    second: may 5_5
-  - first:
-      213: -7599278157654176510
-    second: may 5_6
-  - first:
-      213: -3813997480947913854
-    second: may 5_7
-  - first:
-      213: 2358758896433472754
-    second: may 5_8
-  - first:
-      213: 7542620143575757289
-    second: may 5_9
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -81,7 +66,7 @@ TextureImporter:
   spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
-  alphaUsage: 1
+  alphaUsage: 0
   alphaIsTransparency: 1
   spriteTessellationDetail: -1
   textureType: 8
@@ -99,7 +84,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 8192
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -112,12 +97,12 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 8192
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 29
     textureCompression: 1
     compressionQuality: 100
-    crunchedCompression: 1
+    crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
     ignorePlatformSupport: 0
@@ -130,10 +115,10 @@ TextureImporter:
       name: may 5_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 4947
-        height: 1345
+        x: 1103
+        y: 294
+        width: 3045
+        height: 731
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -152,10 +137,10 @@ TextureImporter:
       name: may 5_1
       rect:
         serializedVersion: 2
-        x: 177
-        y: 0
-        width: 47
-        height: 48
+        x: 1180
+        y: 294
+        width: 13
+        height: 21
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,10 +159,10 @@ TextureImporter:
       name: may 5_2
       rect:
         serializedVersion: 2
-        x: 4956
-        y: 40
-        width: 766
-        height: 304
+        x: 4162
+        y: 312
+        width: 429
+        height: 142
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -196,10 +181,10 @@ TextureImporter:
       name: may 5_3
       rect:
         serializedVersion: 2
-        x: 177
-        y: 13
-        width: 10
-        height: 10
+        x: 1175
+        y: 294
+        width: 7
+        height: 11
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -218,10 +203,10 @@ TextureImporter:
       name: may 5_4
       rect:
         serializedVersion: 2
-        x: 177
-        y: 17
-        width: 8
-        height: 6
+        x: 1178
+        y: 294
+        width: 6
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -232,116 +217,6 @@ TextureImporter:
       bones: []
       spriteID: 9e94217d64678cde0800000000000000
       internalID: -1312669244750411287
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 5_5
-      rect:
-        serializedVersion: 2
-        x: 217
-        y: 0
-        width: 18
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 41a1be9f78d463760800000000000000
-      internalID: 7437217081057810964
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 5_6
-      rect:
-        serializedVersion: 2
-        x: 222
-        y: 10
-        width: 8
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 20d43af37c0f98690800000000000000
-      internalID: -7599278157654176510
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 5_7
-      rect:
-        serializedVersion: 2
-        x: 226
-        y: 4
-        width: 12
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 28b6ddd9f75f11bc0800000000000000
-      internalID: -3813997480947913854
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 5_8
-      rect:
-        serializedVersion: 2
-        x: 3606
-        y: 15
-        width: 19
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2f4a5b418befbb020800000000000000
-      internalID: 2358758896433472754
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: may 5_9
-      rect:
-        serializedVersion: 2
-        x: 3826
-        y: 14
-        width: 73
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9e1f98dde05cca860800000000000000
-      internalID: 7542620143575757289
       vertices: []
       indices: 
       edges: []
@@ -365,11 +240,6 @@ TextureImporter:
       may 5_2: 4284045790335307338
       may 5_3: 5934813623358880011
       may 5_4: -1312669244750411287
-      may 5_5: 7437217081057810964
-      may 5_6: -7599278157654176510
-      may 5_7: -3813997480947913854
-      may 5_8: 2358758896433472754
-      may 5_9: 7542620143575757289
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

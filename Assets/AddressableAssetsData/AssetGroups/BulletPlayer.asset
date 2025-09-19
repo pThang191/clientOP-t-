@@ -18,7 +18,8 @@ MonoBehaviour:
   - m_GUID: 884174c04523ba9479639b1fd4386251
     m_Address: BulletSkill5
     m_ReadOnly: 0
-    m_SerializedLabels: []
+    m_SerializedLabels:
+    - Preload
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 985428f8545ef56418ae3bdf05b4ebd6
     m_Address: BulletSkill4
@@ -28,6 +29,12 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c74f73a8e84e4f44a8689c6224b9876c
     m_Address: BulletSkill3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f1b5bed1ad44e81448f0763f16a36a26
+    m_Address: BulletSkill7
     m_ReadOnly: 0
     m_SerializedLabels:
     - Preload
