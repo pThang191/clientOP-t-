@@ -292,7 +292,7 @@ public class InputController : Singleton<InputController>
         Vector2 clickPos = new Vector2(worldPosition.x, worldPosition.y);
 
         int layerMask = ~(1 << LayerMask.NameToLayer("MainCamera"));
-        RaycastHit2D hit = Physics2D.Raycast(clickPos, Vector2.down, Mathf.Infinity, layerMask);
+        RaycastHit2D hit = Physics2D.Raycast(clickPos, Vector2.down, 0.1f, layerMask);
 
         Debug.Log(hit.collider.name.ToLower());
 

@@ -70,26 +70,26 @@ namespace UIScripts.UIHUD
                 {
                     switch (TargetController.Instance._targetNow)
                     {
-                        case NpcCharacter /*or EnemyCharacter*/:
+                        case NpcCharacter or EnemyCharacter:
                             InputController.Instance.isAuto=true;
                             InputController.Instance.isAttack=true;
                             InputController.Instance.isDoubleEnter=true;
                             break;
                     }
-                    if (CharacterSkillSystem != null)
+                   /* if (CharacterSkillSystem != null)
                     {
                         CharacterSkillSystem.UseSkill(CharacterSkillSystem.idskill);
-                    }   
+                    }  */ 
                 });
                 _changeTarget.onClick.AddListener(() =>
                 {
                     TargetController.Instance.TarGetNow(TargetController.Instance.FindTargetInMap());
                 });
-                _Jump.onClick.AddListener(() =>
+               /* _Jump.onClick.AddListener(() =>
                 {
                     InputController.Instance.SetMove(5);
                     characterMovement.MoveInputKey();
-                });
+                });*/
                 InputController.Instance.Joystick = Joystick;
             }
             catch (Exception ex)

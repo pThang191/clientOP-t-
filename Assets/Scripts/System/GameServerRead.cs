@@ -393,6 +393,7 @@ public partial class GameServer
                         int level = message.readByte();//idplayer
                         long expcurrent = message.readLong();//expCurrent
                         long expToUP = message.readLong();//expToUp
+                        Debug.Log("60:" + expcurrent);
                         int Potential = message.readInt();
                         int TotalPotential = message.readInt();
                         _gameData._DataMain._expCurent = expcurrent;
