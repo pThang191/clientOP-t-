@@ -266,6 +266,48 @@ TextureImporter:
   - first:
       213: 6005284427984510143
     second: NV nam gop (1)_2_87
+  - first:
+      213: 8419142073946847236
+    second: NV nam gop (1)_2_88
+  - first:
+      213: -8029448385156734168
+    second: NV nam gop (1)_2_89
+  - first:
+      213: 5906459564739185440
+    second: NV nam gop (1)_2_90
+  - first:
+      213: -8598486463080930830
+    second: NV nam gop (1)_2_91
+  - first:
+      213: -517207050182918275
+    second: NV nam gop (1)_2_92
+  - first:
+      213: -6033948349469416454
+    second: NV nam gop (1)_2_93
+  - first:
+      213: -2907734463539274788
+    second: NV nam gop (1)_2_94
+  - first:
+      213: -4047035621765907962
+    second: NV nam gop (1)_2_95
+  - first:
+      213: 7061557788766250730
+    second: NV nam gop (1)_2_96
+  - first:
+      213: -3212419268819793831
+    second: NV nam gop (1)_2_97
+  - first:
+      213: 4102198818447606505
+    second: NV nam gop (1)_2_98
+  - first:
+      213: 8701313477649312649
+    second: NV nam gop (1)_2_99
+  - first:
+      213: -7507863032821165463
+    second: NV nam gop (1)_2_100
+  - first:
+      213: -754922144568154745
+    second: NV nam gop (1)_2_101
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -348,12 +390,12 @@ TextureImporter:
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: 29
+    textureFormat: -1
     textureCompression: 0
-    compressionQuality: 100
+    compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
-    overridden: 1
+    overridden: 0
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0

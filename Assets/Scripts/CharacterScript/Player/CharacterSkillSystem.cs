@@ -70,8 +70,9 @@ namespace CharacterScript.Player
             if (skillToUse == null|| _characterPlayer._Animation._isSkill) return;
             long currentTime = MSystem.currentTimeMillis();
             if (skillToUse.lastTimeUseThisSkill > currentTime) return;
-            if (skillToUse._Id is 18 or 4 or 6 or 8)
+            if (skillToUse._Id is 18 or 4 or 6 or 8 or 9 or 11 or 12)
             {
+                Debug.Log("Use Skill id: " + idSkill);
                 GameServer.gI().SendEff((short)idSkill);
                 return;
             }

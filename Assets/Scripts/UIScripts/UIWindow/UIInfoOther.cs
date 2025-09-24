@@ -1,4 +1,6 @@
 ﻿using Data;
+using DG.Tweening;
+using Sirenix.OdinInspector;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -8,7 +10,7 @@ using UIScripts.SystemUI;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
-using Sirenix.OdinInspector;
+using UnityEngine.UIElements;
 
 namespace UIScripts.UIWindow
 {
@@ -26,10 +28,10 @@ namespace UIScripts.UIWindow
         [LabelText("Danh sách các slot trang bị")]
         [ListDrawerSettings(ShowIndexLabels = true)]
         public List<ItemSlot> _listItemEquipment;
-
+        public Transform backGround;
         #endregion
 
-       
+
 
         #region Unity Lifecycle
 
@@ -65,7 +67,12 @@ namespace UIScripts.UIWindow
 
         #region UIBase Overrides
 
-        public override void Open() => base.Open();
+        public override void Open()
+        {
+                        base.Open();
+            backGround.localScale = Vector3.one * 0.1f;
+            backGround.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack);
+        }
         public override void OpenMe() => base.OpenMe();
 
         public override void Close()

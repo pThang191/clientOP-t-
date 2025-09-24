@@ -1,4 +1,6 @@
-﻿using System;
+﻿using DG.Tweening;
+using Sirenix.OdinInspector;
+using System;
 using System.Collections.Generic;
 using System.Text;
 using UIScripts.Items;
@@ -6,7 +8,7 @@ using UIScripts.SystemUI;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
-using Sirenix.OdinInspector;
+using static UnityEngine.GraphicsBuffer;
 
 namespace UIScripts.UIWindow
 {
@@ -32,7 +34,8 @@ namespace UIScripts.UIWindow
         public UIPotential UIPotential;
         [LabelText("UI Skill")]
         public UISkill UISkill;
-
+        public RectTransform backGround;
+       
         [Title("🖼️ Tab Panel Controls")]
         [LabelText("Danh sách panel theo từng tab")]
         [ListDrawerSettings(ShowIndexLabels = true)]
@@ -87,8 +90,12 @@ namespace UIScripts.UIWindow
         #region UIBase Overrides
 
         public override void Open() {
+
             base.Open();
             UIInventory.SetLayout();
+            backGround.localScale = Vector3.one * 0.1f;          
+            backGround.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack);
+          
         } 
         public override void OpenMe() => base.OpenMe();
         public override void CloseMe() => base.CloseMe();

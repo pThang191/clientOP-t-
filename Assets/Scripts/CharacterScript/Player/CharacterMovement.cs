@@ -87,7 +87,7 @@ namespace CharacterScript.Player
         /// <summary>
         /// Collider chính của nhân vật.
         /// </summary>
-        [SerializeField] private BoxCollider2D col;
+        [SerializeField] public BoxCollider2D col;
 
         /// <summary>
         /// Tham chiếu đến nhân vật điều khiển logic.
@@ -925,7 +925,7 @@ namespace CharacterScript.Player
         }
      
 
-        [ShowInInspector] private Collider2D currentGround;
+        [ShowInInspector] public Collider2D currentGround;
         [ShowInInspector] private Collider2D Ground;
         public bool IsGroundedRight()
         {

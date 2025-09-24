@@ -3,15 +3,17 @@ using CharacterScript.Enemy;
 using Cysharp.Threading.Tasks;
 using Data;
 using DG.Tweening;
-using System.Collections.Generic;
-using UIScripts.SystemUI;
-using UnityEngine;
-using UnityEngine.AddressableAssets;
-using UnityEngine.UIElements;
 using Spine;
 using Spine.Unity;
-using UnityEngine.SocialPlatforms;
+using System.Collections.Generic;
+using UIScripts.SystemUI;
 using Unity.VisualScripting;
+using Unity.VisualScripting.Antlr3.Runtime.Collections;
+using UnityEngine;
+using UnityEngine.AddressableAssets;
+using UnityEngine.SocialPlatforms;
+using UnityEngine.Timeline;
+using UnityEngine.UIElements;
 namespace CharacterScript.Player
 {
     public class CharacterActionSkill : MonoBehaviour
@@ -79,8 +81,17 @@ namespace CharacterScript.Player
                     case 5:
                         if (_character != null)
                         {
+                            TargetMob();
                             player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
-                            skeletonAnimationSkill3.gameObject.SetActive(true);
+                            if (player._Animation.transform.localScale.x > 0)
+                            {
+                                skeletonAnimationSkill3.transform.localScale = new Vector3(1.5f, 1.5f, 1.5f);
+                            }
+                            else
+                            {
+                                skeletonAnimationSkill3.transform.localScale = new Vector3(-1.5f, 1.5f, 1.5f);
+                            }
+                                skeletonAnimationSkill3.gameObject.SetActive(true);
                             var anim = skeletonAnimationSkill3.skeleton.Data.FindAnimation($"PlayerSkill3_VFX/1");
                             if (anim != null)
                             {
@@ -123,14 +134,14 @@ namespace CharacterScript.Player
                             }
                         }
                         break;
-                    case 2 or 7:
+                    case 2 or 10:
                         if (_character != null)
                         {
                             player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
                             
                         }
                             break;
-                    case 4 or 8:
+                    case 4:
                         player._Animation.SetPlaySkill(characterTarger._idSkill, 1);
                         break;
                     case 14:
@@ -177,7 +188,7 @@ namespace CharacterScript.Player
                             uiManager._UIPlayerHUD.SetCoolDownSkill(characterTarger._idSkill);
                         }
                         break;
-                    case 6:
+                    case 6 or 8 or 9 or 11 or 12:
                         {
                             if(_characterTarger._type is 1)
                             {
@@ -193,6 +204,18 @@ namespace CharacterScript.Player
                         break;
                 }
             }
+        }
+        public bool IsGroundedLeft()
+        {
+            Vector2 checkPos = (Vector2)player._Movment.col.bounds.center + Vector2.left * 2f;
+            Collider2D hit = Physics2D.OverlapPoint(checkPos, player._Movment.groundLayer);
+            return hit != null && (hit.CompareTag("GroundA") || hit.CompareTag("GroundC"));
+        }
+        public bool IsGroundedRight()
+        {
+            Vector2 checkPos = (Vector2)player._Movment.col.bounds.center + Vector2.right * 2f;
+            Collider2D hit = Physics2D.OverlapPoint(checkPos, player._Movment.groundLayer);
+            return hit != null && (hit.CompareTag("GroundA") || hit.CompareTag("GroundC"));
         }
 
         public void ActionSkill(int id)
@@ -210,26 +233,79 @@ namespace CharacterScript.Player
         {
             switch (id)
             {
-                case 13001 or 15001 or 16001 or 17001 or 1000 or 2001  or 3001 or 7001 or 8001:
+                case 13001 or 15001 or 16001 or 17001 or 1000 or 2001  or 3001 or 7001 or 8001 or 10001:
                     {
                         TargetMob();
                     }
                     
                     break;
-                case 8002:
+                case 11002:
                     {
-                        player._Animation.SetPlaySkill(_characterTarger._idSkill, 2);
-                    }
-                    break;
-                case 8003:
-                    {
-                        player._Animation.SetPlaySkill(_characterTarger._idSkill, 3);
                         if (player._isMain)
                         {
-                            uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);                          
+                            GameServer.gI().SendEff((short)_characterTarger._idSkill, 1);
+                            uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
                         }
-                    } 
+                    }
                     break;
+                case 10002:
+                    {
+                        GameObject game = await AddressablesManager.Instance.LoadAssetAsync<GameObject>($"BulletSkill10");
+                        var bullet = Instantiate(game, _character.transform.position,Quaternion.identity);
+                        Destroy(bullet, 1.4f);
+                        if (player._isMain)
+                        {
+                            GameServer.gI().AttackEnemy((short)_characterTarger._idSkill, _bytes);
+                            uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+
+                        }
+                    }
+                    break;
+                case 9002:
+                    {
+                        if (player._isMain)
+                        {
+                            GameServer.gI().SendEff((short)_characterTarger._idSkill, 1);
+                            uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                        }
+                    }
+                    break;
+                case 8002:
+                    {
+                       
+                       Vector2 start = player.transform.position;
+                        Vector2 end=new Vector2();
+                        bool canmove = false;
+                        if (player._ActionSkill.transform.localScale.x > 0)
+                        {
+                            end = new Vector2(start.x + 2f, start.y);
+                            canmove=IsGroundedRight();
+                        }
+                        else
+                        {
+                            end = new Vector2(start.x - 2f, start.y);
+                            canmove=IsGroundedLeft();
+                        }
+                        if (canmove)
+                        {
+                            moveTween = player.transform.DOMove(end, 0.2f).SetEase(Ease.OutQuad).OnComplete(() =>
+                            {
+                                player._Animation.SetPlaySkill(_characterTarger._idSkill, 3);
+                            });
+                        }
+                        else
+                        {
+                            player._Animation.SetPlaySkill(_characterTarger._idSkill, 3);
+                        }
+                       
+                       
+                        if (player._isMain)
+                        {
+                            uiManager._UIPlayerHUD.SetCoolDownSkill(_characterTarger._idSkill);
+                        }
+                    }
+                    break;
+             
                 case 4001:
                     {
                         if(_characterTarger._type is 1)
@@ -274,7 +350,7 @@ namespace CharacterScript.Player
                     break;
                 case 5002:
                     {
-
+                        TargetMob();
                         player._Animation.SetPlaySkill(_characterTarger._idSkill, 2);
                         var anim = skeletonAnimationSkill3.skeleton.Data.FindAnimation($"PlayerSkill3_VFX/2");
                         if (anim != null)
@@ -363,12 +439,18 @@ namespace CharacterScript.Player
                         }
                     }
                     break;
-                case 13002 or 15003 or 16002 or 17004 or 18001 or 1001 or 2003 or 4002 or  3003 or 6001 or 7003 or 8004 :
+                case 13002 or 15003 or 16002 or 17004 or 18001 or 1001 or 2003 or 4002 or  3003 or 6001 or 7003 or 8004 or 9003 or 10003 or 11003 :
                     {
                         player._Animation._isSkill = false;
                         skeletonAnimationSkill3.gameObject.SetActive(false);
                     }
                    
+                    break;
+                case 12001:
+                    {
+                         await UIDelaySystem.Delay(1f,this);
+                        player._Animation._isSkill = false;
+                    }
                     break;
                 case 5004:
                     {
@@ -417,6 +499,8 @@ namespace CharacterScript.Player
         {
 
         }
+
+       
     }
     public class CharacterTarger
     {

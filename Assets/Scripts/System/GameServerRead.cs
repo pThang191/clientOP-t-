@@ -193,6 +193,10 @@ public partial class GameServer
                     {
                         long exp = message.readLong();//exp                      
                         _gameData._DataMain._expCurent += exp;
+                        if (_gameData._DataMain._expCurent > _gameData._DataMain._expToUp)
+                        {
+                            _gameData._DataMain._expCurent -= _gameData._DataMain._expToUp;
+                        }
                         if (!GameController.HasInstance) return;
                         _gameEvent.Trigger(ListEvent.UpdatePlayer.ToString());
                         _gameEvent.Trigger(ListEvent.UpdateInfoPlayer.ToString());
@@ -1105,6 +1109,7 @@ public partial class GameServer
         sbyte type = (sbyte)message.readByte();
         int charidDung = message.readInt();//id sử dụng
         short b8 = (sbyte)message.readShort();
+        byte action = message.readByte();
         MainLog.Log($"Nhan Eff {b8}", $"   {type}   {charidDung}", ReadColor.Yellow);
         CharacterTarger characterTarger = new CharacterTarger()
         {
@@ -1117,7 +1122,6 @@ public partial class GameServer
             countp = b8
         };
         _gameEvent.Trigger<CharacterTarger>(PlayerEvent.ActionAttack.ToString(), characterTarger);
-
     }
     public void GetEffect(Message message)
     {
@@ -2220,10 +2224,14 @@ public partial class GameServer
         try
         {
             string ui = message.readUTF();
-            MainLog.Log("Key 31 trả thông báo:", ui, ReadColor.Green);
+            MainLog.Log("Key 30 trả thông báo:", ui, ReadColor.Green);
             if (GameController.HasInstance)
             {
                 _Uimanager._UIPlayerHUD.listTextWorld.Add(ui);
+            }
+            else
+            {
+                LoginSceneManager.Instance.ActiveThongBao(ui);
             }
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
@@ -2239,6 +2247,11 @@ public partial class GameServer
             {
                 _gameEvent.Trigger(ListEvent.Noti.ToString(), ui);
             }
+            else
+            {
+                LoginSceneManager.Instance.ActiveThongBao(ui);
+            }
+
         }
         catch (Exception ex) { MainLog.LogError($"Xuất Hiện lỗi {message.Command} ", ex.ToString(), ReadColor.Yellow); }
     }

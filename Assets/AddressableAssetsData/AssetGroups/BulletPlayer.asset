@@ -15,6 +15,12 @@ MonoBehaviour:
   m_GroupName: BulletPlayer
   m_GUID: 29e97ffffc5e72f4582dab2f8bcd1393
   m_SerializeEntries:
+  - m_GUID: 7a4d8e3a7cab6c341993904ce5a245e9
+    m_Address: BulletSkill10
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 884174c04523ba9479639b1fd4386251
     m_Address: BulletSkill5
     m_ReadOnly: 0

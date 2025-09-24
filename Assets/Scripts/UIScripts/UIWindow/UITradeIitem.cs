@@ -1,4 +1,5 @@
 ﻿using Data;
+using DG.Tweening;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Text;
@@ -10,6 +11,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+
 namespace UIScripts.UIWindow
 {
     public class UITradeIitem : UIBase
@@ -41,6 +43,7 @@ namespace UIScripts.UIWindow
         public GameObject _panelme;
         public GameObject _panelother;
         public bool _isLock;
+        public RectTransform backGround;
         public override void Init()
         {
             base.Init();
@@ -246,7 +249,8 @@ namespace UIScripts.UIWindow
         {
             base.Open();
             _isLock=false;
-           // UIManager.Instance.SettranformUIInventory(_contentInventory);
+            backGround.localScale = Vector3.one * 0.1f;
+            backGround.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack);
 
         }
 
@@ -284,7 +288,9 @@ namespace UIScripts.UIWindow
             _listItemSlot.Clear();
             _listItemSlotOther.Clear();
             _listItemSlotSend.Clear();
-           
+           _textGold.text=string.Empty;
+            _goldMetrade = 0;
+            _goldOthertrade = 0;
         }
        
        

@@ -1,4 +1,5 @@
-﻿using Sirenix.OdinInspector;
+﻿using DG.Tweening;
+using Sirenix.OdinInspector;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -8,6 +9,7 @@ using UIScripts.SystemUI;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+
 
 namespace UIScripts.UIWindow
 {
@@ -38,7 +40,7 @@ namespace UIScripts.UIWindow
         [FoldoutGroup("Runtime Data"), ShowInInspector]
         [TableList(IsReadOnly = true)]
         public List<ZoneArea> ListzoneAreas = new();
-
+        public RectTransform backGround;
         #endregion
 
         #region Unity Lifecycle
@@ -76,7 +78,12 @@ namespace UIScripts.UIWindow
 
         #region UIBase Overrides
 
-        public override void Open() => base.Open();
+        public override void Open()
+        {
+            base.Open();
+            backGround.localScale = Vector3.one * 0.1f;
+            backGround.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack);
+        }
         public override void OpenMe() => base.OpenMe();
         public override void CloseMe() => base.CloseMe();
         public override void SetUITarget() => base.SetUITarget();

@@ -1,0 +1,40 @@
+No nho.png
+size:1196,156
+filter:Linear,Linear
+pma:true
+No nho
+bounds:902,8,19,32
+offsets:9,10,37,51
+rotate:90
+No nho10
+bounds:762,7,130,142
+offsets:9,9,148,160
+No nho2
+bounds:1060,5,51,110
+offsets:9,9,69,128
+rotate:90
+No nho3
+bounds:1060,66,83,129
+offsets:9,9,101,147
+rotate:90
+No nho4
+bounds:902,37,112,148
+offsets:9,9,130,166
+rotate:90
+No nho5
+bounds:599,26,123,153
+offsets:9,9,141,170
+rotate:90
+No nho6
+bounds:437,25,124,152
+offsets:9,9,142,170
+rotate:90
+No nho7
+bounds:5,5,136,144
+offsets:9,9,154,161
+No nho8
+bounds:151,5,133,144
+offsets:9,9,151,161
+No nho9
+bounds:294,5,133,144
+offsets:9,9,151,162
