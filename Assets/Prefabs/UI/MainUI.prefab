@@ -19600,7 +19600,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1388923971996027819
 RectTransform:
   m_ObjectHideFlags: 0
@@ -34360,7 +34360,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 211.995, y: -122.285}
-  m_SizeDelta: {x: 423.99, y: 94.57}
+  m_SizeDelta: {x: 423.99, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1551332443175800396
 CanvasRenderer:
@@ -42150,7 +42150,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &902562871529819932
 RectTransform:
   m_ObjectHideFlags: 0
@@ -42170,7 +42170,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 1315.7922, y: -132.89212}
-  m_SizeDelta: {x: 423.99, y: 169.57}
+  m_SizeDelta: {x: 423.99, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7739881285466093315
 CanvasRenderer:
@@ -46441,7 +46441,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2720535173406242035, guid: 77de925bb21e4584d9cde66b24c5ddea, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 18ba8e47391cb384c87214c602e671e6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -58646,7 +58646,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2681360787594455190
 RectTransform:
   m_ObjectHideFlags: 0
@@ -65846,7 +65846,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 211.995, y: -47.285}
-  m_SizeDelta: {x: 423.99, y: 94.57}
+  m_SizeDelta: {x: 423.99, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &958051595620516137
 CanvasRenderer:
@@ -78666,10 +78666,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 6114926690106895139}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 47.5, y: -37.5}
-  m_SizeDelta: {x: 75, y: 75}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 75, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8319575230939395588
 CanvasRenderer:
@@ -94264,7 +94264,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &8774532796775186711
 RectTransform:
   m_ObjectHideFlags: 0
@@ -107639,7 +107639,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 216.995, y: -47.285}
-  m_SizeDelta: {x: 413.99, y: 74.57}
+  m_SizeDelta: {x: 413.99, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6683796154951321179
 CanvasRenderer:
@@ -139459,10 +139459,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 6114926690106895139}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 200.19269, y: -37.5}
-  m_SizeDelta: {x: 190.3856, y: 75}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 190.3856, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5580160354772647177
 CanvasRenderer:
@@ -161765,7 +161765,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &2011058546085237651
 RectTransform:
   m_ObjectHideFlags: 0
@@ -171174,7 +171174,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 211.995, y: -47.285}
-  m_SizeDelta: {x: 423.99, y: 94.57}
+  m_SizeDelta: {x: 423.99, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &606267023810824234
 CanvasRenderer:
@@ -178848,9 +178848,9 @@ RectTransform:
   - {fileID: 7305155902584284455}
   m_Father: {fileID: 902562871529819932}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 283.675, y: -37.5}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 567.35, y: 75}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6590373025246250690
