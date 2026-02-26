@@ -88,13 +88,14 @@ public partial class GameServer
     }
     /// <summary>Dùng hiệu ứng lên chính bản thân</summary>
     /// <param name="idSkill">ID kỹ năng</param>
-    public void SendEff(short idSkill)//dùng lên chính bản thân mình
+    public void SendEff(short idSkill, byte action=0)//dùng lên chính bản thân mình
     {
         Message message = null;
         try
         {
             message = new Message(57);
             message.writeShort(idSkill);
+            message.writeByte(action);
             session.SendMessage(message);
         }
         catch (Exception ex)

@@ -22,7 +22,7 @@ namespace UIScripts.Items
         public TextMeshProUGUI _count;
         public Image fillAmountl;
         CharacterSkillSystem characterSkillSystem ;
-        public List<int> idskillList = new List<int> { 4, 6, 18 };
+        public List<int> idskillList = new List<int> { 4, 6, 18 ,8};
         private Tweener cooldownTweener;
 
         public void Init()
@@ -60,16 +60,17 @@ namespace UIScripts.Items
                     {
                         characterSkillSystem = GameController.Instance._mainCharacter.GetComponentInChildren<CharacterSkillSystem>();
                     }
+                  
                     if (idSkill > 0)
                     {
                         if (characterSkillSystem is not null)
                         {
                             bool hasSkill6 = idskillList.Contains(idSkill);
-                            if (hasSkill6)
+                            if (idSkill is 8 or 6 or 4 or 18 or 9 or 11 or 12)
                             {
                                 characterSkillSystem.UseSkill(idSkill);
-                               
-                                
+                                Debug.Log("Use Skill " + idSkill);
+
                             }
                             else
                             {

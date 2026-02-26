@@ -4,6 +4,8 @@ using System.Collections.Generic;
 using UnityEngine;
 using System.IO;
 using static UnityEngine.GraphicsBuffer;
+using UIScripts.SystemUI;
+using UIScripts.UIOverlay;
 
 /// <summary>
 /// Camera tự động theo dõi đối tượng (nhân vật chính), giới hạn trong vùng cho phép và di chuyển mượt.
@@ -111,7 +113,14 @@ public class CameraFollow : Singleton<CameraFollow>
         }
 
         if (cameraBounds == null) return;
-
+       /* if (UIManager.Instance.Get<UILoading>(WindowType.UI_Loading) != null)
+        {
+            if (UIManager.Instance.Get<UILoading>(WindowType.UI_Loading).isOpen)
+            {
+                return;
+            }
+           
+        }*/
         Bounds bounds = cameraBounds.bounds;
 
         float minX = bounds.min.x + camWidth;

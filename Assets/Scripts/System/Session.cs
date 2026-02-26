@@ -63,8 +63,8 @@ public class Session : ISession {
     private void DoConnect(string host, int port) {
         try {
             client = new TcpClient();
-            client.Connect("192.168.1.9", 14446);
-            //client.Connect("47.236.96.124", 14445);
+            //client.Connect("202.92.6.200", 14446);
+            client.Connect("192.168.1.7", 14446);
             //client.Connect("172.23.143.234", 14445);
 
 

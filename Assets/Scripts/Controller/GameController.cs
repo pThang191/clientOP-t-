@@ -15,7 +15,7 @@ using CharacterScript.NPC;
 using Data;
 using CharacterScript.Base;
 using UIScripts.UIOverlay;
-
+using UnityEditor;
 
 public partial class GameController : MonoBehaviour
 {
@@ -345,9 +345,17 @@ public partial class GameController : MonoBehaviour
             }
 
             // Lấy ID bản đồ hiện tại
-            _idMap = GameData.Instance._titleMapData._mapID;           
+            _idMap = GameData.Instance._titleMapData._mapID;
             handleMapCurrent = Addressables.LoadAssetAsync<GameObject>($"Map{_idMap}");
-            var sprite = await handleMapCurrent.Value;    
+            var sprite = await handleMapCurrent.Value;
+            if (sprite is null)
+            {
+
+                MainLog.LogError($"Tạo Map không thành công Map:{_idMap}", $"Không tìm thấy Map với ID: {_idMap} trong Addressables.", ReadColor.PastelGreen);
+                GameServer.gI().ChatZone("m 1");
+
+                return;
+            }
             GameObject map = Instantiate(sprite, _MainDataGame.transform);
             _mapCurrent = map;
 
@@ -355,17 +363,25 @@ public partial class GameController : MonoBehaviour
             {
                 LoadMainPlayer();
                 _boxMap2.LoadData();
+              
             }
-            await UIDelaySystem.WaitUntil(()=>_mainCharacter!=null && _mainCharacter.gameObject.activeInHierarchy,this);
-            await UIDelaySystem.WaitUntil(() => _cameraFollow.transform.position == _cameraFollow.transformTarget, this);
-            await UIDelaySystem.Delay(1, this);
            
+            await UIDelaySystem.WaitUntil(()=>_mainCharacter!=null && _mainCharacter.gameObject.activeInHierarchy,this);
+            _cameraFollow.transform.position =_mainCharacter.transform.position;
+
+            await UIDelaySystem.Delay(1f, this);
             _uiManager.Get<UILoading>(WindowType.UI_Loading).CloseMe();
         }
         catch (Exception ex)
         {
             string errorDetail = $"Exception: {ex.GetType().Name}\nMessage: {ex.Message}\nStackTrace:\n{ex.StackTrace}";
             MainLog.LogError($"Tạo Map không thành công Map:{_idMap}", errorDetail, ReadColor.PastelGreen);
+#if UNITY_EDITOR
+            EditorUtility.DisplayDialog("LoadMap thất bại", $"Có lỗi trong quá trình tạo Map:{_idMap} \nBạn sẽ được đưa về map 1", "OK");
+             GameServer.gI().ChatZone("m 1");
+             return;
+#endif
+            GameServer.gI().ChatZone("m 1");
         }
     }
 

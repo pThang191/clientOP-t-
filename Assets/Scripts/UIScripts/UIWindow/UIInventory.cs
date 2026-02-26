@@ -132,7 +132,7 @@ namespace UIScripts.UIWindow
                     newItem.gameObject.SetActive(true);
                     _itemSlotList.Add(newItem);
                 }
-                uiManager.SetNavigation(_itemSlotList);
+               // uiManager.SetNavigation(_itemSlotList);
             }
 
            
@@ -147,7 +147,7 @@ namespace UIScripts.UIWindow
                     newItem.gameObject.SetActive(true);
                     _itemSlotList.Add(newItem);                  
                 }
-                uiManager.SetNavigation(_itemSlotList);
+               // uiManager.SetNavigation(_itemSlotList);
             }
         }
         /// <summary>Cập nhật hiển thị số dư tiền tệ trên UI khi có thay đổi.</summary>

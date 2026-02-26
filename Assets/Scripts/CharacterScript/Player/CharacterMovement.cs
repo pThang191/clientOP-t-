@@ -87,7 +87,7 @@ namespace CharacterScript.Player
         /// <summary>
         /// Collider chính của nhân vật.
         /// </summary>
-        [SerializeField] private BoxCollider2D col;
+        [SerializeField] public BoxCollider2D col;
 
         /// <summary>
         /// Tham chiếu đến nhân vật điều khiển logic.
@@ -225,7 +225,7 @@ namespace CharacterScript.Player
                     rb.bodyType = RigidbodyType2D.Static;
                     return;
                 }             
-                HandleJumpInput();                       
+                //HandleJumpInput();                       
                 if (Ground is null && !isJumping)
                 {
                     isFall = true;
@@ -410,31 +410,18 @@ namespace CharacterScript.Player
             // ===== Xử lý khi va vào GroundA =====
             if (collision.gameObject.CompareTag("GroundA"))
             {
-                // Nếu chưa từng nhảy thì bỏ qua
-                if (jumpPosition == Vector3.positiveInfinity) return;
+                isJumping = false;
+                isDoubleJumping = false;
+                isFall = false;
 
-                // Kiểm tra đang đứng trên GroundB hoặc GroundC thì mới xử lý
-                if (currentGround != null &&
-                    (currentGround.CompareTag("GroundB") /*|| currentGround.CompareTag("GroundC")*/))
-                {
-                    Debug.Log("vaoaa");
+                // Tắt trọng lực và dừng chuyển động
+                rb.gravityScale = 0;
+                rb.linearVelocity = new Vector2(0, 0f);
 
-                    // Reset trạng thái nhảy & rơi
-                    isJumping = false;
-                    isDoubleJumping = false;
-                    isFall = false;
-
-                    // Tắt trọng lực và dừng chuyển động
-                    rb.gravityScale = 0;
-                    rb.linearVelocity = new Vector2(0, 0f);
-
-                    // Điều chỉnh nhẹ vị trí nhân vật xuống dưới để tránh trôi nổi
-                    Vector3 vector3 = transform.position;
-                    vector3.y -= 0.2f;
-                    transform.position = vector3;
-                }
-
-                // Reset số lần nhảy
+                // Điều chỉnh nhẹ vị trí nhân vật xuống dưới để tránh trôi nổi
+                Vector3 vector3 = transform.position;
+                vector3.y -= 0.2f;
+                transform.position = vector3;
                 jumpCount = 0;
             }
             
@@ -938,7 +925,7 @@ namespace CharacterScript.Player
         }
      
 
-        [ShowInInspector] private Collider2D currentGround;
+        [ShowInInspector] public Collider2D currentGround;
         [ShowInInspector] private Collider2D Ground;
         public bool IsGroundedRight()
         {

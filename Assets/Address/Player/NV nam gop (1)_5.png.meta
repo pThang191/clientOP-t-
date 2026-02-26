@@ -47,27 +47,6 @@ TextureImporter:
   - first:
       213: -2863953521293382965
     second: NV nam gop (1)_5_14
-  - first:
-      213: -476579569866694226
-    second: NV nam gop (1)_5_15
-  - first:
-      213: -5304545262208876205
-    second: NV nam gop (1)_5_16
-  - first:
-      213: 5523650256010514347
-    second: NV nam gop (1)_5_17
-  - first:
-      213: -3330173722665398254
-    second: NV nam gop (1)_5_18
-  - first:
-      213: -2592437632966088712
-    second: NV nam gop (1)_5_19
-  - first:
-      213: 4076968918538110866
-    second: NV nam gop (1)_5_20
-  - first:
-      213: -4693611935168990173
-    second: NV nam gop (1)_5_21
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -150,12 +129,12 @@ TextureImporter:
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: 29
+    textureFormat: -1
     textureCompression: 0
-    compressionQuality: 100
+    compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
-    overridden: 1
+    overridden: 0
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0

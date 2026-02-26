@@ -734,7 +734,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: ad382ecb9682ec24db1b9bfb0ec1846a, type: 2}
+  - {fileID: 2100000, guid: 7835b99c3bd065b4baee2ba912bea448, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -768,7 +768,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skeletonDataAsset: {fileID: 11400000, guid: 8c34c97fda8ac674399153e0be98f84a, type: 2}
+  skeletonDataAsset: {fileID: 11400000, guid: 07d5254408a4622469a4d6b38841b686, type: 2}
   initialSkinName: UpBody/Base
   fixPrefabOverrideViaMeshFilter: 2
   initialFlipX: 0
@@ -796,7 +796,7 @@ MonoBehaviour:
   physicsMovementRelativeTo: {fileID: 0}
   updateTiming: 1
   unscaledTime: 0
-  _animationName: Base/Base1/PlayerJump
+  _animationName: Base/Base0/PlayerFall
   loop: 1
   timeScale: 1
 --- !u!33 &1714054303189559389
@@ -2003,7 +2003,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.034948125, y: 0.018050447}
+  m_Offset: {x: -0.00006695092, y: 0.018050447}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -2013,7 +2013,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.75139153, y: 0.1021609}
+  m_Size: {x: 0.5995512, y: 0.1021609}
   m_EdgeRadius: 0
 --- !u!114 &4508393153088270710
 MonoBehaviour:

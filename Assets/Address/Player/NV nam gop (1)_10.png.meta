@@ -1,0 +1,531 @@
+fileFormatVersion: 2
+guid: 3beb19b5f69229340b2f27c333c902b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3729047112512195683
+    second: NV nam gop (1)_10_0
+  - first:
+      213: 8044733152803503365
+    second: NV nam gop (1)_10_1
+  - first:
+      213: -330078028842598926
+    second: NV nam gop (1)_10_2
+  - first:
+      213: 6413175356846921689
+    second: NV nam gop (1)_10_3
+  - first:
+      213: -1628189069788367106
+    second: NV nam gop (1)_10_4
+  - first:
+      213: -8277574087837401284
+    second: NV nam gop (1)_10_5
+  - first:
+      213: 2959351029161650260
+    second: NV nam gop (1)_10_6
+  - first:
+      213: -2816922639959956342
+    second: NV nam gop (1)_10_7
+  - first:
+      213: -2195578741326596528
+    second: NV nam gop (1)_10_8
+  - first:
+      213: -2097965812890780152
+    second: NV nam gop (1)_10_9
+  - first:
+      213: -6144154696312946944
+    second: NV nam gop (1)_10_10
+  - first:
+      213: 323112418668481556
+    second: NV nam gop (1)_10_11
+  - first:
+      213: -7163907638861859234
+    second: NV nam gop (1)_10_12
+  - first:
+      213: -7868223461542768172
+    second: NV nam gop (1)_10_13
+  - first:
+      213: -2608969574806812687
+    second: NV nam gop (1)_10_14
+  - first:
+      213: 5010095090780901389
+    second: NV nam gop (1)_10_15
+  - first:
+      213: 5703007833244734103
+    second: NV nam gop (1)_10_16
+  - first:
+      213: 7431823767248413498
+    second: NV nam gop (1)_10_17
+  - first:
+      213: 6499746590866877042
+    second: NV nam gop (1)_10_18
+  - first:
+      213: -84834695460547077
+    second: NV nam gop (1)_10_19
+  - first:
+      213: 8977282366252621963
+    second: NV nam gop (1)_10_20
+  - first:
+      213: 2530977613119608134
+    second: NV nam gop (1)_10_21
+  - first:
+      213: 7756721988789297581
+    second: NV nam gop (1)_10_22
+  - first:
+      213: -211958907114732209
+    second: NV nam gop (1)_10_23
+  - first:
+      213: 1545267840814715544
+    second: NV nam gop (1)_10_24
+  - first:
+      213: 8079856621822183523
+    second: NV nam gop (1)_10_25
+  - first:
+      213: 5406308933757936110
+    second: NV nam gop (1)_10_26
+  - first:
+      213: -1980186418066387516
+    second: NV nam gop (1)_10_27
+  - first:
+      213: 4180728116467196007
+    second: NV nam gop (1)_10_28
+  - first:
+      213: -1915171431967971264
+    second: NV nam gop (1)_10_29
+  - first:
+      213: -2898560377606902558
+    second: NV nam gop (1)_10_30
+  - first:
+      213: -1885446467624731895
+    second: NV nam gop (1)_10_31
+  - first:
+      213: 3266967471772184776
+    second: NV nam gop (1)_10_32
+  - first:
+      213: -1762460879588185191
+    second: NV nam gop (1)_10_33
+  - first:
+      213: 4049183936389916831
+    second: NV nam gop (1)_10_34
+  - first:
+      213: 8859255479468580491
+    second: NV nam gop (1)_10_35
+  - first:
+      213: 6190756423383321836
+    second: NV nam gop (1)_10_36
+  - first:
+      213: 3005421211926869325
+    second: NV nam gop (1)_10_37
+  - first:
+      213: -531633131825786305
+    second: NV nam gop (1)_10_38
+  - first:
+      213: -5646985899840319848
+    second: NV nam gop (1)_10_39
+  - first:
+      213: -5010707541211101856
+    second: NV nam gop (1)_10_40
+  - first:
+      213: -3860623654673785050
+    second: NV nam gop (1)_10_41
+  - first:
+      213: 2730648524002700162
+    second: NV nam gop (1)_10_42
+  - first:
+      213: 8536871223795213984
+    second: NV nam gop (1)_10_43
+  - first:
+      213: 565478400825924095
+    second: NV nam gop (1)_10_44
+  - first:
+      213: 5116412099228894120
+    second: NV nam gop (1)_10_45
+  - first:
+      213: -8539221183570367027
+    second: NV nam gop (1)_10_46
+  - first:
+      213: 2477089523601675651
+    second: NV nam gop (1)_10_47
+  - first:
+      213: 9099794641176125617
+    second: NV nam gop (1)_10_48
+  - first:
+      213: 7917060365438058228
+    second: NV nam gop (1)_10_49
+  - first:
+      213: -5171889061236738861
+    second: NV nam gop (1)_10_50
+  - first:
+      213: -328561359758392958
+    second: NV nam gop (1)_10_51
+  - first:
+      213: 795905599940144643
+    second: NV nam gop (1)_10_52
+  - first:
+      213: -5487226663350494720
+    second: NV nam gop (1)_10_53
+  - first:
+      213: 326660887404080317
+    second: NV nam gop (1)_10_54
+  - first:
+      213: -4016806442120577968
+    second: NV nam gop (1)_10_55
+  - first:
+      213: 8237824021400785838
+    second: NV nam gop (1)_10_56
+  - first:
+      213: -7330038275667276147
+    second: NV nam gop (1)_10_57
+  - first:
+      213: -4613074708301388091
+    second: NV nam gop (1)_10_58
+  - first:
+      213: 7498320610478603197
+    second: NV nam gop (1)_10_59
+  - first:
+      213: 2112756361813111609
+    second: NV nam gop (1)_10_60
+  - first:
+      213: -6763239610606446201
+    second: NV nam gop (1)_10_61
+  - first:
+      213: -6394683504659532738
+    second: NV nam gop (1)_10_62
+  - first:
+      213: 3633321023142197296
+    second: NV nam gop (1)_10_63
+  - first:
+      213: -4217753099372526207
+    second: NV nam gop (1)_10_64
+  - first:
+      213: -885980927847906303
+    second: NV nam gop (1)_10_65
+  - first:
+      213: -7683612412329604968
+    second: NV nam gop (1)_10_66
+  - first:
+      213: 4152508767923827425
+    second: NV nam gop (1)_10_67
+  - first:
+      213: 6356623022391937960
+    second: NV nam gop (1)_10_68
+  - first:
+      213: -140458163664468532
+    second: NV nam gop (1)_10_69
+  - first:
+      213: 1601141278781304807
+    second: NV nam gop (1)_10_70
+  - first:
+      213: -5281106357984119055
+    second: NV nam gop (1)_10_71
+  - first:
+      213: 4533886492400246113
+    second: NV nam gop (1)_10_72
+  - first:
+      213: -9093987775395597619
+    second: NV nam gop (1)_10_73
+  - first:
+      213: -5498793233910641283
+    second: NV nam gop (1)_10_74
+  - first:
+      213: -8061926888296356615
+    second: NV nam gop (1)_10_75
+  - first:
+      213: -8312868916199204744
+    second: NV nam gop (1)_10_76
+  - first:
+      213: -3024158728022706317
+    second: NV nam gop (1)_10_77
+  - first:
+      213: 4997333180227218123
+    second: NV nam gop (1)_10_78
+  - first:
+      213: -4701504424701518388
+    second: NV nam gop (1)_10_79
+  - first:
+      213: -8725352287315545675
+    second: NV nam gop (1)_10_80
+  - first:
+      213: -7056269110472823027
+    second: NV nam gop (1)_10_81
+  - first:
+      213: 3725099575740227047
+    second: NV nam gop (1)_10_82
+  - first:
+      213: 4862373863550133544
+    second: NV nam gop (1)_10_83
+  - first:
+      213: -1557618760347642145
+    second: NV nam gop (1)_10_84
+  - first:
+      213: 3875315139706407000
+    second: NV nam gop (1)_10_85
+  - first:
+      213: -8867473322726933301
+    second: NV nam gop (1)_10_86
+  - first:
+      213: 80198078793506179
+    second: NV nam gop (1)_10_87
+  - first:
+      213: 887587226122780320
+    second: NV nam gop (1)_10_88
+  - first:
+      213: -4160703445083186531
+    second: NV nam gop (1)_10_89
+  - first:
+      213: 5251261469452288946
+    second: NV nam gop (1)_10_90
+  - first:
+      213: 6462986521549748108
+    second: NV nam gop (1)_10_91
+  - first:
+      213: -1846906511980956730
+    second: NV nam gop (1)_10_92
+  - first:
+      213: 7835171040092921014
+    second: NV nam gop (1)_10_93
+  - first:
+      213: -5046744831791814764
+    second: NV nam gop (1)_10_94
+  - first:
+      213: -4943429833574342559
+    second: NV nam gop (1)_10_95
+  - first:
+      213: 5434912158943551316
+    second: NV nam gop (1)_10_96
+  - first:
+      213: 2553823635038161648
+    second: NV nam gop (1)_10_97
+  - first:
+      213: 7981511318820228882
+    second: NV nam gop (1)_10_98
+  - first:
+      213: -2191876706949638096
+    second: NV nam gop (1)_10_99
+  - first:
+      213: -4081898850289994754
+    second: NV nam gop (1)_10_100
+  - first:
+      213: 5914747206977544548
+    second: NV nam gop (1)_10_101
+  - first:
+      213: -5618639649914519609
+    second: NV nam gop (1)_10_102
+  - first:
+      213: 9136010609347679777
+    second: NV nam gop (1)_10_103
+  - first:
+      213: -3463992857806169908
+    second: NV nam gop (1)_10_104
+  - first:
+      213: 2425658177268970246
+    second: NV nam gop (1)_10_105
+  - first:
+      213: 5345477180289915731
+    second: NV nam gop (1)_10_106
+  - first:
+      213: 939070746812203761
+    second: NV nam gop (1)_10_107
+  - first:
+      213: -2148445300126580691
+    second: NV nam gop (1)_10_108
+  - first:
+      213: 2653449812280748124
+    second: NV nam gop (1)_10_109
+  - first:
+      213: -8862120779502674084
+    second: NV nam gop (1)_10_110
+  - first:
+      213: -9116693076295607363
+    second: NV nam gop (1)_10_111
+  - first:
+      213: 3088776883952622923
+    second: NV nam gop (1)_10_112
+  - first:
+      213: 6418126784190873938
+    second: NV nam gop (1)_10_113
+  - first:
+      213: 3783903986993284288
+    second: NV nam gop (1)_10_114
+  - first:
+      213: -2519202599855340719
+    second: NV nam gop (1)_10_115
+  - first:
+      213: -6157128480068588674
+    second: NV nam gop (1)_10_116
+  - first:
+      213: -5332985027733094048
+    second: NV nam gop (1)_10_117
+  - first:
+      213: 7719626758796498466
+    second: NV nam gop (1)_10_118
+  - first:
+      213: -1684802605334299876
+    second: NV nam gop (1)_10_119
+  - first:
+      213: 912683229917206870
+    second: NV nam gop (1)_10_120
+  - first:
+      213: -6384547702481528744
+    second: NV nam gop (1)_10_121
+  - first:
+      213: 7855942238289131544
+    second: NV nam gop (1)_10_122
+  - first:
+      213: -5968795782521297082
+    second: NV nam gop (1)_10_123
+  - first:
+      213: -7104954897313554153
+    second: NV nam gop (1)_10_124
+  - first:
+      213: 603536000715647921
+    second: NV nam gop (1)_10_125
+  - first:
+      213: -1387434814181816267
+    second: NV nam gop (1)_10_126
+  - first:
+      213: -3229936697235765850
+    second: NV nam gop (1)_10_127
+  - first:
+      213: -9001473406686308875
+    second: NV nam gop (1)_10_128
+  - first:
+      213: -351765516793344028
+    second: NV nam gop (1)_10_129
+  - first:
+      213: -3168571811569799865
+    second: NV nam gop (1)_10_130
+  - first:
+      213: 8166167467874550167
+    second: NV nam gop (1)_10_131
+  - first:
+      213: 7495026984872799961
+    second: NV nam gop (1)_10_132
+  - first:
+      213: 7100899315123991078
+    second: NV nam gop (1)_10_133
+  - first:
+      213: 3874812695375609224
+    second: NV nam gop (1)_10_134
+  - first:
+      213: 188709381151017600
+    second: NV nam gop (1)_10_135
+  - first:
+      213: -2055204145718909765
+    second: NV nam gop (1)_10_136
+  - first:
+      213: -1537498021090512229
+    second: NV nam gop (1)_10_137
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

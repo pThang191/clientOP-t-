@@ -1,0 +1,55 @@
+Bullet impact.png
+size:672,520
+filter:Linear,Linear
+pma:true
+Bullet Impact lon
+bounds:485,126,174,167
+offsets:9,14,192,190
+Bullet Impact lon2
+bounds:5,220,294,229
+offsets:9,9,312,247
+rotate:90
+Bullet Impact lon3
+bounds:244,282,231,232
+offsets:9,9,249,250
+Bullet Impact lon4
+bounds:485,303,181,211
+offsets:10,9,200,229
+Bullet Impact lon5
+bounds:5,20,190,232
+offsets:9,9,208,250
+rotate:90
+Bullet impact
+bounds:589,26,90,55
+offsets:9,9,109,73
+rotate:90
+Bullet impact10
+bounds:397,235,37,16
+offsets:9,9,55,34
+rotate:90
+Bullet impact2
+bounds:244,221,51,33
+offsets:9,9,69,50
+rotate:90
+Bullet impact3
+bounds:347,8,166,108
+offsets:9,9,184,126
+Bullet impact4
+bounds:344,126,120,90
+offsets:9,9,138,108
+Bullet impact5
+bounds:247,135,87,76
+offsets:9,9,105,94
+Bullet impact6
+bounds:287,226,56,46
+offsets:9,9,74,64
+Bullet impact7
+bounds:247,5,90,111
+offsets:9,9,108,129
+Bullet impact8
+bounds:353,227,34,45
+offsets:9,10,52,64
+Bullet impact9
+bounds:523,15,101,56
+offsets:9,9,119,74
+rotate:90

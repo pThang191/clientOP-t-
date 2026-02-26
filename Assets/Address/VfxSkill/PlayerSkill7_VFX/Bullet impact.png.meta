@@ -1,0 +1,402 @@
+fileFormatVersion: 2
+guid: cb04249e1bf51fb49b7d4070c62ea9cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4994664213911108105
+    second: Bullet impact_0
+  - first:
+      213: 5541826668165026005
+    second: Bullet impact_1
+  - first:
+      213: -5959907935636052639
+    second: Bullet impact_2
+  - first:
+      213: -4088059802946603783
+    second: Bullet impact_3
+  - first:
+      213: 1527936425783226444
+    second: Bullet impact_4
+  - first:
+      213: 2968359046999332138
+    second: Bullet impact_5
+  - first:
+      213: -2533242459554093536
+    second: Bullet impact_6
+  - first:
+      213: 2537828999302589136
+    second: Bullet impact_7
+  - first:
+      213: -2407485942007535619
+    second: Bullet impact_8
+  - first:
+      213: -8090391898661722520
+    second: Bullet impact_9
+  - first:
+      213: 519909525999047021
+    second: Bullet impact_10
+  - first:
+      213: -4429926503580653811
+    second: Bullet impact_11
+  - first:
+      213: -4541787621977942184
+    second: Bullet impact_12
+  - first:
+      213: 4039497912565443866
+    second: Bullet impact_13
+  - first:
+      213: -2926348627675818359
+    second: Bullet impact_14
+  - first:
+      213: 7667573107286345672
+    second: Bullet impact_15
+  - first:
+      213: -9029426258223230504
+    second: Bullet impact_16
+  - first:
+      213: 8465790620364536388
+    second: Bullet impact_17
+  - first:
+      213: 8849762640092108566
+    second: Bullet impact_18
+  - first:
+      213: -6970147105965294730
+    second: Bullet impact_19
+  - first:
+      213: 7366498918720502430
+    second: Bullet impact_20
+  - first:
+      213: 4757736234236945573
+    second: Bullet impact_21
+  - first:
+      213: -1081757976339742319
+    second: Bullet impact_22
+  - first:
+      213: -2630481222661877542
+    second: Bullet impact_23
+  - first:
+      213: -6337178139410732949
+    second: Bullet impact_24
+  - first:
+      213: 8104010118419604038
+    second: Bullet impact_25
+  - first:
+      213: 6668904667864669189
+    second: Bullet impact_26
+  - first:
+      213: -3103758130463681548
+    second: Bullet impact_27
+  - first:
+      213: 1384614413809858349
+    second: Bullet impact_28
+  - first:
+      213: 482812568878316249
+    second: Bullet impact_29
+  - first:
+      213: 8890004933107839639
+    second: Bullet impact_30
+  - first:
+      213: -843132822838082109
+    second: Bullet impact_31
+  - first:
+      213: -1608485047953284822
+    second: Bullet impact_32
+  - first:
+      213: -515958011740482658
+    second: Bullet impact_33
+  - first:
+      213: -1024724427679355612
+    second: Bullet impact_34
+  - first:
+      213: -9054356089220897897
+    second: Bullet impact_35
+  - first:
+      213: 7900216445064137571
+    second: Bullet impact_36
+  - first:
+      213: 8265348006556144861
+    second: Bullet impact_37
+  - first:
+      213: 4098444486484206243
+    second: Bullet impact_38
+  - first:
+      213: 5099465072285602522
+    second: Bullet impact_39
+  - first:
+      213: -5019225689350844887
+    second: Bullet impact_40
+  - first:
+      213: -9126655761008968378
+    second: Bullet impact_41
+  - first:
+      213: 5517124534566762033
+    second: Bullet impact_42
+  - first:
+      213: 8163408606653681049
+    second: Bullet impact_43
+  - first:
+      213: 5135510490559403158
+    second: Bullet impact_44
+  - first:
+      213: 8951064431882158481
+    second: Bullet impact_45
+  - first:
+      213: 639170180319572436
+    second: Bullet impact_46
+  - first:
+      213: -5394390688443996328
+    second: Bullet impact_47
+  - first:
+      213: -654134224431257853
+    second: Bullet impact_48
+  - first:
+      213: 3774138225401140916
+    second: Bullet impact_49
+  - first:
+      213: 8758681428449769086
+    second: Bullet impact_50
+  - first:
+      213: -7755463607685254524
+    second: Bullet impact_51
+  - first:
+      213: 201896984859436357
+    second: Bullet impact_52
+  - first:
+      213: 7942197852457471181
+    second: Bullet impact_53
+  - first:
+      213: 2448734876403595033
+    second: Bullet impact_54
+  - first:
+      213: 6536799148098538485
+    second: Bullet impact_55
+  - first:
+      213: -439916523381325704
+    second: Bullet impact_56
+  - first:
+      213: 8914024223385258963
+    second: Bullet impact_57
+  - first:
+      213: 8473111153980369909
+    second: Bullet impact_58
+  - first:
+      213: 6727404936013518998
+    second: Bullet impact_59
+  - first:
+      213: -5324951639785076935
+    second: Bullet impact_60
+  - first:
+      213: -8216233533548256481
+    second: Bullet impact_61
+  - first:
+      213: 7131474481194314156
+    second: Bullet impact_62
+  - first:
+      213: -6763241556946256814
+    second: Bullet impact_63
+  - first:
+      213: -1948110636305132961
+    second: Bullet impact_64
+  - first:
+      213: -3081540037017922782
+    second: Bullet impact_65
+  - first:
+      213: 7694508646674820896
+    second: Bullet impact_66
+  - first:
+      213: -4756307221457882415
+    second: Bullet impact_67
+  - first:
+      213: -6051503861944917586
+    second: Bullet impact_68
+  - first:
+      213: 5186905441374092419
+    second: Bullet impact_69
+  - first:
+      213: -4599416764026184993
+    second: Bullet impact_70
+  - first:
+      213: 3195469809078523526
+    second: Bullet impact_71
+  - first:
+      213: 2859136984834962202
+    second: Bullet impact_72
+  - first:
+      213: -4047126403246453552
+    second: Bullet impact_73
+  - first:
+      213: 6306338575434249508
+    second: Bullet impact_74
+  - first:
+      213: 7128478448336010282
+    second: Bullet impact_75
+  - first:
+      213: -7866387629934896808
+    second: Bullet impact_76
+  - first:
+      213: -3843545113491766650
+    second: Bullet impact_77
+  - first:
+      213: -6322235538993993997
+    second: Bullet impact_78
+  - first:
+      213: -7104864078474811659
+    second: Bullet impact_79
+  - first:
+      213: 6760246691443806088
+    second: Bullet impact_80
+  - first:
+      213: -6634398799725996888
+    second: Bullet impact_81
+  - first:
+      213: -6021951401325974660
+    second: Bullet impact_82
+  - first:
+      213: -7197237607461824030
+    second: Bullet impact_83
+  - first:
+      213: -49588568943366741
+    second: Bullet impact_84
+  - first:
+      213: 4611150101650568997
+    second: Bullet impact_85
+  - first:
+      213: -1421417712021545266
+    second: Bullet impact_86
+  - first:
+      213: -5856778266139046598
+    second: Bullet impact_87
+  - first:
+      213: 2919791421091348023
+    second: Bullet impact_88
+  - first:
+      213: 5331007837201967147
+    second: Bullet impact_89
+  - first:
+      213: 2322384692493529375
+    second: Bullet impact_90
+  - first:
+      213: -9218787456109311446
+    second: Bullet impact_91
+  - first:
+      213: -533913288124472909
+    second: Bullet impact_92
+  - first:
+      213: 6197770108241191905
+    second: Bullet impact_93
+  - first:
+      213: -4229436178332041017
+    second: Bullet impact_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 1
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

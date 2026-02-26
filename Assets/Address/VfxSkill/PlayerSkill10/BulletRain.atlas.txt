@@ -1,0 +1,105 @@
+BulletRain.png
+size:2016,500
+filter:Linear,Linear
+pma:true
+1
+bounds:194,144,177,351
+offsets:13,16,202,380
+10
+bounds:747,324,171,353
+offsets:11,15,193,382
+rotate:90
+2
+bounds:1833,162,175,333
+offsets:13,14,200,363
+3
+bounds:5,140,179,355
+offsets:11,14,202,379
+4
+bounds:1110,325,170,355
+offsets:12,14,193,385
+rotate:90
+5
+bounds:1475,326,169,348
+offsets:11,13,192,379
+rotate:90
+6
+bounds:1475,326,169,348
+offsets:11,13,192,379
+rotate:90
+7
+bounds:381,146,165,324
+offsets:12,13,189,358
+rotate:90
+8
+bounds:1466,18,168,343
+offsets:12,14,191,373
+rotate:90
+9
+bounds:381,321,174,356
+offsets:11,14,196,379
+rotate:90
+Bomb S
+bounds:1928,46,79,106
+offsets:9,9,97,125
+Bomb S10
+bounds:1094,165,177,149
+offsets:28,11,220,169
+Bomb S11
+bounds:908,159,176,155
+offsets:10,10,195,175
+Bomb S12
+bounds:715,151,183,160
+offsets:9,9,201,179
+Bomb S13
+bounds:1188,7,159,148
+offsets:14,12,196,172
+Bomb S14
+bounds:185,22,144,108
+offsets:9,10,162,127
+Bomb S15
+bounds:612,31,143,105
+offsets:9,9,161,123
+Bomb S16
+bounds:765,37,142,104
+offsets:9,9,161,122
+Bomb S17
+bounds:1076,9,140,102
+offsets:9,9,158,119
+rotate:90
+Bomb S18
+bounds:1819,36,116,99
+offsets:9,9,134,117
+rotate:90
+Bomb S19
+bounds:1603,202,114,93
+offsets:9,9,132,111
+rotate:90
+Bomb S2
+bounds:1706,197,88,119
+offsets:9,11,106,140
+Bomb S20
+bounds:1496,203,113,97
+offsets:9,9,131,115
+rotate:90
+Bomb S3
+bounds:1281,182,96,133
+offsets:9,9,114,152
+Bomb S4
+bounds:1387,196,99,119
+offsets:9,10,119,138
+Bomb S5
+bounds:1357,50,99,122
+offsets:9,11,141,142
+Bomb S6
+bounds:339,7,121,127
+offsets:9,10,163,146
+Bomb S7
+bounds:470,5,132,131
+offsets:10,9,151,148
+Bomb S8
+bounds:917,11,149,138
+offsets:10,10,169,158
+Bomb S9
+bounds:5,7,170,123
+offsets:9,9,190,142

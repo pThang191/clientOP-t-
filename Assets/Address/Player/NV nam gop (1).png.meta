@@ -725,102 +725,6 @@ TextureImporter:
   - first:
       213: -4544771408898135813
     second: NV nam gop (1)_240
-  - first:
-      213: 4045149142751560936
-    second: NV nam gop (1)_241
-  - first:
-      213: -3271972603634486321
-    second: NV nam gop (1)_242
-  - first:
-      213: -4557126574671074640
-    second: NV nam gop (1)_243
-  - first:
-      213: -3493680847841271737
-    second: NV nam gop (1)_244
-  - first:
-      213: -4005526245269378525
-    second: NV nam gop (1)_245
-  - first:
-      213: -5154494356014316185
-    second: NV nam gop (1)_246
-  - first:
-      213: 1744922779159080823
-    second: NV nam gop (1)_247
-  - first:
-      213: -8608744305149507202
-    second: NV nam gop (1)_248
-  - first:
-      213: 1542651766912127342
-    second: NV nam gop (1)_249
-  - first:
-      213: 2962391320904669506
-    second: NV nam gop (1)_250
-  - first:
-      213: -6890673454211785478
-    second: NV nam gop (1)_251
-  - first:
-      213: 1170269633300456338
-    second: NV nam gop (1)_252
-  - first:
-      213: -7510676926194977515
-    second: NV nam gop (1)_253
-  - first:
-      213: -311332615189789631
-    second: NV nam gop (1)_254
-  - first:
-      213: 40448118257925393
-    second: NV nam gop (1)_255
-  - first:
-      213: 3412519187664001567
-    second: NV nam gop (1)_256
-  - first:
-      213: -5488432628946339770
-    second: NV nam gop (1)_257
-  - first:
-      213: 7295572494344542534
-    second: NV nam gop (1)_258
-  - first:
-      213: -4657475675862283452
-    second: NV nam gop (1)_259
-  - first:
-      213: -8232425016001947485
-    second: NV nam gop (1)_260
-  - first:
-      213: -7057494759070347757
-    second: NV nam gop (1)_261
-  - first:
-      213: -3772368221087724997
-    second: NV nam gop (1)_262
-  - first:
-      213: -2551665479728593059
-    second: NV nam gop (1)_263
-  - first:
-      213: -254950372871886010
-    second: NV nam gop (1)_264
-  - first:
-      213: 460717498525852857
-    second: NV nam gop (1)_265
-  - first:
-      213: 8426650643671438754
-    second: NV nam gop (1)_266
-  - first:
-      213: -2773726132500288443
-    second: NV nam gop (1)_267
-  - first:
-      213: 2859704102907610616
-    second: NV nam gop (1)_268
-  - first:
-      213: 759484971910616501
-    second: NV nam gop (1)_269
-  - first:
-      213: -92037564581873379
-    second: NV nam gop (1)_270
-  - first:
-      213: 1763900544747557420
-    second: NV nam gop (1)_271
-  - first:
-      213: -1937002253103576307
-    second: NV nam gop (1)_272
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -903,12 +807,12 @@ TextureImporter:
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: 29
+    textureFormat: -1
     textureCompression: 0
-    compressionQuality: 100
+    compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
-    overridden: 1
+    overridden: 0
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0

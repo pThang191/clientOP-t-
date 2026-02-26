@@ -15,6 +15,7 @@ using UnityEngine.Events;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
+
 namespace UIScripts.UIWindow
 {
     public enum TypeUpgarade
@@ -27,7 +28,7 @@ namespace UIScripts.UIWindow
     }
     public class UIUpgarde : UIBase
     {
-
+       
         // ---------------------- Prefab ----------------------
 
         [Header("Prefab")]
@@ -35,7 +36,7 @@ namespace UIScripts.UIWindow
         /// Prefab cho item nâng cấp hiển thị trong UI.
         /// </summary>
         public ItemUpgrade _itemUpgradePre;
-
+        public RectTransform backGround;
         /// <summary>
         /// Prefab của khung hiển thị một item slot.
         /// </summary>
@@ -1751,6 +1752,8 @@ namespace UIScripts.UIWindow
         public override void OpenMe()
         {
             base.OpenMe();
+            backGround.localScale = Vector3.one * 0.1f;
+            backGround.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack);
         }
 
         public override void ShowInfoItem(StringBuilder sb, Item item, Skill skill = null, ItemSlot itemSlot = null)
