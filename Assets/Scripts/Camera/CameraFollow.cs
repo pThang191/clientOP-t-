@@ -121,6 +121,7 @@ public class CameraFollow : Singleton<CameraFollow>
             }
            
         }*/
+       cameraBounds.size= new Vector2(cameraBounds.size.x, 500);
         Bounds bounds = cameraBounds.bounds;
 
         float minX = bounds.min.x + camWidth;
@@ -136,7 +137,7 @@ public class CameraFollow : Singleton<CameraFollow>
             targetPosition.z = -10;
 
             // Offset theo trục Y (ví dụ để nhân vật không nằm đúng giữa khung hình)
-            transformTarget = new Vector3(targetPosition.x, targetPosition.y + 1.8f, targetPosition.z);
+            transformTarget = new Vector3(targetPosition.x, targetPosition.y + 2.5f, targetPosition.z);
 
             transform.position = Vector3.SmoothDamp(transform.position, transformTarget, ref _velocity, _smoothTime);
         }

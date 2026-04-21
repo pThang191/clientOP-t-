@@ -3,7 +3,6 @@ using UnityEditor;
 using System.Collections.Generic;
 using System.IO;
 using System;
-using UIScripts.SystemUI;
 
 public class EnemyToolPos : EditorWindow
 {
@@ -28,14 +27,20 @@ public class EnemyToolPos : EditorWindow
         public List<MapData> maps = new List<MapData>();
     }
 
+    // ===== WRAPPER ENTRY =====
+    [Serializable]
+    public class EnemyEntry
+    {
+        public GameObject enemyObject;
+        public int enemyId;
+    }
+
+    // ===== DATA =====
     private int currentMapId;
-    private List<EnemyData> currentEnemyList = new List<EnemyData>();
-
-    private int tempEnemyId;
-    private float tempX;
-    private float tempY;
-
+    private List<EnemyEntry> enemyEntries = new List<EnemyEntry>();
     private MapDatabase database = new MapDatabase();
+
+    private Vector2 scroll;
 
     private string savePath => Path.Combine(Application.dataPath, "Exported/MapEnemyData.json");
 
@@ -52,57 +57,104 @@ public class EnemyToolPos : EditorWindow
 
     private void OnGUI()
     {
-        GUILayout.Label("Map Configuration", EditorStyles.boldLabel);
+        GUILayout.Label("🏴‍☠️ Map Enemy Editor", EditorStyles.boldLabel);
 
         currentMapId = EditorGUILayout.IntField("Map ID", currentMapId);
 
         GUILayout.Space(10);
-        GUILayout.Label("➕ Add Enemy to current map", EditorStyles.boldLabel);
 
-        tempEnemyId = EditorGUILayout.IntField("Enemy ID", tempEnemyId);
-        tempX = EditorGUILayout.FloatField("Position X", tempX);
-        tempY = EditorGUILayout.FloatField("Position Y", tempY);
+        GUILayout.Label("🎯 Enemy List", EditorStyles.boldLabel);
 
-        if (GUILayout.Button("Add Enemy Entry"))
+        // ===== SIZE CONTROL =====
+        int newCount = Mathf.Max(0, EditorGUILayout.IntField("Size", enemyEntries.Count));
+
+        while (newCount > enemyEntries.Count)
+            enemyEntries.Add(new EnemyEntry());
+
+        while (newCount < enemyEntries.Count)
+            enemyEntries.RemoveAt(enemyEntries.Count - 1);
+
+        GUILayout.Space(5);
+
+        // ===== SCROLL VIEW =====
+        scroll = EditorGUILayout.BeginScrollView(scroll, GUILayout.Height(250));
+
+        for (int i = 0; i < enemyEntries.Count; i++)
         {
-            currentEnemyList.Add(new EnemyData
+            EditorGUILayout.BeginHorizontal("box");
+
+            // kéo object
+            enemyEntries[i].enemyObject = (GameObject)EditorGUILayout.ObjectField(
+                enemyEntries[i].enemyObject, typeof(GameObject), true);
+
+            // nhập ID
+            enemyEntries[i].enemyId = EditorGUILayout.IntField(
+                enemyEntries[i].enemyId, GUILayout.Width(60));
+
+            // auto fill nhẹ nếu chưa có ID
+            if (enemyEntries[i].enemyObject != null && enemyEntries[i].enemyId == 0)
             {
-                idEnemy = tempEnemyId,
-                x = tempX,
-                y = tempY
-            });
-        }
+                enemyEntries[i].enemyId = i + 1;
+            }
 
-        GUILayout.Space(10);
-        GUILayout.Label("📋 Current Enemies for Map", EditorStyles.boldLabel);
-        for (int i = 0; i < currentEnemyList.Count; i++)
-        {
-            var enemy = currentEnemyList[i];
-            EditorGUILayout.BeginHorizontal();
-            EditorGUILayout.LabelField($"Enemy {enemy.idEnemy} at ({enemy.x}, {enemy.y})");
+            // remove
             if (GUILayout.Button("❌", GUILayout.Width(30)))
             {
-                currentEnemyList.RemoveAt(i);
+                enemyEntries.RemoveAt(i);
                 break;
             }
+
             EditorGUILayout.EndHorizontal();
         }
 
+        EditorGUILayout.EndScrollView();
+
         GUILayout.Space(10);
-        if (GUILayout.Button("💾 Save to JSON"))
+
+        // ===== SAVE BUTTON =====
+        if (GUILayout.Button("💾 Save ALL Enemy", GUILayout.Height(35)))
         {
-            SaveCurrentMap();
+            SaveFromScene();
+        }
+
+        GUILayout.Space(15);
+
+        // ===== DEBUG INFO =====
+        GUILayout.Label("📦 Saved Maps:", EditorStyles.boldLabel);
+
+        if (database != null && database.maps != null)
+        {
+            foreach (var map in database.maps)
+            {
+                EditorGUILayout.LabelField($"Map {map.idMap} - {map.enemies.Count} enemies");
+            }
         }
     }
 
-    private void SaveCurrentMap()
-    {      
+    private void SaveFromScene()
+    {
+        List<EnemyData> newList = new List<EnemyData>();
+
+        foreach (var entry in enemyEntries)
+        {
+            if (entry.enemyObject == null) continue;
+
+            Vector3 pos = entry.enemyObject.transform.position;
+
+            newList.Add(new EnemyData
+            {
+                idEnemy = entry.enemyId,
+                x = pos.x,
+                y = pos.y
+            });
+        }
+
         database.maps.RemoveAll(m => m.idMap == currentMapId);
 
         database.maps.Add(new MapData
         {
             idMap = currentMapId,
-            enemies = new List<EnemyData>(currentEnemyList)
+            enemies = newList
         });
 
         string json = JsonUtility.ToJson(database, true);
@@ -112,8 +164,10 @@ public class EnemyToolPos : EditorWindow
             Directory.CreateDirectory(dir);
 
         File.WriteAllText(savePath, json);
-        MainLog.Log("✅ Enemy data saved to: ", $"{savePath}", ReadColor.Gold);
-        currentEnemyList.Clear();
+
+        Debug.Log($"✅ Saved {newList.Count} enemies to: {savePath}");
+
+        AssetDatabase.Refresh();
     }
 
     private void LoadData()
@@ -122,6 +176,13 @@ public class EnemyToolPos : EditorWindow
         {
             string json = File.ReadAllText(savePath);
             database = JsonUtility.FromJson<MapDatabase>(json);
+
+            if (database == null)
+                database = new MapDatabase();
+        }
+        else
+        {
+            database = new MapDatabase();
         }
     }
 }
