@@ -64,7 +64,7 @@ public class Session : ISession {
         try {
             client = new TcpClient();
             //client.Connect("202.92.6.200", 14446);
-            client.Connect("192.168.1.7", 14446);
+            client.Connect("192.168.0.103", 14446);
             //client.Connect("172.23.143.234", 14445);
 
 
